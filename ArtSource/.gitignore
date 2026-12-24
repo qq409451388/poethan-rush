@@ -1,0 +1,12 @@
+/Art/Content/
+/UECheck/Content/
+**/Binaries/
+**/Config/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/__pycache__/
+*.log
+*.pyc
+/UECheck/m4_back.png
+/UECheck/m4_front.png

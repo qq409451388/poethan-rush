@@ -1,0 +1,21 @@
+.version{font:900 italic .8rem Arial;margin-left:.6rem;color:var(--lime);border:1px solid #dfff3575;padding:.12rem .38rem;transform:skew(-6deg)}
+#gauge{width:17rem}#gauge .speed{gap:.6rem}#gauge #gear{flex-shrink:0;font-size:1.54rem;width:2.32rem;height:2.42rem}
+.subactions{gap:.44rem}.subactions button{font-size:.87rem;padding:0 .3rem;gap:.36rem}
+#testBtn kbd{color:var(--lime)}
+#gear{margin-right:auto;align-self:center;display:grid;place-items:center;border:.13rem solid #ffffffaa;background:#13192759;border-radius:.35rem;font:900 1.96rem/1 Arial;width:2.65rem;height:2.65rem;margin-top:.4rem}
+#revbar{height:.28rem;margin-top:.61rem;background:#e0eaff42;mask-image:repeating-linear-gradient(90deg,#000 0,#000 3.3%,transparent 3.3%,transparent 4%);overflow:hidden}
+#revs{height:100%;display:block;background:linear-gradient(to right,#f9fbff 0 76%,#ffbe37 87%,#ff593b 93%);clip-path:inset(0 100% 0 0)}
+#telemetry{position:absolute;top:5vh;left:3.6vw;width:17.6rem;padding:1.12rem 1.15rem;border-left:.22rem solid var(--lime);border-radius:.2rem;background:linear-gradient(108deg,#070e1eea,#081224a3);font-style:normal}
+#telemetry>div{display:flex;align-items:center;gap:.45rem;line-height:1.5rem;font:italic 800 1.04rem Arial;padding:.41rem 0}
+#telemetry div b{margin-left:auto;font:800 1.14rem Consolas,monospace}
+#telemetry .testheader{font:800 .92rem "Microsoft YaHei",sans-serif;color:var(--lime);border-bottom:1px solid #fff4;padding:0 0 .6rem;margin-bottom:.42rem}
+#telemetry .testheader span{margin-left:auto;font:bold .88rem Consolas,monospace;color:#fff}
+#testNote{display:block;margin-top:.55rem;font-size:.83rem;color:#e1e6ef}
+#telemetry .completed{color:var(--lime)}
+#gauge.charged #fuel,#gauge.activeBoost #fuel{background:linear-gradient(90deg,#d90822,#ff283f 90%,#ff6873)}
+#gauge.charged #meter,#gauge.activeBoost #meter{background:#3f0c1bcc;box-shadow:0 0 .78rem #fe183668,0 0 0 1px #ff4f64cc}
+#gauge.charged .gaugeLabel,#gauge.activeBoost .gaugeLabel{color:#ff5764;text-shadow:0 1px 4px #1d020b}
+@keyframes rushCharge{from{opacity:.62;filter:brightness(.86)}to{opacity:1;filter:brightness(1.38)}}
+#gauge.charged #fuel{animation:rushCharge .39s ease-in-out infinite alternate}
+#gauge.charged #nitrotxt{animation:rushCharge .39s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){#gauge.charged #fuel,#gauge.charged #nitrotxt{animation:none}}

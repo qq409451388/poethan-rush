@@ -1,0 +1,6 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Description": "RUSH M4 static mesh import",
+  "Plugins": [{"Name": "PythonScriptPlugin", "Enabled": true}]
+}

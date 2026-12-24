@@ -1,0 +1,11 @@
+# Build input bytes must match the archived offline HTML across platforms.
+src/** text eol=lf
+src/road.js -text
+src/road6.js -text
+src/tracks.js -text
+vendor/** text eol=lf
+assets/prompts.txt text eol=lf
+assets/images/** binary
+assets/models/** binary
+assets/sfx/** binary
+Play/*.html -text -diff -merge
