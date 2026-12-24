@@ -42,3 +42,7 @@ Thumbs.db
 /Config/DefaultEditorSettings.ini
 /Config/DefaultEditorLayout.ini
 /Config/DefaultDeviceProfilesLocal.ini
+History/Web/Rebuilt/
+**/node_modules/
+**/__pycache__/
+*.pyc

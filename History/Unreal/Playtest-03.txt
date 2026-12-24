@@ -1,0 +1,38 @@
+疾速环线　RUSH    /    M4 原生试玩 03
+
+双击同一目录下的 Rush.exe 即可开始。移动游戏时请一起移动整个文件夹，保留 Engine 和 Rush 两个子目录。启动时若暂时黑屏，请等引擎初始化完成。
+
+本次专注一辆 M4 的单人计时。三亚海岸是用于调校的原创封闭试车道，全程 7 公里。起步后先跑 4 公里直路，接五个连续弯，最后有一段冲刺直路。没有电脑对手或选车界面。
+
+03 版免反打小喷
+  ① 按 T 跳到右弯前，按住 W 加速。到弯口按 D 和 Shift 起漂。
+  ② 看到小喷提示后，松一下 W 再按下，车会立刻小喷并逐渐回正。无需按 A 反打，Shift 和 D 也可以先松开。
+  ③ 每次有效漂移可获得一次小喷。接着再漂一次，重复松按 W 就能连喷。↑ 和 W 用法相同。
+  ④ 喜欢手动收车也可以反打，等小喷提示出现后松开再按油门。按 X 切换悬挂，按 V 选择跟拍距离。
+
+操作
+  ↑ ↓ ← → 或 W S A D    油门、刹车和转向
+  Shift + 方向键        起漂，可用反方向键收车
+  W 或 ↑                漂移中松开再按即可小喷
+  Ctrl 或 C             满氮释放
+  T                     前往弯前练习并加满氮气
+  X / V / M             悬挂、跟拍距离、静音
+  R                     从起点重新开始
+  H                     打开或关闭驾驶说明
+  Esc 或 P              暂停 / 继续
+  Q                     在暂停或完赛时退出
+
+速度和物理
+后驱 M4 Competition 参考 M 驾驶套件的 290 km/h 限速。起步和加速参考宝马公开规格。氮气 350 km/h 属于游戏设定，悬挂、轮胎与漂移为简化模型。该版本为本机 Windows 64 位 DX12 开发试玩包，按键与画质仍在调校中。
+
+来源与致谢
+BMW M4 Competition M Package © 𝙎𝙍𝙏 𝙋𝙚𝙧𝙛𝙤𝙢𝙖𝙣𝙘𝙚™
+原模型 https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b
+网页优化版 https://github.com/lukaizj/car-mod-saas/blob/main/public/models/ATTRIBUTION.md
+车模采用 CC BY 4.0 许可 https://creativecommons.org/licenses/by/4.0/
+本版调整了网格、比例、轮心、灯光、车漆、材质和车轮动画，增加 RUSH 号牌。商标归各自所有者。
+车辆参数参考 https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0439398EN_GB/611178#page=3
+天空与地面纹理由 ImageGen 生成。发动机、风噪和轮胎音效由 Sound 生成，经过循环剪辑并根据车速及转速混音。
+RUSH uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
