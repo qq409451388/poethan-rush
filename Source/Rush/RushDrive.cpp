@@ -1,0 +1,366 @@
+#include "RushDrive.h"
+#include "Camera/CameraActor.h"
+#include "Camera/CameraComponent.h"
+#include "Components/AudioComponent.h"
+#include "Components/StaticMeshComponent.h"
+#include "Engine/World.h"
+#include "GameFramework/PlayerController.h"
+#include "Kismet/GameplayStatics.h"
+#include "Kismet/KismetSystemLibrary.h"
+#include "Materials/MaterialInstanceDynamic.h"
+#include "Misc/CommandLine.h"
+#include "Misc/Paths.h"
+#include "ProceduralMeshComponent.h"
+#include "UnrealClient.h"
+#include "InputKeyEventArgs.h"
+#include "HAL/IConsoleManager.h"
+ARushMode::ARushMode(){
+    PrimaryActorTick.bCanEverTick=true;
+    DefaultPawnClass=nullptr;
+    HUDClass=ARushHUD::StaticClass();
+}
+void ARushMode::StartPlay(){
+    Super::StartPlay();
+    FParse::Value(FCommandLine::Get(),TEXT("RushCheck="),TestMode);
+    BuildScene();
+    BuildCar();
+    ResetCar();
+    auto* PC=GetWorld()->GetFirstPlayerController();
+    if(PC){
+        PC->bAutoManageActiveCameraTarget=false;
+        PC->SetViewTarget(View);
+        PC->bShowMouseCursor=false;
+        PC->SetInputMode(FInputModeGameOnly());
+        if(!PC->GetHUD()) PC->ClientSetHUD(ARushHUD::StaticClass());
+    }
+    Animate(.01f);
+    UE_LOG(LogTemp,Display,TEXT("RUSH ready | M4 05 / 4 tracks / 120 Hz | mode %d"),TestMode);
+}
+void ARushMode::ChangeCourse(int Next){
+    if(Next!=Track.Id){
+        AmbientNodes.Reset();StreetLights.Reset();LitBlock=-100;
+        Scenery->Destroy();
+        Track.Select(Next);
+        BuildScene();
+    }
+    ResetCar();
+    Animate(1.f/60);
+    UE_LOG(LogTemp,Display,TEXT("RUSH course %d, %.0fm, finish elevation %.1f"),Track.Id,Track.Length(),Track.Elevation(Track.Length()));
+}
+void ARushMode::ResetCar(double Distance){
+    int Which=Car.suspension;
+    Car=FM4Dynamics{};
+    Car.suspension=Which;
+    S=Distance;Side=-2.12;RunTime=MaxKmh=Hit=Acc=BoostMix=CamOffset=0;
+    Car.yaw=Car.heading=CameraAngle=Track.Heading(S);
+    for(double& V:Split)V=0;
+    Done=Paused=ShowHelp=Assisted=false;
+    Ready=S<.1;
+    if(!Ready){Car.fuel=1.;Car.speed=Track.Id==2?32.:45.;Assisted=true;}
+    if(Rubber)Rubber->ClearAllMeshSections();
+    if(Mist)Mist->ClearAllMeshSections();
+    Clouds.Reset();MistTime=Heat=0;
+    Trails.Reset();WasSliding=false;TrailTime=0;
+}
+void ARushMode::Tick(float Dt){
+    Super::Tick(Dt);
+    auto* PC=GetWorld()->GetFirstPlayerController();
+    if(!PC||!View||!Body)return;
+    if(PC->GetViewTarget()!=View)PC->SetViewTarget(View);
+    UiTime+=Dt;
+    if(TestMode==3||TestMode==4){
+        ++TestFrame;
+        auto Press=[&](int Begin,int End,FKey K){
+            if(TestFrame==Begin||TestFrame==End){
+                const bool Down=TestFrame==Begin;
+                auto Params=FInputKeyEventArgs::CreateSimulated(K,Down?IE_Pressed:IE_Released,Down?1.f:0.f);
+                PC->InputKey(Params);
+            }
+        };
+        if(TestMode==4){
+            Press(49,51,EKeys::T);Press(50,115,EKeys::W);
+            Press(121,152,EKeys::W);
+            Press(95,111,EKeys::LeftShift);Press(95,106,EKeys::D);
+            Press(159,161,EKeys::One);Press(196,199,EKeys::T);
+            Press(196,335,EKeys::W);
+            if(TestFrame==248)ResetCar(7782.);
+            if(TestFrame==305)ResetCar(13240.);
+            Press(307,314,EKeys::LeftControl);
+            Press(340,343,EKeys::Three);
+            Press(378,380,EKeys::T);Press(379,519,EKeys::Up);
+            if(TestFrame==437)ResetCar(4225.);
+            if(TestFrame==489)ResetCar(9585.);
+            Press(528,531,EKeys::Two);
+            if(TestFrame==548)ResetCar(11974.);
+            Press(600,603,EKeys::Four);
+            Press(638,640,EKeys::T);Press(638,825,EKeys::W);
+            if(TestFrame==684)ResetCar(4710.);
+            if(TestFrame==720)ResetCar(2852.);
+            if(TestFrame==752)ResetCar(3690.);
+            if(TestFrame==779)ResetCar(9140.);
+            if(TestFrame==811)ResetCar(10484.);
+            Press(855,857,EKeys::Two);
+            if(TestFrame==860)ResetCar(2920.);
+            if(TestFrame==890)ResetCar(6010.);
+            if(TestFrame==921)ResetCar(8380.);
+            Press(952,955,EKeys::One);
+            if(TestFrame==967)ResetCar(3660.);
+            if(TestFrame==1001)ResetCar(14020.);
+            Press(1035,1038,EKeys::Three);
+            if(TestFrame==1041)ResetCar(7720.);
+        }else{
+        Press(51,235,EKeys::Up);Press(55,59,EKeys::T);
+        // 400 ms of ordinary steering, followed by a release and a left turn.
+        Press(60,84,EKeys::Right);Press(102,126,EKeys::Left);
+        if(TestFrame==60||TestFrame==84||TestFrame==102||TestFrame==126||TestFrame==150)
+            UE_LOG(LogTemp,Display,TEXT("RUSH steering %d lateral=%.3f m yaw=%.2f deg drift=%d hit=%d"),TestFrame,Side,FMath::RadiansToDegrees(Car.yaw),int(Car.drift),int(Hit>0));
+        Press(101,112,EKeys::LeftControl);
+        if(TestFrame==170){ResetCar(4460);Car.speed=53.;Car.fuel=.87;}
+        Press(190,217,EKeys::LeftShift);Press(190,217,EKeys::Left);
+        Press(217,235,EKeys::Right);Press(242,256,EKeys::Up);
+        Press(258,262,EKeys::H);Press(290,294,EKeys::H);
+        Press(299,304,EKeys::Escape);Press(318,322,EKeys::Escape);
+        if(TestFrame==332){ResetCar(Track.Length()-18);Car.speed=66;}
+        // Two drifts using WASD only. No opposite input during either exit.
+        if(TestFrame==390){ResetCar(4460);Car.speed=53.;}
+        Press(392,430,EKeys::W);
+        Press(410,421,EKeys::LeftShift);Press(410,421,EKeys::A);
+        Press(438,476,EKeys::W);
+        Press(460,471,EKeys::LeftShift);Press(460,471,EKeys::D);
+        Press(483,492,EKeys::W);Press(496,519,EKeys::W);
+        if(TestFrame==430||TestFrame==437||TestFrame==440||TestFrame==456||TestFrame==482||TestFrame==485||TestFrame==510)
+            UE_LOG(LogTemp,Display,TEXT("RUSH W-only %d drift=%d ready=%d lift=%d chain=%d mini=%.3f hit=%d"),TestFrame,int(Car.drift),int(Car.SlideReady()),int(Car.WaitingForGas()),Car.chain,Car.mini,int(Hit>0));
+        if(TestFrame==250||TestFrame==95||TestFrame==153||TestFrame==210||TestFrame==275||TestFrame==315)
+            UE_LOG(LogTemp,Display,TEXT("RUSH controls %d S=%.1f speed=%.1f drift=%d nitro=%.2f mini=%.2f paused=%d help=%d"),TestFrame,S,Car.speed*3.6,int(Car.drift),Car.nitro,Car.mini,int(Paused),int(ShowHelp));
+        }
+    }
+    auto Key=[&](FKey K){return PC->IsInputKeyDown(K)||PC->WasInputKeyJustPressed(K);};
+    auto Tap=[&](FKey K){return PC->WasInputKeyJustPressed(K);};
+    if((Paused||Done)&&Tap(EKeys::Q)){UKismetSystemLibrary::QuitGame(this,PC,EQuitPreference::Quit,false);return;}
+    if(Tap(EKeys::One)||Tap(EKeys::NumPadOne))ChangeCourse(0);
+    else if(Tap(EKeys::Two)||Tap(EKeys::NumPadTwo))ChangeCourse(1);
+    else if(Tap(EKeys::Three)||Tap(EKeys::NumPadThree))ChangeCourse(2);
+    else if(Tap(EKeys::Four)||Tap(EKeys::NumPadFour))ChangeCourse(3);
+    else if(Ready&&!ShowHelp&&!Paused){
+        if(Tap(EKeys::Right))ChangeCourse((Track.Id+1)%4);
+        else if(Tap(EKeys::Left))ChangeCourse((Track.Id+3)%4);
+    }
+    if(Tap(EKeys::R))ResetCar();
+    if(Tap(EKeys::T))ResetCar(Track.Practice());
+    if(Tap(EKeys::H)){ShowHelp=!ShowHelp;}
+    if(Tap(EKeys::Escape)||Tap(EKeys::P)){
+        if(ShowHelp)ShowHelp=false;
+        else if(Done)ResetCar();
+        else Paused=!Paused;
+    }
+    if(Tap(EKeys::X))Car.suspension=(Car.suspension+1)%3;
+    if(Tap(EKeys::M))Muted=!Muted;
+    if(Tap(EKeys::V))Far=!Far;
+    if(Tap(EKeys::F8)){
+        if(auto* Scale=IConsoleManager::Get().FindConsoleVariable(TEXT("r.ScreenPercentage"))){
+            Scale->Set(Scale->GetFloat()>100.f?85.f:120.f,ECVF_SetByCode);
+        }
+    }
+    if(Tap(EKeys::Enter)){
+        if(Done)ResetCar();
+        else if(ShowHelp)ShowHelp=false;
+        else if(Paused)Paused=false;
+        else Ready=false;
+    }
+    bool Gas=Key(EKeys::Up)||Key(EKeys::W);
+    bool Brake=Key(EKeys::Down)||Key(EKeys::S);
+    double Turn=int(Key(EKeys::Right)||Key(EKeys::D))-int(Key(EKeys::Left)||Key(EKeys::A));
+    bool Shift=Key(EKeys::LeftShift)||Key(EKeys::RightShift);
+    bool Boost=Key(EKeys::LeftControl)||Key(EKeys::RightControl)||Key(EKeys::C);
+    if(TestMode&&TestMode!=3&&TestMode!=4){
+        ++TestFrame;
+        if(TestFrame==55)ResetCar(3800);
+        if(TestFrame==169){ResetCar(4460);Car.speed=53;}
+        Gas=TestFrame>=55;Boost=TestFrame>=100&&TestFrame<111;
+        if(TestFrame>=190&&TestFrame<=216){Turn=-1;Shift=true;}
+        if(TestFrame>=217&&TestFrame<=235)Turn=1;
+        if(TestFrame>=236&&TestFrame<=242)Gas=false;
+        if(TestFrame==258)ShowHelp=true;
+        if(TestFrame==295){ShowHelp=false;Paused=true;}
+        if(TestFrame==332){ResetCar(Track.Length()-18);Car.speed=66;}
+    }
+    if(!Paused&&!ShowHelp&&!Done){
+        if(Ready&&Gas)Ready=false;
+        if(!Ready){
+            // Remember a quick lift even if both edges arrived between two
+            // 120 Hz updates. A second held throttle key keeps the gas on.
+            if((PC->WasInputKeyJustReleased(EKeys::W)&&!Key(EKeys::Up)) ||
+               (PC->WasInputKeyJustReleased(EKeys::Up)&&!Key(EKeys::W)))
+                Car.ReleaseThrottle();
+            constexpr double Step=1./120.;
+            Acc+=TestMode?1./60.:FMath::Min(.12,double(Dt));
+            while(Acc+1e-10>=Step&&!Done){
+                Acc-=Step;
+                const double Angle=Track.Heading(S),K=Track.Curve(S);
+                const double Radius=FMath::Clamp(1.-K*Side,.75,1.25);
+                const double Original=Car.speed;
+                const double Slope=FMath::Atan(Track.Grade(S)/Radius);
+                Car.Step(Step,Turn,Gas,Brake,Shift,Boost,Angle,K/Radius,Slope);
+                const double Relative=Car.heading-Angle;
+                S+=Car.speed*FMath::Cos(Relative)*Step*FMath::Cos(Slope)/Radius;
+                Side+=Car.speed*FMath::Sin(Relative)*Step;
+                Hit=FMath::Max(0.,Hit-Step);
+                const double Border=Track.Half()-1.1-1.03*FMath::Abs(FMath::Sin(Car.yaw-Angle));
+                if(FMath::Abs(Side)>Border){
+                    double Sign=FMath::Sign(Side);
+                    Side=Sign*(Border-.03);
+                    if(Hit<=0.){
+                        Car.speed*=1.-FMath::Clamp(.064+FMath::Abs(Relative)*.86,.065,.32);
+                        Hit=.43;
+                    }
+                    Car.speed=FMath::Max(0.,Car.speed-Step*13.);
+                    Car.heading=Angle-Sign*.05;
+                    Car.spin*=.14;
+                    Car.slip*=.24;
+                    Car.yaw=Car.heading+Car.slip;
+                    if(Car.drift)Car.Step(.0001,0,false,true,false,false,Angle,K,0.);
+                }
+                if(Car.nitro>0||Car.mini>0)Assisted=true;
+                if(Gas||RunTime>0||Car.speed>0)RunTime+=Step;
+                MaxKmh=FMath::Max(MaxKmh,Car.speed*3.6);
+                for(int j=0;j<3;j++){
+                    double Target=(j==0?100.:j==1?200.:290.)/3.6;
+                    if(Split[j]==0&&Original<Target&&Car.speed>=Target-.00001)
+                        Split[j]=RunTime-Step*FMath::Clamp((Car.speed-Target)/FMath::Max(.0001,Car.speed-Original),0.,1.);
+                }
+                if(S>=Track.Length()){S=Track.Length();Done=true;Acc=0;}
+            }
+        }
+        Animate(TestMode?1.f/60:Dt);
+    }
+    const float V=(Muted||Paused||Done||ShowHelp)?.0001f:1.f;
+    const float Pace=FMath::Clamp(float(Car.speed/90.),0.f,1.15f);
+    const float Level[]={float((Ready?.048:Gas?.185:.092)*(Car.nitro>0?1.21:1.)),.34f*Pace*Pace,float(.25*FMath::Min(1.,FMath::Abs(Car.slip)*2.))};
+    const float Pitch[]={float(.375+Car.rpm*.00014+(Gas?.042:0)),.57f+.69f*Pace,.88f+.4f*Pace};
+    for(int i=0;i<3;i++){
+        Sounds[i]->SetVolumeMultiplier(FMath::Max(.0001f,V*Level[i]));
+        Sounds[i]->SetPitchMultiplier(Pitch[i]);
+        if(!TestMode&&!Sounds[i]->IsPlaying()&&V*Level[i]>.001f)Sounds[i]->Play();
+    }
+    if(TestMode)CaptureTest();
+}
+void ARushMode::Animate(float Dt){
+    auto Smooth=[&](double A,double B,double K){return FMath::Lerp(A,B,1.-FMath::Exp(-K*Dt));};
+    const auto Origin=Track.At(S,Side);
+    const double Incline=Track.Grade(S)/(1.-Track.Curve(S)*Side);
+    const double RelYaw=Car.yaw-Track.Heading(S);
+    Vehicle->SetActorLocationAndRotation(Origin,FRotator(FMath::RadiansToDegrees(FMath::Atan(Incline*FMath::Cos(RelYaw))),
+        FMath::RadiansToDegrees(Car.yaw),FMath::RadiansToDegrees(FMath::Atan(Incline*FMath::Sin(RelYaw)))));
+    Illuminate();
+    Body->SetRelativeRotation(FRotator(FMath::RadiansToDegrees(Car.pitch),0,-FMath::RadiansToDegrees(Car.roll)));
+    Body->SetRelativeLocation(FVector(-Car.pitch*29,-Car.roll*34,Car.heave*100.));
+    for(int j=0;j<4;++j){
+        const double R=j<2?36.34:37.17;
+        const double Offset=(j<2?79.06:81.84)*(j%2?1:-1);
+        Wheel[j]->SetRelativeLocation(FVector(j<2?143.:-143.,Offset,R-.3));
+        Wheel[j]->SetRelativeRotation(FRotator(-FMath::RadiansToDegrees(FMath::Fmod(Car.travel*100./R,2.*UE_DOUBLE_PI)),j<2?Car.steer*17.:0.,0.));
+    }
+    if(Lamps)Lamps->SetScalarParameterValue(TEXT("Glow"),Car.braking?10.f:1.55f);
+    const double F=FMath::Clamp(Car.speed/83.,0.,1.17);
+    const double Fast=F*F*(2.22-1.22*F);
+    const double Axis=Track.Heading(S);
+    BoostMix=Smooth(BoostMix,Car.nitro>0?1.:Car.mini>0?.4:0.,6.);
+    CameraAngle=Smooth(CameraAngle,Axis+.82*(Car.heading-Axis)+.23*Car.slip,8.4);
+    CamOffset=Smooth(CamOffset,FMath::Clamp(Car.spin*Car.speed/44.,-1.,1.),5.);
+    const double Reach=(Far?921.:658.)-Fast*(Far?7.:61.)+BoostMix*12.;
+    const double Height=(Far?374.:232.)-Fast*(Far?19.:46.)+Car.heave*48.-Car.pitch*110.;
+    const FVector Forward(FMath::Cos(CameraAngle),FMath::Sin(CameraAngle),0.);
+    const FVector Right(-Forward.Y,Forward.X,0.);
+    FVector Eye=Origin-Reach*Forward+Right*(CamOffset*26.)+FVector(0,0,Height+Hit*11.*FMath::Sin(97.*UiTime)-Reach*Incline);
+    FVector Target=Origin+Forward*702.+Right*(CamOffset*44.)+FVector(0,0,42.-Fast*7.+702.*Track.Grade(S+10.));
+    double Lens=79.+17.*Fast+4.5*BoostMix;
+    if(Ready){
+        double A=.73+.045*FMath::Sin(UiTime*.25);
+        FVector Dir(FMath::Cos(A),FMath::Sin(A),0.),R(-Dir.Y,Dir.X,0.);
+        Eye=Origin-Dir*796.+FVector(0,0,149.+5.*FMath::Sin(UiTime*.35)-Incline*796.*Dir.X);
+        Target=Origin-R*72.+FVector(0,0,96.);
+        Lens=61.;
+    }
+    FRotator Aim=(Target-Eye).Rotation();
+    Aim.Roll=Ready?0.:.55*CamOffset+.85*Car.slip;
+    View->SetActorLocationAndRotation(Eye,Aim);
+    View->GetCameraComponent()->SetFieldOfView(float(Lens));
+    View->GetCameraComponent()->PostProcessSettings.MotionBlurAmount=float(.008+.095*Fast+.035*BoostMix);
+    Horizon->SetWorldLocation(Eye);
+    MarkTyres();
+    WheelMist(Dt);
+}
+void ARushMode::WheelMist(float Dt){
+    bool Sliding=Car.drift&&FMath::Abs(Car.slip)>.08&&Car.speed>7.;
+    Heat=Sliding?1.:FMath::Max(0.,Heat-Dt*.69);
+    if(!Sliding&&Heat<=0&&Clouds.IsEmpty())return;
+    if(Heat>0&&RunTime-MistTime>.015&&Car.speed>5.){
+        MistTime=RunTime;
+        for(int32 Sign:{-1,1}){
+            double Seed=FMath::Sin(RunTime*124.24+Sign*34.3);
+            FVector Pt=Vehicle->GetActorTransform().TransformPosition(FVector(-155,Sign*83.,24.));
+            FVector Vel=FVector(FMath::Cos(Car.heading),FMath::Sin(Car.heading),0.)*Car.speed*(29.+Seed*6.)+Vehicle->GetActorRightVector()*Sign*61.;
+            Clouds.Add({Pt,Vel,RunTime,Seed,Heat*Heat});
+        }
+    }
+    while(Clouds.Num()&&RunTime-Clouds[0].Time>1.15)Clouds.RemoveAt(0,1,EAllowShrinking::No);
+    if(Clouds.IsEmpty()){Mist->ClearAllMeshSections();return;}
+    TArray<FVector> P;TArray<int32>I;TArray<FColor>Colors;
+    const FVector R=View->GetActorRightVector(),Up=View->GetActorUpVector();
+    for(const FCloud& Q:Clouds){
+        const double T=RunTime-Q.Time;
+        const double Radius=48.+11.*Q.Seed+182.*FMath::Sqrt(T);
+        const FVector Center=Q.Origin+Q.Velocity*((1.-FMath::Exp(-4.*T))*.25)+FVector(0,0,T*46.);
+        const int32 First=P.Num(),N=16;
+        for(int i=0;i<3;i++)for(int j=0;j<N;j++){
+            const double A=2*UE_DOUBLE_PI*j/N;
+            const double Z=i==0?0.:i==1?.53:1.;
+            const double Size=Radius*Z*(1.+.18*FMath::Sin(3.*A+Q.Seed*11.+T*3.));
+            const FVector V=Center+Size*(R*FMath::Cos(A)*1.24+Up*FMath::Sin(A));
+            P.Add(V);
+            const double Alpha=FMath::Clamp(V.Z/23.,0.,1.)*Q.Strength*FMath::Square(1.-T/1.15);
+            Colors.Emplace(255,255,255,uint8(Alpha*(i==0?136:i==1?59:0)));
+            int32 L=First+i*N+j,M=First+i*N+(j+1)%N;
+            if(i>0)I.Append({L,M,M-N,L,M-N,L-N});
+        }
+    }
+    Mist->CreateMeshSection(0,P,I,{},{},Colors,{},false);
+}
+void ARushMode::MarkTyres(){
+    bool Sliding=Car.drift&&FMath::Abs(Car.slip)>.078&&Car.speed>6.;
+    if(!Sliding&&!WasSliding&&Trails.IsEmpty())return;
+    if(Sliding&&RunTime-TrailTime>=.012){
+        FTrailPair Mark;
+        for(int i=0;i<2;i++)Mark.Point[i]=Vehicle->GetActorTransform().TransformPosition(FVector(-143,i?81.84:-81.84,1.9));
+        Mark.Time=RunTime;Mark.Join=WasSliding&&RunTime-TrailTime<.15;
+        Trails.Add(Mark);TrailTime=RunTime;WasSliding=true;
+    }
+    if(!Sliding)WasSliding=false;
+    while(Trails.Num()&&(RunTime-Trails[0].Time>14.||Trails.Num()>640))Trails.RemoveAt(0,1,EAllowShrinking::No);
+    if(Trails.Num()<2){Rubber->ClearAllMeshSections();return;}
+    TArray<FVector>P;TArray<FColor>C;TArray<int32>I;
+    for(int j=0;j<Trails.Num();j++){
+        const FTrailPair& M=Trails[j];
+        float Alpha=float(FMath::Clamp((14.-RunTime+M.Time)/4.,0.,1.));
+        for(int i=0;i<2;i++){
+            FVector D=M.Point[i]-Trails[FMath::Max(j-1,0)].Point[i];
+            const FVector Sideways=FVector(-D.Y,D.X,0).GetSafeNormal()*14.;
+            int K=P.Num();
+            P.Add(M.Point[i]+Sideways);P.Add(M.Point[i]-Sideways);
+            C.Emplace(255,255,255,uint8(Alpha*208));C.Add(FColor(255,255,255,uint8(Alpha*208)));
+            if(j&&M.Join)I.Append({K-4,K-3,K,K,K-3,K+1});
+        }
+    }
+    Rubber->CreateMeshSection(0,P,I,{},{},C,{},false);
+}
+void ARushMode::CaptureTest(){
+    static constexpr int Regular[]={47,93,157,211,280,310,375,428,435,446,489};
+    static constexpr int Visual[]={47,93,113,126,148,190,238,263,289,332,371,429,480,524,595,630,677,709,744,774,804,847,885,916,948,996,1030,1070};
+    for(int32 Frame:(TestMode==4?MakeArrayView(Visual):MakeArrayView(Regular))){
+        if(Frame!=TestFrame)continue;
+        const FString File=FPaths::Combine(FPaths::ProjectSavedDir(),FString::Printf(TEXT("run%d-%d.png"),TestMode,TestFrame));
+        FScreenshotRequest::RequestScreenshot(File,false,false);
+        UE_LOG(LogTemp,Display,TEXT("RUSH snapshot %s: s %.2f, km/h %.2f, N2O %.3f fuel %.3f"),*File,S,Car.speed*3.6,Car.nitro,Car.fuel);
+    }
+    if(TestFrame>(TestMode==4?1080:TestMode==3?526:410))FPlatformMisc::RequestExit(false);
+}

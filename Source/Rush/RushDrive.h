@@ -1,0 +1,65 @@
+#pragma once
+#include "CoreMinimal.h"
+#include "GameFramework/GameModeBase.h"
+#include "GameFramework/HUD.h"
+#include "RushTrack.h"
+#include "M4Dynamics.h"
+#include "RushDrive.generated.h"
+
+class ACameraActor;
+class UProceduralMeshComponent;
+class UMaterialInstanceDynamic;
+class UAudioComponent;
+class UStaticMeshComponent;
+class USpotLightComponent;
+
+UCLASS()
+class ARushMode : public AGameModeBase
+{
+    GENERATED_BODY()
+public:
+    ARushMode();
+    virtual void StartPlay() override;
+    virtual void Tick(float DeltaSeconds) override;
+    FM4Dynamics Car;
+    FRushTrack Track;
+    double S=0,Side=0,RunTime=0,MaxKmh=0,Split[3]={},UiTime=0,Hit=0;
+    bool Ready=true,Paused=false,Done=false,Far=false,Muted=false,ShowHelp=false,Assisted=false;
+    double Acc=0,CameraAngle=0,BoostMix=0,CamOffset=0;
+    int32 TestFrame=0,TestMode=0;
+    AActor *Scenery=nullptr,*Vehicle=nullptr;
+    TArray<USpotLightComponent*> StreetLights;
+    TArray<USceneComponent*> AmbientNodes;
+    USpotLightComponent *Beams[2]={};
+    USpotLightComponent *BackGlow=nullptr;
+    int LitBlock=-100;
+    ACameraActor* View=nullptr;
+    UStaticMeshComponent* Body=nullptr;
+    UStaticMeshComponent* Wheel[4]={};
+    UAudioComponent* Sounds[3]={};
+    UMaterialInstanceDynamic* Lamps=nullptr;
+    UProceduralMeshComponent *Horizon=nullptr,*Rubber=nullptr,*Contact=nullptr,*Mist=nullptr;
+    struct FTrailPair {FVector Point[2];double Time;bool Join;};
+    TArray<FTrailPair> Trails;
+    bool WasSliding=false;
+    double TrailTime=0,MistTime=0,Heat=0;
+    struct FCloud {FVector Origin,Velocity;double Time,Seed,Strength;};
+    TArray<FCloud> Clouds;
+    void BuildScene();
+    void ChangeCourse(int Next);
+    void Illuminate();
+    void BuildCar();
+    void ResetCar(double Distance=0);
+    void Animate(float Dt);
+    void MarkTyres();
+    void WheelMist(float Dt);
+    void CaptureTest();
+};
+
+UCLASS()
+class ARushHUD : public AHUD
+{
+    GENERATED_BODY()
+public:
+    virtual void DrawHUD() override;
+};

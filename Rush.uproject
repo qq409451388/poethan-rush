@@ -1,0 +1,13 @@
+{
+ "FileVersion":3,
+ "EngineAssociation":"5.9",
+ "Category":"Games",
+ "Description":"RUSH | M4 coastal proving ground",
+ "Modules":[{"Name":"Rush","Type":"Runtime","LoadingPhase":"Default"}],
+ "Plugins":[
+   {"Name":"ProceduralMeshComponent","Enabled":true},
+   {"Name":"Fab","Enabled":false},
+   {"Name":"Bridge","Enabled":false},
+   {"Name":"ModelingToolsEditorMode","Enabled":false}
+ ]
+}

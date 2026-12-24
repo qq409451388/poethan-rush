@@ -1,0 +1,16 @@
+* -text
+*.uasset binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.wav binary
+*.sh text eol=lf
+*.command text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.inl text eol=lf
+*.cpp text eol=lf
+*.cs text eol=lf
+*.h text eol=lf
+*.uproject text eol=lf
+*.ini text eol=lf
