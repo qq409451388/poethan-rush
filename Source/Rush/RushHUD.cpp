@@ -121,7 +121,7 @@ struct FOverlay
         Panel(0,H-770,780,770,Fade(Navy,.28f),Clear,Clear,Fade(Navy,.67f));
         Panel(0,H-380,W,380,Clear,Clear,Fade(Navy,.30f),Fade(Navy,.74f));
         const float L=95, Y=H-750;
-        Label(TEXT("单人计时    /    TIME TRIAL    /    V.05"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
+        Label(TEXT("单人计时    /    TIME TRIAL    /    V.06"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
         Mark(L,Y+95,137);
         Label(TEXT("M4 COMPETITION"),L+5,Y+194,41,White,false,TEXT("BlackItalic"),-10);
         Label(TEXT("选择赛道"),L+6,Y+275,24,White);
@@ -348,8 +348,11 @@ struct FOverlay
         const float NX=X-298,NY=Y+69;
         const Ink Ice(.54f,.79f,1.f,1.f), Hot(1.f,.092f,.046f,1.f);
         const float RPM=FMath::Clamp(float(Car.rpm)/8000.f,0.f,1.f);
-        const bool Active=Car.nitro>0, Full=!Active && Car.fuel>=1;
-        const float Fill=static_cast<float>(FMath::Clamp(Active ? Car.nitro/2.5 : Car.fuel,0.,1.));
+        const int32 Charges=Car.NitroCharges();
+        const float Partial=static_cast<float>(Car.NitroFraction());
+        const bool Active=Car.nitro>0, Full=!Active && Charges>0;
+        const float Fill=Active ? FMath::Clamp(float(Car.nitro/FM4Dynamics::NitroDuration),0.f,1.f)
+                                : (Full ? 1.f : Partial);
         const float Pulse=Full ? .71f+.29f*FMath::Cos(static_cast<float>(Mode.UiTime)*3.5f) : 1.f;
         const Ink Gauge=Fade(Active||Full ? Red : Cyan,Pulse);
         Tris.Reserve(2400);
@@ -401,18 +404,39 @@ struct FOverlay
         Label(TEXT("GEAR"),X,Y+83,15,Ice,true,TEXT("Bold"),106);
         Label(TEXT("E"),NX-49,NY+36,20,Ice,true,TEXT("BlackItalic"));
         Label(TEXT("F"),NX+49,NY+36,20,Ice,true,TEXT("BlackItalic"));
-        Label(FString::Printf(TEXT("%d%%"),FMath::FloorToInt(100.f*Fill)),NX,NY-35,19,White,true);
         Label(TEXT("NITRO"),NX,NY+33,18,Ice,true,TEXT("BlackItalic"),53);
         Needle(X,Y,RPM,165);
         Needle(NX,NY,Fill,77);
+        Bar(NX-29,NY-47,58,24,Fade(Navy,.82f));
+        Label(Active ? FString::Printf(TEXT("%.1f s"),Car.nitro)
+                     : FString::Printf(TEXT("%d%%"),FMath::FloorToInt(100.f*Fill)),NX,NY-35,19,White,true);
         Readout(X,Y+143,FMath::RoundToInt32(Car.speed*3.6));
-        const TCHAR* State=Active ? TEXT("氮气加速") : Full ? TEXT("CTRL  /  氮气就绪") : TEXT("氮气");
-        Bar(NX-91,NY+91,179,16,Fade(Navy,.83f),4);
-        Bar(NX-89,NY+93,175,12,Fade(White,.18f),4);
-        Bar(NX-89,NY+93,175*Fill,12,Gauge,4);
-        Bar(NX-86,NY+94,175*Fill,1,Fade(White,.41f*Pulse),1);
-        Label(State,NX+1,NY+72,20,Fade(Navy,.90f),true);
-        Label(State,NX,NY+70,19,White,true);
+        // The running charge has already been removed from the reserve.
+        Bar(NX-107,NY+55,207,85,Fade(Navy,.88f),7);
+        Bar(NX-91,NY+87,178,11,Fade(White,.18f),3);
+        Bar(NX-91,NY+87,178*Fill,11,Gauge,3);
+        Bar(NX-88,NY+87,178*Fill,1,Fade(White,.41f*Pulse));
+        const bool Ready=Active && Car.nitroEarned>=1.-1e-10 && Car.fuel>=1.-1e-10;
+        FString State=Full ? TEXT("CTRL   消耗 1 格") : TEXT("漂移集气");
+        if(Active)
+        {
+            const float Earned=FMath::Clamp(float(Car.nitroEarned),0.f,1.f);
+            Bar(NX-91,NY+102,178,4,Fade(White,.20f),1);
+            Bar(NX-91,NY+102,178*Earned,4,Ready ? Lime : Cyan,1);
+            State=Ready ? FString::Printf(TEXT("第 %d 段   续喷就绪"),Car.nitroChain)
+                        : FString::Printf(TEXT("第 %d 段   续喷 %d%%"),Car.nitroChain,FMath::Min(99,FMath::FloorToInt(100*Earned)));
+        }
+        for(int32 I=0;I<FM4Dynamics::NitroCapacity;++I)
+        {
+            const float Left=NX-42+45.f*I;
+            const float Level=I<Charges ? 1.f : I==Charges ? Partial : 0.f;
+            Bar(Left,NY+115,39,14,Fade(White,.20f),4);
+            Bar(Left,NY+115,39*Level,14,I<Charges ? Fade(Red,Pulse) : Cyan,4);
+            Bar(Left+4,NY+115,39*Level,1,Fade(White,.44f*Pulse));
+        }
+        Label(State,NX,NY+70,19,Ready ? Lime : White,true);
+        Label(FString::Printf(TEXT("%d / %d"),Charges,int32(FM4Dynamics::NitroCapacity)),
+              NX-70,NY+122,20,White,true,TEXT("BlackItalic"));
         Scale=BaseScale;
     }
     // Station and side are measured along the course. Negative is to the
@@ -552,7 +576,8 @@ struct FOverlay
                 {TEXT("↑ ↓ ← →   /   WASD"),TEXT("加速、刹车、左右转向")},
                 {TEXT("Shift  +  A / D  或  ← / →"),TEXT("起漂，反打可提前收车")},
                 {TEXT("W  /  ↑"),TEXT("漂移中松开再按即可小喷，无需反打")},
-                {TEXT("Ctrl  /  C"),TEXT("氮气满格闪红时加速")},
+                {TEXT("Ctrl  /  C"),TEXT("氮气最多储存 3 格，按一次消耗 1 格")},
+                {TEXT("氮气加速中漂移"),TEXT("本段再集满 1 格，自动续喷 2.5 秒")},
                 {TEXT("X   /   V"),TEXT("切换悬挂  /  切换视距")},
                 {TEXT("T"),TEXT("跳到练习路段，滚动起步并加满氮气")},
                 {TEXT("R   /   M"),TEXT("重新开始  /  开关声音")},
@@ -563,9 +588,10 @@ struct FOverlay
             for (const auto& Info:Rows) {
                 Label(Info.Keys,L+65,Row,22,Lime);
                 Label(Info.Text,L+329,Row,22,White);
-                Row+=43;
+                Row+=39;
             }
             Label(TEXT("H    关闭操作说明"),L+63,Y+668,25,Lime);
+            Label(TEXT("V.06"),L+734,Y+668,20,Blue,true,TEXT("BlackItalic"));
         } else {
             Label(Timer(Mode.RunTime),L+58,Y+259,83,White,false,TEXT("BlackItalic"));
             Label(FString::Printf(TEXT("最高时速   %d KM/H"),FMath::RoundToInt32(Mode.MaxKmh)),L+64,Y+343,25,Lime);

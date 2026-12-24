@@ -9,7 +9,7 @@ void press(FM4Dynamics& car,int n,double dir=0,bool gas=true,bool shift=false,bo
         car.Step(stepTime,dir,gas,brake,shift,boost,0,0,0);
         assert(car.speed>=0 && car.speed<=350/3.6+1e-6);
         assert(car.gear>0 && car.gear<=8 && car.rpm<=7250 && car.rpm>=890);
-        assert(car.fuel>=0 && car.fuel<=1 && std::abs(car.steer)<=1);
+        assert(car.fuel>=0 && car.fuel<=FM4Dynamics::NitroCapacity && std::abs(car.steer)<=1);
         assert(std::isfinite(car.yaw+car.heading+car.spin+car.heave+car.pitch+car.roll+car.travel));
     }
 }
@@ -26,7 +26,7 @@ int main()
     assert(std::abs(ticks*stepTime-36.97)<.02);
     car.fuel=1;
     press(car,1,0,true,false,true);
-    assert(car.nitro==2.5 && car.fuel==0);
+    assert(car.nitro==FM4Dynamics::NitroDuration && car.fuel==0);
     press(car,287);
     std::printf("nitro %.2f km/h\n",car.speed*3.6);
     assert(std::abs(car.speed*3.6-350)<1e-6);
@@ -59,7 +59,7 @@ int main()
             car.speed=290/3.6;
             press(car,17,dir,true,true);
             press(car,343,0,true,true);
-            assert(car.drift && car.fuel==1 && car.slip*dir>.35);
+            assert(car.drift && car.fuel>1 && car.slip*dir>.35);
             press(car,5,-dir);
             assert(car.drift && car.slip*dir>.2);
             press(car,19,-dir);

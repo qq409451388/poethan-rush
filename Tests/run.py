@@ -11,7 +11,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROUTES = ("Beijing", "Coast", "Pass", "Shenyang")
-TESTS = ("m4test", "reapplycheck", "course05check")
+TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check")
 
 
 def extract_track(source, build):
@@ -50,7 +50,9 @@ def extract_track(source, build):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=HERE.parent, help="folder containing Source/Rush")
+    parser.add_argument("--test", choices=TESTS, help="run a single check instead of the full suite")
     args = parser.parse_args()
+    tests = (args.test,) if args.test else TESTS
     source = args.root.resolve() / "Source" / "Rush"
     compiler = os.environ.get("CXX") or ("cl.exe" if os.name == "nt" else "clang++")
     tool = shutil.which(compiler)
@@ -59,8 +61,9 @@ def main():
     msvc = Path(tool).name.lower() in {"cl", "cl.exe", "clang-cl", "clang-cl.exe"}
     with tempfile.TemporaryDirectory(prefix=".checks-", dir=HERE) as tmp:
         build = Path(tmp)
-        extract_track(source, build)
-        for test in TESTS:
+        if "course05check" in tests:
+            extract_track(source, build)
+        for test in tests:
             print(f"\n--- {test} ---", flush=True)
             binary = test + (".exe" if os.name == "nt" else "")
             if msvc:

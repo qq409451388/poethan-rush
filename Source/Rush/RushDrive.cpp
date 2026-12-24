@@ -34,7 +34,7 @@ void ARushMode::StartPlay(){
         if(!PC->GetHUD()) PC->ClientSetHUD(ARushHUD::StaticClass());
     }
     Animate(.01f);
-    UE_LOG(LogTemp,Display,TEXT("RUSH ready | M4 05 / 4 tracks / 120 Hz | mode %d"),TestMode);
+    UE_LOG(LogTemp,Display,TEXT("RUSH ready | M4 06 / 4 tracks / 120 Hz | mode %d"),TestMode);
 }
 void ARushMode::ChangeCourse(int Next){
     if(Next!=Track.Id){
@@ -56,7 +56,7 @@ void ARushMode::ResetCar(double Distance){
     for(double& V:Split)V=0;
     Done=Paused=ShowHelp=Assisted=false;
     Ready=S<.1;
-    if(!Ready){Car.fuel=1.;Car.speed=Track.Id==2?32.:45.;Assisted=true;}
+    if(!Ready){Car.fuel=FM4Dynamics::NitroCapacity;Car.speed=Track.Id==2?32.:45.;Assisted=true;}
     if(Rubber)Rubber->ClearAllMeshSections();
     if(Mist)Mist->ClearAllMeshSections();
     Clouds.Reset();MistTime=Heat=0;
@@ -108,6 +108,21 @@ void ARushMode::Tick(float Dt){
             if(TestFrame==1001)ResetCar(14020.);
             Press(1035,1038,EKeys::Three);
             if(TestFrame==1041)ResetCar(7720.);
+            // Four consecutive boost segments with one key press on the long straight.
+            Press(1084,1087,EKeys::Four);
+            if(TestFrame==1100)ResetCar(4190.);
+            Press(1100,1720,EKeys::W);
+            Press(1100,1105,EKeys::C);
+            for(int K=0; K<23; ++K){
+                const int Start=1100+22*K;
+                Press(Start,Start+20,EKeys::LeftShift);
+                Press(K==0?Start:Start-2,Start+11,K%2?EKeys::A:EKeys::D);
+            }
+            Press(1604,1606,EKeys::A);
+            if(TestFrame>=1101 && (TestFrame%30==0||TestFrame%150==50||TestFrame==1101)){
+                UE_LOG(LogTemp,Display,TEXT("RUSH renewal f=%d lap=%d stock=%.4f earned=%.4f left=%.4f side=%.3f hit=%d"),
+                       TestFrame,Car.nitroChain,Car.fuel,Car.nitroEarned,Car.nitro,Side,int(Hit>0));
+            }
         }else{
         Press(51,235,EKeys::Up);Press(55,59,EKeys::T);
         // 400 ms of ordinary steering, followed by a release and a left turn.
@@ -355,12 +370,12 @@ void ARushMode::MarkTyres(){
 }
 void ARushMode::CaptureTest(){
     static constexpr int Regular[]={47,93,157,211,280,310,375,428,435,446,489};
-    static constexpr int Visual[]={47,93,113,126,148,190,238,263,289,332,371,429,480,524,595,630,677,709,744,774,804,847,885,916,948,996,1030,1070};
+    static constexpr int Visual[]={47,93,113,126,148,190,238,263,289,332,371,429,480,524,595,630,677,709,744,774,804,847,885,916,948,996,1030,1070,1108,1170,1235,1254,1391,1410,1561,1706};
     for(int32 Frame:(TestMode==4?MakeArrayView(Visual):MakeArrayView(Regular))){
         if(Frame!=TestFrame)continue;
         const FString File=FPaths::Combine(FPaths::ProjectSavedDir(),FString::Printf(TEXT("run%d-%d.png"),TestMode,TestFrame));
         FScreenshotRequest::RequestScreenshot(File,false,false);
         UE_LOG(LogTemp,Display,TEXT("RUSH snapshot %s: s %.2f, km/h %.2f, N2O %.3f fuel %.3f"),*File,S,Car.speed*3.6,Car.nitro,Car.fuel);
     }
-    if(TestFrame>(TestMode==4?1080:TestMode==3?526:410))FPlatformMisc::RequestExit(false);
+    if(TestFrame>(TestMode==4?1730:TestMode==3?526:410))FPlatformMisc::RequestExit(false);
 }

@@ -9,7 +9,15 @@ class FM4Dynamics
 public:
     double speed=0, travel=0, yaw=0, heading=0, spin=0, slip=0, steer=0;
     double roll=0, pitch=0, heave=0, rpm=900, fuel=.55;
+    static constexpr int NitroCapacity=3;
+    static constexpr double NitroDuration=2.5;
     double nitro=0, mini=0, window=0;
+    // nitroEarned is a subset of fuel. It counts only actual deposits
+    // made since ignition, so renewal cannot spend the driver's reserve.
+    double nitroEarned=0;
+    int nitroChain=0;
+    int NitroCharges() const { return static_cast<int>(fuel); }
+    double NitroFraction() const { return fuel-NitroCharges(); }
     int gear=1, chain=0, suspension=1;
     bool drift=false, braking=false;
 
@@ -34,7 +42,25 @@ public:
         const Setup& setup=profiles[suspension];
         const double v=speed, turn=Clip(inputSteer,-1,1);
         const double relative=std::remainder(heading-roadHeading,2*PiValue);
-        nitro=Hi(0,nitro-dt);
+        const bool pressed=boost&&!boostHeld;
+        boostHeld=boost;
+        constexpr double Epsilon=1e-10;
+        if(nitro>0) {
+            nitro-=dt;
+            if(nitro<=Epsilon) {
+                // Settle before Drive(), so the engine never loses thrust
+                // for a tick when a new charge has been earned.
+                if(nitroEarned>=1-Epsilon && fuel>=1-Epsilon) {
+                    fuel=Hi(0,fuel-1.);
+                    nitroEarned=Hi(0,nitroEarned-1.);
+                    nitro=NitroDuration;
+                    ++nitroChain;
+                } else {
+                    nitro=nitroEarned=0;
+                    nitroChain=0;
+                }
+            }
+        }
         mini=Hi(0,mini-dt);
         tap=shift&&!shiftDown ? .135 : Hi(0,tap-dt);
         if (!throttle) ReleaseThrottle();
@@ -45,11 +71,11 @@ public:
         comboTime=Hi(0,comboTime-dt);
         if (comboTime==0) chain=0;
         if (window==0) tokens=0;
-        if (!boost) boostHeld=false;
-        if (boost && !boostHeld && fuel>=1 && nitro<=0 && !brake) {
-            boostHeld=true;
-            nitro=2.5;
-            fuel=0;
+        if (pressed && fuel>=1 && nitro<=0 && !brake) {
+            nitro=NitroDuration;
+            nitroChain=1;
+            nitroEarned=0;
+            fuel-=1.;
         }
         if (tap>0 && std::abs(turn)>.45 && v>9 && !brake && !drift) {
             tap=0;
@@ -107,7 +133,10 @@ public:
             if (std::abs(rearSlip)>.135) {
                 const double gain=Lo(1,std::abs(rearSlip)/.4);
                 goodSlide+=gain*dt;
-                fuel=Lo(1,fuel+gain*dt*Lo(.64,v*.0123));
+                const double ratePerSecond=nitro>0 ? Clip(v*.015,.56,.78) : Lo(.64,v*.0123);
+                const double before=fuel;
+                fuel=Lo(NitroCapacity,fuel+gain*dt*ratePerSecond);
+                if(nitro>0)nitroEarned=Lo(fuel,nitroEarned+(fuel-before));
             }
             if (brake||v<7||(!returning && coastSlide>=1.65)) EndSlide(false);
             else {
