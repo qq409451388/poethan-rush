@@ -41,6 +41,8 @@ def ingest(path, nanite=False):
         opt=ui.static_mesh_import_data
         opt.normal_import_method=u.FBXNormalImportMethod.FBXNIM_IMPORT_NORMALS
         opt.combine_meshes=True
+        if path.stem in ('SM_PrintWalk','SM_Forecourt3','SM_Forecourt4') or path.stem in {f'SM_{k}{i}' for k in ('Block','Pane') for i in (2,3,4)}:
+            opt.vertex_color_import_option=u.VertexColorImportOption.REPLACE
         opt.convert_scene=True
         opt.convert_scene_unit=True
         opt.force_front_x_axis=False
@@ -88,7 +90,10 @@ if __name__=='__main__':
         exec(compile((here/script).read_text(),script,'exec'),globals())
     run('finishes.py')
     run('material_library.py')
+    run('climate.py')
     if shop:shop_materials()
-    elif not os.getenv("ZJ_MESHES"):run('materials.py')
+    elif not os.getenv("ZJ_MESHES") or os.getenv('ZJ_CLIMATE'):
+        run('materials.py')
+        precipitation()
     if not os.getenv("ZJ_MATERIAL_ONLY"):run('import_mesh.py')
     u.log('ZJ DONE')

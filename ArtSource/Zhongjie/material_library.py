@@ -6,7 +6,7 @@ def start(name):
     global mat
     mat=new('M_'+name,u.Material,u.MaterialFactoryNew)
     EL.delete_all_material_expressions(mat)
-    if name not in ('Glazing','Clear'):prop(mat,'used_with_nanite',True)
+    if name not in ('Glazing','Clear','Precipitation'):prop(mat,'used_with_nanite',True)
     prop(mat,'used_with_instanced_static_meshes',True)
 def finish():
     EL.layout_material_expressions(mat)
@@ -38,6 +38,8 @@ def code(body,n=3,**kwargs):
 def instance(name,parent,**vals):
     mi=new('MI_'+name,u.MaterialInstanceConstant,u.MaterialInstanceConstantFactoryNew)
     EL.set_material_instance_parent(mi,load('M_'+parent))
+    if name in retention and parent not in ('Emitter','Print','Carriageway'):
+        vals['Retention']=retention[name]
     for k,v in vals.items():
         if isinstance(v,tuple): ok=EL.set_material_instance_vector_parameter_value(mi,k,u.LinearColor(*v,1))
         elif isinstance(v,str):ok=EL.set_material_instance_texture_parameter_value(mi,k,load(v))
@@ -62,11 +64,10 @@ def shop_materials():
     instance('Print','Print',Diffuse='Print_Diffuse')
     start('Atlas')
     d,n,arm=[sample('brick_wall_04',s,True) for s in types]
-    out(code('return Albedo.rgb*Dye.rgb;',Albedo=d,Dye=color('Tint',(1,1,1))),'BASE_COLOR')
+    surface(code('return Albedo.rgb*Dye.rgb;',Albedo=d,Dye=color('Tint',(1,1,1))),channel(arm,1),channel(arm,2))
     out(n,'NORMAL')
     out(arm,'AMBIENT_OCCLUSION','R')
-    out(arm,'ROUGHNESS','G')
-    out(arm,'METALLIC','B')
+
     finish()
     for name,maps,tint,rate,dirt in schedule():
         if rate==1 and not dirt:
@@ -75,6 +76,6 @@ def shop_materials():
         instance(name,'Masonry',Tint=tint,Patina=dirt,TilesPerM=rate,**maps)
     instance('Parchment','Finish',Tint=(.64,.531,.359),Rough=.75,Metal=0.)
     instance('Patina','Finish',Tint=(.047,.121,.114),Rough=.43,Metal=.44)
-    instance('Display','Glazing',Density=.197,Tint=(.013,.019,.02),Rough=.068)
+    instance('Display','Glazing',Density=.127,Tint=(.013,.019,.02),Rough=.068)
     instance('Vermilion','Clear',Tint=(.148,.0069,.0043),Metal=.35,BaseRoughness=.34,TopRoughness=.129)
     instance('Cabin','Glazing',Density=.32,Tint=(.008,.012,.013),Rough=.065)

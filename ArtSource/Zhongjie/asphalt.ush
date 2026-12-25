@@ -62,3 +62,7 @@ amber*=gap;
 float paint=saturate(stripe+border+amber)*adhesion*(1.-patch*.81);
 float joint=1.-smoothstep(.009,.023,abs(cut));
 float3 enamel=lerp(float3(.48,.465,.414),float3(.53,.294,.043),amber);
+wet=Rain*saturate(wet+.69+.16*joint+.08*dust-.34*wear-.19*paint);
+// No tyre-track simulation. Weathered aggregate and packed repairs break up the film.
+float crust=smoothstep(.06,.28,wear*.72+aggregate*.42);
+float cover=Snow*saturate(.27+.29*dust+.37*crust-.075*patch-.18*paint);

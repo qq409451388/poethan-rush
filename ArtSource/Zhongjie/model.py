@@ -3,9 +3,10 @@ import bpy, math, random, re
 from math import sin,cos,pi,tau
 from mathutils import Vector
 from pathlib import Path
+import os
 
 ROOT=Path(__file__).resolve().parents[2]
-OUT=ROOT/'Saved/Zhongjie/geometry'
+OUT=Path(os.getenv('ZJ_GEOMETRY',ROOT/'Saved/Zhongjie/geometry'))
 OUT.mkdir(exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
@@ -71,15 +72,23 @@ class Part:
         bm.from_mesh(mesh)
         bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.002)
         bmesh.ops.triangulate(bm,faces=list(bm.faces))
+        hero=name in ('SM_Block2','SM_Block3','SM_Block4')
         if prepare:prepare(bm)
+        if hero:
+            from exposure import trim
+            trim(bm)
         bm.to_mesh(mesh)
         bm.free()
         mesh.update()
+        if hero or name.startswith('SM_Forecourt') or name in ('SM_PrintWalk','SM_Pane2','SM_Pane3','SM_Pane4'):
+            from exposure import shelter
+            if hero:Part.roof=shelter(mesh)
+            else:shelter(mesh,Part.roof)
         bpy.context.view_layer.update()
         assert 'FINISHED' in bpy.ops.export_scene.fbx(filepath=str(OUT/(name+'.fbx')),
             use_selection=True,object_types={'MESH'},axis_forward='-Z',axis_up='Y',
             apply_unit_scale=True,apply_scale_options='FBX_SCALE_UNITS',
-            mesh_smooth_type='FACE',bake_anim=False,path_mode='STRIP')
+            mesh_smooth_type='FACE',colors_type='LINEAR',bake_anim=False,path_mode='STRIP')
         bpy.data.objects.remove(obj,do_unlink=True)
         bpy.data.meshes.remove(mesh)
         print(name,len(self.f),flush=True)

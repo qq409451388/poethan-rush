@@ -4,7 +4,7 @@
         return Sample && Zhongjie::Contains(S,Margin);
     }
 
-    void ShopLight(FVector From,FVector To,float K,float Cd,float Reach,bool Street)
+    void ShopLight(FVector From,FVector To,float K,float Cd,float Reach,bool Street,bool Cove=false)
     {
         auto* Light=NewObject<USpotLightComponent>(Owner);
         Owner->AddInstanceComponent(Light);
@@ -16,14 +16,17 @@
         Light->SetTemperature(K);
         Light->SetIntensity(Cd);
         if(Street)Light->ComponentTags.Add(TEXT("ZJRoadLamp"));
-        Light->SetSourceRadius(Street?49.f:17.f);
+        Light->SetSourceRadius(Street?78.f:Cove?52.f:23.f);
+        if(Cove)Light->SetSourceLength(115.f);
+        if(Cove)Light->ComponentTags.Add(TEXT("Cove"));
         // A recessed fitting does not illuminate the outside fog column.
         if(!Street)Light->SetVolumetricScatteringIntensity(0.f);
         Light->ContactShadowLength=.04f;
-        Light->SetOuterConeAngle(Street?72.f:72.f);
+        Light->SetOuterConeAngle(72.f);
         Light->SetInnerConeAngle(Street?32.f:41.f);
         Light->SetAttenuationRadius(Reach);
         Light->SetCastShadows(true);
+        if(Street)Light->SetCastRaytracedShadows(ECastRayTracedShadow::Disabled);
         Light->SetMaxDrawDistance(Street?26000.f:12800.f);
         Light->SetMaxDistanceFadeRange(4200.f);
         Light->RegisterComponent();
@@ -83,13 +86,15 @@
         };
         Add(TEXT("SM_Road"),0,0,0);
         Add(TEXT("SM_PrintWalk"),36,-15,.15,180);
+        Add(TEXT("SM_Forecourt3"),60,-16,.15,180);
+        Add(TEXT("SM_Forecourt4"),88,-18,.15,180);
         Add(TEXT("SM_ReadingWalk"),0,0,.15);
         Add(TEXT("SM_TailorWalk"),0,0,.15);
         for(int D:{-1,1})
         {
             for(int X=0;X<320;X+=4)
             {
-                if(D<0&&X>=24&&X<48)continue;
+                if(D<0&&X>=24&&X<104)continue;
                 Add(TEXT("SM_Walk"),D>0?X:X+4,0,0,D>0?0:180);
             }
             for(double X:{13.,55.7,98.6,146.,189.4,221.3,259.9,293.1})
@@ -150,9 +155,13 @@
         for(double X:Lamps)Add(TEXT("SM_Lamp"),FMath::Abs(X),X<0?-10.13:10.13,.15,X<0?180:0);
         // No partial replacement. Check the return shops before the main
         // frontage, plus the maps and finishes loaded by name outside the ISMs.
-        const TCHAR* Sky=Zhongjie::Day()?TEXT("/Game/Zhongjie/urban_street_04_hdri.urban_street_04_hdri"):
-            TEXT("/Game/Zhongjie/rogland_moonlit_night_hdri.rogland_moonlit_night_hdri");
-        if(!LoadObject<UTextureCube>(nullptr,Sky))return false;
+        for(const TCHAR* Name:{TEXT("urban_street_04_hdri"),TEXT("rogland_moonlit_night_hdri")})
+        {
+            const FString Ref=FString::Printf(TEXT("/Game/Zhongjie/%s.%s"),Name,Name);
+            if(!LoadObject<UTextureCube>(nullptr,*Ref))return false;
+        }
+        if(!LoadObject<UMaterialParameterCollection>(nullptr,TEXT("/Game/Zhongjie/MPC_Environment.MPC_Environment"))||
+           !LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Zhongjie/M_Precipitation.M_Precipitation")))return false;
         for(const TCHAR* Name:{TEXT("Road"),TEXT("Vermilion"),TEXT("Carbon"),TEXT("Smoke"),TEXT("Cabin"),TEXT("Glass"),
                                 TEXT("Reflector"),TEXT("Alloy"),TEXT("Steel"),TEXT("Rotor"),TEXT("Rubber")})
         {
@@ -178,6 +187,18 @@
             if(!Asset){UE_LOG(LogTemp,Error,TEXT("Missing %s, using original street"),*Ref);return false;}
             for(const auto& Slot:Asset->GetStaticMaterials())
                 if(!Slot.MaterialInterface)return false;
+            if(FParse::Param(FCommandLine::Get(),TEXT("RushAssetCheck")) &&
+               (G.Key.StartsWith(TEXT("SM_Forecourt"))||G.Key==TEXT("SM_PrintWalk")||G.Key==TEXT("SM_Block2")||G.Key==TEXT("SM_Block3")||
+                G.Key==TEXT("SM_Block4")||G.Key==TEXT("SM_Pane2")||G.Key==TEXT("SM_Pane3")||G.Key==TEXT("SM_Pane4")))
+            {
+                const auto* Data=Asset->GetRenderData();
+                if(!Data||Data->LODResources.IsEmpty())return false;
+                const auto& Buffers=Data->LODResources[0].VertexBuffers;
+                const auto* Body=Asset->GetBodySetup();
+                UE_LOG(LogTemp,Display,TEXT("RUSH_ASSET %s uv=%u exposure=%u collision=%d"),*G.Key,
+                    Buffers.StaticMeshVertexBuffer.GetNumTexCoords(),Buffers.ColorVertexBuffer.GetNumVertices(),
+                    Body?Body->AggGeom.GetElementCount():0);
+            }
             Assets.Add(G.Key,Asset);
         }
         UE_LOG(LogTemp,Display,TEXT("ZJ mesh load %d packages %.2f ms"),Assets.Num(),
@@ -202,12 +223,11 @@
             ISM->AddInstances(G.Value,false,false,false);
             ISM->RegisterComponent();
         }
-        if(!Zhongjie::Day())for(double X:Lamps)
+        for(double X:Lamps)
         {
             const double D=X<0?-1.:1.,S=Start+FMath::Abs(X);
             ShopLight(P(S,D*8.01,7.29),P(S,D*3.42,0),4020,275,2460,true);
         }
-        if(!Zhongjie::Day())
         {
             // Small warm sources under the colonnade, directed back onto wood
             // and masonry. Upper room lamps point at the recessed rear wall.
@@ -219,14 +239,22 @@
             for(double S:{10.8,22.,33.2})
                 ShopLight(P(S,17.79,5.14),P(S,19.36,7.02),3110,38,491,false);
             ShopLight(P(22.,16.32,5.82),P(22.,16.96,4.28),3140,83,402,false);
+            // Recessed linear luminaires at the parapet and vestibule.
+            for(double X:{4258.2,4264.1,4269.})
+                ShopLight(P(X,-14.56,11.54),P(X,-15.38,10.18),3060,3.7f,356,false,true);
+            ShopLight(P(4261,-13.66,3.41),P(4261,-15.12,.69),3050,32,408,false,true);
             // Actual pendants inside the reading rooms. Partial blinds shield
             // the glass and keep the upper rooms dimmer than the book cases.
             ShopLight(P(4266.135,-16.79,7.30),P(4266.135,-18.3,5.27),3180,86,492,false);
             ShopLight(P(4259.63,-16.79,10.81),P(4259.63,-18.3,9.32),3720,53,434,false);
+            // Cutting table and pendant diffusers above the portrait stages.
+            ShopLight(P(4278.9,-18.66,8.06),P(4278.9,-17.67,5.61),3150,69,449,false);
+            ShopLight(P(4322.8,-19.91,9.23),P(4323.2,-21.25,6.21),4280,97,564,false);
+            ShopLight(P(4305.6,-19.91,9.45),P(4306.6,-19.29,6.39),3520,76,518,false);
             // Lit rooms behind windows. No free-standing facade uplights.
             for(auto L:Lots)
             {
-                if(L.Id==2||L.Id%3==0)continue;
+                if(L.Id==2||L.Id==4||L.Id%3==0)continue;
                 const double X=Start+L.X+(L.Dir>0?-3.7:2.9);
                 ShopLight(P(X,L.Dir*(L.Setback+.67),7.23),P(X,L.Dir*(L.Setback+2.06),6.12),
                           L.Id%2?3070:3870,31,367,false);
@@ -252,7 +280,7 @@
                     for(const auto& XY:Shelves)
                     {
                         const double X=C-XY[0],Y=-L.Setback-XY[1];
-                        const float Cd=Zhongjie::Day()?1370.f:(XY[0]==0?94.f:132.f);
+                        const float Cd=XY[0]==0?81.f:XY[0]<-3.?76.f:104.f;
                         ShopLight(P(X,Y,3.14),P(X,Y-.68,.93),XY[0]>0?3610:3220,Cd,580,false);
                     }
                     break;

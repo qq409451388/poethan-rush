@@ -403,7 +403,7 @@
         1745.0
       ]
     ],
-    "triangles": 9740,
+    "triangles": 10228,
     "slots": [
       "Cast",
       "Stucco",
@@ -422,9 +422,9 @@
       "Patina",
       "Shadow",
       "Bronze",
+      "Letter",
       "WalnutRail",
       "Sconce",
-      "Letter",
       "Walnut",
       "Parchment",
       "Jade",
@@ -514,25 +514,31 @@
         1093.792
       ]
     ],
-    "triangles": 17811,
+    "triangles": 24590,
     "slots": [
       "Stone",
       "Lime",
       "BlueBrick",
       "Elm",
-      "Oak",
-      "Jade",
+      "WalnutRail",
       "Canvas",
       "Wine",
-      "Porcelain",
       "Bronze",
+      "Jade",
+      "Oak",
+      "Alloy",
       "Opal",
+      "Porcelain",
       "SilkLamp",
       "Tile",
       "Cast",
-      "Pendant",
       "Iron",
-      "Letter"
+      "Letter",
+      "Limestone",
+      "Earthen",
+      "Shade",
+      "Tip",
+      "Walnut"
     ],
     "nanite_requested": true
   },
@@ -549,7 +555,7 @@
         1599.0
       ]
     ],
-    "triangles": 3649,
+    "triangles": 6147,
     "slots": [
       "Stone",
       "Lime",
@@ -562,12 +568,19 @@
       "Oak",
       "Steel",
       "Office",
-      "Opal",
       "Bronze",
+      "Opal",
       "BlueBrick",
       "Cast",
       "Tile",
-      "Letter"
+      "Patina",
+      "Letter",
+      "Stucco",
+      "Joinery",
+      "Fascia",
+      "Sconce",
+      "Limestone",
+      "Alloy"
     ],
     "nanite_requested": true
   },
@@ -1064,11 +1077,11 @@
       ],
       [
         1482.0,
-        102.4,
-        1538.0
+        478.0,
+        1449.463
       ]
     ],
-    "triangles": 32,
+    "triangles": 74,
     "slots": [
       "Glass",
       "Smoke"
@@ -1898,13 +1911,57 @@
         2.5
       ]
     ],
-    "triangles": 5436,
+    "triangles": 8748,
     "slots": [
       "Walk",
       "Limestone",
       "Paving",
       "Iron",
       "Bronze"
+    ],
+    "nanite_requested": false
+  },
+  "SM_Forecourt3": {
+    "bounds_cm": [
+      [
+        -1200.0,
+        -700.0,
+        -27.8
+      ],
+      [
+        1200.0,
+        2400.0,
+        1.45
+      ]
+    ],
+    "triangles": 4956,
+    "slots": [
+      "Walk",
+      "Limestone",
+      "Paving",
+      "Iron"
+    ],
+    "nanite_requested": false
+  },
+  "SM_Forecourt4": {
+    "bounds_cm": [
+      [
+        -1600.0,
+        -900.0,
+        -27.8
+      ],
+      [
+        1600.0,
+        2200.0,
+        1.45
+      ]
+    ],
+    "triangles": 7996,
+    "slots": [
+      "Walk",
+      "Limestone",
+      "Paving",
+      "Iron"
     ],
     "nanite_requested": false
   }

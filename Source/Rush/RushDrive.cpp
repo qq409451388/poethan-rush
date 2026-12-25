@@ -1,4 +1,5 @@
 #include "RushDrive.h"
+#include "RushEnvironment.h"
 #include "RushVersion.h"
 #include "Zhongjie.h"
 #include "RushController.h"
@@ -24,6 +25,7 @@
 #include "Components/DirectionalLightComponent.h"
 #include "Components/SpotLightComponent.h"
 #include "ZhongjieReview.inl"
+#include "EnvironmentReview.inl"
 #include "ZhongjieShadow.inl"
 ARushMode::ARushMode(){
     PrimaryActorTick.bCanEverTick=true;
@@ -100,6 +102,7 @@ void ARushMode::Tick(float Dt){
     if(!PC||!View||!Body)return;
     if(PC->GetViewTarget()!=View)PC->SetViewTarget(View);
     UiTime+=Dt;
+    if(Environment)Environment->Advance(Dt);
     if(TestMode==3||TestMode==4){
         ++TestFrame;
         auto Press=[&](int Begin,int End,FKey K){
@@ -289,6 +292,7 @@ void ARushMode::Tick(float Dt){
         // Dedicated visual replay. Use the same chase camera, physics and
         // starting speed as the Shenyang practice shortcut.
         ++TestFrame;
+        if(TestFrame>EnvironmentFreeze()&&ReviewEnvironment(*this,TestFrame))return;
         if(FParse::Param(FCommandLine::Get(),TEXT("ZJDiagnostic"))&&TestFrame>=204){
             ReviewPass(GetWorld(),TestFrame);
             return;
@@ -406,7 +410,7 @@ void ARushMode::Animate(float Dt){
         Wheel[j]->SetRelativeLocation(FVector(j<2?143.:-143.,Offset,R-.3));
         Wheel[j]->SetRelativeRotation(FRotator(-FMath::RadiansToDegrees(FMath::Fmod(Car.travel*100./R,2.*UE_DOUBLE_PI)),j<2?Car.FrontWheelDegrees():0.,0.));
     }
-    if(Lamps)Lamps->SetScalarParameterValue(TEXT("Glow"),bZhongjieReady?(Car.braking?4.2f:.84f):(Car.braking?10.f:1.55f));
+    if(Lamps)Lamps->SetScalarParameterValue(TEXT("Glow"),bZhongjieReady?(Car.braking?4.2f:.14f+.7f*Environment->Lamps):(Car.braking?10.f:1.55f));
     const double F=FMath::Clamp(Car.speed/83.,0.,1.17);
     const double Fast=F*F*(2.22-1.22*F);
     const double Axis=Track.Heading(S);
@@ -524,6 +528,7 @@ void ARushMode::CaptureTest(){
         return;
     }
     if(TestMode==5){
+        if(ReviewEnvironment(*this,TestFrame))return;
         if(ShadowFrame(bZhongjieReady))return;
         if(FParse::Param(FCommandLine::Get(),TEXT("ZJDiagnostic")))return;
         if(FParse::Param(FCommandLine::Get(),TEXT("ZJAngles"))){

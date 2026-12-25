@@ -12,16 +12,21 @@ dest.mkdir(exist_ok=False,parents=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene=bpy.context.scene
 scene.unit_settings.system='METRIC'
+scene['production_version']=bpy.app.version_string
+lot=int(sys.argv[2]) if len(sys.argv)>2 else 2
+geo=Path(sys.argv[3]) if len(sys.argv)>3 else cache/'geometry'
+names=[f'SM_Block{lot}',f'SM_Pane{lot}']+['SM_PrintWalk' if lot==2 else f'SM_Forecourt{lot}']
 meshes=[]
-for name in ('SM_Block2','SM_Pane2','SM_PrintWalk'):
-    f=cache/'geometry'/(name+'.fbx')
+for name in names:
+    f=geo/(name+'.fbx')
     bpy.ops.import_scene.fbx(filepath=str(f))
     obj,=bpy.context.selected_objects
     assert obj.name==name and obj.data.uv_layers.active
     bpy.ops.object.transform_apply(location=False,rotation=True,scale=True)
     meshes.append(obj)
-assert abs(meshes[0].dimensions.z-17.45)<.02
-meshes[2].location.x=-1 # approach end is on screen left
+if lot==2:
+    assert abs(meshes[0].dimensions.z-17.45)<.02
+meshes[2].location.x={2:-1,3:1,4:0}[lot] # approach end is on screen left
 # Rotate the review copy 180 degrees around Z to face the camera.
 # Preserve the FBX handedness, lettering and tangent basis.
 for obj in meshes:
@@ -34,11 +39,12 @@ for obj in meshes:
 
 
 scans={a:(b,c,d) for a,b,c,d,e in schedule()}
-for name,src,tint,rate in [('Elm','wood_table',(.18,.063,.035),1),('Oak','wood_table',(.48,.26,.14),1),
+for name,src,tint,rate in [('Stone','granite_tile',(.66,.61,.56),.5),('BlueBrick','dark_brick_wall',(.8,.9,1),.5),('Elm','wood_table',(.18,.063,.035),1),('Oak','wood_table',(.48,.26,.14),1),
         ('Cast','concrete_wall_005',(.75,.73,.68),.3),('Walk','rectangular_paving',(.78,.77,.74),.43),
         ('Lime','white_plaster_02',(.67,.61,.52),.5),('Tile','grey_roof_tiles',(.54,.58,.62),.5)]:
     scans[name]=({k:src+'_'+k for k in ('Diffuse','arm','nor_dx')},tint,rate)
-solid={'Bronze':(.39,.215,.079,.32,.93),'Iron':(.026,.033,.036,.43,.38),
+solid={'Alloy':(.43,.444,.457,.23,.98),'Porcelain':(.63,.58,.51,.19,0),
+       'Office':(.09,.117,.128,.24,.32),'Bronze':(.39,.215,.079,.32,.93),'Iron':(.026,.033,.036,.43,.38),
        'Patina':(.047,.121,.114,.43,.44),'Steel':(.19,.204,.217,.38,.91),
        'Canvas':(.62,.51,.34,.81,0),'Parchment':(.64,.531,.359,.75,0),
        'Jade':(.018,.103,.093,.36,.13),'Wine':(.175,.026,.014,.45,.07),
@@ -55,7 +61,7 @@ def surface(m):
         graph.links.new(src.outputs[a],dst.inputs[b])
     def setv(k,v):bs.inputs[k].default_value=v
     key=m.name.split('.')[0]
-    if key in ('Smoke','Display'):
+    if key in ('Smoke','Display','Glass'):
         setv('Base Color',(.78,.87,.89,1))
         setv('Roughness',.065)
         setv('Transmission Weight',1)
@@ -107,7 +113,7 @@ def surface(m):
         setv('Base Color',(r,g,b,1))
         setv('Roughness',rough)
         setv('Metallic',metal)
-        if key in ('Pendant','Letter'):
+        if key in ('Pendant','Letter','SilkLamp','Opal'):
             setv('Emission Color',(1,.67,.34,1))
             setv('Emission Strength',3)
 for mat in bpy.data.materials:surface(mat)
@@ -133,7 +139,9 @@ sun=bpy.data.lights.new('Raking sun','SUN')
 sun.energy=3.6
 sun.angle=.024
 add(sun,(-6,-5,8),(0,0,0))
-for i,(x,y) in enumerate([(-7.45,1.06),(-4.15,1.36),(0,2.17),(5.65,.72),(7.88,3.57)]):
+fixtures={2:[(-7.45,1.06),(-4.15,1.36),(0,2.17),(5.65,.72),(7.88,3.57)],
+          3:[(x,1.8) for x in (-8.4,-4.2,4.2,8.4)],4:[(x,1.8) for x in (-12,-.5,6.25,12.75)]}
+for i,(x,y) in enumerate(fixtures[lot]):
     light=bpy.data.lights.new('Reading rail %d'%i,'AREA')
     light.shape='RECTANGLE'
     light.size,light.size_y=1.32,.22
@@ -152,8 +160,16 @@ scene.view_settings.view_transform='AgX'
 scene.view_settings.exposure=-.35
 scene.render.image_settings.file_format='PNG'
 cameras=[]
-for name,at,target,lens in [('corner',(19,-25,5.4),(0,1,7.37),35),('case',(8,-5.7,1.67),(5.3,.8,1.77),33),('front',(0,-27,6),(0,0,7.86),37),
-                            ('window',(-6,-6.4,1.63),(-4.4,.8,1.86),32)]:
+views=[('corner',(19,-25,5.4),(0,1,7.37),35),('case',(8,-5.7,1.67),(5.3,.8,1.77),33),('front',(0,-27,6),(0,0,7.86),37),
+                            ('window',(-6,-6.4,1.63),(-4.4,.8,1.86),32)]
+if lot!=2:
+    width,depth,h=meshes[0].dimensions
+    detail=4.2 if lot==3 else 6.25
+    views=[('front',(0,-width*1.37,h*.38),(0,0,h*.49),38),
+           ('corner',(width,-width*1.12,h*.36),(0,2,h*.46),35),
+           ('side',(-width*.95,-width*.74,h*.52),(0,3,h*.46),31),
+           ('window',(detail-2,-5,1.67),(detail,1.6,1.91),35)]
+for name,at,target,lens in views:
     data=bpy.data.cameras.new(name)
     data.lens=lens
     cameras.append(add(data,at,target))
@@ -162,7 +178,7 @@ bpy.ops.object.select_all(action='DESELECT')
 for obj in meshes:obj.select_set(True)
 bpy.context.view_layer.objects.active=meshes[0]
 bpy.ops.file.pack_all()
-bpy.ops.wm.save_as_mainfile(filepath=str(dest/'Mingyuan.blend'),compress=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(dest/{2:'Mingyuan.blend',3:'Fushun.blend',4:'Shengjing.blend'}[lot]),compress=True)
 for camera in cameras:
     scene.camera=camera
     scene.render.filepath=str(dest/(camera.name+'.png'))

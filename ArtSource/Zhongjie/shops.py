@@ -42,10 +42,10 @@ def studio_prints(p,x,y,z,n):
         p.box('Elm',a,y,z,.814,.065,1.09)
         p.box('Porcelain',a,y-.041,z,.763,.024,1.034)
         p.box('Canvas',a,y-.061,z,.634,.025,.883)
-        p.pipe('Wine',(a-.11,y-.085,z+.13),(a-.11,y-.073,z+.13),.149,n=24)
+        p.pipe('Wine',(a-.11,y-.085,z+.13),(a-.11,y-.069,z+.13),.149,n=24)
         for i in range(8):
             h=.15+.26*cos(i*.82+j)**2
-            p.box('Iron',a+.074*(i-3.5),y-.104,z-.412+h*.5,.072,.031,h)
+            p.box('Iron',a+.074*(i-3.5),y-.086,z-.412+h*.5,.072,.031,h)
 
 
 def stock(p,g,kind,x,span,idx):
@@ -53,6 +53,10 @@ def stock(p,g,kind,x,span,idx):
     # Shop fitting locations follow the window schedule. Leave a 1.2 m aisle.
     width=span-.64
     if kind=='silk':
+        if idx==0:
+            from atelier import fitting
+            fitting(p,x)
+            return
         b('Elm',x,4.8,1.31,width,.58,2.49)
         for k in range(5):
             z=.36+.47*k
@@ -125,6 +129,8 @@ def stock(p,g,kind,x,span,idx):
                 p.pipe('Office',(a,1.04,1.119),(a,1.06,1.119),.093,n=24)
             if idx==0:
                 b('Jade',x,1.81,1.43,width*.85,.06,.957)
+                for d in (-1,1):
+                    b('Bronze',x+d*width*.36,1.811,1.19,.036,.091,.517)
                 studio_prints(p,x,1.71,1.531,4)
             return
         b('Wine',x+1.72,2.8,.44,1.31,.72,.72)
@@ -141,7 +147,8 @@ def stock(p,g,kind,x,span,idx):
             b('Iron',x,1.76-.037*j,1.47,r,.039,r)
         p.pipe('Bronze',(x,1.16,1.47),(x,1.36,1.47),.119,n=24)
         p.pipe('Office',(x,1.15,1.47),(x,1.16,1.47),.095,n=24)
-        b('Canvas',x,4.88,1.65,width,.035,3.16)
+        from atelier import cyclorama
+        cyclorama(p,x)
         for d in [-1,1]:
             a=x+d*width*.35
             p.pipe('Iron',(a,2.82,.08),(a,2.82,2.3),.027)

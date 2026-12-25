@@ -72,7 +72,7 @@ def lobby(p,g,num):
         b('Opal',x,1.8,3.588,span-.83,.177,.021)
 
 
-def rooms(p,g,left,right,y,z,h,openings,wall,metal,sill=.82,head=.56):
+def rooms(p,g,left,right,y,z,h,openings,wall,metal,sill=.82,head=.56,skylight=False,fitted=False):
     """Bearing piers between punched windows. Sills, reveals and an occupied room."""
     b=p.box
     end=z+h
@@ -82,7 +82,7 @@ def rooms(p,g,left,right,y,z,h,openings,wall,metal,sill=.82,head=.56):
     b(wall,x,y+.194,z+sill*.5,w,.388,sill)
     b(wall,x,y+.194,end-head*.5,w,.388,head)
     b('Oak',x,y+depth/2,z+.07,w,depth,.14)
-    b('Cast',x,y+depth/2,end-.085,w,depth,.17)
+    if not skylight:b('Cast',x,y+depth/2,end-.085,w,depth,.17)
     b('Lime',x,7.07,z+h/2,w,.26,h)
     for a in [left+.101,right-.101]:b(wall,a,3.6+y*.5,z+h*.5,.202,depth,h)
     span=h-sill-head
@@ -99,6 +99,7 @@ def rooms(p,g,left,right,y,z,h,openings,wall,metal,sill=.82,head=.56):
         for v in [.018,span*.723,span-.019]:b(metal,mid,y+.181,bottom+v,c-a,.125,.043)
         pane(g,mid,y+.23,bottom,c-a,span,'Smoke')
         b('Lime',a-.14,y+2.98,z+h*.5,.092,5.7,h)
+        if fitted:continue
         # Stacked curtains at the jambs, venetians over office desks.
         state=(int(a*3+z)+i)%5
         if state in (1,4):
@@ -195,7 +196,7 @@ def ribbon(p,g,points,base,h,frame,solid):
 def drapery(p,g,label,sign):
     gallery(p,21,5,False)
     rooms(p,g,-10.5,10.5,.32,4.38,4.08,
-          [(-9.75,-6.93,6),(-5.7,-2.56,6),(-1.85,1.85,4),(2.56,5.7,6),(6.93,9.75,6)],'BlueBrick','Elm',.44,.57)
+          [(-9.75,-6.93,6),(-5.7,-2.56,6),(-1.85,1.85,4),(2.56,5.7,6),(6.93,9.75,6)],'BlueBrick','Elm',.44,.57,fitted=True)
     # Upturned ridge and hip ends. The loggia eaves below meet the roof deck.
     ridge=[(-8.1,3.4,10.78),(0,3.4,10.47),(8.1,3.4,10.78)]
     for d in [-1,1]:
@@ -213,20 +214,17 @@ def drapery(p,g,label,sign):
         for t in (a,b):p.pipe('Tile',t,c,.147)
     sign(p,label,0,-2.49,4.21,.74,'Elm')
     blade(p,sign,label[-2:],-6.31,6.03,'Wine',.59)
-    # Draped sample banner attached to the outer gallery rail.
-    for j in range(24):
-        def hem(i,z):return (-.84+i*.071,-1.69+.047*cos(i*pi/4),z+.047*sin(i*pi/4))
-        p.face('Jade' if 1<j<22 else 'Canvas',[hem(j,2.19),hem(j+1,2.19),hem(j+1,5.54),hem(j,5.54)])
 
 
 def studio(p,g,label,sign):
     # North-light atelier, deep double-height steel windows, side stair.
     for a,c in [(-15,-6),(-6,2),(2,10.5)]:
-        rooms(p,g,a,c,.26,4.38,6.19,[(a+.67,c-.67,6)],'BlueBrick','Jade',.73,.65)
-        shed(p,a,c,.26,10.57,2.04,'BlueBrick')
+        rooms(p,g,a,c,.26,4.38,6.19,[(a+.67,c-.67,6)],'BlueBrick','Jade',.73,.65,skylight=a==-6,fitted=True)
+        if a==-6:
+            from atelier import northlight
+            northlight(p,g)
+        else:shed(p,a,c,.26,10.57,2.04,'BlueBrick')
         for dx in [a+.36,c-.36]:p.box('Cast',dx,-.13,7.59,.39,.61,6.66)
-    for i in range(3):
-        rooms(p,g,10.5,15,0,4.38+i*3.78,3.78,[(11.49,12.69,1)],'Lime','Steel',.34,.34)
     p.box('Steel',12.75,3.5,15.85,4.83,7.68,.28)
     services(p,13.59,0,8.52,14.64,15.84)
     canopy(p,g,-8.88,0,6.21,2.73,'Iron')
@@ -318,5 +316,16 @@ def build(num,label,sign):
     design={3:drapery,4:studio,9:emporium,13:library,14:horology}
     design[num](p,g,label,sign)
     p.tex=[(u+num*.794,v) for u,v in p.tex]
-    p.write('SM_Block'+str(num))
+    prepare=None
+    if num in (3,4):
+        import atelier,bookshop
+        prepare=bookshop.prepare
+        names=(bookshop.POT,bookshop.SHELF) if num==3 else (bookshop.KIT,bookshop.LAMP)
+        parts,fit=bookshop.assembly(p,g,names)
+        if num==3:atelier.drapery(p,fit,*names)
+        else:atelier.studio(p,g,fit,bookshop.LAMP)
+        atelier.workrooms(p,num)
+        for obj in parts.values():bookshop.bpy.data.objects.remove(obj,do_unlink=True)
+    p.write('SM_Block'+str(num),prepare)
     g.write('SM_Pane'+str(num))
+    if num in (3,4):atelier.forecourt(num)

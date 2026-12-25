@@ -1,0 +1,206 @@
+[
+  {
+    "assetId": "sy.zhongjie.mingyuan",
+    "name": "明远书局",
+    "lot": 2,
+    "version": "2.0.0-rc1",
+    "scene": "沈阳中街南侧 4261 m",
+    "category": "architecture/bookshop",
+    "design": "转角八角阁楼与石阳台，入口内退，通透书架和檐外书摊。参考照片的浅色灰泥、石檐和细木框。",
+    "volumes": [
+      [
+        0,
+        3.6,
+        0,
+        18.8,
+        7.6,
+        12
+      ],
+      [
+        6.1,
+        2.6,
+        12,
+        5.3,
+        5.3,
+        5.45
+      ]
+    ],
+    "changes": [
+      "保留 A04 的套件装配与印刷品烘焙",
+      "裁切共面饰条，独立玻璃，烘焙天空可达性"
+    ],
+    "inputs": [
+      "bookshop.py",
+      "print_bake.py",
+      "bookshop_sources.json"
+    ],
+    "blend": "Mingyuan.blend",
+    "glass": "Display",
+    "exterior": [
+      "Stucco",
+      "AgedBrick",
+      "Patina"
+    ],
+    "interior": [
+      "Folio",
+      "Walnut",
+      "Paper"
+    ],
+    "emissive": [
+      "Pendant",
+      "Letter"
+    ],
+    "drive": 203,
+    "models": [
+      "modular_urban_apartments_facade",
+      "book_encyclopedia_set_01",
+      "wooden_bookshelf_worn",
+      "industrial_wall_sconce",
+      "planter_pot_clay"
+    ],
+    "author": "Poethan Rush",
+    "status": "candidate",
+    "reference": [
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_5.jpg",
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_2.jpg"
+    ]
+  },
+  {
+    "assetId": "sy.zhongjie.fushun",
+    "name": "福顺绸缎庄",
+    "lot": 3,
+    "version": "2.0.0-rc1",
+    "scene": "沈阳中街南侧 4283 m",
+    "category": "architecture/drapery",
+    "design": "双层挑檐、木廊、灰砖和红灯笼。以照片右侧商业木楼为比例参照。柜台退入廊下，丝绸垂挂留出中轴入口。",
+    "volumes": [
+      [
+        0,
+        3.6,
+        0,
+        21,
+        7.2,
+        8.46
+      ],
+      [
+        0,
+        -0.88,
+        4.48,
+        21,
+        1.9,
+        0.24
+      ],
+      [
+        0,
+        3.4,
+        8.46,
+        16.2,
+        2.8,
+        2.32
+      ]
+    ],
+    "changes": [
+      "保留深木廊和绸缎货架，重制展窗与挑檐连接"
+    ],
+    "inputs": [
+      "courts.py",
+      "shops.py",
+      "atelier.py"
+    ],
+    "blend": "Fushun.blend",
+    "glass": "Glass",
+    "exterior": [
+      "Tile",
+      "BlueBrick",
+      "Elm"
+    ],
+    "interior": [
+      "Canvas",
+      "Oak"
+    ],
+    "emissive": [
+      "SilkLamp",
+      "Opal"
+    ],
+    "drive": 226,
+    "models": [
+      "planter_pot_clay",
+      "wooden_bookshelf_worn"
+    ],
+    "author": "Poethan Rush",
+    "status": "candidate",
+    "reference": [
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_5.jpg",
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_2.jpg"
+    ]
+  },
+  {
+    "assetId": "sy.zhongjie.shengjing",
+    "name": "盛京照相馆",
+    "lot": 4,
+    "version": "2.0.0-rc1",
+    "scene": "沈阳中街南侧 4312 m",
+    "category": "architecture/photography",
+    "design": "旧影棚改造。保留北向采光和塔楼，突出入口门户、照相机、暗房与背景纸。街区比例参考实景，影棚为原创设定。",
+    "volumes": [
+      [
+        0,
+        3.6,
+        0,
+        30,
+        7.2,
+        4.38
+      ],
+      [
+        -2.25,
+        3.6,
+        4.38,
+        25.5,
+        7.2,
+        8.23
+      ],
+      [
+        12.75,
+        3.6,
+        4.38,
+        4.5,
+        7.2,
+        11.61
+      ]
+    ],
+    "changes": [
+      "保留侧塔与影棚，重制展窗、摄影器材和采光构造"
+    ],
+    "inputs": [
+      "courts.py",
+      "shops.py",
+      "atelier.py"
+    ],
+    "blend": "Shengjing.blend",
+    "glass": "Glass",
+    "exterior": [
+      "Cast",
+      "BlueBrick",
+      "Jade"
+    ],
+    "interior": [
+      "Canvas",
+      "Oak"
+    ],
+    "emissive": [
+      "Opal",
+      "Letter"
+    ],
+    "drive": 258,
+    "models": [
+      "industrial_wall_sconce",
+      "modular_urban_apartments_facade"
+    ],
+    "author": "Poethan Rush",
+    "status": "candidate",
+    "reference": [
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_5.jpg",
+      "https://commons.wikimedia.org/wiki/File:Zhongjie_2.jpg"
+    ]
+  }
+]

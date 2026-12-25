@@ -53,10 +53,11 @@ public:
     TArray<USceneComponent*> AmbientNodes;
     USpotLightComponent *Beams[2]={};
     USpotLightComponent *BackGlow=nullptr;
+    TSharedPtr<struct FRushEnvironment> Environment;
     bool bZhongjieReady=false;
     TArray<UStaticMeshComponent*> ScanSurfaces;
-    TArray<USpotLightComponent*> RoadLamps;
     double NextPrestream=0.;
+    float LastLampPower=-1.f;
     int LitBlock=-100;
     ACameraActor* View=nullptr;
     UStaticMeshComponent* Body=nullptr;

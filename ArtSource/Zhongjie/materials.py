@@ -15,11 +15,10 @@ float run=Texture2DSampleGrad(Atlas,AtlasSampler,runoffUV,ddx(runoffUV),ddy(runo
 float porous=saturate(.64-1.64*film);
 return Amount*saturate(porous*(.27+1.45*saturate(.51-1.67*run))+
                        splash*(.31+porous));""",1,UVm=uv,Atlas=sample('concrete_wall_005','Diffuse'),Amount=scalar('Patina',0))
-out(code('return Albedo.rgb*Dye.rgb*(1.-.48*Dirt);',Albedo=d,Dye=color('Tint',(1,1,1)),Dirt=deposits),'BASE_COLOR')
+albedo=code('return Albedo.rgb*Dye.rgb*(1.-.48*Dirt);',Albedo=d,Dye=color('Tint',(1,1,1)),Dirt=deposits)
 out(n,'NORMAL')
 out(arm,'AMBIENT_OCCLUSION','R')
-out(code('return clamp(Pack.g+.093*Dirt,.035,1.);',1,Pack=arm,Dirt=deposits),'ROUGHNESS')
-out(arm,'METALLIC','B')
+surface(albedo,code('return clamp(Pack.g+.093*Dirt,.035,1.);',1,Pack=arm,Dirt=deposits),channel(arm,2))
 finish()
 for name,src,tint in [
     ('Brick','brick_wall_04',(1,.88,.78)),('BlueBrick','dark_brick_wall',(.8,.9,1)),
@@ -42,19 +41,17 @@ prop(mat,'shading_model',u.MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE)
 def leafmap(key,t):
     return node('TextureSample',texture=load('tree_small_02_leaves_'+key),sampler_type=getattr(u.MaterialSamplerType,'SAMPLERTYPE_'+t))
 leaf=leafmap('diff','COLOR')
-out(leaf,'BASE_COLOR')
+
 out(code('return Surface.rgb*.74;',Surface=leaf),'SUBSURFACE_COLOR')
 out(leafmap('nor_dx','NORMAL'),'NORMAL')
 out(leafmap('alpha','MASKS'),'OPACITY_MASK','R')
 pack=leafmap('arm','MASKS')
-out(pack,'ROUGHNESS','G')
+surface(leaf,channel(pack,1))
 out(pack,'AMBIENT_OCCLUSION','R')
 finish()
 instance('Crown','Crown')
 start('Finish')
-out(color('Tint',(.12,.12,.12)),'BASE_COLOR')
-out(scalar('Rough',.45),'ROUGHNESS')
-out(scalar('Metal',0),'METALLIC')
+surface(color('Tint',(.12,.12,.12)),scalar('Rough',.45),scalar('Metal',0))
 finish()
 for name,rgb,r,m in [
     ('Bronze',(.39,.215,.079),.32,.93),('Steel',(.19,.204,.217),.38,.91),
@@ -66,10 +63,8 @@ for name,rgb,r,m in [
     instance(name,'Finish',Tint=rgb,Rough=r,Metal=m)
 start('Clear')
 prop(mat,'shading_model',u.MaterialShadingModel.MSM_CLEAR_COAT)
-out(color('Tint',(.32,.011,.006)),'BASE_COLOR')
-for slot,k,v in [('METALLIC','Metal',.44),('ROUGHNESS','BaseRoughness',.31),
-                 ('CUSTOM_DATA0','Coat',1),('CUSTOM_DATA1','TopRoughness',.082)]:
-    out(scalar(k,v),slot)
+surface(color('Tint',(.32,.011,.006)),scalar('BaseRoughness',.31),scalar('Metal',.44),scalar('Coat',1))
+out(scalar('TopRoughness',.082),'CUSTOM_DATA1')
 finish()
 
 instance('Carbon','Clear',Tint=(.016,.019,.022),Metal=.17,BaseRoughness=.47,TopRoughness=.23)
@@ -77,9 +72,8 @@ start('Glazing')
 prop(mat,'blend_mode',u.BlendMode.BLEND_TRANSLUCENT)
 prop(mat,'translucency_lighting_mode',u.TranslucencyLightingMode.TLM_SURFACE_PER_PIXEL_LIGHTING)
 prop(mat,'two_sided',True)
-out(color('Tint',(.045,.075,.084)),'BASE_COLOR')
-out(scalar('Rough',.087),'ROUGHNESS')
-out(scalar('Density',.24),'OPACITY')
+surface(color('Tint',(.045,.075,.084)),scalar('Rough',.087))
+out(code('return saturate(Density+.37*Film.y+.12*Film.x);',1,Density=scalar('Density',.24),Film=climate()),'OPACITY')
 finish()
 instance('Glass','Glazing',Density=.164,Tint=(.006,.009,.01),Rough=.082)
 instance('Smoke','Glazing',Density=.36,Tint=(.009,.014,.016),Rough=.092)
@@ -87,16 +81,16 @@ shop_materials()
 start('Leaf')
 prop(mat,'two_sided',True)
 prop(mat,'shading_model',u.MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE)
-out(color('Leaf',(.064,.131,.025)),'BASE_COLOR')
+surface(color('Leaf',(.064,.131,.025)),scalar('Rough',.56))
 out(color('Through',(.15,.235,.048)),'SUBSURFACE_COLOR')
-out(scalar('Rough',.56),'ROUGHNESS')
+
 finish()
 instance('Shade','Leaf',Leaf=(.031,.086,.019))
 instance('Tip','Leaf',Leaf=(.095,.168,.029))
 instance('Ginkgo','Leaf',Leaf=(.147,.199,.042))
 start('Emitter')
 out(color('Lens',(.68,.59,.45)),'BASE_COLOR')
-out(color('Radiance',(4,2.8,1.6)),'EMISSIVE_COLOR')
+out(code('return Bulb.rgb*Power;',Bulb=color('Radiance',(4,2.8,1.6)),Power=env('Lamp')),'EMISSIVE_COLOR')
 finish()
 instance('Clock','Emitter',Lens=(.63,.55,.4),Radiance=(.84,.76,.59))
 instance('SilkLamp','Emitter',Lens=(.55,.042,.008),Radiance=(1.6,.15,.017))
@@ -106,18 +100,18 @@ instance('Pendant','Emitter',Radiance=(5.6,2.8,1.07))
 
 start('Carriageway')
 # Derivatives from continuous road space, never from a cell ID.
-for slot,key,tail in [('BASE_COLOR','Diffuse','float3 binder=lerp(a*float3(.184,.203,.223),b*float3(.265,.478,.872),grout); binder=lerp(binder,c*float3(.39,.414,.48),old); return lerp(lerp(edgeTint,binder*(1.-.31*wet)*(1.-.19*patch-.44*joint)*(1.-.115*rut)+.009*dust,fade),enamel,paint*.84);'),
+for slot,key,tail in [('BASE_COLOR','Diffuse','float3 binder=lerp(a*float3(.184,.203,.223),b*float3(.265,.478,.872),grout); binder=lerp(binder,c*float3(.39,.414,.48),old); return lerp(lerp(lerp(edgeTint,binder*(1.-.31*wet)*(1.-.19*patch-.44*joint)*(1.-.115*rut)+.009*dust,fade),enamel,paint*.84),float3(.52,.57,.61),cover);'),
     ('NORMAL','nor_dx','float2 xy=lerp(lerp(a.xy,b.xy,grout)*2.-1.,c.yx*2.-1.,old)*(1.-.87*wet)*(1.-.28*paint); return normalize(lerp(edgeNormal,float3(xy,sqrt(saturate(1.-dot(xy,xy)))),fade));'),
-    ('ROUGHNESS','arm','return float2(lerp(lerp(edgeRough,clamp(base.g-.135-.086*rut-.14*joint-.17*paint,.42,.91),fade),.265,wet),lerp(1.,base.r,fade));')]:
+    ('ROUGHNESS','arm','return float2(lerp(lerp(lerp(edgeRough,clamp(base.g-.135-.086*rut-.14*joint-.17*paint,.42,.91),fade),.224,wet),.85,cover),lerp(1.,base.r,fade));')]:
     body=(here/'asphalt.ush').read_text()+(here/'transition.ush').read_text()+tail
-    surface=code(body,2 if key=='arm' else 3,UVm=node('TextureCoordinate'),Atex=sample('asphalt_04',key),
+    road_output=code(body,2 if key=='arm' else 3,UVm=node('TextureCoordinate'),Atex=sample('asphalt_04',key),
              OldTex=node('TextureObject',texture=E.load_asset('/Game/RushArt/road')),
-             Btex=sample('asphalt_05',key),Ctex=sample('asphalt_02',key),Weather=sample('asphalt_05','Diffuse'),Moisture=scalar('ResidualWater',.79))
+             Btex=sample('asphalt_05',key),Ctex=sample('asphalt_02',key),Weather=sample('asphalt_05','Diffuse'),Moisture=scalar('ResidualWater',.79),Rain=env('Rain'),Snow=env('Snow'))
     if key=='arm':
         for prop_name,channel in [('ROUGHNESS','r'),('AMBIENT_OCCLUSION','g')]:
             mask=node('ComponentMask',r=channel=='r',g=channel=='g',b=False,a=False)
-            link(surface,mask)
+            link(road_output,mask)
             out(mask,prop_name)
-    else:out(surface,slot)
+    else:out(road_output,slot)
 finish()
 instance('Road','Carriageway',ResidualWater=.79)

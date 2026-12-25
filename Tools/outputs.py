@@ -78,7 +78,8 @@ def capture(period, mode='screenshots', candidate=False, isolate=None):
             '-MetalOffscreenOnly', '-NoSound', '-unattended', '-NoSplash', '-NoLoadingScreen',
             '-NoScreenMessages', '-NoP4', '-NoCrashDialog', '-windowed', '-ResX=1600',
             '-ResY=900', '-ForceRes', '-CustomConfig=Extreme', '-ZJClean', '-RushCheck=5',
-            '-DisablePlugins=ModelContextProtocol,AndroidFileServer', '-stdout', '-FullStdOutLogOutput']
+            '-DisablePlugins=ModelContextProtocol,AndroidFileServer',
+                 '-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False', '-stdout', '-FullStdOutLogOutput']
     if driving:
         args.remove('-ZJClean')
         args[args.index('-RushCheck=5')] = '-RushCheck=6'
@@ -131,10 +132,13 @@ def section(folder):
     result = [f'<section id="v{folder.name}"><h2>{escape(title)}</h2>']
     files = sorted(p for p in folder.rglob('*') if p.is_file() and not p.name.startswith('.'))
     compare=folder/'compare.html'
+    gallery=folder/'gallery.html'
+    if gallery.is_file():
+        result.append(f'<a class="file compare" href="{href(gallery)}">三店昼夜天气审查 ↗</a>')
     if compare.is_file():
         result.append(f'<a class="file compare" href="{href(compare)}">日夜实机对照 ↗</a>')
     for path in files:
-        if path==compare:
+        if path in (compare,gallery):
             continue
         if path.suffix.lower() in {'.md', '.json', '.log', '.txt', '.patch', '.html', '.csv'}:
             label = '版本说明 ↗' if path == readme else path.relative_to(folder).as_posix()
@@ -146,7 +150,7 @@ def section(folder):
     for parent in sorted(media,key=priority):
         relative=parent.relative_to(folder)
         group=escape(relative.as_posix())
-        collapsed='frames' in relative.parts or 'iterations' in relative.parts
+        collapsed='frames' in relative.parts or 'iterations' in relative.parts or any('-cycle-' in part for part in relative.parts)
         result.append((f'<details><summary>{group}</summary>' if collapsed else f'<h3>{group}</h3>')+'<div class="grid">')
         for p in files:
             if p.parent != parent:

@@ -86,3 +86,22 @@ assert {'Smoke','Display'}<=set(report['SM_Pane2']['slots'])
 assert {'Folio','Cornice','Print','AgedBrick','Walnut','Sconce'}<=set(report['SM_Block2']['slots'])
 for name in ('MI_Cabin','MI_Vermilion','Print_Diffuse','M_Print','M_Atlas'):package(name)
 print('Lease material slots, pedestrian clearances and cook configuration OK')
+
+leases=json.loads((here/'leases.json').read_text())
+assert len({a['assetId'] for a in leases})==len(leases)==3
+assert {a['lot'] for a in leases}=={2,3,4}
+for a in leases:
+    i=a['lot']
+    slots=set(report[f'SM_Block{i}']['slots'])
+    assert set(a['exterior']+a['emissive']+a['interior'])<=slots,a['name']
+    assert a['glass'] in report[f'SM_Pane{i}']['slots']
+    for path in a['inputs']:assert (here/path).is_file()
+for name in ('MPC_Environment','M_Precipitation','M_Carriageway','M_Glazing','M_Masonry','M_Clear'):
+    package(name)
+for lot,width,setback in [(3,2400,1600),(4,3200,1800)]:
+    walk=report[f'SM_Forecourt{lot}']
+    low,high=walk['bounds_cm']
+    assert low[0]==-width/2 and high[0]==width/2 and low[1]+setback==900
+    assert high[1]+setback<=4000 and not walk['nanite_requested']
+    assert {'Paving','Iron','Walk','Limestone'}==set(walk['slots'])
+print('Three lease manifests, climate dependencies and curb endpoints OK')

@@ -1,3 +1,4 @@
+#include "RushEnvironment.h"
 #include "RushDrive.h"
 #include "RushPaint.h"
 #include "Zhongjie.h"
@@ -55,20 +56,17 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 #include "Ambient05.inl"
 #include "ZhongjieLight.inl"
 void ARushMode::BuildScene(){
+    LastLampPower=-1.f;
+    if(Environment)Environment->ClearWorldParameters();
+    Environment.Reset();
     Scenery=Empty(GetWorld());
     const double Begin=FPlatformTime::Seconds();
     bZhongjieReady=Track.Build(Scenery);
     ScanSurfaces.Reset();
-    RoadLamps.Reset();
     if(bZhongjieReady){
         TInlineComponentArray<UStaticMeshComponent*> Parts(Scenery);
         for(auto* Part:Parts)
             if(Part->ComponentHasTag(TEXT("ZJScans")))ScanSurfaces.Add(Part);
-        if(IsRayTracingEnabled()&&GRHISupportsRayTracingShaders){
-            TInlineComponentArray<USpotLightComponent*> Spots(Scenery);
-            for(auto* Light:Spots)
-                if(Light->ComponentHasTag(TEXT("ZJRoadLamp")))RoadLamps.Add(Light);
-        }
         UE_LOG(LogTemp,Display,TEXT("ZJ build %.2f ms, stream sets %d of %d meshes"),
             1000.*(FPlatformTime::Seconds()-Begin),ScanSurfaces.Num(),Parts.Num());
     }
@@ -86,6 +84,8 @@ void ARushMode::BuildScene(){
     auto& PP=C->PostProcessSettings;
     PP.bOverride_AutoExposureMinBrightness=PP.bOverride_AutoExposureMaxBrightness=false;
     PP.bOverride_LumenSceneLightingQuality=PP.bOverride_LumenFinalGatherQuality=false;
+    PP.bOverride_LumenSceneLightingUpdateSpeed=PP.bOverride_LumenFinalGatherLightingUpdateSpeed=false;
+    PP.bOverride_AutoExposureSpeedUp=PP.bOverride_AutoExposureSpeedDown=false;
     PP.bOverride_LumenReflectionQuality=PP.bOverride_LumenFrontLayerTranslucencyReflections=false;
     PP.bOverride_AutoExposureMethod=true; PP.AutoExposureMethod=AEM_Manual;
     PP.bOverride_AutoExposureApplyPhysicalCameraExposure=true; PP.AutoExposureApplyPhysicalCameraExposure=false;
@@ -146,7 +146,11 @@ void ARushMode::BuildScene(){
     Sky->SetLightColor(Night?FLinearColor(.53f,.65f,1.f):FLinearColor(.97f,.92f,.87f));
     Sky->SetCastShadows(false);
     if(Extreme){
-        NorthLight(Scenery,PP,Sun,Fog,Sky,Zhongjie::Day());
+        NorthLight(Scenery,PP,Sun,Fog,Sky);
+        Environment=MakeShared<FRushEnvironment>();
+        Environment->Setup(Scenery,C,Sun,Sky,Fog,Zhongjie::Day(),TestMode!=0);
+        UE_LOG(LogTemp,Display,TEXT("RUSH Extreme | Zhongjie %s | Ray tracing %d | RHI %s"),
+               Environment->Daylight>.5f?TEXT("day"):TEXT("night"),int(IsRayTracingEnabled()),GDynamicRHI->GetName());
     }
     Sky->RegisterComponent();Sky->RecaptureSky();
     if(!Extreme){
@@ -163,7 +167,7 @@ void ARushMode::BuildScene(){
         Rim->SetLightingChannels(false,true,false);
         Rim->SetLightSourceAngle(11.f);Rim->SetCastShadows(false);Rim->RegisterComponent();
     }
-    if(Night&&!(Extreme&&Zhongjie::Day())){
+    if(Night){
         for(int i=0;i<16;++i){
             auto* Bulb=Part<USpotLightComponent>(Scenery);
             Bulb->SetCastShadows(false);
@@ -188,7 +192,9 @@ void ARushMode::BuildScene(){
 }
 void ARushMode::Illuminate(){
     if(!Track.IsTraining())Ambient05(*this,false);
-    const bool Night=Track.Id==0||(Track.Id==3&&!(bZhongjieReady&&Zhongjie::Day()));
+    if(Environment)Environment->Position(Track,S);
+    const float Light=Environment?Environment->Lamps:(Track.Id==0||Track.Id==3?1.f:0.f);
+    const bool Night=Light>0.f;
     // Beishi at the start uses the same custom-UV surfaces as the sample.
     if(bZhongjieReady&&(S<185.||Zhongjie::Contains(S,425.))&&FPlatformTime::Seconds()>=NextPrestream){
         // The representative components live as long as this scenery actor.
@@ -199,23 +205,20 @@ void ARushMode::Illuminate(){
         NextPrestream=FPlatformTime::Seconds()+4.;
     }
     if(!BackGlow)return;
-    for(auto* Beam:Beams)Beam->SetVisibility(Night);
+    if(LastLampPower!=Light){
+        for(auto* Beam:Beams){
+            Beam->SetVisibility(Night);
+            Beam->SetIntensity(1680.f*Light);
+        }
+        if(Environment)for(auto* Bulb:StreetLights)
+            Bulb->SetIntensity((Bulb->CastShadows?340.f:635.f)*Light);
+        LastLampPower=Light;
+    }
     BackGlow->SetVisibility(!bZhongjieReady&&(Night||Car.braking));
     BackGlow->SetIntensity(Car.braking?9.5f:1.55f);
     if(!Night)return;
-    // Tracing every pole forces full-view shadow denoising even when
-    // the car is beyond the cone. Retain VSM on the rest of the street.
-    if(!RoadLamps.IsEmpty()){
-        const FVector Here=Track.At(S,0.);
-        for(auto* Lamp:RoadLamps){
-            const bool Traced=Lamp->GetCastRaytracedShadow()==ECastRayTracedShadow::Enabled;
-            // Switch outside the 24.6 m light volume, with 4 m hysteresis.
-            const bool Near=FVector::DistSquared(Here,Lamp->GetComponentLocation())<
-                            FMath::Square(Traced?3600.:3200.);
-            if(Traced!=Near)Lamp->SetCastRaytracedShadows(Near?
-                ECastRayTracedShadow::Enabled:ECastRayTracedShadow::Disabled);
-        }
-    }
+    // Keep a single soft-shadow representation over the entire approach.
+    // No distance-triggered render-state rebuild at a lamp boundary.
     const int Block=FMath::FloorToInt((S-20.)/40.);
     if(Block==LitBlock)return;
     LitBlock=Block;
@@ -232,7 +235,7 @@ void ARushMode::Illuminate(){
             const bool Approach=Zhongjie::Contains(At,85.);
             Bulb->SetCastShadows(Approach);
             Bulb->SetSourceRadius(Approach?24.f:13.f);
-            Bulb->SetIntensity(Approach?340.f:635.f);
+            Bulb->SetIntensity((Approach?340.f:635.f)*Light);
         }
         if(!Bulb->IsVisible())continue;
         const bool Plaza=Track.Id==0&&At>7690&&At<8110;

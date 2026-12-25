@@ -1,7 +1,7 @@
 #!/bin/bash
 # Run from a clean staging folder when changing texture sources.
 set -euo pipefail
-unset ZJ_MESHES ZJ_MATERIAL_ONLY ZJ_BOOKSHOP
+unset ZJ_GEOMETRY ZJ_REPORT ZJ_CLIMATE ZJ_MESHES ZJ_MATERIAL_ONLY ZJ_BOOKSHOP
 cd "$(dirname "$0")/../.."
 ue="${UE_ROOT:-/Users/Shared/Epic Games/UE_5.9}/Engine/Binaries/Mac/UnrealEditor-Cmd"
 src="$PWD/ArtSource/Zhongjie"

@@ -2,7 +2,7 @@
 # the Nanite fallback, instead of looking up section indices at runtime.
 # Incremental authoring only. The default release rebuild imports every FBX.
 selection=set(os.getenv('ZJ_MESHES','').split())
-meshes=json.loads((cache/'mesh_report.json').read_text()) if selection else {}
+meshes=json.loads((Path(os.getenv('ZJ_REPORT',cache/'mesh_report.json'))).read_text()) if selection else {}
 def mesh(path,override=None):
     n=path.stem
     if selection and n not in selection:return
@@ -29,6 +29,6 @@ mesh(cache/'painted_wooden_bench_fbx.fbx','Bench')
 mesh(cache/'tree_small_02_fbx.fbx')
 mesh(cache/'planter_box_02_fbx.fbx','Planter')
 mesh(cache/'chinese_armchair_fbx.fbx','Chair')
-for path in sorted((cache/'geometry').glob('SM_*.fbx')):
+for path in sorted(Path(os.getenv('ZJ_GEOMETRY',cache/'geometry')).glob('SM_*.fbx')):
     mesh(path)
-(cache/'mesh_report.json').write_text(json.dumps(meshes,indent=2))
+(Path(os.getenv('ZJ_REPORT',cache/'mesh_report.json'))).write_text(json.dumps(meshes,indent=2))

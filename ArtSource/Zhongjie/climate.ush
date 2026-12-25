@@ -1,0 +1,6 @@
+// R: open sky, G: oblique access, B: local elevation. Default white on exposed props.
+float up = saturate(Facing.z);
+float shelter = max(Mask.r, .43*Mask.g);
+float wet = Rain*shelter*lerp(.31,1.,up)*Capacity.g;
+float frost = Snow*Mask.r*smoothstep(.39,.91,up)*Capacity.b*lerp(.88,1.,Mask.b);
+return float2(wet*Capacity.r*2.,frost);

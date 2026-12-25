@@ -52,3 +52,7 @@ Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 - 仅供审查的实景照片为 E2568 于 2024-10-02 拍摄的[中街白天](https://commons.wikimedia.org/wiki/File:Zhongjie_5.jpg)和[中街夜间](https://commons.wikimedia.org/wiki/File:Zhongjie_2.jpg)。两页标识 CC0。照片留在本地参考目录，无纹理或模型引用。
 
 详见[书局制作与验收](../Docs/Mingyuan.md)。
+
+## 中街三店 A05 / G06 候选
+
+沿用上述日夜审查照片与已锁定的 Poly Haven CC0 输入。福顺绸缎庄使用 planter_pot_clay 和 wooden_bookshelf_worn，盛京照相馆复用 modular_urban_apartments_facade 的一组窗构件及 industrial_wall_sconce。放样人台、披挂布料、摄影背景、钢托结构、天窗、楼梯和铺装由本项目制作。店铺用途、参考、输入清单和分店修改记录见 [leases.json](Zhongjie/leases.json)。逐文件作者、源 URL、MD5、尺寸见 [source 锁](Zhongjie/sources.json)和[书局素材锁](Zhongjie/bookshop_sources.json)。本轮没有把参考照片或第三方工具源代码打进游戏包。

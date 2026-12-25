@@ -46,23 +46,22 @@ INK={KIT+'_objects':'Joinery',KIT+'_trim_01':'Fascia',KIT+'_trim_02':'Cornice',
      LAMP:'Sconce',LAMP+'_bulb':'Letter',VOLUMES+'_cover':'Folio',VOLUMES+'_paper':'Paper'}
 # Measured plug positions of the original FBXs. Do not normalise separate
 # wall/window meshes to their individual bounds: the origin is their joint.
-def load_kit():
+def load_kit(names):
     scene.unit_settings.scale_length=1
     parts={}
-    for name in (KIT,VOLUMES,SHELF,LAMP,POT):
+    for name in names:
         src=ROOT/'Saved/Zhongjie'/(name+'_fbx.fbx')
         bpy.ops.import_scene.fbx(filepath=str(src))
         for obj in bpy.context.selected_objects:
             if obj.type=='MESH':parts[obj.name]=obj
     scene.unit_settings.scale_length=.01
-    assert abs(parts['wall_window_centered_large_01'].dimensions.x-3)<.001
+    if KIT in names:assert abs(parts['wall_window_centered_large_01'].dimensions.x-3)<.001
     bpy.ops.object.select_all(action='DESELECT')
     return parts
 
 
-def build(label,sign):
-    parts=load_kit()
-    p,g=Part(),Part()
+def assembly(p,g,names):
+    parts=load_kit(names)
     @lru_cache(None)
     def faces(key):
         o=parts[key]
@@ -86,12 +85,18 @@ def build(label,sign):
             mapped=[(x+a*u-b*v*k,y+b*u+a*v*k,z+w*rise) for u,v,w in xyz]
             # Wall finish is a metre-based scan. Preserve all atlas UVs.
             dest.face(m,mapped,None if m=='Stucco' else uv)
+    return parts,fit
+
+
+def build(label,sign):
+    p,g=Part(),Part()
+    parts,fit=assembly(p,g,(KIT,VOLUMES,SHELF,LAMP,POT))
     upper(p,g,fit)
     retail(p,g,fit,sign,label,parts)
     # The separate street insert is anchored on the same survey datum.
-    pavement(Part())
     p.write('SM_Block2',prepare)
     g.write('SM_Pane2')
+    pavement(Part())
     for obj in parts.values():bpy.data.objects.remove(obj,do_unlink=True)
 
 
@@ -112,9 +117,22 @@ def balcony(p,x,z,width,bow):
     edge=[(x+width*(i/count-.5),y(i/count)) for i in range(count+1)]
     outline=edge+[(x+width*.5,.18),(x-width*.5,.18)]
     p.profile('Stucco',outline,z-.24,z)
-    for a,b in zip(edge,edge[1:]):
-        for rise,r in ((.12,.072),(.87,.077),(.95,.046),(-.18,.043)):
-            p.pipe('Limestone',(*a,z+rise),(*b,z+rise),r,n=10)
+    # A continuous radiused coping, with a drip groove and one tangent
+    # section per baluster. No overlapping cylinder end caps at each joint.
+    profile=[(-.073,.807),(.071,.807),(.078,.858),(.092,.887),
+             (.092,.95),(.073,.975),(-.071,.975),(-.092,.95),
+             (-.092,.89),(-.064,.871),(-.064,.856),(-.073,.85)]
+    for section in (profile, [(.072*cos(t*tau/10),.12+.072*sin(t*tau/10)) for t in range(10)],
+                    [(.043*cos(t*tau/10),-.18+.043*sin(t*tau/10)) for t in range(10)]):
+        previous=None
+        for i,(u,v) in enumerate(edge):
+            slope=-pi*bow*cos(pi*i/count)/width
+            norm=hypot(slope,1.)
+            ring=[(u-slope*r/norm,v+r/norm,z+h) for r,h in section]
+            if previous:
+                for j in range(len(section)):
+                    p.face('Limestone',[previous[j-1],previous[j],ring[j],ring[j-1]])
+            previous=ring
     for i,(u,v) in enumerate(edge):
         if i in (0,count):
             p.box('Limestone',u,v,z+.47,.22,.24,.94)
@@ -147,7 +165,7 @@ def upper(p,g,fit):
             if level:fit('crown_standard_standard_01',(u,v,z+h-.38),((u-x)/3,(v-y)/3))
             # Deep party partitions, internal transoms and retractable shades.
             if j<6:
-                p.box('Lime',x,3.265+y,z+h/2,.18,5.49,h-.073)
+                p.box('Lime',x,3.265+y,z+h/2,.16,5.49,h-.028)
                 if j in (0,2,5):
                     # Pleated linen curtains on a rail, drawn to one side.
                     yy=y+.51
@@ -166,13 +184,13 @@ def upper(p,g,fit):
                     revolve(p,'Pendant',(x+u)/2,1.79,[(.32,z+h-1.06),(.28,z+h-.96),(.013,z+h-.92)],18)
         p.box('AgedBrick',-9.27,3.88,z+h/2,.26,7.55,h)
         p.box('AgedBrick',0,7.49,z+h/2,18.47,.23,h)
-        p.box('Lime',5.9,5.77,z+h/2,6.58,.26,h)
+        p.box('Lime',5.85,5.77,z+h/2,6.48,.26,h)
     p.profile('Tile',[(x*.997,y+.065) for x,y in plan],11.75,11.99)
     for j,(x,y) in enumerate(bays[:-1]):
         if j not in (0,1,2,4,5,6,7,8):continue
         p.box('Stucco',x,y,8.07,.35,.4,7.47)
         fit('crown_pier_pedestal_01',(x,y,11.32))
-        for z in [4.52,7.95,8.29,11.14]:
+        for z in [4.52,7.95,8.29,11.124]:
             p.box('Limestone',x,y-.026,z,.476,.452,.133)
     # Segmental cast lintels on the piano nobile, struck from a common
     # springing line. Sloped lead flashing over the stone voussoirs.
@@ -205,6 +223,11 @@ def upper(p,g,fit):
     revolve(p,'Limestone',x,y,[(2.54,14.5),(2.82,14.66),(2.94,14.78),(2.94,14.94)],8,phase)
     revolve(p,'Patina',x,y,[(2.97,14.91),(2.43,15.15),(2.17,15.44),(1.93,15.97),(1.48,16.32),(.68,16.61),(.14,16.7),(.035,17.45)],8,phase)
     p.box('Shadow',x,y,13.58,2.62,2.62,2.66)
+    for station in (-8.,-3.1,2.8):
+        p.box('Bronze',station,-.44,11.56,1.46,.113,.064)
+        p.box('Letter',station,-.437,11.52,1.39,.083,.022)
+        for side in (-.55,.55):
+            p.box('Iron',station+side,-.153,11.6,.034,.57,.036)
     # The print hall has a lower roof and an exposed flashing away from the tower.
     for a in [-9.13,3.03]:
         p.box('Limestone',a,.42,12.14,.48,.55,.66)
@@ -240,7 +263,7 @@ def retail(p,g,fit,sign,label,parts):
     p.profile('Limestone',boundary,0,.11)
     p.profile('Stucco',boundary,3.63,4.32)
     p.box('AgedBrick',-9.22,3.87,1.94,.32,7.4,3.88)
-    p.box('AgedBrick',0,7.36,1.94,18.43,.32,3.88)
+    p.box('AgedBrick',0,7.36,1.976,18.43,.32,3.802)
     p.box('AgedBrick',9.05,6.38,1.94,.27,2.24,3.88)
     # Four stone reveals in the projecting corner, with a swept lower drip.
     for u in (-9.04,-5.87,2.05,7.11):
@@ -381,6 +404,9 @@ def retail(p,g,fit,sign,label,parts):
         if i%3==0:p.pipe('Patina',arch(a,-1.83),arch(a,.52),.024)
     for x in (-2.02,2.02):
         p.pipe('Iron',(x,-.06,4.33),(x,-1.77,3.55),.037)
+    for anchor in (-.46,.46):
+        p.pipe('Bronze',(anchor,-1.34,3.45),(anchor,-1.34,3.77),.012)
+    p.box('Pendant',0,-1.34,3.44,1.25,.154,.044)
     sign(p,label,0,-1.92,3.685,.55,'WalnutRail')
     for z in (3.32,4.05):p.box('Bronze',0,-2.012,z,2.83,.055,.032)
     blade(p,sign,label,4.71,7.33,'Wine',.746)
@@ -420,7 +446,14 @@ def pavement(p):
             p.face('Limestone',[a[j-1],a[j],b[j],b[j-1]])
     # Kerb-to-door precast slabs on a sand bed, with a replaced drainage strip.
     for a,b,y,d in [(-12,12,-5.71,.46),(-12,-2.67,-5.246,5.23),(-2.67,2.02,-5.246,5.23),(2.02,12,-5.246,5.23)]:
-        p.box('Paving' if d>1 else 'Limestone',(a+b)/2,y+d*.5,.002,b-a-.005,d-.004,.004)
+        # Split the top into physical slabs so the canopy test stops at its dripline.
+        if d<1:
+            p.box('Limestone',(a+b)/2,y+d*.5,.002,b-a-.005,d-.004,.004)
+            continue
+        nx=round((b-a)/.78)
+        for i in range(nx):
+            for j in range(9):
+                p.box('Paving',a+(i+.5)*(b-a)/nx,y+(j+.5)*d/9,.0025,(b-a)/nx-.003,d/9-.003,.003)
     for i in range(12):
         p.box('Iron',5.09+i*.042,-5.502,.008,.019,.354,.008)
     # Slightly proud tactile pads only on the crossing approach.
