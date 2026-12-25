@@ -1,0 +1,35 @@
+// UV0 in metres from the west end. Three offset copies of the 4.04 m
+// scan on a skew lattice, interpolated with normalized barycentric weights.
+float2 p=UVm.xy-float2(0.,1.);
+float2 q=float2(p.x-.57735027*p.y,1.15470054*p.y)/2.71;
+float2 cell=floor(q), f=frac(q);
+float side=step(1.,f.x+f.y);
+float3 w=abs(float3(1.-f.x-f.y,f.x-side,f.y-side));
+w=w*w*w; w/=dot(w,float3(1.,1.,1.));
+float3 a=0.;
+float2 dx=ddx(p),dy=ddy(p);
+[unroll] for(int k=0;k<3;k++){
+    float2 id=cell+(k==0?side.xx:(k==1?float2(1.,0.):float2(0.,1.)));
+    float3 h=frac(id.xyx*float3(.1031,.1030,.0973));
+    h+=dot(h,h.yzx+33.33);
+    float2 shift=frac((h.xx+h.yz)*h.zy);
+    a+=w[k]*Texture2DSampleGrad(Atex,AtexSampler,p/4.04+shift,dx/4.04,dy/4.04).rgb;
+}
+float3 b=Texture2DSampleGrad(Btex,BtexSampler,p/2.,dx/2.,dy/2.).rgb;
+float y=abs(p.y);
+float rut=1.-smoothstep(.12,.48,abs(abs(frac(y/4.5)-.5)*4.5-.8));
+float dust=smoothstep(8.22,8.98,y);
+// Utility trench and three local resurfacing jobs, not a repeating splat.
+float2 e0=abs(p-float2(35.24,-6.48))-float2(2.64,1.33);
+float2 e1=abs(p-float2(98.64,1.2))-float2(.39,6.31);
+float2 e2=abs(p-float2(184.7,2.18))-float2(5.4,1.97);
+float2 e3=abs(p-float2(279.5,-3.3))-float2(1.7,.71);
+float cut=min(min(max(e0.x,e0.y),max(e1.x,e1.y)),min(max(e2.x,e2.y),max(e3.x,e3.y)));
+// Long-wave aging comes from the second surface, not white noise.
+// Use the same wear mask for colour, microgeometry and roughness.
+float wear=Texture2DSampleGrad(Weather,WeatherSampler,p/float2(24.6,15.9),dx/float2(24.6,15.9),dy/float2(24.6,15.9)).r;
+cut+=(wear-.23)*.09;
+float patch=1.-smoothstep(-.016,.017,cut);
+float3 base=lerp(a,b,lerp(.038+.09*rut+.15*wear,1.,patch));
+float low=exp(-abs(p.x-56.)*.26)+exp(-abs(p.x-221.)*.18)+exp(-abs(p.x-293.)*.55);
+float wet=Moisture*smoothstep(.28,.78,low*smoothstep(8.,8.82,y)+.13*rut-.52*wear);

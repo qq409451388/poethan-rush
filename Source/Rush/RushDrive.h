@@ -3,6 +3,7 @@
 #include "GameFramework/GameModeBase.h"
 #include "GameFramework/HUD.h"
 #include "RushTrack.h"
+#include "RushMenu.h"
 #include "M4Dynamics.h"
 #include "TrainingGround.h"
 #include "RushDrive.generated.h"
@@ -51,10 +52,14 @@ public:
     double TrailTime=0,MistTime=0,Heat=0;
     struct FCloud {FVector Origin,Velocity;double Time,Seed,Strength;};
     TArray<FCloud> Clouds;
+    FRushMenu Menu;
+    void MenuInput(APlayerController* PC);
     void BuildScene();
     void ChangeCourse(int Next,int32 StartStation=-1);
     void Illuminate();
     void BuildCar();
+    UPROPERTY(Transient) TArray<TObjectPtr<UMaterialInterface>> StandardPaint;
+    void UpdateFinishes();
     void ResetCar(double Distance=0,int32 StartStation=-1);
     void Animate(float Dt);
     void MarkTyres();

@@ -1,5 +1,11 @@
 #include "RushDrive.h"
 #include "RushPaint.h"
+#include "Zhongjie.h"
+#include "Components/SkyAtmosphereComponent.h"
+#include "Components/VolumetricCloudComponent.h"
+#include "Engine/TextureCube.h"
+#include "DynamicRHI.h"
+#include "RenderUtils.h"
 #include "Engine/World.h"
 #include "Engine/StaticMesh.h"
 #include "Camera/CameraActor.h"
@@ -47,17 +53,22 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 }
 }
 #include "Ambient05.inl"
+#include "ZhongjieLight.inl"
 void ARushMode::BuildScene(){
     Scenery=Empty(GetWorld());
     Track.Build(Scenery);
     if(!Track.IsTraining())Ambient05(*this,true);
     const bool North=Track.Id==3, Night=Track.Id==0||North, Autumn=Track.Id==2;
+    const bool Extreme=North&&Zhongjie::Profile();
     if(!View)View=GetWorld()->SpawnActor<ACameraActor>();
     auto* C=View->GetCameraComponent();
     C->bConstrainAspectRatio=false;
     C->SetFieldOfView(83);
     C->PostProcessBlendWeight=1;
     auto& PP=C->PostProcessSettings;
+    PP.bOverride_AutoExposureMinBrightness=PP.bOverride_AutoExposureMaxBrightness=false;
+    PP.bOverride_LumenSceneLightingQuality=PP.bOverride_LumenFinalGatherQuality=false;
+    PP.bOverride_LumenReflectionQuality=PP.bOverride_LumenFrontLayerTranslucencyReflections=false;
     PP.bOverride_AutoExposureMethod=true; PP.AutoExposureMethod=AEM_Manual;
     PP.bOverride_AutoExposureApplyPhysicalCameraExposure=true; PP.AutoExposureApplyPhysicalCameraExposure=false;
     PP.bOverride_AutoExposureBias=true; PP.AutoExposureBias=North?.36f:Night?.49f:Autumn?.14f:-.11f;
@@ -114,20 +125,27 @@ void ARushMode::BuildScene(){
     auto* Sky=Part<USkyLightComponent>(Scenery);
     Sky->SkyDistanceThreshold=4900.f;Sky->SetIntensity(Night?.62f:.70f);
     Sky->SetLightColor(Night?FLinearColor(.53f,.65f,1.f):FLinearColor(.97f,.92f,.87f));
-    Sky->SetCastShadows(false);Sky->RegisterComponent();Sky->RecaptureSky();
-    auto* Fill=Part<UDirectionalLightComponent>(Scenery);
-    Fill->SetRelativeRotation(FRotator(-34.,22.,0.));
-    Fill->SetLightColor(Night?FLinearColor(.69f,.77f,1.f):FLinearColor(.93f,.94f,1.f));
-    Fill->SetIntensity(Night?.31f:.94f);Fill->SetCastShadows(false);Fill->RegisterComponent();
-    // Softbox reflection isolated to the chassis and wheels. Preserve
-    // legibility when entering deep shadow without washing out the road.
-    auto* Rim=Part<UDirectionalLightComponent>(Scenery);
-    Rim->SetRelativeRotation(FRotator(-25.,50.,0.));
-    Rim->SetLightColor(Night?FLinearColor(.96f,.83f,1.f):FLinearColor(1.f,.86f,.72f));
-    Rim->SetIntensity(Night?1.14f:1.07f);
-    Rim->SetLightingChannels(false,true,false);
-    Rim->SetLightSourceAngle(11.f);Rim->SetCastShadows(false);Rim->RegisterComponent();
-    if(Night){
+    Sky->SetCastShadows(false);
+    if(Extreme){
+        Horizon->SetVisibility(false);
+        NorthLight(Scenery,PP,Sun,Fog,Sky,Zhongjie::Day());
+    }
+    Sky->RegisterComponent();Sky->RecaptureSky();
+    if(!Extreme){
+        auto* Fill=Part<UDirectionalLightComponent>(Scenery);
+        Fill->SetRelativeRotation(FRotator(-34.,22.,0.));
+        Fill->SetLightColor(Night?FLinearColor(.69f,.77f,1.f):FLinearColor(.93f,.94f,1.f));
+        Fill->SetIntensity(Night?.31f:.94f);Fill->SetCastShadows(false);Fill->RegisterComponent();
+        // Softbox reflection isolated to the chassis and wheels. Preserve
+        // legibility when entering deep shadow without washing out the road.
+        auto* Rim=Part<UDirectionalLightComponent>(Scenery);
+        Rim->SetRelativeRotation(FRotator(-25.,50.,0.));
+        Rim->SetLightColor(Night?FLinearColor(.96f,.83f,1.f):FLinearColor(1.f,.86f,.72f));
+        Rim->SetIntensity(Night?1.14f:1.07f);
+        Rim->SetLightingChannels(false,true,false);
+        Rim->SetLightSourceAngle(11.f);Rim->SetCastShadows(false);Rim->RegisterComponent();
+    }
+    if(Night&&!(Extreme&&Zhongjie::Day())){
         for(int i=0;i<16;++i){
             auto* Bulb=Part<USpotLightComponent>(Scenery);
             Bulb->SetCastShadows(false);
@@ -140,6 +158,7 @@ void ARushMode::BuildScene(){
             Bulb->RegisterComponent();StreetLights.Add(Bulb);
         }
     }
+    if(Body&&Zhongjie::Profile())UpdateFinishes();
     Rubber=Mesh(Scenery,TEXT("/Game/RushArt/Trail.Trail"));
     Mist=Mesh(Scenery,TEXT("/Game/RushArt/Trail.Trail"));
     auto* SmokeMat=Mist->CreateDynamicMaterialInstance(0);
@@ -151,7 +170,7 @@ void ARushMode::BuildScene(){
 }
 void ARushMode::Illuminate(){
     if(!Track.IsTraining())Ambient05(*this,false);
-    const bool Night=Track.Id==0||Track.Id==3;
+    const bool Night=Track.Id==0||(Track.Id==3&&!(Zhongjie::Profile()&&Zhongjie::Day()));
     if(!BackGlow)return;
     for(auto* Beam:Beams)Beam->SetVisibility(Night);
     BackGlow->SetVisibility(Night||Car.braking);
@@ -165,6 +184,7 @@ void ARushMode::Illuminate(){
         auto* Bulb=StreetLights[i];
         const int Dir=i%2?1:-1;
         const double At=20.+40.*n;
+        Bulb->SetVisibility(!(Zhongjie::Enabled(Track.Id)&&Zhongjie::Contains(At)));
         const bool Plaza=Track.Id==0&&At>7690&&At<8110;
         const double Y=Dir<0&&Plaza?-24.:Dir*(Track.Id==3?9.25:8.1);
         const FVector Lamp=Track.At(At,Y)+FVector(0,0,966);
@@ -173,6 +193,16 @@ void ARushMode::Illuminate(){
         if(Track.Id==3)Bulb->SetLightColor((At>8100.&&n%3)?FLinearColor(.53f,.72f,1.f):FLinearColor(1.f,.51f,.216f));
         else Bulb->SetLightColor(Plaza||(n/3)%3==1?FLinearColor(1.f,.515f,.22f):FLinearColor(.44f,.70f,1.f));
     }
+}
+void ARushMode::UpdateFinishes(){
+    int32 Index=0;
+    const bool Sample=Zhongjie::Enabled(Track.Id);
+    for(auto* M:{Body,Wheel[0],Wheel[1],Wheel[2],Wheel[3]}){
+        for(int32 I=0;I<M->GetNumMaterials();++I)M->SetMaterial(I,StandardPaint[Index++]);
+        if(Sample)ZhongjieFinish(M);
+    }
+    Contact->SetVisibility(!Sample);
+    for(auto* Beam:Beams)Beam->SetCastShadows(Sample);
 }
 void ARushMode::BuildCar(){
     Vehicle=Empty(GetWorld());
@@ -248,6 +278,11 @@ void ARushMode::BuildCar(){
         }
     }
     Contact->CreateMeshSection(0,P,Ind,{},UV,Col,{},false);
+    if(Zhongjie::Profile()){
+        for(auto* M:{Body,Wheel[0],Wheel[1],Wheel[2],Wheel[3]})
+            for(int32 I=0;I<M->GetNumMaterials();++I)StandardPaint.Add(M->GetMaterial(I));
+        UpdateFinishes();
+    }
     const TCHAR* Clips[]={TEXT("engine"),TEXT("air6"),TEXT("skid")};
     for(int i=0;i<3;i++){
         const FString Path=FString::Printf(TEXT("/Game/RushArt/%s.%s"),Clips[i],Clips[i]);

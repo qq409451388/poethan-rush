@@ -23,7 +23,13 @@ fi
 bash "$BUILDER" RushEditor Mac Development "-Project=$PROJECT" -WaitMutex -NoHotReload
 case "${1:-editor}" in
     editor) exec "$EDITOR" "$PROJECT" ;;
-    play) exec "$EDITOR" "$PROJECT" -game -windowed -ResX=1600 -ResY=900 ;;
+    play)
+        shift
+        profile=()
+        if [[ -f Saved/RushQuality.txt && "$(cat Saved/RushQuality.txt)" == 3 ]]; then
+            profile=(-CustomConfig=Extreme)
+        fi
+        exec "$EDITOR" "$PROJECT" -game -windowed -ResX=1600 -ResY=900 ${profile[@]+"${profile[@]}"} "$@" ;;
     build) echo "RushEditor 编译完成。" ;;
     *) echo "bash Mac.command [editor|play|build]"; exit 2 ;;
 esac

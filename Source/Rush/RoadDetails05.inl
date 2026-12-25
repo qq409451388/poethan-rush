@@ -37,6 +37,7 @@
             const int32 End=FMath::Min(Goal+112,Base+160);
             for(int32 S=Base;S<End;S+=4)
             {
+                if(Replaced(S))continue;
                 for(int32 Dir:{-1,1})
                 {
                     auto Edge=[&](double Run,double Offset,double Height)

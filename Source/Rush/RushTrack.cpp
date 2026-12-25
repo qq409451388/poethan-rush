@@ -1,5 +1,7 @@
 #include "RushTrack.h"
 #include "RushPaint.h"
+#include "Zhongjie.h"
+#include "Components/SpotLightComponent.h"
 #include "TrainingGround.h"
 #include "GameFramework/Actor.h"
 #include "Engine/StaticMesh.h"
@@ -504,6 +506,7 @@ struct FCourse
             }
         }
     }
+    #include "Zhongjie.inl"
     void Pavement()
     {
         auto Shore=[](double S){return -24.+3.9*FMath::Sin(S*.011)+2.3*FMath::Sin(S*.037);};
@@ -516,14 +519,14 @@ struct FCourse
                 Surfaces.FindOrAdd(C).Face(P(S,Y0,Z0),P(S,Y1,Z1),P(T,Y1,Z1),P(T,Y0,Z0),
                                             (S-160.*FMath::FloorToDouble(S/160.))*.25,.5,(Y1-Y0)*.25);
             };
-            Strip(Road,-Width,Width,0.,0.);
+            if(!Replaced(S))Strip(Road,-Width,Width,0.,0.);
             for(double D:{-1.,1.})
             {
                 const double Edge=D*(Width-.54),Mark=D*4.5;
                 Strip(WhiteLine,Edge-.09,Edge+.09,.012,.012);
                 if(Path.Id!=2&&(J+120)%10<4)Strip(WhiteLine,Mark-.078,Mark+.078,.014,.014);
                 Strip(YellowLine,D*.17-.075,D*.17+.075,.013,.013);
-                Strip(Zinc,D*(Width+.24)-.24,D*(Width+.24)+.24,-.012,-.012);
+                if(!Replaced(S))Strip(Zinc,D*(Width+.24)-.24,D*(Width+.24)+.24,-.012,-.012);
             }
             if(Path.Id!=1)
             {
@@ -1219,6 +1222,7 @@ struct FCourse
     void Build()
     {
         if(Path.IsTraining()){TrainingGround();return;}
+        Sample=BuildZhongjie();
         Pavement();
         Markers();
         if(Path.Id!=1){

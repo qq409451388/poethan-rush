@@ -1,3 +1,4 @@
+#include "RushVersion.h"
 #include "RushDrive.h"
 #include "TrainingGround.h"
 #include "CanvasItem.h"
@@ -103,19 +104,49 @@ struct FOverlay
         Item.bCentreY=true;
         Surface->DrawItem(Item);
     }
-    void Mark(float X,float Y,float Size)
+    void Mark(float X,float Y,float Size,bool Release=false)
     {
         for (int32 J=0;J<3;++J)
             Bar(X+J*.155f*Size,Y-.34f*Size,.104f*Size,.71f*Size,
                 Fade(Lime,.36f+J*.32f),.18f*Size);
-        Label(TEXT("RUSH"),X+.60f*Size,Y,Size,White,false,TEXT("BlackItalic"),-50);
+        Label(Release?FString(TEXT("RUSH "))+RushVersion::Release():FString(TEXT("RUSH")),X+.60f*Size,Y,Size,White,false,TEXT("BlackItalic"),-50);
     }
-    void StartButton(float X,float Y)
+    void MenuButton(const ARushMode& Mode,int Action,const TCHAR* Text,bool Primary=false)
     {
-        Bar(X,Y,273,66,Lime,14);
-        Label(TEXT("W  /  ↑"),X+62,Y+32,24,Navy,true);
-        Bar(X+111,Y+17,2,32,Fade(Navy,.32f),6);
-        Label(TEXT("开始驾驶"),X+195,Y+32,27,Navy,true);
+        const auto Box=FRushMenu::Bounds(Action,W,H);
+        const bool Hot=Mode.Menu.Hover==Action;
+        Bar(Box.Min.X,Box.Min.Y,Box.GetSize().X,Box.GetSize().Y,Hot?White:Primary?Lime:Fade(Navy,.88f),7);
+        Label(Text,Box.GetCenter().X,Box.GetCenter().Y,24,Hot||Primary?Navy:White,true);
+    }
+    void Graphics(const ARushMode& Mode)
+    {
+        using UI=FRushMenu;
+        const auto& M=Mode.Menu;
+        const float L=W*.5f-412,Y=H*.5f-364;
+        Bar(0,0,W,H,Fade(Navy,.63f));
+        Bar(L,Y,824,728,Fade(Navy,.97f));
+        Bar(L,Y,115,6,Lime);
+        Label(TEXT("画质设置"),L+54,Y+70,42,White);
+        Label(RushVersion::Full(),L+54,Y+124,20,Blue);
+        Label(FString(TEXT("当前   /   "))+UI::Title(M.Active),L+675,Y+70,22,Lime,true);
+        const TCHAR* Details[]={TEXT("85%   ·   优先帧率，降低阴影与雾采样"),
+            TEXT("120%   ·   原版屏幕空间反射与间接光"),
+            TEXT("135%   ·   提高渲染分辨率与间接光采样"),
+            TEXT("120%   ·   Lumen、虚拟阴影与中街样板")};
+        for(int I=UI::Balanced;I<=UI::Extreme;I++){
+            const auto Box=UI::Bounds(I,W,H);
+            const bool Selected=M.Pending==I;
+            const auto Mid=Box.GetCenter();
+            Bar(Box.Min.X,Box.Min.Y,716,80,Selected?Lime:Fade(White,M.Hover==I?.19f:.064f),6);
+            Label(UI::Title(I),L+84,Mid.Y,26,Selected?Navy:White);
+            Label(Details[I-UI::Balanced],L+249,Mid.Y,21,Selected?Navy:Blue);
+        }
+        const bool Restart=(M.Active==UI::Extreme)!=(M.Pending==UI::Extreme);
+        Label(M.WriteError?TEXT("保存失败，请检查 Saved 目录权限"):Restart?
+            (M.Pending==M.Saved?TEXT("已保存。退出后用项目启动脚本重启生效"):TEXT("切换极致档需保存并重启游戏")):
+            TEXT("保存后立即生效"),L+60,Y+578,22,Restart||M.WriteError?Amber:Blue);
+        MenuButton(Mode,UI::Back,TEXT("返回"));
+        MenuButton(Mode,UI::Apply,Restart?TEXT("保存设置"):TEXT("应用并返回"),true);
     }
     void Intro(const ARushMode& Mode)
     {
@@ -124,18 +155,18 @@ struct FOverlay
         Panel(0,H-770,780,770,Fade(Navy,.28f),Clear,Clear,Fade(Navy,.67f));
         Panel(0,H-380,W,380,Clear,Clear,Fade(Navy,.30f),Fade(Navy,.74f));
         const float L=95, Y=H-813;
-        Label(TEXT("单人计时    /    自由练车    /    V.07"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
-        Mark(L,Y+95,137);
+        Label(TEXT("单人计时    /    自由练车"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
+        Mark(L,Y+95,105,true);
         Label(TEXT("M4 COMPETITION"),L+5,Y+194,41,White,false,TEXT("BlackItalic"),-10);
         Label(TEXT("选择赛道"),L+6,Y+275,24,White);
-        Label(TEXT("←    /    →    切换"),L+357,Y+275,21,Blue);
+        Label(TEXT("点击切换"),L+397,Y+275,21,Blue);
         for(int32 J=0;J<int32(UE_ARRAY_COUNT(Courses));++J)
         {
             const bool Active=Mode.Track.Id==J;
             const float Row=Y+334+J*68.f;
             const Ink Main=Active ? Navy : White;
             const Ink Sub=Active ? Navy : Blue;
-            Bar(L,Row-31,503,62,Active ? Lime : Fade(Navy,.66f),12);
+            Bar(L,Row-31,503,62,Active ? Lime : Mode.Menu.Hover==J?Fade(Cyan,.39f):Fade(Navy,.66f),12);
             Bar(L+58,Row-15,2,30,Fade(Main,.24f),6);
             Label(FString::FromInt(J+1),L+33,Row,26,Active ? Navy : Lime,true,TEXT("BlackItalic"));
             Label(Courses[J].Name,L+81,Row,26,Main);
@@ -144,10 +175,11 @@ struct FOverlay
             Label(Courses[J].Grade,L+330,Row,21,Sub);
             Label(Courses[J].Distance,L+443,Row,23,Main,true,TEXT("BlackItalic"));
         }
-        StartButton(L,Y+669);
-        Label(TEXT("H    操作说明"),L+324,Y+702,23,White);
-        if(Mode.Track.IsTraining())Label(TEXT("F1  直线测试    F2  环线    F3  绕桩    F4  定圆"),L+5,Y+765,20,Cyan);
-        else if (Mode.Muted) Label(TEXT("M    已静音"),L+5,Y+765,20,Blue);
+        MenuButton(Mode,FRushMenu::Start,TEXT("开始驾驶"),true);
+        MenuButton(Mode,FRushMenu::Settings,TEXT("画质设置"));
+        MenuButton(Mode,FRushMenu::Help,TEXT("操作说明"));
+        MenuButton(Mode,FRushMenu::Practice,Mode.Track.IsTraining()?TEXT("直线测试"):TEXT("练习路段"));
+        MenuButton(Mode,FRushMenu::Quit,TEXT("退出"));
     }
     // View the upcoming road along the current tangent. No turn numbers or
     // precomputed track image to keep in sync when a route is retuned.
@@ -561,7 +593,7 @@ struct FOverlay
         Bar(40,40,399,186,Fade(Navy,.83f));
         Bar(40,40,6,186,Lime);
         Label(Area,65,75,29,White);
-        Label(TEXT("M4    /    07"),360,75,18,Cyan,true,TEXT("Bold"),70);
+        Label(TEXT("M4"),360,75,18,Cyan,true,TEXT("Bold"),70);
         Label(FString::Printf(TEXT("里程    %.2f KM"),Mode.DistanceDriven*.001),65,120,21,White);
         Label(FString::Printf(TEXT("制动    %.1f M"),Mode.BrakeDistance),254,120,21,Mode.MeasuringBrake?Amber:White);
         Label(FString::Printf(TEXT("前轮    %+.1f°"),Mode.Car.FrontWheelDegrees()),65,156,21,Blue);
@@ -687,12 +719,12 @@ struct FOverlay
                 Label(Info.Text,L+329,Row,22,White);
                 Row+=36;
             }
-            Label(TEXT("H    关闭操作说明"),L+63,Y+668,25,Lime);
-            Label(TEXT("V.07"),L+734,Y+668,20,Blue,true,TEXT("BlackItalic"));
+            MenuButton(Mode,FRushMenu::Back,TEXT("关闭操作说明"),true);
+            Label(RushVersion::Release(),L+734,Y+668,20,Blue,true,TEXT("BlackItalic"));
         } else if(Mode.OnStrip()){
             SprintResults(Mode.Sprint,L+60,Y+216);
             Label(TEXT("F1    回起点重测       R    回广场       T    下一练习区"),L+60,Y+504,22,White);
-            Label(TEXT("Esc   /   P    继续"),L+60,Y+658,25,Lime);
+
             Label(TEXT("Q   退出"),L+640,Y+658,22,Blue);
         } else {
             Label(Timer(Mode.RunTime),L+58,Y+259,83,White,false,TEXT("BlackItalic"));
@@ -710,9 +742,11 @@ struct FOverlay
             }
             Bar(L+60,Y+592,704,2,Fade(Blue,.26f));
             Label(TEXT("1 – 4   计时赛      /      5   训练场"),L+64,Y+567,20,Blue);
-            Label(Mode.Done ? TEXT("R    再跑一次") : TEXT("Esc   /   P    继续"),L+63,Y+660,26,Lime);
-            Label(Mode.Done ? TEXT("H   操作说明") : TEXT("R   重新开始"),L+380,Y+660,22,White);
-            Label(TEXT("Q   退出"),L+640,Y+660,22,Blue);
+        }
+        if(!Mode.ShowHelp){
+            MenuButton(Mode,FRushMenu::Resume,Mode.Done?TEXT("返回主界面"):TEXT("继续驾驶"),true);
+            MenuButton(Mode,FRushMenu::Reset,TEXT("重新开始"));
+            MenuButton(Mode,FRushMenu::SheetQuit,TEXT("退出"));
         }
     }
 };
@@ -725,8 +759,9 @@ void ARushHUD::DrawHUD()
     const ARushMode* Mode=GetWorld()->GetAuthGameMode<ARushMode>();
     if (!Mode) return;
     RushScreen::FOverlay Layout(Canvas);
-    if (Mode->ShowHelp || Mode->Paused || Mode->Done) Layout.Sheet(*Mode);
+    if (Mode->Menu.Open) Layout.Graphics(*Mode);
+    else if (Mode->ShowHelp || Mode->Paused || Mode->Done) Layout.Sheet(*Mode);
     else if (Mode->Ready) Layout.Intro(*Mode);
-    else Layout.Telemetry(*Mode);
+    else if(!FParse::Param(FCommandLine::Get(),TEXT("ZJClean"))) Layout.Telemetry(*Mode);
     Layout.Flush();
 }

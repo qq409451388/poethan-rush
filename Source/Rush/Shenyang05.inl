@@ -373,6 +373,7 @@
         const Ink Frame=Republic?(Idx%3?0x966242:0x928478):(Idx%2?0x8a301a:0x684528);
         const Ink Detail=Republic?0xe8cfaa:0xffc05a;
         const double H=Republic?3.4*Rand.RandRange(3,5):Hero?11.46:R(7.95,10.32);
+        if(Replaced(S,W+.54))return;
         A.Part(Frame,0.,0.,H*.5,Width,14.,H);
         A.Part(Idx%3==1?DisplayPane:Idx%4==0&&Republic?StoreGlass:ArcadeGlass,0.,7.12,1.95,Width-.19,.42,3.9);
         A.Part(ArcadeGlass,D*(W+.12),.21,1.96,.37,13.25,3.93);
@@ -558,12 +559,12 @@
         SyMansion();
         SyPlaza();
         SyOldShop(22.,1,42.,false,true);
-        for(int S=20;S<10500;S+=40)for(int D:{-1,1})SyLight(S,D);
+        for(int S=20;S<10500;S+=40)if(!Replaced(S))for(int D:{-1,1})SyLight(S,D);
         // Banners and lamps are confined to the historic festival districts.
         for(int S:{48,83,149,194,251,348,433,536,2811,2893,2996,3047,4122,4174,
              4236,4276,4316,4356,4396,4476,4536,4596,4696,4736,4776,4816,4856,4896,
              4936,5016,5116,5216,5336,5376,5416,5476,5546,7087,7141,7258})
-            SyFestival(S,S>=4100&&S<5600?6:4);
+            if(!Replaced(S))SyFestival(S,S>=4100&&S<5600?6:4);
         auto Reserved=[](double X,double Margin,int D)
         {
             for(double G:{109.,2950.,4207.,5507.,7187.})
@@ -609,6 +610,7 @@
                 const double Height=3.4*(Core?Rand.RandRange(6,13):Rand.RandRange(13,36));
                 const double Width=R(26.,46.),Depth=R(23.,37.);
                 const double Top=R(.56,.83)*Height;
+                if(Replaced(S,Width*.65))continue;
                 A.Part(NightPane,0.,0.,Top*.5,Width,Depth,Top);
                 A.Part(Iron,0.,0.,Top,Width+.6,Depth+.61,.48);
                 A.Part(NightPane,Width*.098,0.,(Top+Height)*.5,Width*.72,Depth*.71,Height-Top);
@@ -622,7 +624,7 @@
             }
             for(double S=37.;S<10487.;S+=R(17.,31.))
             {
-                if(Reserved(S,1.,D)||Park(S,D))continue;
+                if(Reserved(S,1.,D)||Park(S,D)||Replaced(S,3.))continue;
                 const double Y=13.32*D;
                 const bool Busy=(S<744.||(S>4000.&&S<5640.));
                 if(Busy)

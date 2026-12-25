@@ -308,6 +308,7 @@
                 const double Z=Map==2?.28:Map==1?.096:.073;
                 const Ink H=Palette[Map][(Draw.RandRange(0,2)+District)%5];
                 const Ink Trim=Map==2?Stem:Map==3&&S<7350.?0x4a2e25:Map==1?Cream:Iron;
+                if(Replaced(S,9.)){Used.Add(Pick);continue;}
                 FStreetGroup Group{*this,S,Y,Z,D,H,Trim};
                 if(Map==2){
                     // The platform is rigid, level along the valley edge

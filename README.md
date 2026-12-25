@@ -1,6 +1,6 @@
 # RUSH · 疾速环线
 
-M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。07 版新增训练场、直线测试、倒车和低速掉头。保留四条独立路线和 06 版漂移续喷。
+M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。主菜单支持鼠标选择赛道、练习、开始驾驶和画质设置。[中街样板、四档画质及实机对照](Docs/Zhongjie-08.md)。
 
 **按 5 进入训练场，F1 直达直线起点。** 按住 W，左侧显示 0–100、100–200、400 米用时和冲线速度。详见[训练场操作](Docs/Playtest-07.md)和[驾驶设计与版本计划](Docs/DrivingDesign.md)。
 
@@ -9,7 +9,7 @@ M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。07 版�
 ## 快速开始
 
 - **Mac 开发**　安装 UE 5.9 和兼容的 Xcode，在仓库根目录执行 `bash Mac.command`。要直接进入游戏窗口可用 `bash Mac.command play`。详见 [Mac 交接指南](Docs/Mac.md)。Mac 编译和无窗口物理测试已通过，画面和按键待实机验证。
-- **Windows 开发**　安装 UE 5.9 和 Visual Studio C++ 工具链，右键 [Rush.uproject](Rush.uproject) 生成工程文件，编译 RushEditor 的 Development Editor / Win64 目标。进入编辑器后点击 Play。
+- **Windows 开发**　安装 UE 5.9 和 Visual Studio C++ 工具链，双击 `Rush.cmd` 以应用保存的画质。也可右键 [Rush.uproject](Rush.uproject) 生成工程文件，编译 RushEditor 的 Development Editor / Win64 目标。进入编辑器后点击 Play。
 - **离线网页**　下载仓库后双击 [Rush-v6.html](Web/Play/Rush-v6.html)，或试玩 [Rush-v5.html](Web/Play/Rush-v5.html)。网页有独立的内容和版本号。[网页源码及构建说明](Web/README.md)。
 - **快速测试**　Mac 或 Windows 开发者命令行执行 `python3 Tests/run.py` 或 `py -3 Tests\run.py`。仅需 C++20 和 Python，详见[测试说明](Tests/README.md)。
 

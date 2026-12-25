@@ -1,4 +1,5 @@
 #include "RushDrive.h"
+#include "RushVersion.h"
 #include "RushMotion.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
@@ -23,6 +24,7 @@ ARushMode::ARushMode(){
 void ARushMode::StartPlay(){
     Super::StartPlay();
     FParse::Value(FCommandLine::Get(),TEXT("RushCheck="),TestMode);
+    Menu.Load();
     BuildScene();
     BuildCar();
     ResetCar();
@@ -35,7 +37,7 @@ void ARushMode::StartPlay(){
         if(!PC->GetHUD()) PC->ClientSetHUD(ARushHUD::StaticClass());
     }
     Animate(.01f);
-    UE_LOG(LogTemp,Display,TEXT("RUSH ready | M4 07 / 4 tracks + training / 120 Hz | mode %d"),TestMode);
+    UE_LOG(LogTemp,Display,TEXT("RUSH ready | %s | M4 / 4 tracks + training / 120 Hz | mode %d"),*RushVersion::Full(),TestMode);
 }
 void ARushMode::ChangeCourse(int Next,int32 StartStation){
     if(Next!=Track.Id){
@@ -161,6 +163,13 @@ void ARushMode::Tick(float Dt){
     }
     auto Key=[&](FKey K){return PC->IsInputKeyDown(K)||PC->WasInputKeyJustPressed(K);};
     auto Tap=[&](FKey K){return PC->WasInputKeyJustPressed(K);};
+    if(!TestMode){
+        MenuInput(PC);
+        if(Menu.Open){
+            if(Tap(EKeys::Escape))Menu.Open=false;
+            return;
+        }
+    }
     if((Paused||Done)&&Tap(EKeys::Q)){UKismetSystemLibrary::QuitGame(this,PC,EQuitPreference::Quit,false);return;}
     static const FKey Shortcuts[]={EKeys::F1,EKeys::F2,EKeys::F3,EKeys::F4};
     for(int32 J=0;J<int32(UE_ARRAY_COUNT(Shortcuts));++J){
