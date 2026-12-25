@@ -4,6 +4,7 @@
 #include "GameFramework/HUD.h"
 #include "RushTrack.h"
 #include "M4Dynamics.h"
+#include "TrainingGround.h"
 #include "RushDrive.generated.h"
 
 class ACameraActor;
@@ -26,6 +27,11 @@ public:
     double S=0,Side=0,RunTime=0,MaxKmh=0,Split[3]={},UiTime=0,Hit=0;
     bool Ready=true,Paused=false,Done=false,Far=false,Muted=false,ShowHelp=false,Assisted=false;
     double Acc=0,CameraAngle=0,BoostMix=0,CamOffset=0;
+    int32 Station=0;
+    RushGround::SprintRun Sprint;
+    bool OnStrip() const { return Track.IsTraining()&&Station==RushGround::Sprint; }
+    double DistanceDriven=0,BrakeDistance=0;
+    bool MeasuringBrake=false;
     int32 TestFrame=0,TestMode=0;
     AActor *Scenery=nullptr,*Vehicle=nullptr;
     TArray<USpotLightComponent*> StreetLights;
@@ -46,10 +52,10 @@ public:
     struct FCloud {FVector Origin,Velocity;double Time,Seed,Strength;};
     TArray<FCloud> Clouds;
     void BuildScene();
-    void ChangeCourse(int Next);
+    void ChangeCourse(int Next,int32 StartStation=-1);
     void Illuminate();
     void BuildCar();
-    void ResetCar(double Distance=0);
+    void ResetCar(double Distance=0,int32 StartStation=-1);
     void Animate(float Dt);
     void MarkTyres();
     void WheelMist(float Dt);

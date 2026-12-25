@@ -37,8 +37,8 @@ node Web/build.cjs --check
 node History/Web/restore.cjs --check
 ```
 
-第一项需要 Python 和支持 C++20 的编译器，覆盖车手输入、M4 物理和四条路线。后两项需要 Node.js 18 或更新版本。编辑 Web 源码后按 [网页说明](../Web/README.md) 重新构建。
+第一项需要 Python 和支持 C++20 的编译器，覆盖车手输入、M4 物理、四条路线和训练场直线计时。后两项需要 Node.js 18 或更新版本。编辑 Web 源码后按 [网页说明](../Web/README.md) 重新构建。
 
 ## 交接边界
 
-工程和可执行程序已在 Windows 上验证。Mac 的编译、Metal 渲染、中文字体、按键以及打包还没有真机测试。建议先在编辑器用三亚和沈阳对照 [Windows 参考截图](Images/)，再检查分辨率和帧时间。Windows 的美术批处理脚本依赖 PowerShell 与 Win64 编辑器路径，常规开发无需执行。
+06 版在 Windows 上验证过。07 版已在 M3 Max、UE 5.9.0、Xcode 27.3 下编译 RushEditor 并通过独立测试。仅后台调试时运行 `bash Mac.command build` 和 `python3 Tests/run.py`。07 的 Metal 实际画面、中文字体、键盘输入和打包仍待验证。建议先在编辑器用三亚和沈阳对照 [Windows 参考截图](Images/)，再检查分辨率和帧时间。Windows 的美术批处理脚本依赖 PowerShell 与 Win64 编辑器路径，常规开发无需执行。

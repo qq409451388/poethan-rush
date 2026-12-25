@@ -1,5 +1,6 @@
 #include "RushTrack.h"
 #include "RushPaint.h"
+#include "TrainingGround.h"
 #include "GameFramework/Actor.h"
 #include "Engine/StaticMesh.h"
 #include "Components/InstancedStaticMeshComponent.h"
@@ -14,8 +15,9 @@ FRushTrack::FRushTrack()
 }
 void FRushTrack::Select(int32 Course)
 {
-    Id=FMath::Clamp(Course,0,3);
+    Id=FMath::Clamp(Course,0,Count-1);
     Centre.Reset();Angles.Reset();
+    if(IsTraining())return;
     Centre.Add(FVector2D::ZeroVector);
     Angles.Add(0.);
     for(int32 I=0; I<Length(); ++I)
@@ -29,6 +31,7 @@ void FRushTrack::Select(int32 Course)
 
 double FRushTrack::Curve(double S) const
 {
+    if(IsTraining())return 0.;
     // Ease curvature in and out; no instantaneous steering steps on entry.
     // Start, end, transition length, integrated heading change (degrees).
     static constexpr double Beijing[][4]={
@@ -94,6 +97,7 @@ double FRushTrack::Grade(double S) const
 
 double FRushTrack::Heading(double S) const
 {
+    if(IsTraining())return 0.;
     S=FMath::Clamp(S,0.,Length());
     const int32 I=FMath::Min(Angles.Num()-2,static_cast<int32>(S));
     return FMath::Lerp(Angles[I],Angles[I+1],S-I);
@@ -101,6 +105,7 @@ double FRushTrack::Heading(double S) const
 
 FVector FRushTrack::At(double S,double Side) const
 {
+    if(IsTraining())return FVector(S*100.,Side*100.,0.);
     const int32 I=FMath::Clamp(static_cast<int32>(S),0,Centre.Num()-2);
     const FVector2D P=FMath::Lerp(Centre[I],Centre[I+1],S-I);
     const double A=Heading(S);
@@ -1210,8 +1215,10 @@ struct FCourse
     #include "Mountain04.inl"
     #include "PassLife05.inl"
     #include "Districts05.inl"
+    #include "Training07.inl"
     void Build()
     {
+        if(Path.IsTraining()){TrainingGround();return;}
         Pavement();
         Markers();
         if(Path.Id!=1){

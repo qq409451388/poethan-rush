@@ -1,5 +1,6 @@
 #include "M4Dynamics.h"
 #include "TrackMath.h"
+#include "RushMotion.h"
 #include <cassert>
 #include <cstdio>
 #include <iterator>
@@ -85,12 +86,11 @@ bool drive(const FRushTrack& track, int suspension, int interval, bool slowForBe
     constexpr double step = 1. / 120.;
     FM4Dynamics car;
     car.suspension = suspension;
-    double s = 0, side = -2.12, seconds = 0, peak = 0, minMargin = 1e6;
+    double hit = 0, s = 0, side = -2.12, seconds = 0, peak = 0, minMargin = 1e6;
     int turn = 0;
     bool gas = true, brake = false;
     for (int frame = 0; s < track.Length() && frame < 60000; ++frame) {
-        const double heading = track.Heading(s), curve = track.Curve(s);
-        const double radius = std::clamp(1 - curve * side, .75, 1.25);
+        const double heading = track.Heading(s);
         if (frame % interval == 0) {
             const double error = car.speed * .27 * track.Curve(s + .31 * car.speed)
                 - std::atan2(side, std::max(15., car.speed * .55)) - (car.heading - heading)
@@ -105,10 +105,8 @@ bool drive(const FRushTrack& track, int suspension, int interval, bool slowForBe
                 brake = car.speed > target + 3;
             }
         }
-        car.Step(step, turn, gas, brake, false, false, heading, curve / radius,
-                 std::atan(track.Grade(s) / radius));
-        side += car.speed * std::sin(car.heading - heading) * step;
-        s += car.speed * std::cos(car.heading - heading) * step / radius;
+        AdvanceRushCar(track, car, s, side, hit, step, turn, gas, brake, false, false);
+        if (hit > 0) return false;
         const double border = track.Half() - 1.1 - 1.03 * std::abs(std::sin(car.yaw - heading));
         const double margin = border - std::abs(side);
         assert(std::isfinite(margin + s));

@@ -50,7 +50,7 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 void ARushMode::BuildScene(){
     Scenery=Empty(GetWorld());
     Track.Build(Scenery);
-    Ambient05(*this,true);
+    if(!Track.IsTraining())Ambient05(*this,true);
     const bool North=Track.Id==3, Night=Track.Id==0||North, Autumn=Track.Id==2;
     if(!View)View=GetWorld()->SpawnActor<ACameraActor>();
     auto* C=View->GetCameraComponent();
@@ -150,7 +150,7 @@ void ARushMode::BuildScene(){
     Mist->SetTranslucentSortPriority(1);
 }
 void ARushMode::Illuminate(){
-    Ambient05(*this,false);
+    if(!Track.IsTraining())Ambient05(*this,false);
     const bool Night=Track.Id==0||Track.Id==3;
     if(!BackGlow)return;
     for(auto* Beam:Beams)Beam->SetVisibility(Night);

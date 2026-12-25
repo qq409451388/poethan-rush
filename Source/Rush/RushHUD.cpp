@@ -1,4 +1,5 @@
 #include "RushDrive.h"
+#include "TrainingGround.h"
 #include "CanvasItem.h"
 #include "Engine/Canvas.h"
 #include "Engine/Engine.h"
@@ -29,8 +30,10 @@ static constexpr FRouteLabel Courses[]={
     {TEXT("北京长安街夜景"),TEXT("BEIJING"),TEXT("简单"),TEXT("16.0 KM"),1},
     {TEXT("三亚海岸"),TEXT("SANYA"),TEXT("中等"),TEXT("12.0 KM"),2},
     {TEXT("妙峰山山路"),TEXT("MIAOFENG"),TEXT("困难"),TEXT("9.6 KM"),3},
-    {TEXT("沈阳中街"),TEXT("SHENYANG"),TEXT("中等"),TEXT("10.5 KM"),2}
+    {TEXT("沈阳中街"),TEXT("SHENYANG"),TEXT("中等"),TEXT("10.5 KM"),2},
+    {TEXT("汽车训练场"),TEXT("TRAINING"),TEXT("自由"),TEXT("FREE"),0}
 };
+static_assert(UE_ARRAY_COUNT(Courses)==FRushTrack::Count);
 const FRouteLabel& Course(const ARushMode& Mode)
 {
     return Courses[FMath::Clamp(int32(Mode.Track.Id),0,int32(UE_ARRAY_COUNT(Courses))-1)];
@@ -120,8 +123,8 @@ struct FOverlay
         Panel(0,0,985,H,Fade(Navy,.66f),Clear,Clear,Fade(Navy,.98f));
         Panel(0,H-770,780,770,Fade(Navy,.28f),Clear,Clear,Fade(Navy,.67f));
         Panel(0,H-380,W,380,Clear,Clear,Fade(Navy,.30f),Fade(Navy,.74f));
-        const float L=95, Y=H-750;
-        Label(TEXT("单人计时    /    TIME TRIAL    /    V.06"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
+        const float L=95, Y=H-813;
+        Label(TEXT("单人计时    /    自由练车    /    V.07"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
         Mark(L,Y+95,137);
         Label(TEXT("M4 COMPETITION"),L+5,Y+194,41,White,false,TEXT("BlackItalic"),-10);
         Label(TEXT("选择赛道"),L+6,Y+275,24,White);
@@ -141,9 +144,10 @@ struct FOverlay
             Label(Courses[J].Grade,L+330,Row,21,Sub);
             Label(Courses[J].Distance,L+443,Row,23,Main,true,TEXT("BlackItalic"));
         }
-        StartButton(L,Y+617);
-        Label(TEXT("H    操作说明"),L+324,Y+650,23,White);
-        if (Mode.Muted) Label(TEXT("M    已静音"),L+5,Y+713,20,Blue);
+        StartButton(L,Y+669);
+        Label(TEXT("H    操作说明"),L+324,Y+702,23,White);
+        if(Mode.Track.IsTraining())Label(TEXT("F1  直线测试    F2  环线    F3  绕桩    F4  定圆"),L+5,Y+765,20,Cyan);
+        else if (Mode.Muted) Label(TEXT("M    已静音"),L+5,Y+765,20,Blue);
     }
     // View the upcoming road along the current tangent. No turn numbers or
     // precomputed track image to keep in sync when a route is retuned.
@@ -399,8 +403,9 @@ struct FOverlay
             Label(Number,TX,TY,31,I>=7?Hot:Ice,true,TEXT("BlackItalic"));
         }
         Label(TEXT("RPM  × 1000"),X,Y-73,17,Ice,true,TEXT("Bold"),38);
-        Label(FString::FromInt(Car.gear),X+1,Y+50,51,Fade(Navy,.80f),true,TEXT("BlackItalic"));
-        Label(FString::FromInt(Car.gear),X,Y+48,49,Ink(1.f,.32f,.12f,1.f),true,TEXT("BlackItalic"));
+        const FString GearText=Car.reverse?FString(TEXT("R")):FString::FromInt(Car.gear);
+        Label(GearText,X+1,Y+50,51,Fade(Navy,.80f),true,TEXT("BlackItalic"));
+        Label(GearText,X,Y+48,49,Ink(1.f,.32f,.12f,1.f),true,TEXT("BlackItalic"));
         Label(TEXT("GEAR"),X,Y+83,15,Ice,true,TEXT("Bold"),106);
         Label(TEXT("E"),NX-49,NY+36,20,Ice,true,TEXT("BlackItalic"));
         Label(TEXT("F"),NX+49,NY+36,20,Ice,true,TEXT("BlackItalic"));
@@ -516,9 +521,90 @@ struct FOverlay
             return;
         }
     }
-    void Telemetry(const ARushMode& Mode)
+    void SprintResults(const RushGround::SprintRun& Run,float X,float Y)
     {
-        const FM4Dynamics& Car=Mode.Car;
+        Bar(X,Y,399,221,Fade(Navy,.87f));
+        const Ink Status=Run.Invalid?Amber:Run.Complete()?Lime:Cyan;
+        Bar(X,Y,6,221,Status);
+        Label(Run.Invalid?TEXT("偏离直道    F1  重试"):Run.Complete()?TEXT("测试完成    F1  重测"):
+              Run.Time>0?TEXT("直线测试中"):TEXT("W / ↑    起步计时"),X+23,Y+29,22,Status);
+        Label(Run.Boosted?TEXT("含喷射"):TEXT("无喷射"),X+337,Y+29,17,Blue,true);
+        Bar(X+23,Y+52,351,1,Fade(Blue,.44f));
+        const TCHAR* Names[]={TEXT("0 – 100 KM/H"),TEXT("100 – 200 KM/H"),TEXT("400 M"),TEXT("冲线速度")};
+        const double Values[]={Run.To100,Run.From100(),Run.To400m,Run.TrapKmh};
+        for(int J=0;J<4;J++){
+            const float Row=Y+77+J*39;
+            Label(Names[J],X+24,Row,20,Blue);
+            const FString Value=Values[J]<=0?FString(TEXT("—")):J==3?
+                FString::Printf(TEXT("%.1f KM/H"),Values[J]):FString::Printf(TEXT("%.3f s"),Values[J]);
+            Label(Value,X+295,Row,24,Values[J]>0?White:Blue,true,TEXT("BlackItalic"));
+        }
+    }
+
+    void Training(const ARushMode& Mode)
+    {
+        using namespace RushGround;
+        const double X=Mode.S,Y=Mode.Side;
+        const int32 Next=(Mode.Station+1)%StationCount;
+        const TCHAR* Area=TEXT("自由练车");
+        if(FMath::Abs(Y-StraightY)<14.)Area=X>FinishX?TEXT("制动区"):TEXT("直线加速");
+        else if(FMath::Abs(LoopOffset(X,Y))<=LaneHalf)Area=TEXT("高速环线");
+        else if(X>=480&&X<715&&FMath::Abs(Y-BumpY)<8)Area=TEXT("悬挂测试");
+        else if(X>560&&X<1130&&Y>-245&&Y<-55)Area=TEXT("发卡弯");
+        else if(FMath::Abs(X)<=500&&FMath::Abs(Y)<=500){
+            if(Y>300&&X<320)Area=TEXT("连续 S 弯");
+            else if(Y<-300&&Y>-360&&X<260)Area=TEXT("绕桩");
+            else if(std::hypot(X+200.,Y-100.)<120)Area=TEXT("定圆");
+            else if(FMath::Abs(X-220)<95&&FMath::Abs(Y-170)<155)Area=TEXT("八字");
+            else Area=TEXT("自由广场");
+        }
+        Bar(40,40,399,186,Fade(Navy,.83f));
+        Bar(40,40,6,186,Lime);
+        Label(Area,65,75,29,White);
+        Label(TEXT("M4    /    07"),360,75,18,Cyan,true,TEXT("Bold"),70);
+        Label(FString::Printf(TEXT("里程    %.2f KM"),Mode.DistanceDriven*.001),65,120,21,White);
+        Label(FString::Printf(TEXT("制动    %.1f M"),Mode.BrakeDistance),254,120,21,Mode.MeasuringBrake?Amber:White);
+        Label(FString::Printf(TEXT("前轮    %+.1f°"),Mode.Car.FrontWheelDegrees()),65,156,21,Blue);
+        Label(FString::Printf(TEXT("峰值    %.0f KM/H"),Mode.MaxKmh),254,156,21,Blue);
+        Label(FString::Printf(TEXT("T    前往%s      /      R    回广场"),UTF8_TO_TCHAR(Stations[Next].Name)),65,199,20,Lime);
+
+        Bar(40,231,399,95,Fade(Navy,.78f));
+        Label(TEXT("F1    直线测试          F2    高速环线"),65,258,21,White);
+        Label(TEXT("F3    绕桩练习          F4    定圆练习"),65,297,21,White);
+        if(Mode.OnStrip())SprintResults(Mode.Sprint,40,332);
+
+        // Fixed orientation. The arrow points along the bonnet even in reverse.
+        const float CX=240,CY=H-225;
+        constexpr float K=.102f;
+        Bar(CX-190,CY-90,380,180,Fade(Navy,.78f));
+        auto Line=[&](double AX,double AY,double BX,double BY,float Width,Ink Tint){
+            Stroke(CX+float(AX)*K,CY+float(AY)*K,CX+float(BX)*K,CY+float(BY)*K,Width,Tint);
+        };
+        Line(StartX,StraightY,FinishX,StraightY,3,Amber);
+        for(int D:{-1,1}){
+            Line(-Tangent,D*Radius,Tangent,D*Radius,3,Blue);
+            for(int I=0;I<32;I++){
+                const double A=(I-16)*UE_DOUBLE_PI/64.,B=A+UE_DOUBLE_PI/64.;
+                Line(D*(Tangent+Radius*FMath::Cos(A)),Radius*FMath::Sin(A),
+                     D*(Tangent+Radius*FMath::Cos(B)),Radius*FMath::Sin(B),3,Blue);
+            }
+        }
+        for(int I=0;I<StationCount;I++){
+            const auto& Gate=Stations[I];
+            Bar(CX+float(Gate.X)*K-3,CY+float(Gate.Y)*K-3,6,6,I==Next?Lime:Cyan);
+        }
+        const double A=Mode.Car.heading;
+        const FVector2D Front(FMath::Cos(A),FMath::Sin(A)),Right(-Front.Y,Front.X);
+        const FVector2D Here=P(CX+float(X)*K,CY+float(Y)*K);
+        for(int I=0;I<2;I++){
+            const double Size=Scale*(I?7.:10.);
+            const Ink Tint=I?Lime:Navy;
+            Tri(Here+Front*(1.8*Size),Here-(Front+Right)*Size,Here-(Front-Right)*Size,Tint,Tint,Tint);
+        }
+    }
+
+    void TimeTrial(const ARushMode& Mode)
+    {
         const Ink Clear=Fade(Navy,0);
         Panel(0,0,720,350,Fade(Navy,.95f),Clear,Clear,Clear);
         Panel(0,0,420,230,Fade(Navy,.74f),Fade(Navy,.38f),Fade(Navy,.38f),Fade(Navy,.49f));
@@ -540,6 +626,16 @@ struct FOverlay
         RoadPreview(Mode);
         Landmark(Mode);
 
+        if(FMath::Cos(Mode.Car.heading-Mode.Track.Heading(Mode.S))*Mode.Car.SignedSpeed()<-2.)
+            Label(TEXT("逆向行驶"),W*.5f,240,30,Amber,true);
+    }
+
+    void Telemetry(const ARushMode& Mode)
+    {
+        const FM4Dynamics& Car=Mode.Car;
+        const Ink Clear=Fade(Navy,0);
+        if(Mode.Track.IsTraining())Training(Mode);
+        else TimeTrial(Mode);
         Dial(Mode);
         if (Car.drift || Car.mini>0 || Car.window>0) {
             FString Action;
@@ -564,7 +660,7 @@ struct FOverlay
         Bar(L,Y,824,728,Fade(Navy,.95f));
         Bar(L,Y,115,6,Lime);
         const FRouteLabel& Route=Course(Mode);
-        Label(FString::Printf(TEXT("%s    /    %s    /    %.1f KM"),Route.Name,Route.Grade,
+        Label(Mode.Track.IsTraining()?FString(TEXT("汽车训练场    /    自由练车")):FString::Printf(TEXT("%s    /    %s    /    %.1f KM"),Route.Name,Route.Grade,
             Mode.Track.Length()*.001),L+61,Y+60,21,Lime,false,TEXT("Bold"),72);
         Mark(L+640,Y+58,39);
         Label(Mode.ShowHelp ? TEXT("驾驶操作") : Mode.Done ? TEXT("冲过终点") : TEXT("已暂停"),L+58,Y+128,45,White);
@@ -572,14 +668,15 @@ struct FOverlay
         if (Mode.ShowHelp) {
             struct FHelpRow { const TCHAR* Keys; const TCHAR* Text; };
             static const FHelpRow Rows[]={
-                {TEXT("1  /  2  /  3  /  4"),TEXT("切换赛道并返回起点，赛前也可按 ← / →")},
-                {TEXT("↑ ↓ ← →   /   WASD"),TEXT("加速、刹车、左右转向")},
+                {TEXT("1  /  2  /  3  /  4  /  5"),TEXT("1–4 计时赛，5 训练场，赛前 ← / → 切换")},
+                {TEXT("↑ ↓ ← →   /   WASD"),TEXT("加速、左右转向，刹停后按住 S / ↓ 倒车")},
                 {TEXT("Shift  +  A / D  或  ← / →"),TEXT("起漂，反打可提前收车")},
                 {TEXT("W  /  ↑"),TEXT("漂移中松开再按即可小喷，无需反打")},
                 {TEXT("Ctrl  /  C"),TEXT("氮气最多储存 3 格，按一次消耗 1 格")},
                 {TEXT("氮气加速中漂移"),TEXT("本段再集满 1 格，自动续喷 2.5 秒")},
+                {TEXT("F1  /  F2  /  F3  /  F4"),TEXT("直线测试、环线、绕桩、定圆")},
                 {TEXT("X   /   V"),TEXT("切换悬挂  /  切换视距")},
-                {TEXT("T"),TEXT("跳到练习路段，滚动起步并加满氮气")},
+                {TEXT("T"),TEXT("计时赛跳至练习点，训练场切换练习区")},
                 {TEXT("R   /   M"),TEXT("重新开始  /  开关声音")},
                 {TEXT("Esc  /  P"),TEXT("暂停或继续")},
                 {TEXT("Q"),TEXT("暂停或完赛时退出游戏")}
@@ -588,14 +685,20 @@ struct FOverlay
             for (const auto& Info:Rows) {
                 Label(Info.Keys,L+65,Row,22,Lime);
                 Label(Info.Text,L+329,Row,22,White);
-                Row+=39;
+                Row+=36;
             }
             Label(TEXT("H    关闭操作说明"),L+63,Y+668,25,Lime);
-            Label(TEXT("V.06"),L+734,Y+668,20,Blue,true,TEXT("BlackItalic"));
+            Label(TEXT("V.07"),L+734,Y+668,20,Blue,true,TEXT("BlackItalic"));
+        } else if(Mode.OnStrip()){
+            SprintResults(Mode.Sprint,L+60,Y+216);
+            Label(TEXT("F1    回起点重测       R    回广场       T    下一练习区"),L+60,Y+504,22,White);
+            Label(TEXT("Esc   /   P    继续"),L+60,Y+658,25,Lime);
+            Label(TEXT("Q   退出"),L+640,Y+658,22,Blue);
         } else {
             Label(Timer(Mode.RunTime),L+58,Y+259,83,White,false,TEXT("BlackItalic"));
             Label(FString::Printf(TEXT("最高时速   %d KM/H"),FMath::RoundToInt32(Mode.MaxKmh)),L+64,Y+343,25,Lime);
-            Label(FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),
+            Label(Mode.Track.IsTraining()?FString::Printf(TEXT("已行驶 %.2f KM"),Mode.DistanceDriven*.001):
+                FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),
                 L+637,Y+343,23,White,true,TEXT("BlackItalic"));
             Label(Mode.Assisted ? TEXT("含加速辅助") : TEXT("加速用时"),L+64,Y+416,21,Blue);
             const int32 Targets[]={100,200,290};
@@ -606,7 +709,7 @@ struct FOverlay
                     X,Y+517,36,White,false,TEXT("BlackItalic"));
             }
             Bar(L+60,Y+592,704,2,Fade(Blue,.26f));
-            Label(TEXT("1   /   2   /   3   /   4     切换赛道"),L+64,Y+567,20,Blue);
+            Label(TEXT("1 – 4   计时赛      /      5   训练场"),L+64,Y+567,20,Blue);
             Label(Mode.Done ? TEXT("R    再跑一次") : TEXT("Esc   /   P    继续"),L+63,Y+660,26,Lime);
             Label(Mode.Done ? TEXT("H   操作说明") : TEXT("R   重新开始"),L+380,Y+660,22,White);
             Label(TEXT("Q   退出"),L+640,Y+660,22,Blue);
