@@ -39,10 +39,14 @@ namespace RushGround
     struct SprintRun
     {
         double Time=0,To100=0,To200=0,To400m=0,TrapKmh=0;
-        bool Invalid=false,Boosted=false;
+        bool Invalid=false,Boosted=false,TimingFault=false;
         bool Complete() const { return To400m>0 && To200>0; }
         double From100() const { return To200>0 ? To200-To100 : 0; }
 
+        void Interrupt()
+        {
+            if(!Invalid&&Time>0&&!Complete())TimingFault=Invalid=true;
+        }
         void Tick(double dt,double oldX,double x,double y,double oldSpeed,double speed,bool boost)
         {
             if(Invalid || Complete())return;

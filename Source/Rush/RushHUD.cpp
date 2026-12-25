@@ -558,7 +558,7 @@ struct FOverlay
         Bar(X,Y,399,221,Fade(Navy,.87f));
         const Ink Status=Run.Invalid?Amber:Run.Complete()?Lime:Cyan;
         Bar(X,Y,6,221,Status);
-        Label(Run.Invalid?TEXT("偏离直道    F1  重试"):Run.Complete()?TEXT("测试完成    F1  重测"):
+        Label(Run.TimingFault?TEXT("计时异常    F1 重试"):Run.Invalid?TEXT("偏离直道    F1  重试"):Run.Complete()?TEXT("测试完成    F1  重测"):
               Run.Time>0?TEXT("直线测试中"):TEXT("W / ↑    起步计时"),X+23,Y+29,22,Status);
         Label(Run.Boosted?TEXT("含喷射"):TEXT("无喷射"),X+337,Y+29,17,Blue,true);
         Bar(X+23,Y+52,351,1,Fade(Blue,.44f));
@@ -567,7 +567,7 @@ struct FOverlay
         for(int J=0;J<4;J++){
             const float Row=Y+77+J*39;
             Label(Names[J],X+24,Row,20,Blue);
-            const FString Value=Values[J]<=0?FString(TEXT("—")):J==3?
+            const FString Value=Run.TimingFault||Values[J]<=0?FString(TEXT("—")):J==3?
                 FString::Printf(TEXT("%.1f KM/H"),Values[J]):FString::Printf(TEXT("%.3f s"),Values[J]);
             Label(Value,X+295,Row,24,Values[J]>0?White:Blue,true,TEXT("BlackItalic"));
         }
@@ -649,7 +649,8 @@ struct FOverlay
         Label(Route.Name,83,70,24,White);
         Label(Route.Grade,284,70,19,Lime,true);
         Label(Route.City,377,71,17,Blue,true,TEXT("Bold"),70);
-        Label(Timer(Mode.RunTime),55,125,49,White,false,TEXT("BlackItalic"));
+        Label(Timer(Mode.Race.Elapsed),55,125,49,Mode.Race.Truncated?Amber:White,false,TEXT("BlackItalic"));
+        if(!Mode.Race.Eligible())Label(Mode.Race.Truncated?TEXT("计时异常 · 成绩无效"):TEXT("练习路段"),55,264,22,Amber);
         Bar(58,169,335,6,Fade(White,.29f));
         Bar(58,169,335*Progress,6,Lime);
         Label(FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),58,200,20,White);
@@ -725,14 +726,16 @@ struct FOverlay
             SprintResults(Mode.Sprint,L+60,Y+216);
             Label(TEXT("F1    回起点重测       R    回广场       T    下一练习区"),L+60,Y+504,22,White);
 
-            Label(TEXT("Q   退出"),L+640,Y+658,22,Blue);
+
         } else {
-            Label(Timer(Mode.RunTime),L+58,Y+259,83,White,false,TEXT("BlackItalic"));
+            Label(Timer(Mode.Race.Elapsed),L+58,Y+259,83,White,false,TEXT("BlackItalic"));
             Label(FString::Printf(TEXT("最高时速   %d KM/H"),FMath::RoundToInt32(Mode.MaxKmh)),L+64,Y+343,25,Lime);
             Label(Mode.Track.IsTraining()?FString::Printf(TEXT("已行驶 %.2f KM"),Mode.DistanceDriven*.001):
                 FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),
                 L+637,Y+343,23,White,true,TEXT("BlackItalic"));
-            Label(Mode.Assisted ? TEXT("含加速辅助") : TEXT("加速用时"),L+64,Y+416,21,Blue);
+            if(Mode.Race.Truncated)
+                Label(FString::Printf(TEXT("成绩无效    /    模拟超时 %d 次，丢失 %.1f ms"),Mode.Race.Truncated,Mode.Race.Lost*1000),L+64,Y+416,21,Amber);
+            else Label(Mode.Race.Practice?TEXT("练习路段    /    不计成绩"):Mode.Assisted?TEXT("含加速辅助"):TEXT("加速用时"),L+64,Y+416,21,Blue);
             const int32 Targets[]={100,200,290};
             for (int32 J=0;J<3;++J) {
                 const float X=L+64+J*235.f;

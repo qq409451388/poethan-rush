@@ -4,6 +4,7 @@
 #include "GameFramework/HUD.h"
 #include "RushTrack.h"
 #include "RushMenu.h"
+#include "RaceSession.h"
 #include "M4Dynamics.h"
 #include "TrainingGround.h"
 #include "RushDrive.generated.h"
@@ -25,9 +26,10 @@ public:
     virtual void Tick(float DeltaSeconds) override;
     FM4Dynamics Car;
     FRushTrack Track;
-    double S=0,Side=0,RunTime=0,MaxKmh=0,Split[3]={},UiTime=0,Hit=0;
+    double S=0,Side=0,MaxKmh=0,Split[3]={},UiTime=0,Hit=0;
     bool Ready=true,Paused=false,Done=false,Far=false,Muted=false,ShowHelp=false,Assisted=false;
-    double Acc=0,CameraAngle=0,BoostMix=0,CamOffset=0;
+    FRaceSession Race;
+    double CameraAngle=0,BoostMix=0,CamOffset=0;
     int32 Station=0;
     RushGround::SprintRun Sprint;
     bool OnStrip() const { return Track.IsTraining()&&Station==RushGround::Sprint; }

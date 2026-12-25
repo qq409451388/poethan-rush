@@ -1,5 +1,6 @@
 #include "RushDrive.h"
 #include "RushVersion.h"
+#include "RushController.h"
 #include "RushMotion.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
@@ -19,6 +20,7 @@
 ARushMode::ARushMode(){
     PrimaryActorTick.bCanEverTick=true;
     DefaultPawnClass=nullptr;
+    PlayerControllerClass=ARushController::StaticClass();
     HUDClass=ARushHUD::StaticClass();
 }
 void ARushMode::StartPlay(){
@@ -54,7 +56,10 @@ void ARushMode::ResetCar(double Distance,int32 StartStation){
     int Which=Car.suspension;
     Car=FM4Dynamics{};
     Car.suspension=Which;
-    S=Distance;Side=-2.12;RunTime=MaxKmh=Hit=Acc=BoostMix=CamOffset=0;
+    Race={};
+    Race.Practice=!Track.IsTraining()&&Distance>0;
+    if(auto* Controller=Cast<ARushController>(GetWorld()->GetFirstPlayerController()))Controller->Driving.Sync();
+    S=Distance;Side=-2.12;MaxKmh=Hit=BoostMix=CamOffset=0;
     Station=FMath::Clamp(StartStation,0,RushGround::StationCount-1);
     Sprint={};
     DistanceDriven=BrakeDistance=0;
@@ -76,7 +81,7 @@ void ARushMode::ResetCar(double Distance,int32 StartStation){
 }
 void ARushMode::Tick(float Dt){
     Super::Tick(Dt);
-    auto* PC=GetWorld()->GetFirstPlayerController();
+    auto* PC=Cast<ARushController>(GetWorld()->GetFirstPlayerController());
     if(!PC||!View||!Body)return;
     if(PC->GetViewTarget()!=View)PC->SetViewTarget(View);
     UiTime+=Dt;
@@ -166,6 +171,8 @@ void ARushMode::Tick(float Dt){
     if(!TestMode){
         MenuInput(PC);
         if(Menu.Open){
+            PC->Driving.Sync();
+            Race.Suspend();
             if(Tap(EKeys::Escape))Menu.Open=false;
             return;
         }
@@ -230,17 +237,33 @@ void ARushMode::Tick(float Dt){
         if(TestFrame==332){ResetCar(Track.Length()-18);Car.speed=66;}
     }
     if(!Paused&&!ShowHelp&&!Done){
-        if(Ready&&(Gas||Brake))Ready=false;
+        if(Ready&&(TestMode?(Gas||Brake):PC->Driving.StartRequested()))Ready=false;
         if(!Ready){
-            // Remember a quick lift even if both edges arrived between two
-            // 120 Hz updates. A second held throttle key keeps the gas on.
-            if((PC->WasInputKeyJustReleased(EKeys::W)&&!Key(EKeys::Up)) ||
-               (PC->WasInputKeyJustReleased(EKeys::Up)&&!Key(EKeys::W)))
-                Car.ReleaseThrottle();
-            constexpr double Step=1./120.;
-            Acc+=TestMode?1./60.:FMath::Min(.12,double(Dt));
-            while(Acc+1e-10>=Step&&!Done){
-                Acc-=Step;
+            constexpr double Step=FRaceSession::Step;
+            const int PreviousDrops=Race.Truncated;
+            if(TestMode){
+                // Scripted visual fixtures use a synthetic 60 Hz clock.
+                if(Race.Last<0)Race.Last=0;
+                Race.Frame(Race.Last+1./60.);
+                PC->Driving.Sync();
+                if((PC->WasInputKeyJustReleased(EKeys::W)&&!Key(EKeys::Up)) ||
+                   (PC->WasInputKeyJustReleased(EKeys::Up)&&!Key(EKeys::W)))Car.ReleaseThrottle();
+            }else {
+                const bool Timing=OnStrip()?Sprint.Time>0&&!Sprint.Complete():Race.Elapsed>0;
+                Race.Frame(FPlatformTime::ToSeconds64(FPlatformTime::Cycles64()),Timing);
+            }
+            if(Race.Truncated!=PreviousDrops){
+                if(OnStrip())Sprint.Interrupt();
+                UE_LOG(LogTemp,Warning,TEXT("RUSH clock | slow=%d clipped=%d lost=%.2fms worst=%.2fms S=%.1f"),
+                    Race.SlowFrames,Race.Truncated,Race.Lost*1000,Race.Worst*1000,S);
+            }
+            double Boundary;
+            while(!Done&&Race.Next(Boundary)){
+                if(!TestMode){
+                    const auto Input=PC->Driving.Read(Boundary);
+                    Turn=Input.Turn;Gas=Input.Gas;Brake=Input.Brake;Shift=Input.Shift;Boost=Input.Boost;
+                    if(Input.Lift)Car.ReleaseThrottle();
+                }
                 const double Original=Car.speed,PreviousS=S;
                 AdvanceRushCar(Track,Car,S,Side,Hit,Step,Turn,Gas,Brake,Shift,Boost);
                 if(OnStrip())Sprint.Tick(Step,PreviousS,S,Side,Original,Car.speed,Car.nitro>0||Car.mini>0);
@@ -251,17 +274,29 @@ void ARushMode::Tick(float Dt){
                     BrakeDistance+=Car.speed*Step;
                 }else MeasuringBrake=false;
                 if(Car.nitro>0||Car.mini>0)Assisted=true;
-                if(Gas||Brake||RunTime>0||Car.speed>0)RunTime+=Step;
+                const bool Finished=!Track.IsTraining()&&S>=Track.Length();
+                const double Before=Race.Elapsed;
+                Race.Tick(Gas||Brake||Car.speed>0,Finished?FRaceSession::Crossing(PreviousS,S,Track.Length()):1.);
                 MaxKmh=FMath::Max(MaxKmh,Car.speed*3.6);
                 if(!OnStrip())for(int j=0;j<3;j++){
                     double Target=(j==0?100.:j==1?200.:290.)/3.6;
-                    if(Split[j]==0&&Original<Target&&Car.speed>=Target-.00001)
-                        Split[j]=RunTime-Step*FMath::Clamp((Car.speed-Target)/FMath::Max(.0001,Car.speed-Original),0.,1.);
+                    if(Split[j]==0&&Original<Target&&Car.speed>=Target-.00001){
+                        const double At=Before+Step*FRaceSession::Crossing(Original,Car.speed,Target);
+                        if(At<=Race.Elapsed)Split[j]=At;
+                    }
                 }
-                if(!Track.IsTraining()&&S>=Track.Length()){S=Track.Length();Done=true;Acc=0;}
+                if(Finished){
+                    S=Track.Length();Done=true;
+                    UE_LOG(LogTemp,Display,TEXT("RUSH finish | %.4fs eligible=%d slow=%d clipped=%d lost=%.2fms worst=%.2fms"),
+                        Race.Elapsed,int(Race.CanRecord(Done)&&!TestMode),Race.SlowFrames,Race.Truncated,Race.Lost*1000,Race.Worst*1000);
+                }
             }
         }
         Animate(TestMode?1.f/60:Dt);
+    }
+    if(Paused||ShowHelp||Done||Ready){
+        Race.Suspend();
+        PC->Driving.Sync();
     }
     const float V=(Muted||Paused||Done||ShowHelp)?.0001f:1.f;
     const float Pace=FMath::Clamp(float(Car.speed/90.),0.f,1.15f);
@@ -329,21 +364,21 @@ void ARushMode::WheelMist(float Dt){
     bool Sliding=Car.drift&&FMath::Abs(Car.slip)>.08&&Car.speed>7.;
     Heat=Sliding?1.:FMath::Max(0.,Heat-Dt*.69);
     if(!Sliding&&Heat<=0&&Clouds.IsEmpty())return;
-    if(Heat>0&&RunTime-MistTime>.015&&Car.speed>5.){
-        MistTime=RunTime;
+    if(Heat>0&&Race.Elapsed-MistTime>.015&&Car.speed>5.){
+        MistTime=Race.Elapsed;
         for(int32 Sign:{-1,1}){
-            double Seed=FMath::Sin(RunTime*124.24+Sign*34.3);
+            double Seed=FMath::Sin(Race.Elapsed*124.24+Sign*34.3);
             FVector Pt=Vehicle->GetActorTransform().TransformPosition(FVector(-155,Sign*83.,24.));
             FVector Vel=FVector(FMath::Cos(Car.heading),FMath::Sin(Car.heading),0.)*Car.speed*(29.+Seed*6.)+Vehicle->GetActorRightVector()*Sign*61.;
-            Clouds.Add({Pt,Vel,RunTime,Seed,Heat*Heat});
+            Clouds.Add({Pt,Vel,Race.Elapsed,Seed,Heat*Heat});
         }
     }
-    while(Clouds.Num()&&RunTime-Clouds[0].Time>1.15)Clouds.RemoveAt(0,1,EAllowShrinking::No);
+    while(Clouds.Num()&&Race.Elapsed-Clouds[0].Time>1.15)Clouds.RemoveAt(0,1,EAllowShrinking::No);
     if(Clouds.IsEmpty()){Mist->ClearAllMeshSections();return;}
     TArray<FVector> P;TArray<int32>I;TArray<FColor>Colors;
     const FVector R=View->GetActorRightVector(),Up=View->GetActorUpVector();
     for(const FCloud& Q:Clouds){
-        const double T=RunTime-Q.Time;
+        const double T=Race.Elapsed-Q.Time;
         const double Radius=48.+11.*Q.Seed+182.*FMath::Sqrt(T);
         const FVector Center=Q.Origin+Q.Velocity*((1.-FMath::Exp(-4.*T))*.25)+FVector(0,0,T*46.);
         const int32 First=P.Num(),N=16;
@@ -364,19 +399,19 @@ void ARushMode::WheelMist(float Dt){
 void ARushMode::MarkTyres(){
     bool Sliding=Car.drift&&FMath::Abs(Car.slip)>.078&&Car.speed>6.;
     if(!Sliding&&!WasSliding&&Trails.IsEmpty())return;
-    if(Sliding&&RunTime-TrailTime>=.012){
+    if(Sliding&&Race.Elapsed-TrailTime>=.012){
         FTrailPair Mark;
         for(int i=0;i<2;i++)Mark.Point[i]=Vehicle->GetActorTransform().TransformPosition(FVector(-143,i?81.84:-81.84,1.9));
-        Mark.Time=RunTime;Mark.Join=WasSliding&&RunTime-TrailTime<.15;
-        Trails.Add(Mark);TrailTime=RunTime;WasSliding=true;
+        Mark.Time=Race.Elapsed;Mark.Join=WasSliding&&Race.Elapsed-TrailTime<.15;
+        Trails.Add(Mark);TrailTime=Race.Elapsed;WasSliding=true;
     }
     if(!Sliding)WasSliding=false;
-    while(Trails.Num()&&(RunTime-Trails[0].Time>14.||Trails.Num()>640))Trails.RemoveAt(0,1,EAllowShrinking::No);
+    while(Trails.Num()&&(Race.Elapsed-Trails[0].Time>14.||Trails.Num()>640))Trails.RemoveAt(0,1,EAllowShrinking::No);
     if(Trails.Num()<2){Rubber->ClearAllMeshSections();return;}
     TArray<FVector>P;TArray<FColor>C;TArray<int32>I;
     for(int j=0;j<Trails.Num();j++){
         const FTrailPair& M=Trails[j];
-        float Alpha=float(FMath::Clamp((14.-RunTime+M.Time)/4.,0.,1.));
+        float Alpha=float(FMath::Clamp((14.-Race.Elapsed+M.Time)/4.,0.,1.));
         for(int i=0;i<2;i++){
             FVector D=M.Point[i]-Trails[FMath::Max(j-1,0)].Point[i];
             const FVector Sideways=FVector(-D.Y,D.X,0).GetSafeNormal()*14.;

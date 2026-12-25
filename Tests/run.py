@@ -11,7 +11,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROUTES = ("Beijing", "Coast", "Pass", "Shenyang")
-TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check")
+TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check", "session09check")
 
 
 def extract_track(source, build):
@@ -61,7 +61,7 @@ def main():
     msvc = Path(tool).name.lower() in {"cl", "cl.exe", "clang-cl", "clang-cl.exe"}
     with tempfile.TemporaryDirectory(prefix=".checks-", dir=HERE) as tmp:
         build = Path(tmp)
-        if "course05check" in tests or "training07check" in tests:
+        if "course05check" in tests or "training07check" in tests or "session09check" in tests:
             extract_track(source, build)
         for test in tests:
             print(f"\n--- {test} ---", flush=True)
