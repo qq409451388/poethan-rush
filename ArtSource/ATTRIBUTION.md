@@ -19,3 +19,17 @@ RUSH 将压缩网格解包为 `m4-desktop.glb`，修正比例、姿态、表面�
 RUSH uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 
 Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+## 沈阳中街 G02 / A02
+
+[Poly Haven CC0](https://polyhaven.com/license)。全部源文件、作者、原始尺寸、校验值见 [sources.json](Zhongjie/sources.json)。本轮追加的素材如下。
+
+| 素材 | 作者 | 处理 |
+|---|---|---|
+| [Asphalt 02](https://polyhaven.com/a/asphalt_02) | Rob Tuytel | 裂纹扫描，按车辙、路肩与修补掩码和 04、05 混合 |
+| [Tree Small 02](https://polyhaven.com/a/tree_small_02) | Rico Cilliers | 分离树干、枝、叶材质，叶片透明掩码和双面透光。用于小型绿化树形参考及实景实例，无沈阳本地树种鉴定 |
+| [Chinese Armchair](https://polyhaven.com/a/chinese_armchair) | Kirill Sannikov | 保留 FBX 比例和 UV，绑定木质扫描 |
+| [Planter Box 02](https://polyhaven.com/a/planter_box_02) | James Ray Cock | 重绑表面，另做内部基质和丛生草 |
+| [Fire Hydrant](https://polyhaven.com/a/fire_hydrant) | Gonçalo Felício | 从双样本 FBX 选取一组完整栓体、栓帽和链条，沿用原 UV |
+
+[商务部中街立面修缮记录](https://ltfzs.mofcom.gov.cn/bxjgzyts/dfdt/art/2020/art_653d7aa0bce14828aecec884f48f5a1b.html)和[国际在线辽宁中街报道](https://ln.cri.cn/2021-05-06/5780d56a-fe4a-2072-1d2e-13db92b4a491.html)仅用于理解老字号、不同年代建筑和商业街肌理。没有导入报道照片、地图或第三方建筑模型。沿街字号、店面、橱窗、挑檐、窗廊、排水和街区布局由项目脚本制作。竖招沿用项目已有 Noto Sans SC 字形。

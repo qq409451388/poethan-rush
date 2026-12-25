@@ -173,7 +173,7 @@ void ARushMode::Illuminate(){
     const bool Night=Track.Id==0||(Track.Id==3&&!(Zhongjie::Profile()&&Zhongjie::Day()));
     if(!BackGlow)return;
     for(auto* Beam:Beams)Beam->SetVisibility(Night);
-    BackGlow->SetVisibility(Night||Car.braking);
+    BackGlow->SetVisibility(!Zhongjie::Enabled(Track.Id)&&(Night||Car.braking));
     BackGlow->SetIntensity(Car.braking?9.5f:1.55f);
     if(!Night)return;
     const int Block=FMath::FloorToInt((S-20.)/40.);
@@ -184,7 +184,16 @@ void ARushMode::Illuminate(){
         auto* Bulb=StreetLights[i];
         const int Dir=i%2?1:-1;
         const double At=20.+40.*n;
-        Bulb->SetVisibility(!(Zhongjie::Enabled(Track.Id)&&Zhongjie::Contains(At)));
+        const bool District=Zhongjie::Enabled(Track.Id);
+        Bulb->SetVisibility(!(District&&Zhongjie::Contains(At)));
+        if(District){
+            // The two legacy lamp pairs at the approaches used to shine
+            // through the car and double the light at the first new pole.
+            const bool Approach=Zhongjie::Contains(At,85.);
+            Bulb->SetCastShadows(Approach);
+            Bulb->SetSourceRadius(Approach?24.f:13.f);
+            Bulb->SetIntensity(Approach?340.f:635.f);
+        }
         const bool Plaza=Track.Id==0&&At>7690&&At<8110;
         const double Y=Dir<0&&Plaza?-24.:Dir*(Track.Id==3?9.25:8.1);
         const FVector Lamp=Track.At(At,Y)+FVector(0,0,966);
@@ -201,8 +210,17 @@ void ARushMode::UpdateFinishes(){
         for(int32 I=0;I<M->GetNumMaterials();++I)M->SetMaterial(I,StandardPaint[Index++]);
         if(Sample)ZhongjieFinish(M);
     }
+    if(ChassisTrim){
+        for(int32 I=0;I<ChassisTrim->GetNumMaterials();++I)
+            if(auto* Detail=Cast<UMaterialInstanceDynamic>(ChassisTrim->GetMaterial(I)))
+                Detail->SetScalarParameterValue(TEXT("Glow"),Sample?0.f:TrimGlow[I]);
+    }
     Contact->SetVisibility(!Sample);
-    for(auto* Beam:Beams)Beam->SetCastShadows(Sample);
+    for(auto* Beam:Beams){
+        Beam->SetCastShadows(Sample);
+        Beam->SetIntensity(Sample?610.f:1680.f);
+        Beam->ContactShadowLength=Sample?.04f:0.f;
+    }
 }
 void ARushMode::BuildCar(){
     Vehicle=Empty(GetWorld());
@@ -249,7 +267,7 @@ void ARushMode::BuildCar(){
         M->RegisterComponent();
         if(j)Wheel[j-1]=M;else Body=M;
     }
-    AddTrim04(Vehicle,Body);
+    ChassisTrim=AddTrim04(Vehicle,Body,TrimGlow);
     for(int i=0;i<3;++i){
         auto* Beam=Part<USpotLightComponent>(Vehicle);
         const bool Rear=i==2;

@@ -1,11 +1,13 @@
 #!/bin/bash
 # Run from a clean staging folder when changing texture sources.
 set -euo pipefail
+unset ZJ_MESHES ZJ_MATERIAL_ONLY
 cd "$(dirname "$0")/../.."
 ue="${UE_ROOT:-/Users/Shared/Epic Games/UE_5.9}/Engine/Binaries/Mac/UnrealEditor-Cmd"
 src="$PWD/ArtSource/Zhongjie"
 stage="$PWD/Saved/Zhongjie"
-mkdir -p "$stage/Art/Content" "$stage/Art/Config"
+mkdir -p "$stage/Art/Content/RushArt" "$stage/Art/Config"
+cp Content/RushArt/road.uasset "$stage/Art/Content/RushArt/"
 cp ArtSource/Art/Art.uproject "$stage/Art/"
 cp -R Config/Custom "$stage/Art/Config/"
 python3 "$src/fetch.py"
@@ -13,7 +15,7 @@ if [[ ! -x "$stage/env/bin/python" ]]; then
     uv venv --python 3.11 "$stage/env"
 fi
 uv pip install --python "$stage/env/bin/python" bpy==4.3.0 'numpy<2'
-for file in model blocks; do "$stage/env/bin/python" "$src/$file.py"; done
+for file in model blocks props; do "$stage/env/bin/python" "$src/$file.py"; done
 cmd=("$ue" "$stage/Art/Art.uproject" -run=pythonscript -unattended -NoSound -NoSplash -NoSlate -NoP4 -AllowCommandletRendering -RenderOffscreen -stdout -FullStdOutLogOutput)
 "${cmd[@]}" -script="$src/import_ue.py" > "$stage/import-final.log" 2>&1
 grep 'ZJ DONE' "$stage/import-final.log"

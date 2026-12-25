@@ -4,6 +4,69 @@
         return Sample && Zhongjie::Contains(S,Margin);
     }
 
+    void ShopLight(FVector From,FVector To,float K,float Cd,float Reach,bool Street)
+    {
+        auto* Light=NewObject<USpotLightComponent>(Owner);
+        Owner->AddInstanceComponent(Light);
+        Light->SetupAttachment(Owner->GetRootComponent());
+        Light->SetMobility(EComponentMobility::Movable);
+        Light->SetRelativeLocationAndRotation(From,(To-From).Rotation());
+        Light->SetIntensityUnits(ELightUnits::Candelas);
+        Light->SetUseTemperature(true);
+        Light->SetTemperature(K);
+        Light->SetIntensity(Cd);
+        Light->SetSourceRadius(Street?24.f:11.f);
+        Light->ContactShadowLength=.04f;
+        Light->SetOuterConeAngle(Street?61.f:72.f);
+        Light->SetInnerConeAngle(Street?32.f:41.f);
+        Light->SetAttenuationRadius(Reach);
+        Light->SetCastShadows(true);
+        Light->SetMaxDrawDistance(Street?26000.f:14500.f);
+        Light->SetMaxDistanceFadeRange(4200.f);
+        Light->RegisterComponent();
+    }
+
+    // The first two existing shop plots on each side beyond the clock hotel
+    // face the chase camera throughout the last block. Fit the old frontages
+    // without moving plots, changing the random stream or extending the road.
+    int SightlineLots[2]={0,0};
+    bool DressReturn(double S,int D,double Width,double Front)
+    {
+        if(!Sample||S<Zhongjie::End||S>Zhongjie::End+94.)return false;
+        const int Side=D>0?1:0;
+        if(SightlineLots[Side]>=2)return false;
+        const int Slot=2*SightlineLots[Side]+Side;
+        ++SightlineLots[Side];
+        const int Id=23+Slot;
+        constexpr double Nominal[]={24.,25.,28.,27.};
+        UStaticMesh* Pair[2];
+        for(int I=0;I<2;++I)
+        {
+            const FString Name=FString::Printf(TEXT("SM_%s%d"),I?TEXT("Pane"):TEXT("Block"),Id);
+            const FString PathName=FString::Printf(TEXT("/Game/Zhongjie/%s.%s"),*Name,*Name);
+            Pair[I]=LoadObject<UStaticMesh>(nullptr,*PathName);
+            if(!Pair[I])return false;
+        }
+        const double K=(Width-.82)/Nominal[Slot];
+        const FTransform Pose(FRotator(0,Yaw(S)+(D>0?0.:180.),0).Quaternion(),
+            P(S,D*Front,-.082),FVector(K,1.,1.));
+        for(int I=0;I<2;++I)
+        {
+            auto* Part=NewPart<UInstancedStaticMeshComponent>();
+            Part->SetStaticMesh(Pair[I]);
+            Part->SetCastShadow(I==0);
+            Part->SetCullDistances(75000,96000);
+            Part->AddInstance(Pose);
+            Part->RegisterComponent();
+        }
+        for(double U:{-.31,.0,.31})
+        {
+            const double X=S+U*Width;
+            ShopLight(P(X,D*(Front+1.9),3.26),P(X,D*(Front+.53),.52),Id==24?3810:3100,111,660,false);
+        }
+        return true;
+    }
+
     // Queue everything before registration. A missing package leaves the
     // original street intact, including its road and curb.
     bool BuildZhongjie()
@@ -13,7 +76,7 @@
         TMap<FString,TArray<FTransform>> Groups;
         auto Add=[&](const FString& Name,double X,double Y,double Z,double Angle=0.)
         {
-            Groups.FindOrAdd(Name).Emplace(FRotator(0.,Yaw(Start)+Angle,0.).Quaternion(),
+            Groups.FindOrAdd(Name).Emplace(FRotator(0.,Yaw(Start+X)+Angle,0.).Quaternion(),
                 P(Start+X,Y,Z),FVector::OneVector);
         };
         struct FLot {int Id,Dir;double X,Setback;};
@@ -35,18 +98,41 @@
             for(const TCHAR* Prefix:{TEXT("Block"),TEXT("Pane")})
                 Add(FString::Printf(TEXT("SM_%s%d"),Prefix,L.Id),L.X,L.Dir*L.Setback,.15,L.Dir>0?0:180);
         }
+        // The title screen looks at the original Beishi plot, not the sample.
+        // Rebuild only the visible frontage on that plot.
+        Add(TEXT("SM_Block22"),22.-Start,19.4,.15);
+        Add(TEXT("SM_Pane22"),22.-Start,19.4,.15);
+        for(int X=0;X<44;X+=4)Add(TEXT("SM_Walk"),X-Start,0,0);
+        for(double X:{11.3,33.6}){
+            Add(X<20?TEXT("SM_Tree0"):TEXT("tree_small_02_fbx"),X-Start,13.8,.15,X*8.);
+            Add(TEXT("SM_Grate"),X-Start,13.8,.15);
+        }
+        auto Planter=[&](double X,double Y){
+            Add(TEXT("planter_box_02_fbx"),X,Y,.15);
+            Add(TEXT("SM_Grass"),X,Y,.15);
+        };
+        for(double X:{6.,15.,30.5,35.})Planter(X-Start,15.2);
+        for(double X:{-25.,-65.,46.5,62.4,83.,-111.,-117.,-135.,-140.,164.,166.,170.,-195.,-197.,-254.,-258.,-291.,305.})
+            Planter(FMath::Abs(X),X<0?-12.71:13.11);
+        Add(TEXT("SM_Hydrant"),30.4,10.13,.15,28.);
+        Add(TEXT("SM_Hydrant"),62.3,-10.2,.15,165.);
+        Add(TEXT("chinese_armchair_fbx"),55.,-15.46,.15,147.);
+        Add(TEXT("chinese_armchair_fbx"),54.,-15.36,.15,197.);
         struct FSilhouette {int Id;double X,Y,Angle;};
         for(auto T:TArray<FSilhouette>{{3,37,-56,178},{0,108,-47,195},{1,206,-57,177},
-            {2,266,-65,170},{1,44,68,7},{3,143,53,-8},{0,187,82,17},{2,239,62,4},{3,287,55,-3}})
+            {2,266,-65,170},{0,54,77,18},{3,143,53,-8},{3,193,95,17},{1,252,74,24},{3,287,55,-3}})
             Add(FString::Printf(TEXT("SM_Skyline%d"),T.Id),T.X,T.Y,-.18,T.Angle);
         struct FTree {int Type;double X,Y,Angle;};
-        for(auto T:TArray<FTree>{{1,9,-11.7,42},{3,31,-12,97},{2,47,-11.8,14},{4,78,-12,118},
-            {0,109,-14,92},{2,116,-15,140},{3,138,-13.4,21},{1,146,-12,68},{4,171,-12,17},
+        for(auto T:TArray<FTree>{{1,9,-11.7,42},{0,31,-11.26,95},{2,47,-11.8,14},{4,78,-12,118},
+            {0,109,-14,92},{2,116,-15,140},{3,138,-13.4,21},{0,127.8,-14.2,174},{1,146,-12,68},{4,171,-12,17},
             {0,199,-11.6,133},{2,228,-11.8,4},{3,241,-13,204},{1,262,-12.6,52},{4,298,-11.7,115},
-            {0,18,12,64},{3,42,11.9,118},{4,65,11.8,31},{1,91,12,174},{2,123,11.8,68},
-            {0,151,12,38},{4,159,14,200},{1,178,13,101},{3,188,12,33},{2,214,12.2,82},
+            {0,18,12,64},{1,42,11.9,118},{4,65,11.8,31},{1,91,12,174},{2,123,11.8,68},
+            {0,151,12,38},{4,159,14,200},{1,178,13,101},{3,188,12,33},{1,204,12,63},{2,214,12.2,82},
             {4,247,12,125},{0,285,11.8,169},{1,309,11.9,4}})
-            Add(FString::Printf(TEXT("SM_Tree%d"),T.Type),T.X,T.Y,.15,T.Angle);
+        {
+            Add(T.Type==3?FString(TEXT("tree_small_02_fbx")):FString::Printf(TEXT("SM_Tree%d"),T.Type),T.X,T.Y,.15,T.Angle);
+            Add(TEXT("SM_Grate"),T.X,T.Y,.15);
+        }
         for(double X:{-112.,-133.,-142.,154.,174.,193.,-256.,282.})
             Add(TEXT("painted_wooden_bench_fbx"),FMath::Abs(X),X<0?-12.9:12.9,.15,X<0?0:180);
         for(double X:{-24.,64.,-97.,136.,-181.,225.,-291.})
@@ -73,46 +159,64 @@
             auto* ISM=NewPart<UInstancedStaticMeshComponent>();
             ISM->SetStaticMesh(Assets.FindChecked(G.Key));
             const bool Pane=G.Key.StartsWith(TEXT("SM_Pane"));
-            ISM->SetCastShadow(!Pane);
-            const bool Small=G.Key==TEXT("SM_Sump")||G.Key==TEXT("SM_Post")||G.Key.EndsWith(TEXT("_fbx"));
+            ISM->SetCastShadow(!Pane&&G.Key!=TEXT("SM_Road"));
+            // Runtime ISMs have no baked streaming data for custom UVs.
+            // Pin the shared scans once, only for the lifetime of this district.
+            if(G.Key==TEXT("SM_Road")||G.Key==TEXT("SM_Walk")||G.Key.StartsWith(TEXT("SM_Block"))||G.Key==TEXT("tree_small_02_fbx"))
+            {
+                ISM->bForceMipStreaming=true;
+                ISM->PrestreamTextures(12.f,false);
+            }
+            const bool Small=G.Key==TEXT("SM_Grate")||G.Key==TEXT("SM_Grass")||G.Key==TEXT("SM_Sump")||G.Key==TEXT("SM_Post")||G.Key.EndsWith(TEXT("_fbx"));
             if(Small)ISM->SetCullDistances(19500,25000);
             else if(G.Key!=TEXT("SM_Road")&&G.Key!=TEXT("SM_Walk"))ISM->SetCullDistances(75000,96000);
             ISM->AddInstances(G.Value,false,false,false);
             ISM->RegisterComponent();
         }
-        auto Spot=[&](FVector From,FVector To,float K,float Cd,float Reach,bool Street)
-        {
-            auto* Light=NewObject<USpotLightComponent>(Owner);
-            Owner->AddInstanceComponent(Light);
-            Light->SetupAttachment(Owner->GetRootComponent());
-            Light->SetMobility(EComponentMobility::Movable);
-            Light->SetRelativeLocationAndRotation(From,(To-From).Rotation());
-            Light->SetIntensityUnits(ELightUnits::Candelas);
-            Light->SetUseTemperature(true);
-            Light->SetTemperature(K);
-            Light->SetIntensity(Cd);
-            Light->SetSourceRadius(Street?16.f:9.f);
-            Light->SetOuterConeAngle(Street?61.f:72.f);
-            Light->SetInnerConeAngle(Street?32.f:41.f);
-            Light->SetAttenuationRadius(Reach);
-            Light->SetCastShadows(true);
-            Light->SetMaxDrawDistance(Street?26000.f:14500.f);
-            Light->SetMaxDistanceFadeRange(4200.f);
-            Light->RegisterComponent();
-        };
         if(!Zhongjie::Day())for(double X:Lamps)
         {
             const double D=X<0?-1.:1.,S=Start+FMath::Abs(X);
-            Spot(P(S,D*8.01,7.29),P(S,D*3.42,0),3750,2350,2090,true);
+            ShopLight(P(S,D*8.01,7.29),P(S,D*3.42,0),4020,365,2020,true);
+        }
+        if(!Zhongjie::Day())
+        {
+            // Small warm sources under the colonnade, directed back onto wood
+            // and masonry. Upper room lamps point at the recessed rear wall.
+            for(double S:{3.7,11.,18.1,22.,26.,32.7,39.8})
+            {
+                ShopLight(P(S,20.68,3.45),P(S,21.94,.84),2990,139,610,false);
+                ShopLight(P(S,16.9,3.91),P(S,18.8,2.6),2810,63,495,false);
+            }
+            for(double S:{10.8,22.,33.2})
+                ShopLight(P(S,17.79,5.14),P(S,19.36,7.02),3110,38,491,false);
+            ShopLight(P(22.,16.32,5.82),P(22.,16.96,4.28),3140,83,402,false);
+            for(auto L:Lots)
+            {
+                const bool Core=L.Id==2||L.Id==3||L.Id==13;
+                const bool PublicHall=L.Id==5||L.Id==9||L.Id==20;
+                const int D=L.Dir;
+                const double Y=L.Setback;
+                const double C=Start+L.X;
+                if(Core||PublicHall||L.Id==14||L.Id==21)
+                    for(double Offset:{-6.,0.,6.})
+                        ShopLight(P(C+Offset,D*(Y-2.22),4.73),P(C+Offset,D*Y,7.61),PublicHall?4000:3360,PublicHall?106:74,728,false);
+                for(double Offset:{-5.,4.})
+                {
+                    if(!Core&&!PublicHall&&(L.Id%3==0||((L.Id%2==0)==(Offset>0))))continue;
+                    const double Z=(L.Id==13||PublicHall)&&Offset>0?10.6:7.12;
+                    ShopLight(P(C+Offset,D*(Y+.47),Z),P(C+Offset,D*(Y+1.66),Z-.78),
+                         Offset>0?3020:4010,19,315,false);
+                }
+            }
         }
         for(auto L:Lots)
         {
-            const int Count=(L.Id==5||L.Id==9||L.Id==20)?5:3;
+            const int Count=L.Id==13?6:(L.Id==5||L.Id==9||L.Id==20)?5:3;
             for(int J=0;J<Count;++J)
             {
                 const double S=Start+L.X+(J-(Count-1)*.5)*5.1;
-                Spot(P(S,L.Dir*(L.Setback+1.91),3.42),P(S,L.Dir*(L.Setback+.63),.54),
-                    L.Id==9?4100.f:2970.f,485,774,false);
+                ShopLight(P(S,L.Dir*(L.Setback+1.91),3.42),P(S,L.Dir*(L.Setback+.63),.54),
+                    L.Id==9?4100.f:3150.f,127,730,false);
             }
         }
         return true;

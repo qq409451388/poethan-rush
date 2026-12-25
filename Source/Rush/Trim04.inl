@@ -1,7 +1,8 @@
 // Attach all detail to the sprung chassis. Dimensions below are local cm.
-static void AddTrim04(AActor* Vehicle,UStaticMeshComponent* Body)
+static UProceduralMeshComponent* AddTrim04(AActor* Vehicle,UStaticMeshComponent* Body,TArray<float>& Glow)
 {
-    if(!Vehicle || !Body || !Body->GetStaticMesh()) return;
+    if(!Vehicle || !Body || !Body->GetStaticMesh()) return nullptr;
+    Glow.Reset();
     auto* Detail=NewObject<UProceduralMeshComponent>(Vehicle);
     Detail->SetMobility(EComponentMobility::Movable);
     Detail->SetupAttachment(Body);
@@ -510,8 +511,10 @@ static void AddTrim04(AActor* Vehicle,UStaticMeshComponent* Body)
         auto& S=Layer[J];
         Detail->CreateMeshSection(J,S.P,S.Indices,S.N,{},{},{},false);
         auto& F=Finishes[J];
+        Glow.Add(F.Glow);
         const FColor RGB((F.RGB>>16)&255,(F.RGB>>8)&255,F.RGB&255);
         Detail->SetMaterial(J,RushPaint(Vehicle,FLinearColor::FromSRGBColor(RGB),F.Rough,F.Metal,F.Glow));
     }
     Detail->RegisterComponent();
+    return Detail;
 }

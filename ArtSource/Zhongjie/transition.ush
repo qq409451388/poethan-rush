@@ -1,0 +1,30 @@
+// Match the existing Tar05 binder at the two ends. The adjacent procedural
+// strip uses local X modulo 160 m and a transverse origin at the left curb.
+// Keep the weathering transition inside the replacement, never move the seam
+// to a different part of the track. Beishi's signed UV interval is -118..-34.
+bool title=p.x < -16.;
+float endDistance=title?min(p.x+118.,-34.-p.x):min(p.x,320.-p.x);
+float phase=title?(p.x+94.+(p.x< -94.?160.:0.)):(p.x+(p.x<160.?64.:-256.));
+float2 approach=float2(phase,p.y+9.);
+float2 co=approach*.25;
+float2 ds=dx*.25,dt=dy*.25;
+float fade=smoothstep(0.,title?6.:12.,endDistance*(.8+1.77*wear));
+float t=Texture2DSampleGrad(OldTex,OldTexSampler,co*.725,ds*.725,dt*.725).g;
+float fine=Texture2DSampleGrad(OldTex,OldTexSampler,co.yx*1.725,ds.yx*1.725,dt.yx*1.725).g;
+float2 m=float2(.125,.273),s=float2(.05,.86);
+float macro=Texture2DSampleGrad(OldTex,OldTexSampler,co*m,ds*m,dt*m).g;
+float ribbon=Texture2DSampleGrad(OldTex,OldTexSampler,co*s,ds*s,dt*s).g;
+float2 poolUV=co.yx*float2(.42,.15)+macro*.29;
+float pool=Texture2DSampleGrad(OldTex,OldTexSampler,poolUV,ddx(poolUV),ddy(poolUV)).r;
+float spatter=smoothstep(.096,.212,macro*.53+pool*.47+.26*(ribbon-.13));
+float wander=.026*sin(.03926991*phase)+.012*sin(.19634954*phase);
+float tires=1.-smoothstep(.052,.35,abs(abs(frac(approach.y/4.5+wander)-.5)*4.5-.78));
+float water=.24*saturate(spatter*1.14+.21);
+float dark=1.-tires*(.067+.165*saturate(ribbon*4.));
+float lum=.018+.24*t+.107*fine+.094*macro;
+float oldBand=smoothstep(.005,.042,abs(frac(approach.y/4.5+.5+.004*sin(.1*phase))-.5));
+float3 edgeTint=float3(.91,.927,.96)*lum*dark*(1.-.54*water)*(.88+.12*oldBand);
+float edgeRough=clamp(.493+.58*(t-.14)+.33*(fine-.15)+.36*(ribbon-.14)-.396*water-.04*tires,.093,.74);
+float tx=Texture2DSampleGrad(OldTex,OldTexSampler,co*.725+float2(.0023,0.),ds*.725,dt*.725).g;
+float ty=Texture2DSampleGrad(OldTex,OldTexSampler,co*.725+float2(0.,.0023),ds*.725,dt*.725).g;
+float3 edgeNormal=normalize(float3((t-tx)*.91,(t-ty)*.91,1.));

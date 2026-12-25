@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'outputs'
 
 
-def capture(period):
+def capture(period, mode='screenshots'):
     # Use an already compiled Development Editor. Never fall back to a visible launch.
     if sys.platform == 'darwin':
         default = '/Users/Shared/Epic Games/UE_5.9'
@@ -28,22 +28,32 @@ def capture(period):
     config = (ROOT / 'Config/DefaultGame.ini').read_text(encoding='utf-8-sig')
     version = re.search(r'^ProjectVersion=(\d+\.\d+\.\d+)\+', config, re.M).group(1)
     target = OUTPUT / version
-    screens = target / 'screenshots' / 'extreme' / period
+    dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics'}
+    screens = target / dirs[mode] / period
     if any(screens.glob('*.png')):
         raise SystemExit(f'已存在截图，请先归档再重拍：{screens}')
-    log = target / 'logs' / f'{period}.log'
+    log = target / 'logs' / (('' if mode=='screenshots' else mode+'-') + period + '.log')
     log.parent.mkdir(parents=True, exist_ok=True)
     args = [str(engine), str(ROOT / 'Rush.uproject'), '-game', '-RenderOffScreen',
             '-MetalOffscreenOnly', '-NoSound', '-unattended', '-NoSplash', '-NoLoadingScreen',
             '-NoScreenMessages', '-NoP4', '-NoCrashDialog', '-windowed', '-ResX=1600',
             '-ResY=900', '-ForceRes', '-CustomConfig=Extreme', '-ZJClean', '-RushCheck=5',
-            '-stdout', '-FullStdOutLogOutput']
+            '-DisablePlugins=ModelContextProtocol,AndroidFileServer', '-stdout', '-FullStdOutLogOutput']
+    if mode=='sequence':
+        args.append('-ZJDense')
+    if mode=='diagnostics':
+        args.append('-ZJDiagnostic')
     if period == 'day':
         args.append('-ZJDay')
     with log.open('wb') as output:
         subprocess.run(args, cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, check=True)
     images = list(screens.glob('*.png'))
-    if len(images) != 9 or any(p.stat().st_size == 0 for p in images):
+    if mode=='sequence':
+        found = {int(i.name.split('-')[0]) for i in images}
+        valid = set(range(156,513,4)).issubset(found)
+    else:
+        valid = len(images)==(12 if mode=='diagnostics' else 9)
+    if not valid or any(p.stat().st_size == 0 for p in images):
         raise SystemExit(f'截图不全，请检查 {log}')
 
 
@@ -56,12 +66,24 @@ def section(folder):
     title = readme.read_text(encoding='utf-8').splitlines()[0].lstrip('# ') if readme.is_file() else folder.name
     result = [f'<section id="v{folder.name}"><h2>{escape(title)}</h2>']
     files = sorted(p for p in folder.rglob('*') if p.is_file() and not p.name.startswith('.'))
+    compare=folder/'compare.html'
+    if compare.is_file():
+        result.append(f'<a class="file compare" href="{href(compare)}">日夜实机对照 ↗</a>')
     for path in files:
-        if path.suffix.lower() in {'.md', '.json', '.log', '.txt', '.patch'}:
+        if path==compare:
+            continue
+        if path.suffix.lower() in {'.md', '.json', '.log', '.txt', '.patch', '.html', '.csv'}:
             label = '版本说明 ↗' if path == readme else path.relative_to(folder).as_posix()
             result.append(f'<a class="file" href="{href(path)}">{escape(label)}</a>')
-    for parent in sorted(set(p.parent for p in files if p.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.mp4','.mov','.webm'})):
-        result.append(f'<h3>{escape(parent.relative_to(folder).as_posix())}</h3><div class="grid">')
+    media = {p.parent for p in files if p.suffix.lower() in {'.jpg','.jpeg','.png','.webp','.mp4','.mov','.webm'}}
+    def priority(directory):
+        top = directory.relative_to(folder).parts[:1]
+        return (top==('iterations',), 'frames' in directory.parts, directory)
+    for parent in sorted(media,key=priority):
+        relative=parent.relative_to(folder)
+        group=escape(relative.as_posix())
+        collapsed='frames' in relative.parts or 'iterations' in relative.parts
+        result.append((f'<details><summary>{group}</summary>' if collapsed else f'<h3>{group}</h3>')+'<div class="grid">')
         for p in files:
             if p.parent != parent:
                 continue
@@ -69,7 +91,7 @@ def section(folder):
                 result.append(f'<a href="{href(p)}"><img loading="lazy" src="{href(p)}" alt="{escape(p.stem)}">{escape(p.stem)}</a>')
             elif p.suffix.lower() in {'.mp4','.mov','.webm'}:
                 result.append(f'<figure><video controls preload="metadata" src="{href(p)}"></video>{escape(p.stem)}</figure>')
-        result.append('</div>')
+        result.append('</div></details>' if collapsed else '</div>')
     result.append('</section>')
     return '\n'.join(result)
 
@@ -77,9 +99,11 @@ def section(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--capture', choices=['day','night'], help='先静音离屏采集中街极致档')
+    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics'],default='screenshots',
+                        help='同机位截图、每四帧一次连续采样或固定 4240 米渲染分层')
     args = parser.parse_args()
     if args.capture:
-        capture(args.capture)
+        capture(args.capture,args.mode)
     OUTPUT.mkdir(exist_ok=True)
     folders = [p for p in OUTPUT.iterdir() if p.is_dir() and re.fullmatch(r'\d+(?:\.\d+){0,2}',p.name)]
     folders.sort(key=lambda p: (p.name.count('.'), *map(int,p.name.split('.'))), reverse=True)
@@ -90,7 +114,7 @@ def main():
 body{margin:0 auto;padding:4vw 5vw;max-width:1440px;background:#09151f;color:#f3f6fa;font:16px/1.55 system-ui}
 b{color:#dbff49;font:italic 950 38px system-ui}nav{position:sticky;top:0;background:#09151ff5;padding:14px 0;z-index:1}
 a{color:inherit;text-decoration:none}nav a,.file{display:inline-block;padding:5px 12px;background:#192c3d;margin:2px 3px 3px 0}
-a:hover,a:focus{color:#dbff49}h2{font-size:23px;margin:0 0 12px}
+.compare{background:#dbff49;color:#09131b;font-weight:bold}.compare:hover{background:#334a58}summary{cursor:pointer;padding:.65em 0}a:hover,a:focus{color:#dbff49}h2{font-size:23px;margin:0 0 12px}
 h3,.file,.grid{color:#b4c7d7;font:14px/1.65 ui-monospace,monospace}
 section{border-top:1px solid #2f4354;padding:26px 0 42px;scroll-margin-top:80px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:20px}

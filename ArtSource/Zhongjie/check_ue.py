@@ -8,7 +8,7 @@ report=json.loads((cache/'mesh_report.json').read_text())
 E=u.EditorAssetLibrary
 folder='/Game/Zhongjie/'
 assets=E.list_assets(folder,True,False)
-assert len(report)==58,len(report)
+assert 'SM_Hydrant' in report and 'tree_small_02_fbx' in report
 for path in assets:
     obj=E.load_asset(path)
     assert obj,path
@@ -17,14 +17,18 @@ for path in assets:
         assert not errors,(path,errors)
     if isinstance(obj,u.Texture2D):
         n=obj.get_name()
-        assert obj.get_editor_property('srgb')==n.endswith('_Diffuse'),path
+        assert obj.get_editor_property('srgb')==n.endswith(('_Diffuse','_diff')),path
         assert not obj.get_editor_property('never_stream'),path
+        if n.endswith(('_arm','_alpha')):
+            assert obj.get_editor_property('compression_settings')==u.TextureCompressionSettings.TC_MASKS,path
         if n.endswith('_nor_dx'):
             assert obj.get_editor_property('compression_settings')==u.TextureCompressionSettings.TC_NORMALMAP,path
     if isinstance(obj,u.StaticMesh):
         data=report[obj.get_name()]
         for index,m in enumerate(data['slots']):
             assert obj.get_material(index).get_name()=='MI_'+m,path
+            if data['nanite_requested']:
+                assert obj.get_material(index).get_editor_property('parent').get_editor_property('used_with_nanite'),(path,m)
         if data['nanite_requested']:
             assert obj.get_editor_property('nanite_settings').get_editor_property('enabled'),path
 for n in report:

@@ -5,7 +5,7 @@ static void NorthLight(AActor* WorldRoot,FPostProcessSettings& PP,UDirectionalLi
 {
     PP.bOverride_AutoExposureMinBrightness=PP.bOverride_AutoExposureMaxBrightness=true;
     PP.AutoExposureMethod=AEM_Histogram;
-    PP.AutoExposureMinBrightness=Day?9.f:-1.f;
+    PP.AutoExposureMinBrightness=Day?9.f:-.65f;
     PP.AutoExposureMaxBrightness=Day?15.f:4.f;
     PP.AutoExposureBias=0.f;
     PP.BloomIntensity=.18f;
@@ -26,6 +26,10 @@ static void NorthLight(AActor* WorldRoot,FPostProcessSettings& PP,UDirectionalLi
     Sun->SetLightColor(Day?FLinearColor(1.f,.932f,.85f):FLinearColor(.65f,.767f,1.f));
     Sun->SetIntensity(Day?54000.f:.26f);
     Sun->SetLightSourceAngle(.535f);
+    // Use one traced directional source on shader-capable hardware. Local
+    // sources retain VSM. This avoids marking the entire city in each clipmap.
+    if(IsRayTracingEnabled()&&GRHISupportsRayTracingShaders)
+        Sun->SetCastRaytracedShadows(ECastRayTracedShadow::Enabled);
     Sun->SetAtmosphereSunLight(true);
     Sun->ContactShadowLength=.065f;
     Sun->MarkRenderStateDirty();
@@ -48,7 +52,7 @@ static void NorthLight(AActor* WorldRoot,FPostProcessSettings& PP,UDirectionalLi
     {
         Sky->SourceType=SLS_SpecifiedCubemap;
         Sky->SetCubemap(Cube);
-        Sky->SetIntensity(Day?6200.f:.55f);
+        Sky->SetIntensity(Day?6900.f:1.22f);
     }
     else Sky->SetIntensity(1.f);
     UE_LOG(LogTemp,Display,TEXT("RUSH Extreme | Zhongjie %s | Ray tracing %d | RHI %s"),
@@ -61,7 +65,7 @@ static void ZhongjieFinish(UStaticMeshComponent* Mesh)
     static constexpr FFinish Finishes[]={
         {TEXT("Paint"),TEXT("Vermilion")},{TEXT("Carbon"),TEXT("Carbon")},
         {TEXT("Glass"),TEXT("Smoke")},{TEXT("Lens"),TEXT("Glass")},
-        {TEXT("Rim"),TEXT("Alloy")},{TEXT("RimInner"),TEXT("Steel")},
+        {TEXT("Reflector"),TEXT("Reflector")},{TEXT("Rim"),TEXT("Alloy")},{TEXT("RimInner"),TEXT("Steel")},
         {TEXT("Disc"),TEXT("Rotor")},{TEXT("Tyre"),TEXT("Rubber")}
     };
     for(const auto& F:Finishes)

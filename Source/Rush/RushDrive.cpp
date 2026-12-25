@@ -18,6 +18,9 @@
 #include "UnrealClient.h"
 #include "InputKeyEventArgs.h"
 #include "HAL/IConsoleManager.h"
+#include "RenderTimer.h"
+#include "DynamicRHI.h"
+#include "ZhongjieReview.inl"
 ARushMode::ARushMode(){
     PrimaryActorTick.bCanEverTick=true;
     DefaultPawnClass=nullptr;
@@ -230,6 +233,11 @@ void ARushMode::Tick(float Dt){
         // Dedicated visual replay. Use the same chase camera, physics and
         // starting speed as the Shenyang practice shortcut.
         ++TestFrame;
+        if(FParse::Param(FCommandLine::Get(),TEXT("ZJDiagnostic"))&&TestFrame>=204){
+            ReviewPass(GetWorld(),TestFrame);
+            return;
+        }
+        ReviewTiming(TestFrame);
         Menu.Open=TestFrame>=49&&TestFrame<61;
         if(TestFrame==61)ResetCar(Track.Practice());
         Gas=TestFrame>=61;
@@ -336,7 +344,7 @@ void ARushMode::Animate(float Dt){
         Wheel[j]->SetRelativeLocation(FVector(j<2?143.:-143.,Offset,R-.3));
         Wheel[j]->SetRelativeRotation(FRotator(-FMath::RadiansToDegrees(FMath::Fmod(Car.travel*100./R,2.*UE_DOUBLE_PI)),j<2?Car.FrontWheelDegrees():0.,0.));
     }
-    if(Lamps)Lamps->SetScalarParameterValue(TEXT("Glow"),Car.braking?10.f:1.55f);
+    if(Lamps)Lamps->SetScalarParameterValue(TEXT("Glow"),Zhongjie::Enabled(Track.Id)?(Car.braking?4.2f:.84f):(Car.braking?10.f:1.55f));
     const double F=FMath::Clamp(Car.speed/83.,0.,1.17);
     const double Fast=F*F*(2.22-1.22*F);
     const double Axis=Track.Heading(S);
@@ -436,6 +444,7 @@ void ARushMode::MarkTyres(){
 }
 void ARushMode::CaptureTest(){
     if(TestMode==5){
+        if(FParse::Param(FCommandLine::Get(),TEXT("ZJDiagnostic")))return;
         const TCHAR* Shot=nullptr;
         if(TestFrame==48)Shot=TEXT("menu");
         else if(TestFrame==60)Shot=TEXT("settings");
@@ -446,16 +455,18 @@ void ARushMode::CaptureTest(){
                 ++NextShot;
             }
         }
+        const bool Dense=FParse::Param(FCommandLine::Get(),TEXT("ZJDense"));
+        if(Dense&&TestFrame>=155&&TestFrame%4==0)Shot=TEXT("drive");
         if(Shot){
             const FString Name=FString::Printf(TEXT("%03d-%s-%04dm.png"),TestFrame,Shot,int32(FMath::RoundToInt(S)));
             const FString Dir=FPaths::Combine(FPaths::ProjectDir(),TEXT("outputs"),RushVersion::Release(),
-                TEXT("screenshots"),Zhongjie::Enabled(Track.Id)?TEXT("extreme"):TEXT("original"),
+                Dense?TEXT("videos/frames"):TEXT("screenshots"),Zhongjie::Enabled(Track.Id)?TEXT("extreme"):TEXT("original"),
                 Zhongjie::Profile()&&Zhongjie::Day()?TEXT("day"):TEXT("night"));
             IFileManager::Get().MakeDirectory(*Dir,true);
             FScreenshotRequest::RequestScreenshot(FPaths::ConvertRelativePathToFull(Dir/Name),false,false);
             UE_LOG(LogTemp,Display,TEXT("RUSH visual %s at %.2fm %.2fkm/h"),*Name,S,Car.speed*3.6);
         }
-        if(S>4540||TestFrame>720)FPlatformMisc::RequestExit(false);
+        if(S>(Dense?4563.:4540.)||TestFrame>720)FPlatformMisc::RequestExit(false);
         return;
     }
     static constexpr int Regular[]={47,93,157,211,280,310,375,428,435,446,489};

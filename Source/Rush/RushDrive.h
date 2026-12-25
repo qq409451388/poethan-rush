@@ -48,6 +48,8 @@ public:
     UStaticMeshComponent* Wheel[4]={};
     UAudioComponent* Sounds[3]={};
     UMaterialInstanceDynamic* Lamps=nullptr;
+    UProceduralMeshComponent* ChassisTrim=nullptr;
+    TArray<float> TrimGlow;
     UProceduralMeshComponent *Horizon=nullptr,*Rubber=nullptr,*Contact=nullptr,*Mist=nullptr;
     struct FTrailPair {FVector Point[2];double Time;bool Join;};
     TArray<FTrailPair> Trails;

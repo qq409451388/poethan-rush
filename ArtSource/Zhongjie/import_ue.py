@@ -1,6 +1,6 @@
 """Run in the isolated Art project via UnrealEditor-Cmd, never in a game world."""
 import unreal as u
-import json
+import json, os
 from pathlib import Path
 
 here=Path(__file__).resolve().parent
@@ -66,17 +66,19 @@ def textures():
                 assert isinstance(tex,u.TextureCube),tex
                 prop(tex,'max_texture_size',1024)
             else:
-                kind={'Diffuse':'TC_DEFAULT','nor_dx':'TC_NORMALMAP','arm':'TC_MASKS'}[slot]
+                channel='Diffuse' if slot.endswith('_diff') else 'nor_dx' if slot.endswith('_nor_dx') else 'arm' if slot.endswith(('_arm','_alpha')) else slot
+                kind={'Diffuse':'TC_DEFAULT','nor_dx':'TC_NORMALMAP','arm':'TC_MASKS'}[channel]
                 prop(tex,'compression_settings',getattr(u.TextureCompressionSettings,kind))
-                prop(tex,'srgb',slot=='Diffuse')
+                prop(tex,'srgb',channel=='Diffuse')
                 prop(tex,'never_stream',False)
-                if slot=='nor_dx':prop(tex,'flip_green_channel',False)
+                if channel=='nor_dx':prop(tex,'flip_green_channel',False)
             save(tex)
             u.log('ZJ TEX '+path.stem)
 if __name__=='__main__':
     u.SystemLibrary.execute_console_command(None,'Interchange.FeatureFlags.Import.FBX 0')
-    textures()
+    if not (os.getenv("ZJ_MATERIAL_ONLY") or os.getenv("ZJ_MESHES")):textures()
     for script in ('materials.py','import_mesh.py'):
+        if script=="import_mesh.py" and os.getenv("ZJ_MATERIAL_ONLY"):continue
         if (here/script).exists():
             exec(compile((here/script).read_text(),script,'exec'))
     u.log('ZJ DONE')

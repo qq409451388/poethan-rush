@@ -30,6 +30,35 @@ float cut=min(min(max(e0.x,e0.y),max(e1.x,e1.y)),min(max(e2.x,e2.y),max(e3.x,e3.
 float wear=Texture2DSampleGrad(Weather,WeatherSampler,p/float2(24.6,15.9),dx/float2(24.6,15.9),dy/float2(24.6,15.9)).r;
 cut+=(wear-.23)*.09;
 float patch=1.-smoothstep(-.016,.017,cut);
-float3 base=lerp(a,b,lerp(.038+.09*rut+.15*wear,1.,patch));
+// Aged transverse repairs and two strips of fatigue cracking in the
+// loaded wheel paths. Warp in metres, gradients taken before tile wrapping.
+float band=exp(-abs(p.x-21.)*.117)+exp(-abs(p.x-82.)*.098)+exp(-abs(p.x-204.)*.053)+exp(-abs(p.x-285.)*.14);
+float2 uvC=float2(p.y+.21*(wear-.12),p.x*.83+p.y*.105)/3.;
+float3 c=Texture2DSampleGrad(Ctex,CtexSampler,uvC,ddx(uvC),ddy(uvC)).rgb;
+float old=saturate((.2+.85*band)*smoothstep(.16,.85,rut+dust+.2)*(1.-patch));
+float grout=saturate(lerp(.08+.14*rut+.36*wear,1.,patch));
+float3 base=lerp(lerp(a,b,grout),c,old);
 float low=exp(-abs(p.x-56.)*.26)+exp(-abs(p.x-221.)*.18)+exp(-abs(p.x-293.)*.55);
 float wet=Moisture*smoothstep(.28,.78,low*smoothstep(8.,8.82,y)+.13*rut-.52*wear);
+// Paint belongs to the aggregate, including saw cuts and tyre wear. Analytic
+// coverage keeps dashed ends stable at grazing angles. UV0.x starts at 4224 m.
+float2 fw=max(float2(.001,.001),fwidth(p));
+float lane=abs(y-4.5);
+float stripe=1.-smoothstep(.078-fw.y*.5,.078+fw.y*.5,lane);
+stripe*=1.-smoothstep(2.-fw.x*.5,2.+fw.x*.5,abs(frac((p.x+7.)*.1)*10.-5.));
+float border=1.-smoothstep(.09-fw.y*.5,.09+fw.y*.5,abs(y-8.46));
+float amber=1.-smoothstep(.075-fw.y*.5,.075+fw.y*.5,abs(y-.17));
+float aggregate=Texture2DSampleGrad(Weather,WeatherSampler,p*.87+float2(.17,.62),dx*.87,dy*.87).r;
+float adhesion=smoothstep(.049,.132,aggregate+.024-.21*wear);
+// Crossings at the alley beside the arcade and the theatre plaza.
+float nearest=min(abs(p.x-25.5),abs(p.x-146.4));
+float zebra=(1.-smoothstep(1.82-fw.x*.5,1.82+fw.x*.5,nearest))*
+    (1.-smoothstep(.231-fw.y*.5,.231+fw.y*.5,abs(frac((p.y+.45)/.9)-.5)*.9))*
+    (1.-smoothstep(8.1,8.2,y));
+float stopBar=(1.-smoothstep(.17-fw.x*.5,.17+fw.x*.5,abs(nearest-3.28)))*(1.-smoothstep(8.16,8.28,y));
+float gap=smoothstep(3.62,3.81,nearest);
+stripe=max(gap*stripe,max(zebra*(.81-.25*rut),stopBar));
+amber*=gap;
+float paint=saturate(stripe+border+amber)*adhesion*(1.-patch*.81);
+float joint=1.-smoothstep(.009,.023,abs(cut));
+float3 enamel=lerp(float3(.48,.465,.414),float3(.53,.294,.043),amber);

@@ -1,13 +1,17 @@
 # UE FBX retains material slot names. Set the real MI on the mesh, including
 # the Nanite fallback, instead of looking up section indices at runtime.
-meshes={}
+# Incremental authoring only. The default release rebuild imports every FBX.
+selection=set(os.getenv('ZJ_MESHES','').split())
+meshes=json.loads((cache/'mesh_report.json').read_text()) if selection else {}
 def mesh(path,override=None):
     n=path.stem
-    dense=n.startswith(('SM_Block','SM_Tree','SM_Skyline'))
+    if selection and n not in selection:return
+    dense=n.startswith(('SM_Block','SM_Tree','SM_Skyline','tree_small_02','SM_Hydrant','SM_Grass','SM_Grate'))
     sm=ingest(path,dense)
     slots=[]
     for index,slot in enumerate(sm.static_materials):
         m=override or str(slot.material_slot_name)
+        m={'tree_small_02_trunk':'Trunk','tree_small_02_branches':'Twig','tree_small_02_leaves':'Crown','fire_hydrant':'Hydrant'}.get(m,m)
         mi=load('MI_'+m)
         assert mi,(n,m)
         sm.set_material(index,mi)
@@ -22,6 +26,9 @@ def mesh(path,override=None):
     save(sm)
 mesh(cache/'water_manhole_cover_fbx.fbx','Cover')
 mesh(cache/'painted_wooden_bench_fbx.fbx','Bench')
+mesh(cache/'tree_small_02_fbx.fbx')
+mesh(cache/'planter_box_02_fbx.fbx','Planter')
+mesh(cache/'chinese_armchair_fbx.fbx','Chair')
 for path in sorted((cache/'geometry').glob('SM_*.fbx')):
     mesh(path)
 (cache/'mesh_report.json').write_text(json.dumps(meshes,indent=2))

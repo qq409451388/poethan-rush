@@ -1,5 +1,5 @@
 """Verify the delivered geometry and licensing, without starting the editor."""
-import json, hashlib, re
+import json, hashlib
 from pathlib import Path
 
 here=Path(__file__).resolve().parent
@@ -13,7 +13,7 @@ def package(n):
 for name,item in json.loads((here/'sources.json').read_text()).items():
     assert item['authors'] and item['license']=='CC0-1.0'
     for slot,info in item['files'].items():
-        package(name+'_'+slot)
+        package('SM_Hydrant' if (name,slot)==('fire_hydrant','fbx') else name+'_'+slot)
         raw=root/'Saved/Zhongjie'/(name+'_'+slot+Path(info['url']).suffix)
         if raw.exists():assert hashlib.md5(raw.read_bytes()).hexdigest()==info['md5'],raw
 
@@ -36,5 +36,22 @@ for row in (root/'Source/Rush/ZhongjieLots.inl').read_text().splitlines():
     if old:assert old[-1][1]<left,(old[-1],row)
     old.append((left,right))
     package('SM_Pane'+i)
+    ga,gb=report['SM_Pane'+i]['bounds_cm']
+    assert float(d)+ga[1]/100>12 and float(d)+gb[1]/100<=40 and ga[2]>=0,row
+    assert report['SM_Block'+i]['nanite_requested'] and not report['SM_Pane'+i]['nanite_requested'],row
 assert len(lots[1])+len(lots[-1])==21
+for name in ('SM_Block22','SM_Pane22'):
+    a,b=report[name]['bounds_cm']
+    assert 19.4+a[1]/100>12 and 19.4+b[1]/100<40 and a[2]>=0,name
+# Entrance court and the existing plots in view just past the exit.
+for i in range(23,27):
+    for prefix in ('SM_Block','SM_Pane'):
+        m=report[prefix+str(i)]
+        a,b=m['bounds_cm']
+        assert a[2]>=0 and 16.6+a[1]/100>12 and 22.96+b[1]/100<40
+        assert m['nanite_requested']==(prefix=='SM_Block')
+for name in ('SM_Hydrant','SM_Grate','SM_Grass','tree_small_02_fbx','planter_box_02_fbx','chinese_armchair_fbx'):
+    assert name in report,name
+assert set(report['tree_small_02_fbx']['slots'])=={'Trunk','Twig','Crown'}
+assert report['SM_Road']['slots']==['Road']
 print('CC0 sources, package references, road, pavement and building extents OK')

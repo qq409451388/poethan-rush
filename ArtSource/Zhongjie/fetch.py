@@ -7,11 +7,12 @@ CACHE = HERE.parents[1]/'Saved/Zhongjie'
 CACHE.mkdir(parents=True, exist_ok=True)
 LOCK = HERE/'sources.json'
 GROUPS = {
-    'textures': {'asphalt_04':4, 'asphalt_05':4, 'brick_wall_04':2,
+    'textures': {'asphalt_02':4, 'asphalt_04':4, 'asphalt_05':4, 'brick_wall_04':2,
                  'dark_brick_wall':2, 'rectangular_paving':2, 'grey_roof_tiles':2,
                  'concrete_wall_005':2, 'white_plaster_02':2, 'wood_table':2,
                  'chinese_hackberry_bark':2, 'granite_tile':2},
-    'models': {'water_manhole_cover':2, 'painted_wooden_bench':2},
+    'models': {'water_manhole_cover':2, 'painted_wooden_bench':2,
+               'fire_hydrant':2, 'chinese_armchair':2, 'planter_box_02':2, 'tree_small_02':2},
     'hdris': {'rogland_moonlit_night':2, 'urban_street_04':2},
 }
 
@@ -32,8 +33,12 @@ def catalog():
         for name,res in ids.items():
             data=json.loads(fetch(name+'.json','https://api.polyhaven.com/files/'+name).read_text())
             files={}
-            for slot,ext in ([('hdri','hdr')] if group=='hdris' else
-                    [('Diffuse','jpg'),('nor_dx','jpg'),('arm','jpg')] + ([('fbx','fbx')] if group=='models' else [])):
+            slots=([('hdri','hdr')] if group=='hdris' else
+                    [('Diffuse','jpg'),('nor_dx','jpg'),('arm','jpg')] + ([('fbx','fbx')] if group=='models' else []))
+            if name=='tree_small_02':
+                slots += [(a+'_'+k,'jpg') for a in ['branch','leaves'] for k in ['diff','nor_dx','arm']]
+                slots += [('leaves_alpha','png')]
+            for slot,ext in slots:
                 info=data[slot][str(res)+'k'][ext]
                 files[slot]={k:info[k] for k in ['url','md5','size']}
             assets[name]=dict(page='https://polyhaven.com/a/'+name,license='CC0-1.0',

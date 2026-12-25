@@ -245,7 +245,7 @@ static void Ambient05(ARushMode& Mode,bool Build)
             Z=24.+4.2*FMath::Sin(T*.19+I);
             Heading=3.9*FMath::Cos(T*.21);
         }
-        const bool InView=FMath::Abs(Station-Mode.S)<(Route==1&&I==0?1500.:1160.);
+        const bool InView=!(Zhongjie::Enabled(Route)&&Zhongjie::Contains(Station))&&FMath::Abs(Station-Mode.S)<(Route==1&&I==0?1500.:1160.);
         if(Node->IsVisible()!=InView)Node->SetVisibility(InView);
         if(!InView)continue;
         const double A=Mode.Track.Heading(Station);

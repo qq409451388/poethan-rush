@@ -123,7 +123,7 @@ constexpr Ink Road=0, Snow=0xedece2, Navy=0x112737, Teal=0x06a69b, Orange=0xeb55
     Pine=0x245139, Leaf=0x638343, Fern=0x386731, Stem=0x785437, Grass=0x8d9750;
 constexpr Ink Canopy=1, Broadleaf=2, Frond=3, StoneRock=4, Autumn=5, NightPane=6,
     LitGold=7,LitIce=8,LitRed=9,LitWhite=10,LitBlue=11,WhiteLine=12,YellowLine=13,
-    Branch=14, StoreGlass=15, ArcadeGlass=16, DisplayPane=17;
+    Branch=14, StoreGlass=15, ArcadeGlass=16, DisplayPane=17, MarketRoad=18;
 enum Shape : uint8 { Block, Round, Ball };
 
 struct FSurface
@@ -164,6 +164,12 @@ struct FCourse
         UMaterialInterface*& M=Paints.FindOrAdd(C);
         if(!M)
         {
+            if(C==MarketRoad)
+            {
+                M=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Zhongjie/MI_Road.MI_Road"));
+                if(!M)M=RushAsphalt(Owner);
+                return M;
+            }
             const bool Wet=C==Water||C==Shallows||C==Surf;
             const bool Metal=C==Iron||C==Zinc;
             const FColor RGB((C>>16)&255,(C>>8)&255,C&255);
@@ -194,8 +200,8 @@ struct FCourse
                     auto* MID=UMaterialInstanceDynamic::Create(Source,Owner);
                     if(C==Road)
                     {
-                        MID->SetScalarParameterValue(TEXT("Wet"),Path.Id==3?.84f:City?.98f:Path.Id==1?.32f:.14f);
-                        MID->SetScalarParameterValue(TEXT("Festival"),Path.Id==3?1.f:0.f);
+                        MID->SetScalarParameterValue(TEXT("Wet"),Sample?.24f:Path.Id==3?.84f:City?.98f:Path.Id==1?.32f:.14f);
+                        MID->SetScalarParameterValue(TEXT("Festival"),Path.Id==3&&!Sample?1.f:0.f);
                         MID->SetScalarParameterValue(TEXT("Lane"),Path.Id==2?5.8f:4.5f);
                     }
                     if(Wall||Wet)MID->SetVectorParameterValue(TEXT("Paint"),Wet?Base*.76f:Base);
@@ -204,14 +210,14 @@ struct FCourse
                         MID->SetScalarParameterValue(TEXT("Metal"),.63f);
                     }
                     if(Line){
-                        MID->SetScalarParameterValue(TEXT("Glow"),City?.044f:.008f);
+                        MID->SetScalarParameterValue(TEXT("Glow"),Sample?0.f:City?.044f:.008f);
                         MID->SetVectorParameterValue(TEXT("Paint"),C==WhiteLine?
                            FLinearColor(.80f,.79f,.71f):FLinearColor(.94f,.44f,.037f));
                     }
                     return M=MID;
                 }
             }
-            const float Glow=C==Lamp?3.8f:!City?0.f:C==0xb62818?.65f:C==0xdf8222?.60f:
+            const float Glow=C==Lamp?3.8f:Sample||!City?0.f:C==0xb62818?.65f:C==0xdf8222?.60f:
                 C==0xffc05a?.90f:C==0xe8cfaa?.22f:C==Gold||C==Teal||C==Orange?.29f:.04f;
             M=C==Road?RushAsphalt(Owner):RushPaint(Owner,FLinearColor::FromSRGBColor(RGB),
                 Wet?.22f:C==Glass?.117f:Metal?.36f:.76f,
@@ -258,10 +264,11 @@ struct FCourse
         Text->SetCullDistance(46000.f);
         Text->RegisterComponent();
     }
-    void CommitSurfaces()
+    void CommitSurfaces(bool PavementOnly=false)
     {
         if(!Surfaces.Num())return;
         auto* Mesh=NewPart<UProceduralMeshComponent>();
+        if(PavementOnly&&Sample)Mesh->SetCastShadow(false);
         int32 Section=0;
         for(auto& Pair:Surfaces)
         {
@@ -519,22 +526,34 @@ struct FCourse
                 Surfaces.FindOrAdd(C).Face(P(S,Y0,Z0),P(S,Y1,Z1),P(T,Y1,Z1),P(T,Y0,Z0),
                                             (S-160.*FMath::FloorToDouble(S/160.))*.25,.5,(Y1-Y0)*.25);
             };
-            if(!Replaced(S))Strip(Road,-Width,Width,0.,0.);
-            for(double D:{-1.,1.})
+            // Beishi shares the calibrated binder during the title orbit.
+            // Keep the original strip positions. Align UV0 in metres and
+            // continue the existing dash phase without repeating sample repairs.
+            const bool Market=Sample&&S>=-24.&&S<60.;
+            if(Market)
+            {
+                auto& G=Surfaces.FindOrAdd(MarketRoad);
+                G.Face(P(S,-Width,0),P(S,Width,0),P(T,Width,0),P(T,-Width,0),S-94.,2.,2.*Width);
+                for(int32 I=G.UV.Num()-4;I<G.UV.Num();++I)G.UV[I].Y+=1.-Width;
+            }
+            else if(!Replaced(S))Strip(Road,-Width,Width,0.,0.);
+            // The Extreme road shades paint and aggregate in the same pass.
+            if(!Market&&!Replaced(S))for(double D:{-1.,1.})
             {
                 const double Edge=D*(Width-.54),Mark=D*4.5;
                 Strip(WhiteLine,Edge-.09,Edge+.09,.012,.012);
                 if(Path.Id!=2&&(J+120)%10<4)Strip(WhiteLine,Mark-.078,Mark+.078,.014,.014);
                 Strip(YellowLine,D*.17-.075,D*.17+.075,.013,.013);
-                if(!Replaced(S))Strip(Zinc,D*(Width+.24)-.24,D*(Width+.24)+.24,-.012,-.012);
             }
+            if(!Replaced(S))for(double D:{-1.,1.})
+                Strip(Zinc,D*(Width+.24)-.24,D*(Width+.24)+.24,-.012,-.012);
             if(Path.Id!=1)
             {
                 if(Path.Id==0||Path.Id==3){
                     Strip(0x525662,-240.,-9.48,-.28,-.075);
                     Strip(0x525662,9.48,240.,-.075,-.28);
                 }
-                if((J+120)%240==238)CommitSurfaces();
+                if((J+120)%240==238)CommitSurfaces(true);
                 continue;
             }
             Strip(Grass,9.48,96.,-.025,-.19);
@@ -544,9 +563,9 @@ struct FCourse
             const double Swash=1.2+.41*FMath::Sin(S*.9);
             Surfaces.FindOrAdd(Surf).Face(P(S,L-Swash,-1.61),P(S,L+.46,-1.61),P(T,M+.46,-1.61),P(T,M-Swash,-1.61));
             if(J%8==0)Hillside(S);
-            if((J+120)%240==238)CommitSurfaces();
+            if((J+120)%240==238)CommitSurfaces(true);
         }
-        CommitSurfaces();
+        CommitSurfaces(true);
         if(Path.Id!=1)return;
         auto& Sea=Surfaces.FindOrAdd(Water);
         Sea.Face(FVector(-350000.,-600000.,-166.),FVector(-350000.,400000.,-166.),

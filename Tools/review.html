@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUSH · 中街日夜对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#09131b;color:#e6eff3;font:15px/1.55 system-ui;padding:2.5vh 4vw;max-width:1680px}
+header,nav,footer{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}header{justify-content:space-between}
+h1{margin:0;font-size:clamp(18px,2.2vw,34px)}strong{font-style:italic;font-weight:1000;color:#dbff49}
+button,a,select{font:inherit;color:inherit;background:#162932;padding:.38rem .8rem;text-decoration:none;border:0;cursor:pointer}
+button[aria-pressed=true]{color:#09131b;background:#dbff49}nav,footer{margin:12px 0}
+main{position:relative;line-height:0;max-width:calc((100vh - 200px)*16/9);min-width:min(100%,500px);margin:auto;--cut:50%}
+video{width:100%;aspect-ratio:32/9}img{width:100%;aspect-ratio:16/9}#new{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut))}
+label{position:absolute;inset:0;cursor:ew-resize}input{margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+i{position:absolute;top:0;left:var(--cut);height:100%;border-left:2px solid #dbff49;pointer-events:none}
+i:after{content:'↔';background:#dbff49;color:#09131b;position:absolute;top:50%;transform:translate(-50%,-50%);padding:13px 5px;border-radius:50%}
+footer{justify-content:space-between}small{color:#abc1cc}#info{font-variant-numeric:tabular-nums}button:focus-visible,main:focus-within{outline:2px solid white}
+</style>
+<header><h1><strong>RUSH</strong>　沈阳中街 · 实机对照</h1><span id="info"></span></header>
+<nav id="nav"></nav>
+<label>4240 m 夜间分层　<select id="passes" aria-label="4240 米夜间固定镜头诊断"><option value="">返回驾驶镜头</option></select></label>
+<main><img id="old" alt="OLD_VERSION"><img id="new" alt="NEW_VERSION"><i></i><label><input type="range" aria-label="拖动分界线对比原图" min="0" max="100" value="50"></label></main>
+<footer><a id="before">← OLD_VERSION 原图</a><small>拖动分界线 · 极致档 · M4 · 1600 × 900 · Metal 离屏</small><a id="after">NEW_VERSION 原图 →</a></footer>
+<p><a href="README.md">本机审查记录</a> <a href="road.csv">路面测量</a> <a href="performance.json">帧耗时</a> <a href="diagnostics/night/MaterialAO.png">NEW_VERSION 材质 AO</a></p>
+<p>视频按模拟时间播放，每四个模拟帧取一帧。每段 6 秒，15 帧/秒，无插帧。实际运行帧率见测量记录。</p>
+<!--MOVIES-->
+<script>
+const frames=FRAME_LIST;
+let n=3;
+const get=id=>document.getElementById(id);
+const passes=PASS_LIST;
+for(const [file,name] of Object.entries(passes)) get('passes').add(new Option(name,file));
+function show(path){
+ get('before').href=get('old').src='../OLD_VERSION/'+path;
+ get('after').href=get('new').src=path;
+}
+function choose(index){
+ n=index;
+ get('passes').value='';
+ const f=frames[n], path='screenshots/extreme/'+f.period+'/'+f.name;
+ show(path);
+ get('info').textContent=f.dist+' m　'+f.speed+' km/h　·　第 '+Number(f.name.slice(0,3))+' 帧';
+ [...get('nav').children].forEach((b,j)=>b.setAttribute('aria-pressed',j<2?Math.floor(n/9)===j:n%9===j-2));
+}
+get('passes').onchange=e=>{
+ const layer=e.target.value;
+ if(!layer)return choose(n);
+ show('diagnostics/night/'+layer+'.png');
+ get('info').textContent='4240.39 m　·　夜间冻结镜头　·　'+passes[layer];
+ for(const b of get('nav').children)b.setAttribute('aria-pressed','false');
+};
+['夜间','白天','主菜单','设置',...frames.slice(2,9).map(f=>Math.round(f.dist)+' m')].forEach((v,i)=>{
+ const b=document.createElement('button'); b.textContent=v;
+ b.onclick=()=>choose(i<2?i*9+n%9:Math.floor(n/9)*9+i-2);get('nav').append(b)
+});
+document.querySelector('input').oninput=e=>document.querySelector('main').style.setProperty('--cut',e.target.value+'%');
+choose(n);
+</script></html>

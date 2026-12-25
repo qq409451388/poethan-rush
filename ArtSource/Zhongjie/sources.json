@@ -1,4 +1,32 @@
 {
+  "asphalt_02": {
+    "page": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "mm": [
+      3000,
+      3000
+    ],
+    "files": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_diff_4k.jpg",
+        "md5": "c77ab7e6b6ffc7f50d572cd3fc4ffeb5",
+        "size": 11654128
+      },
+      "nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_nor_dx_4k.jpg",
+        "md5": "a9413c8b7d6a560f27e01ef75ff810b2",
+        "size": 17813588
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_arm_4k.jpg",
+        "md5": "7f46f10e49a0beb1b0e39b167907b01b",
+        "size": 5168440
+      }
+    }
+  },
   "asphalt_04": {
     "page": "https://polyhaven.com/a/asphalt_04",
     "license": "CC0-1.0",
@@ -377,6 +405,177 @@
         "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/painted_wooden_bench/painted_wooden_bench_2k.fbx",
         "md5": "2d243594a36303b54d94a2a23ecb86d4",
         "size": 44844
+      }
+    }
+  },
+  "fire_hydrant": {
+    "page": "https://polyhaven.com/a/fire_hydrant",
+    "license": "CC0-1.0",
+    "authors": {
+      "Gonçalo Felício": "All"
+    },
+    "mm": [
+      875,
+      318,
+      799
+    ],
+    "files": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_diff_2k.jpg",
+        "md5": "2baa646929446dd229c1859ec3923de0",
+        "size": 2012585
+      },
+      "nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_nor_dx_2k.jpg",
+        "md5": "8800f7dc5c36bc4fa2a631d4e16dc256",
+        "size": 1848190
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fire_hydrant/fire_hydrant_arm_2k.jpg",
+        "md5": "254425b57f8d70f3410d3cc5a27a25f3",
+        "size": 2322663
+      },
+      "fbx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/fire_hydrant/fire_hydrant_2k.fbx",
+        "md5": "2fcab67a3536b6426e3ba08add39e367",
+        "size": 2678220
+      }
+    }
+  },
+  "chinese_armchair": {
+    "page": "https://polyhaven.com/a/chinese_armchair",
+    "license": "CC0-1.0",
+    "authors": {
+      "Kirill Sannikov": "All"
+    },
+    "mm": [
+      848,
+      789,
+      1587
+    ],
+    "files": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/chinese_armchair/chinese_armchair_diff_2k.jpg",
+        "md5": "44d4cb5ff2f2bbc4b5fd773cff3adc02",
+        "size": 1854860
+      },
+      "nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/chinese_armchair/chinese_armchair_nor_dx_2k.jpg",
+        "md5": "27c079187ee1056bf2c633d9399a7429",
+        "size": 1737006
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/chinese_armchair/chinese_armchair_arm_2k.jpg",
+        "md5": "a6fa9bf7abd8a5d1977bdbbf5e43ae17",
+        "size": 2223029
+      },
+      "fbx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/chinese_armchair/chinese_armchair_2k.fbx",
+        "md5": "06760c6c6876d5dd67a4b70bafc5833a",
+        "size": 109468
+      }
+    }
+  },
+  "planter_box_02": {
+    "page": "https://polyhaven.com/a/planter_box_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "James Ray Cock": "All"
+    },
+    "mm": [
+      1252,
+      467,
+      453
+    ],
+    "files": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_box_02/planter_box_02_diff_2k.jpg",
+        "md5": "13f815454b1e64915889bc2ba3a0aa0a",
+        "size": 2264519
+      },
+      "nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_box_02/planter_box_02_nor_dx_2k.jpg",
+        "md5": "c97cfa719c6643cd6a9f3d605e938653",
+        "size": 2866394
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/planter_box_02/planter_box_02_arm_2k.jpg",
+        "md5": "4411da1a54756daf06bff641c0ca0338",
+        "size": 2577372
+      },
+      "fbx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/planter_box_02/planter_box_02_2k.fbx",
+        "md5": "7707504ed042afb9fb962df48beb1326",
+        "size": 387964
+      }
+    }
+  },
+  "tree_small_02": {
+    "page": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rico Cilliers": "All"
+    },
+    "mm": [
+      2921,
+      4293,
+      4650
+    ],
+    "files": {
+      "Diffuse": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_diff_2k.jpg",
+        "md5": "ff4d82640b7e0daaec0b71bfc1cef76c",
+        "size": 3170612
+      },
+      "nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_nor_dx_2k.jpg",
+        "md5": "a23cd0dd29686cb118e947ad1bc306e8",
+        "size": 4550246
+      },
+      "arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_arm_2k.jpg",
+        "md5": "038ad0c1968be6802b20d084cdf30603",
+        "size": 2586815
+      },
+      "fbx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/tree_small_02/tree_small_02_2k.fbx",
+        "md5": "bfba0bc66116f4cf7a3c0f0045dc29bb",
+        "size": 75484924
+      },
+      "branch_diff": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_branch_diff_2k.jpg",
+        "md5": "5ba327fc166360fcbb44f2eb04fbd8d8",
+        "size": 1425692
+      },
+      "branch_nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_branch_nor_dx_2k.jpg",
+        "md5": "4806c9f2f2eb8651ab28990f42325aa7",
+        "size": 1790025
+      },
+      "branch_arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_branch_arm_2k.jpg",
+        "md5": "d6a0921ec6dbeaaf22a4b91d68fe16d1",
+        "size": 1147503
+      },
+      "leaves_diff": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_leaves_diff_2k.jpg",
+        "md5": "021ddc0cf1d94b99716a106cede576c7",
+        "size": 961870
+      },
+      "leaves_nor_dx": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_leaves_nor_dx_2k.jpg",
+        "md5": "fea7ce2cdb3c6b13233dc980fdbc2af6",
+        "size": 2361018
+      },
+      "leaves_arm": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/tree_small_02/tree_small_02_leaves_arm_2k.jpg",
+        "md5": "4b88d67947fe214f2afc65beb83bee02",
+        "size": 2191542
+      },
+      "leaves_alpha": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/tree_small_02/tree_small_02_leaves_alpha_2k.png",
+        "md5": "4d94de8e4677e92ce6d812871f9cf541",
+        "size": 636661
       }
     }
   },

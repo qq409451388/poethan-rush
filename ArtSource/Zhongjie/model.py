@@ -122,40 +122,75 @@ def street():
                        (.68,.72,.077,.077,'Bronze'),(.72,.79,.075,.052,'Iron')]:
         p.pipe(m,(0,0,z),(0,0,h),r,s,16)
     p.write('SM_Post')
+    # Radial cast-iron tree guard and recessed soil. Designed for the
+    # pavement surface, completely outside the existing racing corridor.
+    p=Part()
+    p.pipe('Shadow',(0,0,.002),(0,0,.019),.692,n=44)
+    for i in range(44):
+        def loc(k,r):return (r*cos(tau*k/44),r*sin(tau*k/44),.032)
+        for r in (.29,.49,.697):p.pipe('Iron',loc(i,r),loc(i+1,r),.022,n=6)
+        p.pipe('Iron',loc(i,.29),loc(i,.699),.018,n=6)
+    p.write('SM_Grate')
+    # Ornamental grasses planted into the cast planter, in small tussocks.
+    p=Part()
+    rng=random.Random(706)
+    r=rng.uniform
+    p.box('Shadow',0,0,.378,1.12,.33,.075)
+    for j in range(9):
+        x=(j-4)*.124
+        y=r(-.093,.093)
+        for i in range(54):
+            a=r(0,tau)
+            x0=x+r(-.066,.066)
+            y0=y+r(-.062,.062)
+            h=r(.19,.57)
+            def leaf(t,d):
+                return (x0+.42*h*t*t*cos(a)-d*sin(a),y0+.42*h*t*t*sin(a)+d*cos(a),.41+h*(t-.43*t*t))
+            m=rng.choice(['Tip','Shade','Shade','Ginkgo'])
+            p.face(m,[leaf(0,0),leaf(.52,.019),leaf(1,0),leaf(.52,-.019)])
+    p.write('SM_Grass')
 
 def tree(name,seed,height,spread,fan=False):
     rng=random.Random(seed)
     r=rng.uniform
     p=Part()
-    trunk=Vector((r(-.17,.17),r(-.12,.12),height*.32))
-    p.pipe('Bark',(0,0,0),trunk,height*.024,height*.016,16)
+    def direction(a):return Vector((cos(a),sin(a),0))
+    # Tapered leader with staggered, bent scaffolds. Street trees have a
+    # clear stem for pedestrians and put on most mass above the awnings.
+    stem=Vector((0,0,0))
     for j in range(7):
         angle=tau*j/7
-        p.pipe('Bark',(.39*cos(angle),.39*sin(angle),.018),(0,0,.64),.047,.129)
-    for j in range(17):
-        az=j*2.399+r(-.24,.24)
-        elev=j/17
-        radius=spread*r(.71,1.07)*(1-elev**(1.4 if fan else 3))
-        def direction(a):return Vector((cos(a),sin(a),0))
-        tip=trunk+direction(az)*radius+Vector((0,0,height*(.16+.45*elev+r(-.04,.04))))
-        fork=trunk.lerp(tip,.45)+Vector((0,0,r(.05,.58)))
-        p.pipe('Bark',trunk,fork,.083,.049,9)
-        p.pipe('Bark',fork,tip,.05,.013,7)
-        for branch in range(7):
-            node=fork.lerp(tip,r(.18,1))
-            edge=node+direction(az+r(-1.4,1.4))*r(.22,.67)+Vector((0,0,r(.18,.76)))
-            p.pipe('Bark',node,edge,.023,.005,6)
-            for k in range(6):
-                start=node.lerp(edge,r(.2,1))
+        p.pipe('Bark',(.39*cos(angle),.39*sin(angle),.028),(0,0,.51),.026,.084)
+    base=max(2.06,height*.285)
+    leader=Vector((r(-.12,.12),r(-.12,.12),base))
+    p.pipe('Bark',stem,leader,height*.023,height*.014,16)
+    for j in range(23):
+        az=j*2.399+r(-.48,.48)
+        elev=j/23
+        trunk=leader
+        leader=trunk+Vector((r(-.056,.056),r(-.046,.046),(height-base)*.037))
+        p.pipe('Bark',trunk,leader,height*.014*(1.-.94*elev),height*.014*(.966-.94*elev),12)
+        radius=spread*r(.62,1.06)*(1-elev**(1.7 if fan else 3))
+        tip=trunk+direction(az)*radius+Vector((0,0,(height-base)*(.23 if fan else .145)*r(.62,1.28)))
+        fork=trunk.lerp(tip,.52)+Vector((0,0,r(.015,.34)))+direction(az+pi/2)*r(-.27,.26)
+        rad=.059*(1.-.71*elev)
+        p.pipe('Bark',trunk,fork,rad,rad*.59,9)
+        p.pipe('Bark',fork,tip,rad*.6,.009,7)
+        for branch in range(10):
+            node=fork.lerp(tip,r(.06,1))
+            edge=node+direction(az+r(-2.15,2.15))*r(.27,.78)+Vector((0,0,r(-.162,.71)))
+            p.pipe('Bark',node,edge,.014,.004,6)
+            for k in range(10):
+                start=node.lerp(edge,r(.13,1))
                 a=r(0,tau)
                 end=start+direction(a)*r(.24,.55)+Vector((0,0,r(-.19,.48)))
                 p.pipe('Bark',start,end,.008,.002,4)
-                for i in range(12):
-                    o=start.lerp(end,(i+1)/12)
+                for i in range(16):
+                    o=start.lerp(end,(i+1)/16)
                     theta=a+(-1 if i%2 else 1)*r(.47,1.49)
-                    l=r(.091,.166)
+                    l=r(.105,.185)
                     v=l*(direction(theta)+Vector((0,0,r(-.84,.92))))
-                    w=direction(theta+pi/2)*l*(.47 if fan else .29)
+                    w=direction(theta+pi/2)*l*(.55 if fan else .37)
                     c=o+v*(.79 if fan else .51)
                     mid=c+Vector((0,0,.017))
                     m=('Ginkgo' if fan else 'Tip') if rng.random()<.36+elev*.43 else 'Shade'
@@ -165,5 +200,5 @@ def tree(name,seed,height,spread,fan=False):
 
 if __name__=='__main__':
     street()
-    for i,(h,w) in enumerate([(7.4,1.87),(5.1,1.21),(8.2,1.69),(6,1.75),(4.6,1.32)]):
+    for i,(h,w) in enumerate([(7.4,2.11),(5.56,1.51),(8.2,2.26),(6,1.75),(5.1,1.64)]):
         tree('Tree'+str(i),205+i,h,w,i in (1,2))
