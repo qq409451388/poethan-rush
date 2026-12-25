@@ -36,6 +36,7 @@ public:
     double DistanceDriven=0,BrakeDistance=0;
     bool MeasuringBrake=false;
     int32 TestFrame=0,TestMode=0;
+    int32 NextShot=0;
     AActor *Scenery=nullptr,*Vehicle=nullptr;
     TArray<USpotLightComponent*> StreetLights;
     TArray<USceneComponent*> AmbientNodes;

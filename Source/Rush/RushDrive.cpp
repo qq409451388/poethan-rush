@@ -1,5 +1,6 @@
 #include "RushDrive.h"
 #include "RushVersion.h"
+#include "Zhongjie.h"
 #include "RushController.h"
 #include "RushMotion.h"
 #include "Camera/CameraActor.h"
@@ -26,6 +27,7 @@ ARushMode::ARushMode(){
 void ARushMode::StartPlay(){
     Super::StartPlay();
     FParse::Value(FCommandLine::Get(),TEXT("RushCheck="),TestMode);
+    if(TestMode==5)Track.Select(3);
     Menu.Load();
     BuildScene();
     BuildCar();
@@ -224,7 +226,16 @@ void ARushMode::Tick(float Dt){
     double Turn=int(Key(EKeys::Right)||Key(EKeys::D))-int(Key(EKeys::Left)||Key(EKeys::A));
     bool Shift=Key(EKeys::LeftShift)||Key(EKeys::RightShift);
     bool Boost=Key(EKeys::LeftControl)||Key(EKeys::RightControl)||Key(EKeys::C);
-    if(TestMode&&TestMode!=3&&TestMode!=4){
+    if(TestMode==5){
+        // Dedicated visual replay. Use the same chase camera, physics and
+        // starting speed as the Shenyang practice shortcut.
+        ++TestFrame;
+        Menu.Open=TestFrame>=49&&TestFrame<61;
+        if(TestFrame==61)ResetCar(Track.Practice());
+        Gas=TestFrame>=61;
+        Brake=Shift=Boost=false;
+        Turn=0.;
+    }else if(TestMode&&TestMode!=3&&TestMode!=4){
         ++TestFrame;
         if(TestFrame==55)ResetCar(3800);
         if(TestFrame==169){ResetCar(4460);Car.speed=53;}
@@ -424,6 +435,29 @@ void ARushMode::MarkTyres(){
     Rubber->CreateMeshSection(0,P,I,{},{},C,{},false);
 }
 void ARushMode::CaptureTest(){
+    if(TestMode==5){
+        const TCHAR* Shot=nullptr;
+        if(TestFrame==48)Shot=TEXT("menu");
+        else if(TestFrame==60)Shot=TEXT("settings");
+        else if(TestFrame>=61){
+            static constexpr double Stations[]={4200,4240,4280,4345,4400,4460,4520};
+            if(NextShot<UE_ARRAY_COUNT(Stations)&&S>=Stations[NextShot]){
+                Shot=TEXT("drive");
+                ++NextShot;
+            }
+        }
+        if(Shot){
+            const FString Name=FString::Printf(TEXT("%03d-%s-%04dm.png"),TestFrame,Shot,int32(FMath::RoundToInt(S)));
+            const FString Dir=FPaths::Combine(FPaths::ProjectDir(),TEXT("outputs"),RushVersion::Release(),
+                TEXT("screenshots"),Zhongjie::Enabled(Track.Id)?TEXT("extreme"):TEXT("original"),
+                Zhongjie::Profile()&&Zhongjie::Day()?TEXT("day"):TEXT("night"));
+            IFileManager::Get().MakeDirectory(*Dir,true);
+            FScreenshotRequest::RequestScreenshot(FPaths::ConvertRelativePathToFull(Dir/Name),false,false);
+            UE_LOG(LogTemp,Display,TEXT("RUSH visual %s at %.2fm %.2fkm/h"),*Name,S,Car.speed*3.6);
+        }
+        if(S>4540||TestFrame>720)FPlatformMisc::RequestExit(false);
+        return;
+    }
     static constexpr int Regular[]={47,93,157,211,280,310,375,428,435,446,489};
     static constexpr int Visual[]={47,93,113,126,148,190,238,263,289,332,371,429,480,524,595,630,677,709,744,774,804,847,885,916,948,996,1030,1070,1108,1170,1235,1254,1391,1410,1561,1706};
     for(int32 Frame:(TestMode==4?MakeArrayView(Visual):MakeArrayView(Regular))){
