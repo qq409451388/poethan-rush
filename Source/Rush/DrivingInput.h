@@ -8,8 +8,8 @@
 class FDrivingInput
 {
 public:
-    enum EKey { W, Up, S, Down, A, Left, D, Right, LShift, RShift, C, LCtrl, RCtrl, Count };
-    struct FSample {double Turn;bool Gas,Brake,Shift,Boost,Lift;};
+    enum EKey { W, Up, S, Down, A, Left, D, Right, LShift, RShift, C, LCtrl, RCtrl, Space, Count };
+    struct FSample {double Turn;bool Gas,Brake,Shift,Boost,Lift,Hand;};
     void Push(double At,int Key,bool DownNow)
     {
         if(Key<0||Key>=Count)return;
@@ -40,7 +40,7 @@ public:
         }
         const unsigned Bits=Held|Pressed;
         const double Turn=int((Bits&RightKeys)!=0)-int((Bits&LeftKeys)!=0);
-        return {Turn,bool(Bits&GasKeys),bool(Bits&BrakeKeys),bool(Bits&ShiftKeys),bool(Bits&BoostKeys),Lift};
+        return {Turn,bool(Bits&GasKeys),bool(Bits&BrakeKeys),bool(Bits&ShiftKeys),bool(Bits&BoostKeys),Lift,bool(Bits&(1u<<Space))};
     }
 private:
     static constexpr unsigned GasKeys=(1u<<W)|(1u<<Up);

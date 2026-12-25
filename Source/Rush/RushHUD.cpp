@@ -118,6 +118,7 @@ struct FOverlay
         Bar(Box.Min.X,Box.Min.Y,Box.GetSize().X,Box.GetSize().Y,Hot?White:Primary?Lime:Fade(Navy,.88f),7);
         Label(Text,Box.GetCenter().X,Box.GetCenter().Y,24,Hot||Primary?Navy:White,true);
     }
+    #include "Garage.inl"
     void Graphics(const ARushMode& Mode)
     {
         using UI=FRushMenu;
@@ -177,6 +178,8 @@ struct FOverlay
         }
         MenuButton(Mode,FRushMenu::Start,TEXT("开始驾驶"),true);
         MenuButton(Mode,FRushMenu::Settings,TEXT("画质设置"));
+        MenuButton(Mode,FRushMenu::Garage,TEXT("车库调校"));
+        if(Mode.Trial.Best()>0)Label(FString(TEXT("个人最佳   "))+Timer(Mode.Trial.Best()),L+540,Y+194,23,Cyan);
         MenuButton(Mode,FRushMenu::Help,TEXT("操作说明"));
         MenuButton(Mode,FRushMenu::Practice,Mode.Track.IsTraining()?TEXT("直线测试"):TEXT("练习路段"));
         MenuButton(Mode,FRushMenu::Quit,TEXT("退出"));
@@ -386,8 +389,8 @@ struct FOverlay
         const float RPM=FMath::Clamp(float(Car.rpm)/8000.f,0.f,1.f);
         const int32 Charges=Car.NitroCharges();
         const float Partial=static_cast<float>(Car.NitroFraction());
-        const bool Active=Car.nitro>0, Full=!Active && Charges>0;
-        const float Fill=Active ? FMath::Clamp(float(Car.nitro/FM4Dynamics::NitroDuration),0.f,1.f)
+        const bool Active=Car.nitro>0, Full=!Active && (Car.large?Car.fuel>0:Charges>0);
+        const float Fill=Car.large?float(Car.fuel/3.):Active ? FMath::Clamp(float(Car.nitro/Car.Duration(Car)),0.f,1.f)
                                 : (Full ? 1.f : Partial);
         const float Pulse=Full ? .71f+.29f*FMath::Cos(static_cast<float>(Mode.UiTime)*3.5f) : 1.f;
         const Ink Gauge=Fade(Active||Full ? Red : Cyan,Pulse);
@@ -453,16 +456,14 @@ struct FOverlay
         Bar(NX-91,NY+87,178,11,Fade(White,.18f),3);
         Bar(NX-91,NY+87,178*Fill,11,Gauge,3);
         Bar(NX-88,NY+87,178*Fill,1,Fade(White,.41f*Pulse));
-        const bool Ready=Active && Car.nitroEarned>=1.-1e-10 && Car.fuel>=1.-1e-10;
-        FString State=Full ? TEXT("CTRL   消耗 1 格") : TEXT("漂移集气");
-        if(Active)
-        {
-            const float Earned=FMath::Clamp(float(Car.nitroEarned),0.f,1.f);
-            Bar(NX-91,NY+102,178,4,Fade(White,.20f),1);
-            Bar(NX-91,NY+102,178*Earned,4,Ready ? Lime : Cyan,1);
-            State=Ready ? FString::Printf(TEXT("第 %d 段   续喷就绪"),Car.nitroChain)
-                        : FString::Printf(TEXT("第 %d 段   续喷 %d%%"),Car.nitroChain,FMath::Min(99,FMath::FloorToInt(100*Earned)));
+        const bool Ready=Active&&(Car.extended>0||Car.large);
+        FString State=Car.large?TEXT("按住 C   连续喷射"):Full?TEXT("C   消耗 1 格"):TEXT("过弯集气");
+        if(Active&&!Car.large){
+            Bar(NX-91,NY+102,178*FMath::Min(1.f,float(Car.pending)),4,Cyan,1);
+            State=FString::Printf(TEXT("续时 +%.1fs   待存 %.2f"),Car.extended,Car.pending);
         }
+        if(Car.large)Bar(NX-42,NY+115,129*Fill,14,Cyan,4);
+        else
         for(int32 I=0;I<FM4Dynamics::NitroCapacity;++I)
         {
             const float Left=NX-42+45.f*I;
@@ -472,7 +473,7 @@ struct FOverlay
             Bar(Left+4,NY+115,39*Level,1,Fade(White,.44f*Pulse));
         }
         Label(State,NX,NY+70,19,Ready ? Lime : White,true);
-        Label(FString::Printf(TEXT("%d / %d"),Charges,int32(FM4Dynamics::NitroCapacity)),
+        Label(Car.large?FString::Printf(TEXT("%.0f%%"),Car.fuel*100./3.):FString::Printf(TEXT("%d / 3"),Charges),
               NX-70,NY+122,20,White,true,TEXT("BlackItalic"));
         Scale=BaseScale;
     }
@@ -651,6 +652,7 @@ struct FOverlay
         Label(Route.City,377,71,17,Blue,true,TEXT("Bold"),70);
         Label(Timer(Mode.Race.Elapsed),55,125,49,Mode.Race.Truncated?Amber:White,false,TEXT("BlackItalic"));
         if(!Mode.Race.Eligible())Label(Mode.Race.Truncated?TEXT("计时异常 · 成绩无效"):TEXT("练习路段"),55,264,22,Amber);
+        else if(Mode.Trial.Best()>0)Label(FString(Mode.ShowGhost?TEXT("幽灵  /  "):TEXT("最佳  /  "))+Timer(Mode.Trial.Best()),55,264,22,Cyan);
         Bar(58,169,335,6,Fade(White,.29f));
         Bar(58,169,335*Progress,6,Lime);
         Label(FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),58,200,20,White);
@@ -670,13 +672,17 @@ struct FOverlay
         if(Mode.Track.IsTraining())Training(Mode);
         else TimeTrial(Mode);
         Dial(Mode);
-        if (Car.drift || Car.mini>0 || Car.window>0) {
+        if(Car.wipeout>0||Car.impactCooldown>0){
+            const TCHAR* Note=Car.wipeout>0?TEXT("失控   /   R 复位"):Car.impact==FM4Dynamics::Brush?
+                TEXT("擦碰"):Car.impact==FM4Dynamics::SideHit?TEXT("侧撞"):TEXT("正面碰撞");
+            Label(Note,W*.5f,H-106,26,Amber,true);
+        }else if (Car.drift || Car.mini>0 || Car.window>0) {
             FString Action;
             if (Car.SlideReady() || Car.window>0)
                 Action=Car.WaitingForGas() ? TEXT("再按 W / ↑    小喷") : TEXT("松开再按 W / ↑    小喷");
             else if (Car.mini>0)
                 Action=Car.chain>1 ? FString::Printf(TEXT("%d 连喷"),Car.chain) : FString(TEXT("小喷"));
-            else Action=TEXT("漂移中");
+            else Action=TEXT("漂移中   /   补油控角");
             Bar(W*.5f-155,H-130,310,49,Fade(Navy,.84f),10);
             Label(Action,W*.5f,H-106,22,Lime,true);
         }
@@ -703,14 +709,14 @@ struct FOverlay
             static const FHelpRow Rows[]={
                 {TEXT("1  /  2  /  3  /  4  /  5"),TEXT("1–4 计时赛，5 训练场，赛前 ← / → 切换")},
                 {TEXT("↑ ↓ ← →   /   WASD"),TEXT("加速、左右转向，刹停后按住 S / ↓ 倒车")},
-                {TEXT("Shift  +  A / D  或  ← / →"),TEXT("起漂，反打可提前收车")},
-                {TEXT("W  /  ↑"),TEXT("漂移中松开再按即可小喷，无需反打")},
-                {TEXT("Ctrl  /  C"),TEXT("氮气最多储存 3 格，按一次消耗 1 格")},
-                {TEXT("氮气加速中漂移"),TEXT("本段再集满 1 格，自动续喷 2.5 秒")},
+                {TEXT("Shift  +  A / D  或  ← / →"),TEXT("起漂，反打收车，空格手刹")},
+                {TEXT("W  /  ↑"),TEXT("大角度补油续漂，回正补油小喷")},
+                {TEXT("Ctrl  /  C"),TEXT("三格点按，大瓶按住，松开保留")},
+                {TEXT("轻刹  /  快速反向"),TEXT("入弯起漂，抓地或漂移过弯集气")},
                 {TEXT("F1  /  F2  /  F3  /  F4"),TEXT("直线测试、环线、绕桩、定圆")},
                 {TEXT("X   /   V"),TEXT("切换悬挂  /  切换视距")},
                 {TEXT("T"),TEXT("计时赛跳至练习点，训练场切换练习区")},
-                {TEXT("R   /   M"),TEXT("重新开始  /  开关声音")},
+                {TEXT("R   /   M   /   G"),TEXT("复位、声音、幽灵车")},
                 {TEXT("Esc  /  P"),TEXT("暂停或继续")},
                 {TEXT("Q"),TEXT("暂停或完赛时退出游戏")}
             };
@@ -733,7 +739,9 @@ struct FOverlay
             Label(Mode.Track.IsTraining()?FString::Printf(TEXT("已行驶 %.2f KM"),Mode.DistanceDriven*.001):
                 FString::Printf(TEXT("%.2f  /  %.2f KM"),Mode.S*.001,Mode.Track.Length()*.001),
                 L+637,Y+343,23,White,true,TEXT("BlackItalic"));
-            if(Mode.Race.Truncated)
+            if(Mode.Trial.writeError)Label(TEXT("个人最佳写入失败"),L+64,Y+416,21,Amber);
+            else if(Mode.Trial.improved)Label(TEXT("刷新个人最佳 · 已保存幽灵车"),L+64,Y+416,21,Lime);
+            else if(Mode.Race.Truncated)
                 Label(FString::Printf(TEXT("成绩无效    /    模拟超时 %d 次，丢失 %.1f ms"),Mode.Race.Truncated,Mode.Race.Lost*1000),L+64,Y+416,21,Amber);
             else Label(Mode.Race.Practice?TEXT("练习路段    /    不计成绩"):Mode.Assisted?TEXT("含加速辅助"):TEXT("加速用时"),L+64,Y+416,21,Blue);
             const int32 Targets[]={100,200,290};
@@ -762,7 +770,8 @@ void ARushHUD::DrawHUD()
     const ARushMode* Mode=GetWorld()->GetAuthGameMode<ARushMode>();
     if (!Mode) return;
     RushScreen::FOverlay Layout(Canvas);
-    if (Mode->Menu.Open) Layout.Graphics(*Mode);
+    if(Mode->Menu.InGarage)Layout.Garage(*Mode);
+    else if (Mode->Menu.Open) Layout.Graphics(*Mode);
     else if (Mode->ShowHelp || Mode->Paused || Mode->Done) Layout.Sheet(*Mode);
     else if (Mode->Ready) Layout.Intro(*Mode);
     else if(!FParse::Param(FCommandLine::Get(),TEXT("ZJClean"))) Layout.Telemetry(*Mode);

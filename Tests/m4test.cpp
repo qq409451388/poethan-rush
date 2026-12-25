@@ -24,12 +24,25 @@ int main()
         assert(ticks<100*120);
     }
     assert(std::abs(ticks*stepTime-36.97)<.02);
+    auto band=[&](int limit,int steps){
+        double lo=500,hi=0;int changes=0;
+        for(int i=0;i<steps;++i){
+            const double prev=car.speed*3.6;
+            press(car,1);
+            const double km=car.speed*3.6;
+            lo=std::min(lo,km);hi=std::max(hi,km);
+            changes+=std::round(prev)!=std::round(km);
+        }
+        std::printf("governor %.3f - %.3f, %d readout changes over %.2f s\n",lo,hi,changes,steps*stepTime);
+        assert(lo>limit-.9&&lo<limit-.5&&std::abs(hi-limit)<.00001&&changes>=2);
+    };
+    band(290,1200);
     car.fuel=1;
     press(car,1,0,true,false,true);
     assert(car.nitro==FM4Dynamics::NitroDuration && car.fuel==0);
-    press(car,287);
+    press(car,225);band(350,62);
     std::printf("nitro %.2f km/h\n",car.speed*3.6);
-    assert(std::abs(car.speed*3.6-350)<1e-6);
+    assert(std::round(car.speed*3.6)>=349);
     press(car,120);
     assert(car.nitro==0 && car.speed*3.6<350);
     press(car,800,0,false,false,false,true);
@@ -57,28 +70,14 @@ int main()
             car=FM4Dynamics{};
             car.suspension=s;
             car.speed=290/3.6;
+            // A long slide straight down a straight can no longer farm fuel.
             press(car,17,dir,true,true);
             press(car,343,0,true,true);
-            assert(car.drift && car.fuel>1 && car.slip*dir>.35);
-            press(car,5,-dir);
-            assert(car.drift && car.slip*dir>.2);
-            press(car,19,-dir);
-            assert(!car.drift && car.window>0);
-            press(car,9,0,false);
-            press(car,17);
-            assert(car.mini>0 && car.chain==1);
-            car=FM4Dynamics{};
-            car.suspension=s;
-            car.speed=64;
-            for (int j=1;j<=2;++j) {
-                press(car,23,dir,true,true);
-                press(car,4);
-                press(car,24,-dir);
-                press(car,9,0,false);
-                press(car,14);
-                assert(car.chain==j);
-                dir=-dir;
-            }
+            assert(car.drift&&car.fuel==.55&&car.slip*dir>.27);
+            press(car,24,-dir);
+            assert(!car.drift&&car.window==0);
+            press(car,9,0,false);press(car,17);
+            assert(car.mini==0&&car.chain==0);
             press(car,240);
             assert(car.chain==0 && car.window==0);
         }

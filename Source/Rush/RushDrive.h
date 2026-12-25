@@ -7,6 +7,7 @@
 #include "RaceSession.h"
 #include "M4Dynamics.h"
 #include "TrainingGround.h"
+#include "TimeTrial.h"
 #include "RushDrive.generated.h"
 
 class ACameraActor;
@@ -25,6 +26,16 @@ public:
     virtual void StartPlay() override;
     virtual void Tick(float DeltaSeconds) override;
     FM4Dynamics Car;
+    FTimeTrial Trial;
+    FString TrialPath;
+    bool ShowGhost=true;
+    UStaticMeshComponent* Ghost[5]={};
+    UMaterialInstanceDynamic *GhostColor=nullptr,*GhostTrim=nullptr;
+    UPROPERTY(Transient) TObjectPtr<UMaterialInstanceDynamic> Edges;
+    void ReviewGhost();
+    void StartTrial();
+    void UpdateTrial();
+    void DrawGhost();
     FRushTrack Track;
     double S=0,Side=0,MaxKmh=0,Split[3]={},UiTime=0,Hit=0;
     bool Ready=true,Paused=false,Done=false,Far=false,Muted=false,ShowHelp=false,Assisted=false;

@@ -4,12 +4,37 @@ from html import escape
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'outputs'
+
+
+def driving_clips(target):
+    frames = target / 'videos/frames'
+    encoder = shutil.which('ffmpeg')
+    for name, start, stop in [('speed', 240, 405), ('bend', 510, 856)]:
+        files = [frames / f'{name}-{i:03d}.png' for i in range(start, stop, 3)]
+        if not all(p.is_file() and p.stat().st_size for p in files):
+            raise SystemExit(f'连续截图缺帧，请检查 {frames}')
+        if not encoder:
+            print('未安装 ffmpeg，保留连续 PNG 序列。')
+            continue
+        out = target / 'videos' / (name + '.mp4')
+        # The scripted drive steps twice at 120 Hz per rendered frame and
+        # captures every third frame. Only encode, never synthesize frames.
+        with subprocess.Popen([encoder, '-v', 'error', '-n', '-f', 'image2pipe',
+                '-framerate', '20', '-c:v', 'png', '-i', 'pipe:0', '-an', '-c:v', 'libx264',
+                '-crf', '14', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(out)],
+                stdin=subprocess.PIPE) as process:
+            for image in files:
+                process.stdin.write(image.read_bytes())
+            process.stdin.close()
+            if process.wait():
+                raise SystemExit(f'编码失败，请检查 {out}')
 
 
 def capture(period, mode='screenshots'):
@@ -29,7 +54,12 @@ def capture(period, mode='screenshots'):
     version = re.search(r'^ProjectVersion=(\d+\.\d+\.\d+)\+', config, re.M).group(1)
     target = OUTPUT / version
     dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics'}
-    screens = target / dirs[mode] / period
+    driving = mode == 'driving'
+    if driving and period != 'night':
+        raise SystemExit('驾驶演示使用默认夜景。')
+    screens = target / 'screenshots' if driving else target / dirs[mode] / period
+    if driving and any((target / 'videos').rglob('*.png')):
+        raise SystemExit('请先归档原有驾驶演示。')
     if any(screens.glob('*.png')):
         raise SystemExit(f'已存在截图，请先归档再重拍：{screens}')
     log = target / 'logs' / (('' if mode=='screenshots' else mode+'-') + period + '.log')
@@ -39,6 +69,9 @@ def capture(period, mode='screenshots'):
             '-NoScreenMessages', '-NoP4', '-NoCrashDialog', '-windowed', '-ResX=1600',
             '-ResY=900', '-ForceRes', '-CustomConfig=Extreme', '-ZJClean', '-RushCheck=5',
             '-DisablePlugins=ModelContextProtocol,AndroidFileServer', '-stdout', '-FullStdOutLogOutput']
+    if driving:
+        args.remove('-ZJClean')
+        args[args.index('-RushCheck=5')] = '-RushCheck=6'
     if mode=='sequence':
         args.append('-ZJDense')
     if mode=='diagnostics':
@@ -48,7 +81,11 @@ def capture(period, mode='screenshots'):
     with log.open('wb') as output:
         subprocess.run(args, cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, check=True)
     images = list(screens.glob('*.png'))
-    if mode=='sequence':
+    if driving:
+        valid = len(images) == 12 and 'Review ghost round trip' in log.read_text(errors='replace')
+        if valid:
+            driving_clips(target)
+    elif mode=='sequence':
         found = {int(i.name.split('-')[0]) for i in images}
         valid = set(range(156,513,4)).issubset(found)
     else:
@@ -99,8 +136,8 @@ def section(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--capture', choices=['day','night'], help='先静音离屏采集中街极致档')
-    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics'],default='screenshots',
-                        help='同机位截图、每四帧一次连续采样或固定 4240 米渲染分层')
+    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics','driving'],default='screenshots',
+                        help='同机位截图、每四帧一次连续采样、固定 4240 米渲染分层或驾驶演示')
     args = parser.parse_args()
     if args.capture:
         capture(args.capture,args.mode)

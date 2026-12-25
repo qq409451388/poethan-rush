@@ -1,10 +1,10 @@
 # RUSH · 疾速环线
 
-M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。主菜单支持鼠标选择赛道、练习、开始驾驶和画质设置。[G02 / A02 实机审查](Docs/Zhongjie-10.md) · [四档画质及首版样板](Docs/Zhongjie-08.md) · [计时有效性与输入规则](Docs/Session-09.md)。
+M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。主菜单支持鼠标选择赛道、练习、车库调校、开始驾驶和画质设置。[0.1.11 驾驶与计时](Docs/Driving-11.md) · [G02 / A02 实机审查](Docs/Zhongjie-10.md) · [四档画质及首版样板](Docs/Zhongjie-08.md) · [计时有效性与输入规则](Docs/Session-09.md)。
 
 **按 5 进入训练场，F1 直达直线起点。** 按住 W，左侧显示 0–100、100–200、400 米用时和冲线速度。详见[训练场操作](Docs/Playtest-07.md)和[驾驶设计与版本计划](Docs/DrivingDesign.md)。
 
-![沈阳中街连续第四段喷射实机](Docs/Images/renewal.png)
+[历史画面 · 06 版中街续喷](Docs/Images/renewal.png)
 
 ## 快速开始
 
@@ -21,17 +21,19 @@ M4 自由练车与单人计时赛车，Unreal Engine 5.9 C++ 主工程。主菜�
 
 编译当前 RushEditor 后，`python3 Tools/outputs.py --capture night` 或 `--capture day` 会使用极致档静音离屏采集中街主菜单、设置页及七处驾驶镜头，自动退出。已有同版本同时段的截图时会停止，避免覆盖。回放为固定步长，不能用它验收实时帧率或键盘手感。
 
-## 试一段连喷（沿用 06 版规则）
+## 试一趟长漂
 
-按 **4** 选择沈阳，再按 **T** 到中街西口，获得三层练习氮气。按住 **W**，点一下 **C** 或 **Ctrl**，交替轻按方向和 **Shift** 漂移。喷射每段 2.5 秒。蓝绿色进度积满一层时显示「续喷就绪」，当前喷射结束后自动接上。新积累足够就可以一直延续。长按按键不会连续消耗之前存好的层数。单独的小喷仍然用漂移中松 W 再按 W 触发。
+主菜单点「车库调校」选择均衡运动，去妙峰山按方向和 Shift 起漂。松油再给油可以维持角度，反打回正后按提示补油接小喷。有效过弯集气，直道左右摆动不再续喷。三格按 C 或 Ctrl 用一格，大瓶按住喷射。正式完赛后再跑同配置可挑战个人最佳，G 切换幽灵车。详见[当版玩法与复核](Docs/Driving-11.md)。
 
-[试玩操作](Docs/Playtest-06.txt) · [05 对照说明](Docs/Playtest-05.txt) · [开发计划和五条北京新图待办](Docs/Roadmap.md) · [早期计划及归档](History/README.md)
+[06 历史操作](Docs/Playtest-06.txt) · [05 对照说明](Docs/Playtest-05.txt) · [开发计划和五条北京新图待办](Docs/Roadmap.md) · [早期计划及归档](History/README.md)
 
 ## 项目导航
 
 | 目录或文件 | 用途 |
 | --- | --- |
-| [M4Dynamics.h](Source/Rush/M4Dynamics.h) | 固定 120 Hz 的车辆动力、悬挂、漂移、小喷和氮气 |
+| [M4Dynamics.h](Source/Rush/M4Dynamics.h) | 固定 120 Hz 的车辆动力、悬挂、漂移和小喷 |
+| [VehicleConfig.h](Source/Rush/VehicleConfig.h) · [NitroSystem.h](Source/Rush/NitroSystem.h) | 前后轴、驾驶辅助、预设与氮气收支 |
+| [RushTrial.cpp](Source/Rush/RushTrial.cpp) | 个人最佳存取和幽灵回放 |
 | [Training07.inl](Source/Rush/Training07.inl) | 训练场、环线和各练习区的场景 |
 | [TrainingGround.h](Source/Rush/TrainingGround.h) | 场地坐标、练习点和直线计时 |
 | [RushMotion.h](Source/Rush/RushMotion.h) | 训练场自由移动、计时赛里程和边界处理 |

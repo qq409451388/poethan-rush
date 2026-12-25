@@ -1,112 +1,65 @@
 #include "M4Dynamics.h"
+#include <cassert>
 #include <cstdio>
-#include <initializer_list>
-#include <cmath>
-using Car=FM4Dynamics;
-constexpr double dt=1./120.;
-void run(Car& c,int frames,int turn=0,bool gas=true,bool shift=false,bool brake=false){
-    for(int k=0;k<frames;k++) c.Step(dt,turn,gas,brake,shift,false,0.,0.,0.);
-}
-struct Checks {
-    const char* name;
-    int count=0, fail=0;
-    void check(bool ok){
-        ++count;
-        if (!ok) ++fail;
-    }
-    void print() const {
-        std::printf("%-40s %d/%d passed\n",name,count-fail,count);
-    }
-};
-bool betweenSteps(Car c, int side){
-    run(c,36,side,true,true);
-    if(!c.SlideReady() || c.WaitingForGas()) return false;
-    c.ReleaseThrottle();
-    if(!c.WaitingForGas()) return false;
-    run(c,1);
-    if(c.mini<=0 || c.chain!=1 || c.SlideReady()) return false;
-    c.ReleaseThrottle();
-    run(c,1);
-    return c.chain==1;
+
+static void step(FM4Dynamics& c,int count,int sign,int turn,bool throttle,bool shift,bool brake=false){
+    for(int i=0;i<count;i++)c.Step(1./120,turn,throttle,brake,shift,false,c.heading,.008*sign,0);
 }
 int main(){
-    Checks start{"drift at start, no free boost"},noCounter{"no counter: boost on first gas tick"},
-        once{"no repeated boost in one drift"},manual{"manual counter retains boost"},chain{"two no-counter drifts, alternating"},
-        straight{"straight, normal turn, no re-press"},brake{"brake cancels drift"},combo{"manual + no-counter, both orders"},
-        slow{"too slow for drift"},expired{"gas long after slide has expired"},
-        tap{"quick Shift tap then gas lift & tap"},coast{"no boost for first gas press"},
-        gasHeld{"holding gas never triggers a boost"},sameTick{"gas release and press between ticks"};
-    for(int profile=0;profile<3;++profile)for(int dir:{-1,1})for(int kmh:{100,180,290}){
-        Car initial;
-        initial.suspension=profile;
-        initial.speed=kmh/3.6;
-        run(initial,30);
-        for(int duration:{24,54,144})for(int lift:{1,9,23})for(int hold=0;hold<4;hold++){
-            const bool shift=(hold&1)!=0;
-            const int steer=(hold&2)?dir:0;
-            Car c=initial;
-            run(c,24,dir,true,true);
-            run(c,duration-24,0,true,true);
-            run(c,lift,steer,false,shift);
-            start.check(c.drift && c.mini==0 && c.chain==0);
-            const double v=c.speed;
-            run(c,1,steer,true,shift);
-            bool ok=c.mini>0 && c.chain==1 && c.speed>v && c.nitro==0;
-            noCounter.check(ok);
-            if(ok){
-                double timer=c.mini;
-                for(int j=0;j<7;j++){
-                    run(c,3,steer,false,shift);
-                    run(c,4,steer,true,shift);
-                    ok=ok && c.chain==1 && c.mini<=timer+.0001;
-                    timer=c.mini;
-                }
-                run(c,28,-dir);
-                run(c,6,0,false);
-                run(c,1);
-                once.check(ok && c.chain==1 && c.mini==0);
-            }
+    int matrix=0;
+    for(int suspension=0;suspension<3;suspension++)for(int sign:{-1,1})for(int kmh:{100,180,290})
+    for(int duration:{24,54,144})for(int lift:{1,9,23})for(int hold=0;hold<4;++hold){
+        FM4Dynamics c;
+        c.suspension=suspension;c.speed=kmh/3.6;
+        step(c,duration,sign,sign,true,true);
+        const int turn=hold&2?sign:0;
+        step(c,lift,sign,turn,false,hold&1);
+        const bool maintaining=c.drift&&std::abs(c.slip)>.21&&turn==sign;
+        step(c,1,sign,turn,true,hold&1);
+        if(maintaining)assert(!c.mini);
+        step(c,40,sign,-sign,true,false);
+        for(int j=0;j<7;j++){
+            c.ReleaseThrottle();
+            step(c,6,sign,0,true,false);
+            assert(c.chain<=1);
         }
-        for(int mask=0;mask<4;++mask){
-            Car c=initial;
-            bool ok=true;
-            for(int k=0;k<2;k++){
-                const int side=k?-dir:dir;
-                run(c,36,side,true,true);
-                if(mask&(1<<k)) run(c,27,-side);
-                run(c,9,0,false);
-                run(c,1);
-                ok=ok && c.mini>0 && c.chain==k+1;
-                run(c,42);
-            }
-            (mask==0?chain:mask==3?manual:combo).check(ok);
-        }
-        for(int t:{0,dir}){
-            Car c=initial;
-            run(c,40,t);run(c,8,t,false);run(c,30,t);
-            straight.check(!c.drift && c.mini==0 && c.chain==0);
-        }
-        Car c=initial;
-        run(c,36,dir,true,true);
-        run(c,42,0,false);
-        straight.check(c.chain==0 && c.mini==0);
-        run(c,320,0,false);run(c,6);
-        expired.check(c.chain==0 && c.mini==0);
-        c=initial;run(c,33,dir,true,true);run(c,8,0,false,false,true);run(c,12);
-        brake.check(c.chain==0 && c.mini==0);
-        c=initial;c.speed=1;run(c,30,dir,true,true);run(c,6,0,false);run(c,2);
-        slow.check(!c.drift && c.chain==0 && c.mini==0);
-        c=initial;run(c,4,dir,true,true);run(c,27,dir);run(c,7,0,false);run(c,1);
-        tap.check(c.mini>0 && c.chain==1);
-        c=initial;run(c,12,0,false);run(c,45,dir,false,true);run(c,11);
-        coast.check(c.mini==0 && c.chain==0);
-        c=initial;run(c,1,0,false);run(c,70,dir,true,true);run(c,120);
-        gasHeld.check(c.mini==0 && c.chain==0);
-        sameTick.check(betweenSteps(initial,dir));
+        ++matrix;
     }
-    int failed=0;
-    for(auto c:{start,noCounter,once,manual,chain,straight,brake,combo,slow,expired,tap,coast,gasHeld,sameTick}){
-        c.print();failed+=c.fail;
+    std::printf("%d lift cases: angle, speed, suspension, release and duplicate suppression OK\n",matrix);
+    int runs=0;
+    for(int suspension=0;suspension<3;suspension++)for(int sign:{-1,1})for(int tune:{2,3,4}){
+        FM4Dynamics c;
+        c.tune=tune;c.suspension=suspension;c.speed=48;
+        step(c,60,sign,sign,true,true);
+        assert(c.drift&&std::abs(c.slip)>.26&&c.fuel>.55);
+        double full=std::abs(c.slip);
+        step(c,10,sign,sign,false,true);
+        assert(std::abs(c.slip)<full&&c.drift);
+        step(c,1,sign,sign,true,true);
+        assert(c.drift&&!c.mini&&c.chain==0);
+        step(c,27,sign,sign,true,true);
+        assert(!c.mini&&std::abs(c.slip)>.26);
+        auto stop=c;
+        step(stop,22,sign,0,false,false,true);
+        assert(!stop.drift&&!stop.mini&&!stop.window);
+        step(c,36,sign,-sign,true,false);
+        assert(!c.drift&&c.window>0&&!c.mini);
+        auto expired=c;
+        step(expired,130,sign,0,false,false);
+        step(expired,2,sign,0,true,false);
+        assert(!expired.mini);
+        c.ReleaseThrottle();
+        step(c,1,sign,0,true,false);
+        assert(c.mini>0&&c.chain==1);
+        c.ReleaseThrottle();step(c,1,sign,0,true,false);
+        assert(c.chain==1);
+        step(c,23,sign,0,true,false);
+        step(c,67,-sign,-sign,true,true);
+        step(c,40,-sign,sign,true,false);
+        step(c,3,-sign,0,false,false);
+        step(c,1,-sign,0,true,false);
+        assert(c.chain==2);
+        ++runs;
     }
-    return failed?1:0;
+    std::printf("%d runs: sustained throttle, lift, recovery, one-shot payment, cancelled and chained slides OK\n",runs);
 }

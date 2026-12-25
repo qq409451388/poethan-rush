@@ -54,6 +54,37 @@ void FRushMenu::Save()
     }
 }
 
+static FString SetupFile(){return FPaths::ProjectSavedDir()/TEXT("RushTuning.txt");}
+
+void FRushMenu::LoadTuning(FVehicleConfig& Vehicle,bool& Show)
+{
+    FString Value;
+    int32 K=0;
+    if(FFileHelper::LoadFileToString(Value,*SetupFile())&&LexTryParseString(K,*Value)&&K>=0&&K<1440){
+        Vehicle=FVehicleConfig::Decode(K/2);
+        Show=(K%2)!=0;
+    }
+}
+
+bool FRushMenu::SaveTuning()
+{
+    WriteError=!FFileHelper::SaveStringToFile(FString::FromInt(Draft.Key()*2+int(DraftGhost)),*SetupFile());
+    return !WriteError;
+}
+
+void FRushMenu::Cycle(int32 Action)
+{
+    switch(Action){
+        case Tune:Draft.tune=(Draft.tune+1)%5;break;
+        case Drive:Draft.drive=(Draft.drive+1)%4;break;
+        case Aid:Draft.aid=(Draft.aid+1)%3;break;
+        case Spring:Draft.suspension=(Draft.suspension+1)%3;break;
+        case Bottle:Draft.large=!Draft.large;break;
+        case Abs:Draft.absOn=!Draft.absOn;break;
+        case Ghost:DraftGhost=!DraftGhost;break;
+    }
+}
+
 void ARushMode::MenuInput(APlayerController* PC)
 {
     using UI=FRushMenu;
@@ -75,19 +106,35 @@ void ARushMode::MenuInput(APlayerController* PC)
     auto Check=[&](int32 Action){
         if(UI::Bounds(Action,W/Scale,H/Scale).IsInside(FVector2D(X/Scale,Y/Scale)))Menu.Hover=Action;
     };
-    if(Menu.Open){
+    if(Menu.InGarage){
+        for(int I=UI::Tune;I<=UI::Ghost;++I)Check(I);
+        Check(UI::Back);Check(UI::Apply);
+    }else if(Menu.Open){
         for(int I=UI::Back;I<=UI::Apply;++I)Check(I);
     }else if(ShowHelp)Check(UI::Back);
     else if(Done||Paused){Check(UI::Resume);Check(UI::Reset);Check(UI::SheetQuit);}
     else {
         for(int I=0;I<=UI::Quit;++I)Check(I);
-        Check(UI::Practice);
+        Check(UI::Practice);Check(UI::Garage);
     }
     const int32 Action=Menu.Hover;
     if(Action==UI::None||!PC->WasInputKeyJustPressed(EKeys::LeftMouseButton))return;
+    if(Menu.InGarage){
+        if(Action==UI::Back)Menu.InGarage=false;
+        else if(Action==UI::Apply){
+            if(Menu.SaveTuning()){
+                static_cast<FVehicleConfig&>(Car)=Menu.Draft;
+                ShowGhost=Menu.DraftGhost;
+                Menu.InGarage=false;
+                ResetCar();
+            }
+        }else Menu.Cycle(Action);
+        return;
+    }
     if(Action<UI::Start)ChangeCourse(Action);
     else if(Action>=UI::Balanced&&Action<=UI::Extreme)Menu.Pending=Action;
     else switch(Action){
+        case UI::Garage:Menu.Draft=Car;Menu.DraftGhost=ShowGhost;Menu.WriteError=false;Menu.InGarage=true;break;
         case UI::Start:Ready=false;break;
         case UI::Help:ShowHelp=true;break;
         case UI::Settings:Menu.Open=true;Menu.Pending=Menu.Saved;Menu.WriteError=false;break;
