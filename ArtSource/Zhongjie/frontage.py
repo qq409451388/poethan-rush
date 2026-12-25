@@ -136,24 +136,7 @@ def drains(p,x,h):
         p.box('Steel',x,-.087,k,.036,.174,.041)
 
 def detail(p,g,num,w,n,roof,text,letters):
-    if num==2:
-        arcade(p,w,n,2)
-        blade(p,letters,text,6.36,7.3,'Jade',.93)
-    if num in (3,22):
-        gallery(p,w,n,num==22)
-        if num==3:blade(p,letters,text[-2:],-6,6.1,'Wine',.76)
-    if num==13:
-        for x in (-9.67,0.,9.67):
-            for j in range(3):oriel(p,g,x,4.79+3.47*j,1.92,2.985,'Iron')
-        for x in (-12.08,-7.25,-2.415,2.415,7.25,12.08):
-            p.box('Stone',x,-.204,9.9,.41,.53,12.02)
-            p.box('Lime',x,-.31,16.07,.58,.69,.41)
-        blade(p,letters,text,-12.78,7.57,'Wine',.98)
-        for j in range(18):
-            x=(j-8.5)*.56
-            p.pipe('Iron',(x,0,3.88),(x,-2.14,3.36),.033)
-            if j<17:g.face('Glass',[(x,-2.14,3.36),(x+.56,-2.14,3.36),(x+.56,0,3.88),(x,0,3.88)])
-        p.box('Bronze',0,-2.14,3.352,9.62,.13,.153)
+    if num==22:gallery(p,w,n,True)
     for d in (-1,1):drains(p,d*(w/2-.188),roof)
 
 def districts(p,g,num,w,roof,text,letters):
@@ -175,36 +158,6 @@ def districts(p,g,num,w,roof,text,letters):
                 p.box('Stone',a+(j-2)*.423,-.5,(z+3.49)*.5,.4,1.04,z-3.49)
                 p.box('Bronze',a+(j-2)*.423,-1.08,(z+4.71)*.5,.101,.135,z-4.71)
         if num==5:blade(p,letters,text,-w*.38,8.32,'Wine',1.21)
-    if num==9:
-        # Folded department store facade, bronze fins shading the glass.
-        for i in range(23):
-            x=(i-11)*1.5
-            y=-.52-.73*(1+sin(i*.52))
-            p.profile('Bronze',[(x-.054,0),(x-.042,y),(x+.075,y),(x+.054,0)],4.89,roof+.83)
-            if i:
-                prev=-.52-.73*(1+sin((i-1)*.52))
-                for j in range(5):
-                    z=4.9+j*4.1
-                    g.face('Glass',[(x-1.5,prev,z),(x,y,z),(x,y,z+3.9),(x-1.5,prev,z+3.9)])
-                    p.pipe('Steel',(x-1.5,prev,z),(x,y,z),.085)
-    if num in (4,14):
-        # Recessed crown, fluted masonry at the corner and angled glazed bays.
-        side=1 if num==4 else -1
-        a=side*(w/2-2.36)
-        oriel(p,g,a,4.88,1.65,3.39,'Bronze')
-        for j in range(9):
-            x=a+(j-4)*.39
-            h=roof+.53+cos((j-4)*.32)*2.38
-            p.box('Stone',x,-.28,(h+8.5)*.5,.345,.7,h-8.5)
-            p.pipe('Bronze',(x,-.63,8.53),(x,-.63,h),.039)
-        if num==14:
-            p.pipe('Iron',(a,0,6.48),(a,-1.94,6.48),.08)
-            p.pipe('Bronze',(a-.16,-1.94,6.48),(a+.16,-1.94,6.48),.94,n=48)
-            p.pipe('Clock',(a-.171,-1.94,6.48),(a+.171,-1.94,6.48),.84,n=48)
-            for j in range(12):
-                def pt(t):return (a-.19,-1.94+t*sin(j*pi/6),6.48+t*cos(j*pi/6))
-                p.pipe('Iron',pt(.65),pt(.78),.032)
-            for h,v in ((-.34,.27),(.48,.42)):p.pipe('Iron',(a-.201,-1.94,6.48),(a-.201,-1.94+h,6.48+v),.043)
     if num in (1,8,15,19,23,26):
         for i in (-1,1):
             x=i*(w*.5-.51)

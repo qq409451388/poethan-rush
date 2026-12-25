@@ -6,7 +6,7 @@ meshes=json.loads((cache/'mesh_report.json').read_text()) if selection else {}
 def mesh(path,override=None):
     n=path.stem
     if selection and n not in selection:return
-    dense=n.startswith(('SM_Block','SM_Tree','SM_Skyline','tree_small_02','SM_Hydrant','SM_Grass','SM_Grate'))
+    dense=n.startswith(('SM_Block','SM_ReadingWalk','SM_TailorWalk','SM_Tree','SM_Skyline','tree_small_02','SM_Hydrant','SM_Grass','SM_Grate'))
     sm=ingest(path,dense)
     slots=[]
     for index,slot in enumerate(sm.static_materials):

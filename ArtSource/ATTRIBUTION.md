@@ -33,3 +33,11 @@ Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 | [Fire Hydrant](https://polyhaven.com/a/fire_hydrant) | Gonçalo Felício | 从双样本 FBX 选取一组完整栓体、栓帽和链条，沿用原 UV |
 
 [商务部中街立面修缮记录](https://ltfzs.mofcom.gov.cn/bxjgzyts/dfdt/art/2020/art_653d7aa0bce14828aecec884f48f5a1b.html)和[国际在线辽宁中街报道](https://ln.cri.cn/2021-05-06/5780d56a-fe4a-2072-1d2e-13db92b4a491.html)仅用于理解老字号、不同年代建筑和商业街肌理。没有导入报道照片、地图或第三方建筑模型。沿街字号、店面、橱窗、挑檐、窗廊、排水和街区布局由项目脚本制作。竖招沿用项目已有 Noto Sans SC 字形。
+
+## 沈阳中街 G03 / A03 候选
+
+以 c838939 的 [Poly Haven CC0 锁定清单](Zhongjie/sources.json)为源版本，沿用扫描的颜色、DX 法线、ARM、HDRI、树木与街具。未新增外部模型下载或照片贴片。原始文件哈希由 `fetch.py` 和 `verify.py` 核对。自制模块版本为本分支提交，按 [重建说明](../Docs/Zhongjie-G03.md) 导出。
+
+- `courts.py` 定义六栋独立剖面、楼板、幕墙、楼梯、雨棚、路边服务设施和屋面，复用 `frontage.py` 自制拱券、木廊、凸窗和项目已有字号。
+- `shops.py` 和 `pavement.py` 制作店内商品、装订机、布架、阅读桌、相机、表柜、影院柜台、过街设施、书箱、静置自行车和布车。自行车没有运动、交通或碰撞逻辑。
+- `model.py` 的垂枝树为原创几何，使用原有树皮扫描。地面和建筑扫描仍按米制 UV 采样。

@@ -56,10 +56,13 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 #include "ZhongjieLight.inl"
 void ARushMode::BuildScene(){
     Scenery=Empty(GetWorld());
-    Track.Build(Scenery);
+    bZhongjieReady=Track.Build(Scenery);
+    NextPrestream=0.;
+    if(Track.Id==3&&Zhongjie::Profile())
+        UE_LOG(LogTemp,Display,TEXT("ZJ scene ready=%d legacy lamps=%d"),int(bZhongjieReady),int(!bZhongjieReady));
     if(!Track.IsTraining())Ambient05(*this,true);
     const bool North=Track.Id==3, Night=Track.Id==0||North, Autumn=Track.Id==2;
-    const bool Extreme=North&&Zhongjie::Profile();
+    const bool Extreme=bZhongjieReady;
     if(!View)View=GetWorld()->SpawnActor<ACameraActor>();
     auto* C=View->GetCameraComponent();
     C->bConstrainAspectRatio=false;
@@ -105,9 +108,10 @@ void ARushMode::BuildScene(){
     Fog->SetVolumetricFogScatteringDistribution(.43f);
     Fog->SetStartDistance(Autumn?1600.f:2400.f);Fog->SetFogMaxOpacity(.93f);
     Fog->SetFogCutoffDistance(265000);Fog->RegisterComponent();
-    Horizon=Mesh(Scenery,North?TEXT("/Game/RushArt/Northern05.Northern05"):Night?TEXT("/Game/RushArt/Dusk04.Dusk04"):
+    Horizon=nullptr;
+    if(!Extreme){
+        Horizon=Mesh(Scenery,North?TEXT("/Game/RushArt/Northern05.Northern05"):Night?TEXT("/Game/RushArt/Dusk04.Dusk04"):
         Autumn?TEXT("/Game/RushArt/PeakSky04.PeakSky04"):TEXT("/Game/RushArt/Sky.Sky"));
-    {
         TArray<FVector> P,N;TArray<int32> I;TArray<FVector2D> UV;
         constexpr int H=32,U=120;
         for(int j=0;j<=H;j++)for(int k=0;k<=U;k++){
@@ -127,7 +131,6 @@ void ARushMode::BuildScene(){
     Sky->SetLightColor(Night?FLinearColor(.53f,.65f,1.f):FLinearColor(.97f,.92f,.87f));
     Sky->SetCastShadows(false);
     if(Extreme){
-        Horizon->SetVisibility(false);
         NorthLight(Scenery,PP,Sun,Fog,Sky,Zhongjie::Day());
     }
     Sky->RegisterComponent();Sky->RecaptureSky();
@@ -170,10 +173,17 @@ void ARushMode::BuildScene(){
 }
 void ARushMode::Illuminate(){
     if(!Track.IsTraining())Ambient05(*this,false);
-    const bool Night=Track.Id==0||(Track.Id==3&&!(Zhongjie::Profile()&&Zhongjie::Day()));
+    const bool Night=Track.Id==0||(Track.Id==3&&!(bZhongjieReady&&Zhongjie::Day()));
+    // Beishi at the start uses the same custom-UV surfaces as the sample.
+    if(bZhongjieReady&&(S<185.||Zhongjie::Contains(S,425.))&&FPlatformTime::Seconds()>=NextPrestream){
+        TInlineComponentArray<UStaticMeshComponent*> Parts(Scenery);
+        for(auto* Part:Parts)
+            if(Part->ComponentHasTag(TEXT("ZJScans")))Part->PrestreamTextures(9.f,false);
+        NextPrestream=FPlatformTime::Seconds()+4.;
+    }
     if(!BackGlow)return;
     for(auto* Beam:Beams)Beam->SetVisibility(Night);
-    BackGlow->SetVisibility(!Zhongjie::Enabled(Track.Id)&&(Night||Car.braking));
+    BackGlow->SetVisibility(!bZhongjieReady&&(Night||Car.braking));
     BackGlow->SetIntensity(Car.braking?9.5f:1.55f);
     if(!Night)return;
     const int Block=FMath::FloorToInt((S-20.)/40.);
@@ -184,7 +194,7 @@ void ARushMode::Illuminate(){
         auto* Bulb=StreetLights[i];
         const int Dir=i%2?1:-1;
         const double At=20.+40.*n;
-        const bool District=Zhongjie::Enabled(Track.Id);
+        const bool District=bZhongjieReady;
         Bulb->SetVisibility(!(District&&Zhongjie::Contains(At)));
         if(District){
             // The two legacy lamp pairs at the approaches used to shine
@@ -194,6 +204,7 @@ void ARushMode::Illuminate(){
             Bulb->SetSourceRadius(Approach?24.f:13.f);
             Bulb->SetIntensity(Approach?340.f:635.f);
         }
+        if(!Bulb->IsVisible())continue;
         const bool Plaza=Track.Id==0&&At>7690&&At<8110;
         const double Y=Dir<0&&Plaza?-24.:Dir*(Track.Id==3?9.25:8.1);
         const FVector Lamp=Track.At(At,Y)+FVector(0,0,966);
@@ -202,10 +213,15 @@ void ARushMode::Illuminate(){
         if(Track.Id==3)Bulb->SetLightColor((At>8100.&&n%3)?FLinearColor(.53f,.72f,1.f):FLinearColor(1.f,.51f,.216f));
         else Bulb->SetLightColor(Plaza||(n/3)%3==1?FLinearColor(1.f,.515f,.22f):FLinearColor(.44f,.70f,1.f));
     }
+    if(TestMode==5&&Track.Id==3&&Zhongjie::Contains(S)){
+        int32 Visible=0;
+        for(auto* Bulb:StreetLights)Visible+=Bulb->IsVisible();
+        UE_LOG(LogTemp,Display,TEXT("ZJ lamps block=%d active=%d total=%d"),Block,Visible,StreetLights.Num());
+    }
 }
 void ARushMode::UpdateFinishes(){
     int32 Index=0;
-    const bool Sample=Zhongjie::Enabled(Track.Id);
+    const bool Sample=bZhongjieReady;
     for(auto* M:{Body,Wheel[0],Wheel[1],Wheel[2],Wheel[3]}){
         for(int32 I=0;I<M->GetNumMaterials();++I)M->SetMaterial(I,StandardPaint[Index++]);
         if(Sample)ZhongjieFinish(M);
@@ -215,7 +231,10 @@ void ARushMode::UpdateFinishes(){
             if(auto* Detail=Cast<UMaterialInstanceDynamic>(ChassisTrim->GetMaterial(I)))
                 Detail->SetScalarParameterValue(TEXT("Glow"),Sample?0.f:TrimGlow[I]);
     }
+    // In the district use the four wheel patches only. The chassis already
+    // casts a traced shadow and the old full-width contact doubles it.
     Contact->SetVisibility(!Sample);
+    if(TyreContact)TyreContact->SetVisibility(Sample);
     for(auto* Beam:Beams){
         Beam->SetCastShadows(Sample);
         Beam->SetIntensity(Sample?610.f:1680.f);
@@ -284,9 +303,10 @@ void ARushMode::BuildCar(){
     // Soft contact beneath the floor pan and four distinct contact patches.
     Contact=Mesh(Vehicle,TEXT("/Game/RushArt/Trail.Trail"));
     TArray<FVector> P;TArray<int32> Ind;TArray<FColor> Col;TArray<FVector2D> UV;
+    constexpr int32 Pts=36,IndicesPerPatch=Pts*3*6;
     for(int j=-1;j<4;j++){
         const double X=j<0?-11:j<2?143:-143,Y=j<0?0:(j%2?1:-1)*(j<2?79.06:81.84);
-        const int Base=P.Num(),Pts=36;
+        const int Base=P.Num();
         for(int b=0;b<=3;b++)for(int k=0;k<Pts;k++){
             const double A=k*2*UE_DOUBLE_PI/Pts,R=b==0?0.:b==1?.61:b==2?.83:1.;
             auto power=[](double v){return FMath::Sign(v)*FMath::Pow(FMath::Abs(v),.59);};
@@ -297,6 +317,10 @@ void ARushMode::BuildCar(){
     }
     Contact->CreateMeshSection(0,P,Ind,{},UV,Col,{},false);
     if(Zhongjie::Profile()){
+        TyreContact=Mesh(Vehicle,TEXT("/Game/RushArt/Trail.Trail"));
+        Ind.RemoveAt(0,IndicesPerPatch);
+        for(auto& C:Col)C.A=uint8(C.A*.52);
+        TyreContact->CreateMeshSection(0,P,Ind,{},UV,Col,{},false);
         for(auto* M:{Body,Wheel[0],Wheel[1],Wheel[2],Wheel[3]})
             for(int32 I=0;I<M->GetNumMaterials();++I)StandardPaint.Add(M->GetMaterial(I));
         UpdateFinishes();

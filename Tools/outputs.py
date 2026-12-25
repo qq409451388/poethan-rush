@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'outputs'
 
 
-def capture(period, mode='screenshots'):
+def capture(period, mode='screenshots', candidate=False):
     # Use an already compiled Development Editor. Never fall back to a visible launch.
     if sys.platform == 'darwin':
         default = '/Users/Shared/Epic Games/UE_5.9'
@@ -27,18 +27,24 @@ def capture(period, mode='screenshots'):
         raise SystemExit('请先设置 UE_ROOT 并编译 RushEditor。')
     config = (ROOT / 'Config/DefaultGame.ini').read_text(encoding='utf-8-sig')
     version = re.search(r'^ProjectVersion=(\d+\.\d+\.\d+)\+', config, re.M).group(1)
-    target = OUTPUT / version
-    dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics'}
+    target = OUTPUT / ('G03-A03' if candidate else version)
+    dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics', 'angles':'angles', 'timing':'timing'}
     screens = target / dirs[mode] / period
     if any(screens.glob('*.png')):
         raise SystemExit(f'已存在截图，请先归档再重拍：{screens}')
     log = target / 'logs' / (('' if mode=='screenshots' else mode+'-') + period + '.log')
+    if log.exists():
+        raise SystemExit(f'请先归档已有日志 {log}')
     log.parent.mkdir(parents=True, exist_ok=True)
     args = [str(engine), str(ROOT / 'Rush.uproject'), '-game', '-RenderOffScreen',
             '-MetalOffscreenOnly', '-NoSound', '-unattended', '-NoSplash', '-NoLoadingScreen',
             '-NoScreenMessages', '-NoP4', '-NoCrashDialog', '-windowed', '-ResX=1600',
             '-ResY=900', '-ForceRes', '-CustomConfig=Extreme', '-ZJClean', '-RushCheck=5',
             '-DisablePlugins=ModelContextProtocol,AndroidFileServer', '-stdout', '-FullStdOutLogOutput']
+    if candidate:
+        args.append('-ZJCandidate')
+    if mode in ('angles','timing'):
+        args.append('-ZJ'+mode.title())
     if mode=='sequence':
         args.append('-ZJDense')
     if mode=='diagnostics':
@@ -48,7 +54,13 @@ def capture(period, mode='screenshots'):
     with log.open('wb') as output:
         subprocess.run(args, cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, check=True)
     images = list(screens.glob('*.png'))
-    if mode=='sequence':
+    if candidate and 'ZJ scene ready=1' not in log.read_text(errors='replace'):
+        raise SystemExit(f'候选样板未加载 {log}')
+    if mode=='timing':
+        valid = 'ZJ_STATS 515 ' in log.read_text(errors='replace')
+    elif mode=='angles':
+        valid = len(images)==6
+    elif mode=='sequence':
         found = {int(i.name.split('-')[0]) for i in images}
         valid = set(range(156,513,4)).issubset(found)
     else:
@@ -99,14 +111,17 @@ def section(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--capture', choices=['day','night'], help='先静音离屏采集中街极致档')
-    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics'],default='screenshots',
+    parser.add_argument('--candidate',action='store_true',help='G03-A03 候选，产出独立于正式版本')
+    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics','angles','timing'],default='screenshots',
                         help='同机位截图、每四帧一次连续采样或固定 4240 米渲染分层')
     args = parser.parse_args()
     if args.capture:
-        capture(args.capture,args.mode)
+        capture(args.capture,args.mode,args.candidate)
     OUTPUT.mkdir(exist_ok=True)
     folders = [p for p in OUTPUT.iterdir() if p.is_dir() and re.fullmatch(r'\d+(?:\.\d+){0,2}',p.name)]
     folders.sort(key=lambda p: (p.name.count('.'), *map(int,p.name.split('.'))), reverse=True)
+    if (OUTPUT/'G03-A03').is_dir():
+        folders.insert(0,OUTPUT/'G03-A03')
     nav = ' '.join(f'<a href="#v{p.name}">{p.name}</a>' for p in folders)
     html = """<!doctype html><html lang="zh-CN"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>RUSH · 版本产出</title>

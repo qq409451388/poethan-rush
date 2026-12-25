@@ -78,6 +78,7 @@ if __name__=='__main__':
     u.SystemLibrary.execute_console_command(None,'Interchange.FeatureFlags.Import.FBX 0')
     if not (os.getenv("ZJ_MATERIAL_ONLY") or os.getenv("ZJ_MESHES")):textures()
     for script in ('materials.py','import_mesh.py'):
+        if script=="materials.py" and os.getenv("ZJ_MESHES"):continue
         if script=="import_mesh.py" and os.getenv("ZJ_MATERIAL_ONLY"):continue
         if (here/script).exists():
             exec(compile((here/script).read_text(),script,'exec'))

@@ -1,5 +1,7 @@
 """Shopfronts, secondary street walls and skyline. See ZhongjieLots.inl for the block plan."""
 from frontage import detail, districts
+import courts, pavement
+from shops import cinema
 from model import Part,ROOT,random,re,sin,cos,pi
 
 SRC=ROOT/'Source/Rush'
@@ -61,8 +63,11 @@ def display(p,x,w,shop,r):
                     p.pipe('Oak' if shop=='Bread' else m,(a,1.29,z+.031),(a,1.29,z+h),.093,.071)
 
 def block(num,w,floors,count,kind,shop,text):
+    if num in courts.LEASES:
+        assert courts.LEASES[num][3][-1]*2==w
+        return courts.build(num,text,inscription)
     r=random.Random(187+num)
-    hero=num in (2,3,13,22)
+    hero=num==22
     p,g=Part(),Part()
     b=p.box
     old=kind in ('Court','Timber')
@@ -75,7 +80,7 @@ def block(num,w,floors,count,kind,shop,text):
     roof=4.66+step*floors
     # Narrow end elevations face approaching drivers. Shuttered service
     # entrances, return glazing and external chases break the blank party walls.
-    if num in (1,4,6,7,11,12,13,15,17,18,19,21,23,24,25,26):
+    if num in (1,6,7,10,11,12,15,17,18,19,21,23,24,25,26):
         d=1 if num<=11 or num in (23,25) else -1
         edge=d*w*.5
         chase=7.7 if num%2 else 8.91
@@ -118,7 +123,8 @@ def block(num,w,floors,count,kind,shop,text):
                 b('Bronze',x+s*.134,depth-.12,1.18,.039,.064,.61)
                 b(wall,x+s*(bay/2-.228),.57,1.81,.11,1.14,3.46)
         else:
-            display(p,x,bay,shop,r)
+            if num==20:cinema(p,x,bay,i)
+            else:display(p,x,bay,shop,r)
             b('Stone',x,.14,.17,bay-.39,.33,.34)
         if num==22 and shop in ('Tea','Bar','Gallery') and i!=door:
             # Private dining screens alternate with the grocer and bookseller.
@@ -151,7 +157,7 @@ def block(num,w,floors,count,kind,shop,text):
                 for a in range(6):
                     u=x+(a-2.5)*.31
                     p.pipe(r.choice(['Canvas','Jade','Wine','Oak']),(u,2.52,.09),(u+.12,2.88,r.uniform(1.67,2.15)),.135,n=14)
-        if i%2==0 or hero:
+        if num!=20 and (i%2==0 or hero):
             p.pipe('Iron',(x,1.38,3.53),(x,1.38,2.98),.017)
             p.pipe('Pendant',(x,1.38,2.84),(x,1.38,2.98),.22,.083,18)
         if num in (7,17,21) and i!=door:
@@ -171,9 +177,7 @@ def block(num,w,floors,count,kind,shop,text):
             b('Opal',span*i/8,-1.61,3.32,.55,.11,.04)
         for d in (-1,1):p.pipe('Steel',(span*d*.43,0,4.51),(span*d*.43,-2.13,3.51),.037)
     if num in (5,20):inscription(p,text,0,-2.85,4.21,1.01,'Wine')
-    elif num in (3,22):
-        inscription(p,text,0,-2.49,4.21,1.18 if num==22 else .83,'Elm')
-    elif num==2:inscription(p,text,0,-1.79,4.29,.76,'Iron')
+    elif num==22:inscription(p,text,0,-2.49,4.21,1.18,'Elm')
     else:inscription(p,text,0,-.25,4.07,.74 if old else .81,trim if old else 'Iron')
     # Vary the structural grid independently from retail bay spacing.
     n=count*(2 if kind in ('Loft','Glass','Timber') else 1)
@@ -301,6 +305,7 @@ if __name__=='__main__':
         if row.startswith('ZJ_LOT('):
             i,side,x,w,d,h,n,kind,shop,label=row[7:-1].split(',')
             block(int(i),float(w),int(h),int(n),kind,shop,label)
+    pavement.street()
     block(22,41.,1,11,'Court','Tea','老北市')
     # Existing shop plots visible down the open sightline past the last
     # sample frontage. Their widths still come from the original lot plan.

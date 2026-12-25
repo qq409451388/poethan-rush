@@ -42,6 +42,8 @@ public:
     TArray<USceneComponent*> AmbientNodes;
     USpotLightComponent *Beams[2]={};
     USpotLightComponent *BackGlow=nullptr;
+    bool bZhongjieReady=false;
+    double NextPrestream=0.;
     int LitBlock=-100;
     ACameraActor* View=nullptr;
     UStaticMeshComponent* Body=nullptr;
@@ -50,7 +52,7 @@ public:
     UMaterialInstanceDynamic* Lamps=nullptr;
     UProceduralMeshComponent* ChassisTrim=nullptr;
     TArray<float> TrimGlow;
-    UProceduralMeshComponent *Horizon=nullptr,*Rubber=nullptr,*Contact=nullptr,*Mist=nullptr;
+    UProceduralMeshComponent *Horizon=nullptr,*Rubber=nullptr,*Contact=nullptr,*TyreContact=nullptr,*Mist=nullptr;
     struct FTrailPair {FVector Point[2];double Time;bool Join;};
     TArray<FTrailPair> Trails;
     bool WasSliding=false;

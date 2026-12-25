@@ -59,8 +59,14 @@ for a in (d,n,arm):link(scaled,a,'UVs')
 # UVs intact. Both albedo and roughness follow the same deposit field.
 deposits=code("""float2 t=UVm*float2(.193,.069);
 float film=Texture2DSampleGrad(Atlas,AtlasSampler,t,ddx(t),ddy(t)).r;
-float splash=saturate(1.-abs(1.-UVm.y)*1.72);
-return Amount*saturate(.5-film*2.+splash*.48);""",1,UVm=uv,Atlas=sample('concrete_wall_005','Diffuse'),Amount=scalar('Patina',0))
+// Imported FBX V points down. Wet plinths fade above the splash zone.
+float z=abs(1.-UVm.y);
+float splash=1.-smoothstep(.045,.54+film*.47,z);
+float2 runoffUV=UVm*float2(.71,.034);
+float run=Texture2DSampleGrad(Atlas,AtlasSampler,runoffUV,ddx(runoffUV),ddy(runoffUV)).g;
+float porous=saturate(.64-1.64*film);
+return Amount*saturate(porous*(.27+1.45*saturate(.51-1.67*run))+
+                       splash*(.31+porous));""",1,UVm=uv,Atlas=sample('concrete_wall_005','Diffuse'),Amount=scalar('Patina',0))
 out(code('return Albedo.rgb*Dye.rgb*(1.-.48*Dirt);',Albedo=d,Dye=color('Tint',(1,1,1)),Dirt=deposits),'BASE_COLOR')
 out(n,'NORMAL')
 out(arm,'AMBIENT_OCCLUSION','R')
@@ -107,7 +113,7 @@ for name,rgb,r,m in [
     ('Iron',(.026,.033,.036),.43,.38),('Wine',(.175,.026,.014),.45,.07),
     ('Jade',(.018,.103,.093),.36,.13),('Canvas',(.62,.51,.34),.81,0),
     ('Shadow',(.017,.013,.01),.87,0),('Porcelain',(.63,.58,.51),.19,0),
-    ('Rubber',(.012,.014,.016),.76,0),('Rotor',(.31,.297,.27),.42,.95),
+    ('Rubber',(.018,.019,.02),.69,0),('Rotor',(.31,.297,.27),.42,.95),
     ('Office',(.09,.117,.128),.24,.32),('Reflector',(.215,.005,.002),.26,.12),('Alloy',(.43,.444,.457),.23,.98),('Tar',(.018,.016,.014),.64,0)]:
     instance(name,'Finish',Tint=rgb,Rough=r,Metal=m)
 start('Clear')
@@ -117,7 +123,7 @@ for slot,k,v in [('METALLIC','Metal',.44),('ROUGHNESS','BaseRoughness',.31),
                  ('CUSTOM_DATA0','Coat',1),('CUSTOM_DATA1','TopRoughness',.082)]:
     out(scalar(k,v),slot)
 finish()
-instance('Vermilion','Clear',Tint=(.186,.0065,.0045),Metal=.52,BaseRoughness=.36,TopRoughness=.136)
+instance('Vermilion','Clear',Tint=(.154,.008,.005),Metal=.41,BaseRoughness=.39,TopRoughness=.178)
 instance('Carbon','Clear',Tint=(.016,.019,.022),Metal=.17,BaseRoughness=.47,TopRoughness=.23)
 start('Glazing')
 prop(mat,'blend_mode',u.BlendMode.BLEND_TRANSLUCENT)
@@ -127,8 +133,8 @@ out(color('Tint',(.045,.075,.084)),'BASE_COLOR')
 out(scalar('Rough',.087),'ROUGHNESS')
 out(scalar('Density',.24),'OPACITY')
 finish()
-instance('Glass','Glazing',Density=.123,Tint=(.007,.011,.012),Rough=.068)
-instance('Smoke','Glazing',Density=.44,Tint=(.014,.022,.025),Rough=.062)
+instance('Glass','Glazing',Density=.164,Tint=(.006,.009,.01),Rough=.082)
+instance('Smoke','Glazing',Density=.36,Tint=(.009,.014,.016),Rough=.092)
 start('Leaf')
 prop(mat,'two_sided',True)
 prop(mat,'shading_model',u.MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE)
@@ -153,11 +159,16 @@ start('Carriageway')
 # Derivatives from continuous road space, never from a cell ID.
 for slot,key,tail in [('BASE_COLOR','Diffuse','float3 binder=lerp(a*float3(.184,.203,.223),b*float3(.265,.478,.872),grout); binder=lerp(binder,c*float3(.39,.414,.48),old); return lerp(lerp(edgeTint,binder*(1.-.31*wet)*(1.-.19*patch-.44*joint)*(1.-.115*rut)+.009*dust,fade),enamel,paint*.84);'),
     ('NORMAL','nor_dx','float2 xy=lerp(lerp(a.xy,b.xy,grout)*2.-1.,c.yx*2.-1.,old)*(1.-.87*wet)*(1.-.28*paint); return normalize(lerp(edgeNormal,float3(xy,sqrt(saturate(1.-dot(xy,xy)))),fade));'),
-    ('ROUGHNESS','arm','return lerp(lerp(edgeRough,clamp(base.g-.135-.086*rut-.14*joint-.17*paint,.42,.91),fade),.265,wet);'),
-    ('AMBIENT_OCCLUSION','arm','return lerp(1.,base.r,fade);')]:
+    ('ROUGHNESS','arm','return float2(lerp(lerp(edgeRough,clamp(base.g-.135-.086*rut-.14*joint-.17*paint,.42,.91),fade),.265,wet),lerp(1.,base.r,fade));')]:
     body=(here/'asphalt.ush').read_text()+(here/'transition.ush').read_text()+tail
-    out(code(body,1 if key=='arm' else 3,UVm=node('TextureCoordinate'),Atex=sample('asphalt_04',key),
+    surface=code(body,2 if key=='arm' else 3,UVm=node('TextureCoordinate'),Atex=sample('asphalt_04',key),
              OldTex=node('TextureObject',texture=E.load_asset('/Game/RushArt/road')),
-             Btex=sample('asphalt_05',key),Ctex=sample('asphalt_02',key),Weather=sample('asphalt_05','Diffuse'),Moisture=scalar('ResidualWater',.79)),slot)
+             Btex=sample('asphalt_05',key),Ctex=sample('asphalt_02',key),Weather=sample('asphalt_05','Diffuse'),Moisture=scalar('ResidualWater',.79))
+    if key=='arm':
+        for prop_name,channel in [('ROUGHNESS','r'),('AMBIENT_OCCLUSION','g')]:
+            mask=node('ComponentMask',r=channel=='r',g=channel=='g',b=False,a=False)
+            link(surface,mask)
+            out(mask,prop_name)
+    else:out(surface,slot)
 finish()
 instance('Road','Carriageway',ResidualWater=.79)

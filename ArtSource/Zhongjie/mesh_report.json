@@ -79,25 +79,25 @@
         -0.0
       ],
       [
-        1012.5,
+        1044.5,
         1213.0,
         1243.0
       ]
     ],
-    "triangles": 1212,
+    "triangles": 1544,
     "slots": [
-      "Brick",
+      "Iron",
+      "Steel",
+      "Office",
       "Stone",
+      "Brick",
       "Lime",
       "Bronze",
-      "Iron",
       "Pendant",
       "Oak",
       "Elm",
       "Porcelain",
-      "Shadow",
-      "Canvas",
-      "Steel"
+      "Canvas"
     ],
     "nanite_requested": true
   },
@@ -167,65 +167,66 @@
   "SM_Block13": {
     "bounds_cm": [
       [
-        -1494.5,
-        -228.62,
+        -1474.5,
+        -267.6,
         -0.0
       ],
       [
-        1462.5,
-        1213.0,
-        1782.5
+        1474.5,
+        787.0,
+        1529.0
       ]
     ],
-    "triangles": 9639,
+    "triangles": 9334,
     "slots": [
-      "Brick",
       "Stone",
+      "Lime",
+      "Cast",
       "Iron",
       "Elm",
       "Oak",
-      "Canvas",
       "Jade",
+      "Canvas",
+      "Porcelain",
       "Wine",
+      "Opal",
       "Pendant",
       "Bronze",
-      "Shadow",
-      "Lime",
-      "Cast",
+      "BlueBrick",
       "Steel",
-      "Porcelain",
-      "Letter",
-      "Office"
+      "Letter"
     ],
     "nanite_requested": true
   },
   "SM_Block14": {
     "bounds_cm": [
       [
-        -1212.5,
-        -288.0,
+        -1224.5,
+        -270.3,
         -0.0
       ],
       [
-        1212.5,
-        1213.0,
-        1547.0
+        1224.5,
+        743.0,
+        1476.5
       ]
     ],
-    "triangles": 2219,
+    "triangles": 3651,
     "slots": [
       "Stone",
       "Lime",
       "Bronze",
+      "Oak",
+      "Elm",
       "Porcelain",
       "Iron",
-      "Pendant",
-      "Opal",
-      "Steel",
-      "Shadow",
       "Canvas",
-      "Oak",
-      "Clock"
+      "Opal",
+      "Jade",
+      "Cast",
+      "Pendant",
+      "Clock",
+      "Steel"
     ],
     "nanite_requested": true
   },
@@ -393,33 +394,34 @@
     "bounds_cm": [
       [
         -983.0,
-        -225.17,
+        -211.09,
         -0.0
       ],
       [
         983.0,
-        1213.0,
+        738.0,
         1417.443
       ]
     ],
-    "triangles": 7526,
+    "triangles": 10386,
     "slots": [
-      "Brick",
       "Stone",
       "Lime",
+      "Brick",
+      "Iron",
       "Elm",
       "Oak",
-      "Jade",
       "Canvas",
       "Wine",
-      "Iron",
-      "Pendant",
-      "Bronze",
-      "Shadow",
+      "Jade",
       "Porcelain",
+      "Steel",
+      "Opal",
+      "Bronze",
       "Cast",
-      "Letter",
-      "Steel"
+      "Pendant",
+      "Tile",
+      "Letter"
     ],
     "nanite_requested": true
   },
@@ -436,21 +438,19 @@
         2098.0
       ]
     ],
-    "triangles": 2986,
+    "triangles": 3042,
     "slots": [
       "Lime",
       "Stone",
       "Wine",
-      "Bronze",
-      "Porcelain",
       "Iron",
-      "Pendant",
-      "Opal",
-      "Steel",
-      "Shadow",
       "Canvas",
+      "Jade",
+      "Elm",
+      "Opal",
       "Oak",
-      "Elm"
+      "Bronze",
+      "Steel"
     ],
     "nanite_requested": true
   },
@@ -496,58 +496,64 @@
       ],
       [
         1132.438,
-        1260.0,
-        1077.958
+        740.247,
+        1093.792
       ]
     ],
-    "triangles": 17764,
+    "triangles": 17811,
     "slots": [
-      "Elm",
       "Stone",
+      "Lime",
+      "BlueBrick",
+      "Elm",
       "Oak",
       "Jade",
-      "Wine",
-      "Iron",
-      "Pendant",
       "Canvas",
-      "Bronze",
-      "Shadow",
-      "Tile",
+      "Wine",
       "Porcelain",
-      "Lime",
+      "Bronze",
+      "Opal",
       "SilkLamp",
-      "Letter",
-      "Steel"
+      "Tile",
+      "Cast",
+      "Pendant",
+      "Iron",
+      "Letter"
     ],
     "nanite_requested": true
   },
   "SM_Block4": {
     "bounds_cm": [
       [
-        -1512.5,
-        -226.0,
+        -1524.5,
+        -279.6,
         -0.0
       ],
       [
-        1544.5,
-        1213.0,
-        1942.0
+        1524.5,
+        738.0,
+        1599.0
       ]
     ],
-    "triangles": 4000,
+    "triangles": 3649,
     "slots": [
       "Stone",
       "Lime",
-      "Bronze",
+      "Jade",
+      "Elm",
       "Porcelain",
-      "Iron",
-      "Pendant",
-      "Opal",
-      "Steel",
-      "Shadow",
       "Canvas",
+      "Wine",
+      "Iron",
       "Oak",
-      "Office"
+      "Steel",
+      "Office",
+      "Opal",
+      "Bronze",
+      "BlueBrick",
+      "Cast",
+      "Tile",
+      "Letter"
     ],
     "nanite_requested": true
   },
@@ -684,30 +690,33 @@
   "SM_Block9": {
     "bounds_cm": [
       [
-        -1762.5,
-        -226.0,
+        -1774.5,
+        -350.6,
         -0.0
       ],
       [
-        1762.5,
-        1213.0,
-        2791.5
+        1774.5,
+        823.0,
+        2358.0
       ]
     ],
-    "triangles": 7496,
+    "triangles": 7226,
     "slots": [
-      "Cast",
       "Stone",
-      "Steel",
+      "Lime",
       "Bronze",
-      "Iron",
-      "Pendant",
-      "Porcelain",
-      "Opal",
-      "Shadow",
-      "Canvas",
+      "Elm",
+      "Jade",
+      "Wine",
       "Oak",
-      "Lime"
+      "Canvas",
+      "Opal",
+      "Steel",
+      "Porcelain",
+      "Cast",
+      "Pendant",
+      "Iron",
+      "Letter"
     ],
     "nanite_requested": true
   },
@@ -815,17 +824,17 @@
   "SM_Pane13": {
     "bounds_cm": [
       [
-        -1422.5,
-        -214.0,
-        9.3
+        -1432.0,
+        -261.0,
+        9.5
       ],
       [
-        1422.5,
-        86.0,
-        1471.5
+        1450.0,
+        720.0,
+        1473.0
       ]
     ],
-    "triangles": 298,
+    "triangles": 118,
     "slots": [
       "Glass",
       "Smoke"
@@ -835,17 +844,17 @@
   "SM_Pane14": {
     "bounds_cm": [
       [
-        -1172.5,
-        -103.0,
-        9.3
+        -1200.0,
+        -214.0,
+        9.5
       ],
       [
-        1172.5,
-        86.0,
-        1183.0
+        1182.0,
+        720.0,
+        1394.0
       ]
     ],
-    "triangles": 50,
+    "triangles": 150,
     "slots": [
       "Glass",
       "Smoke"
@@ -955,17 +964,17 @@
   "SM_Pane2": {
     "bounds_cm": [
       [
-        -922.5,
-        22.0,
-        9.3
+        -932.0,
+        -103.0,
+        9.5
       ],
       [
-        922.5,
-        86.0,
-        1087.0
+        932.0,
+        102.4,
+        1161.0
       ]
     ],
-    "triangles": 30,
+    "triangles": 46,
     "slots": [
       "Glass",
       "Smoke"
@@ -1015,17 +1024,17 @@
   "SM_Pane3": {
     "bounds_cm": [
       [
-        -1029.0,
-        22.0,
-        9.3
+        -1032.0,
+        5.2,
+        9.5
       ],
       [
-        1029.0,
-        86.0,
-        714.0
+        1032.0,
+        102.4,
+        789.0
       ]
     ],
-    "triangles": 42,
+    "triangles": 20,
     "slots": [
       "Glass",
       "Smoke"
@@ -1035,17 +1044,17 @@
   "SM_Pane4": {
     "bounds_cm": [
       [
-        -1472.5,
-        -103.0,
-        9.3
+        -1482.0,
+        -273.0,
+        9.5
       ],
       [
-        1472.5,
-        86.0,
-        1578.0
+        1482.0,
+        102.4,
+        1538.0
       ]
     ],
-    "triangles": 84,
+    "triangles": 32,
     "slots": [
       "Glass",
       "Smoke"
@@ -1135,17 +1144,17 @@
   "SM_Pane9": {
     "bounds_cm": [
       [
-        -1741.25,
-        -197.996,
-        9.3
+        -1750.0,
+        -344.0,
+        9.5
       ],
       [
-        1741.25,
-        86.0,
-        2520.0
+        1750.0,
+        720.0,
+        2302.0
       ]
     ],
-    "triangles": 418,
+    "triangles": 334,
     "slots": [
       "Glass",
       "Smoke"
@@ -1392,17 +1401,17 @@
   "SM_Tree4": {
     "bounds_cm": [
       [
-        -244.247,
-        -238.769,
-        -0.65
+        -148.473,
+        -195.679,
+        -2.454
       ],
       [
-        192.484,
-        221.891,
-        598.596
+        243.398,
+        209.758,
+        567.605
       ]
     ],
-    "triangles": 65070,
+    "triangles": 1438,
     "slots": [
       "Bark",
       "Shade",
@@ -1811,5 +1820,55 @@
       "Smoke"
     ],
     "nanite_requested": false
+  },
+  "SM_ReadingWalk": {
+    "bounds_cm": [
+      [
+        2084.469,
+        933.5,
+        0.0
+      ],
+      [
+        5343.5,
+        1585.0,
+        360.5
+      ]
+    ],
+    "triangles": 1126,
+    "slots": [
+      "Steel",
+      "Iron",
+      "Jade",
+      "Porcelain",
+      "Canvas",
+      "Bronze",
+      "Rubber"
+    ],
+    "nanite_requested": true
+  },
+  "SM_TailorWalk": {
+    "bounds_cm": [
+      [
+        5415.0,
+        -1498.0,
+        -0.0
+      ],
+      [
+        6267.058,
+        -1353.5,
+        117.869
+      ]
+    ],
+    "triangles": 768,
+    "slots": [
+      "Elm",
+      "Oak",
+      "Porcelain",
+      "Iron",
+      "Jade",
+      "Canvas",
+      "Wine"
+    ],
+    "nanite_requested": true
   }
 }
