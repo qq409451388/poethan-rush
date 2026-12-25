@@ -14,7 +14,8 @@ public:
     bool IsTraining() const { return Id==Training; }
     int32 Id=1;
     void Select(int32 Course);
-    void Build(AActor* Owner);
+    // True only after the complete Zhongjie set has been registered.
+    bool Build(AActor* Owner);
     FVector At(double S, double Side = 0.) const;
     double Heading(double S) const;
     double Curve(double S) const;

@@ -55,3 +55,20 @@ for name in ('SM_Hydrant','SM_Grate','SM_Grass','tree_small_02_fbx','planter_box
 assert set(report['tree_small_02_fbx']['slots'])=={'Trunk','Twig','Crown'}
 assert report['SM_Road']['slots']==['Road']
 print('CC0 sources, package references, road, pavement and building extents OK')
+
+# UE can retain obsolete slots on a reimport, silently mapping new faces to
+# unrelated emitters. These slots are structural, not optional accent colours.
+for i,required in {
+    2: {'Jade','Brick','Tile'},3: {'BlueBrick','Tile','SilkLamp'},
+    4: {'Cast','BlueBrick','Jade','Office'},9: {'Bronze','Steel','Jade'},
+    13:{'Cast','BlueBrick','Jade'},14:{'Bronze','Clock','Jade'}
+}.items():
+    assert required<=set(report[f'SM_Block{i}']['slots']),i
+for name,side in [('SM_ReadingWalk',1),('SM_TailorWalk',-1)]:
+    low,high=report[name]['bounds_cm']
+    assert min(low[1]*side,high[1]*side)>900 and low[2]>=-.2,name
+    assert report[name]['nanite_requested']
+packaging=(root/'Config/DefaultGame.ini').read_text()
+assert '+DirectoriesToAlwaysCook=(Path="/Game/Zhongjie")' in packaging
+assert '+AllowedConfigFiles=Rush/Config/Custom/Extreme/DefaultEngine.ini' in packaging
+print('Lease material slots, pedestrian clearances and cook configuration OK')

@@ -5,6 +5,7 @@
 #include "TrainingGround.h"
 #include "GameFramework/Actor.h"
 #include "Engine/StaticMesh.h"
+#include "Engine/TextureCube.h"
 #include "Components/InstancedStaticMeshComponent.h"
 #include "Components/TextRenderComponent.h"
 #include "Materials/MaterialInterface.h"
@@ -286,17 +287,39 @@ struct FCourse
             LoadObject<UStaticMesh>(nullptr,TEXT("/Engine/BasicShapes/Cylinder.Cylinder")),
             LoadObject<UStaticMesh>(nullptr,TEXT("/Engine/BasicShapes/Sphere.Sphere"))
         };
+        int32 Instances=0,Groups=0;
         for(auto& Pair:Parts)
         {
             UStaticMesh* Mesh=Shapes[Pair.Key>>24];
             if(!Mesh)continue;
-            auto* Inst=NewPart<UInstancedStaticMeshComponent>();
-            Inst->SetStaticMesh(Mesh);
-            Inst->SetMaterial(0,Mat(Pair.Key&0xffffff));
-            Inst->SetCullDistances(100000,125000);
-            Inst->AddInstances(Pair.Value,false,false,false);
-            Inst->RegisterComponent();
+            auto Register=[&](const TArray<FTransform>& Transforms)
+            {
+                auto* Inst=NewPart<UInstancedStaticMeshComponent>();
+                Inst->SetStaticMesh(Mesh);
+                Inst->SetMaterial(0,Mat(Pair.Key&0xffffff));
+                Inst->SetCullDistances(100000,125000);
+                Inst->AddInstances(Transforms,false,false,false);
+                Inst->RegisterComponent();
+                Instances+=Transforms.Num();
+                ++Groups;
+            };
+            // The legacy street groups by material across 10.5 km. Bound
+            // large ISMs spatially so a local VSM or ray tracing pass can
+            // reject whole cells. Preserve transforms and fade distances.
+            if(!Sample||Pair.Value.Num()<512)
+            {
+                Register(Pair.Value);
+                continue;
+            }
+            TMap<FIntPoint,TArray<FTransform>> Cells;
+            for(const FTransform& T:Pair.Value)
+            {
+                const FVector V=T.GetLocation()/51200.;
+                Cells.FindOrAdd(FIntPoint(FMath::FloorToInt(V.X),FMath::FloorToInt(V.Y))).Add(T);
+            }
+            for(const auto& Cell:Cells)Register(Cell.Value);
         }
+        if(Sample)UE_LOG(LogTemp,Display,TEXT("ZJ legacy instances=%d materials=%d cells=%d"),Instances,Parts.Num(),Groups);
         Parts.Reset();
     }
     // Shared vertices let the canopy, fronds and bark shade continuously.
@@ -1283,9 +1306,10 @@ struct FCourse
 };
 } // namespace RushScenery
 
-void FRushTrack::Build(AActor* Owner)
+bool FRushTrack::Build(AActor* Owner)
 {
-    if(!Owner||!Owner->GetRootComponent())return;
+    if(!Owner||!Owner->GetRootComponent())return false;
     RushScenery::FCourse Scene(*this,Owner);
     Scene.Build();
+    return Scene.Sample;
 }

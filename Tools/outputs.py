@@ -37,7 +37,7 @@ def driving_clips(target):
                 raise SystemExit(f'编码失败，请检查 {out}')
 
 
-def capture(period, mode='screenshots'):
+def capture(period, mode='screenshots', candidate=False):
     # Use an already compiled Development Editor. Never fall back to a visible launch.
     if sys.platform == 'darwin':
         default = '/Users/Shared/Epic Games/UE_5.9'
@@ -52,17 +52,21 @@ def capture(period, mode='screenshots'):
         raise SystemExit('请先设置 UE_ROOT 并编译 RushEditor。')
     config = (ROOT / 'Config/DefaultGame.ini').read_text(encoding='utf-8-sig')
     version = re.search(r'^ProjectVersion=(\d+\.\d+\.\d+)\+', config, re.M).group(1)
-    target = OUTPUT / version
-    dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics'}
+    target = OUTPUT / ('G03-A03' if candidate else version)
+    dirs = {'screenshots':'screenshots/extreme', 'sequence':'videos/frames/extreme', 'diagnostics':'diagnostics', 'angles':'angles', 'timing':'timing'}
     driving = mode == 'driving'
+    if driving and candidate:
+        raise SystemExit('驾驶演示使用当前版本目录，请去掉 --candidate。')
     if driving and period != 'night':
         raise SystemExit('驾驶演示使用默认夜景。')
     screens = target / 'screenshots' if driving else target / dirs[mode] / period
-    if driving and any((target / 'videos').rglob('*.png')):
+    if driving and any((target / 'videos/frames').glob('*.png')):
         raise SystemExit('请先归档原有驾驶演示。')
     if any(screens.glob('*.png')):
         raise SystemExit(f'已存在截图，请先归档再重拍：{screens}')
     log = target / 'logs' / (('' if mode=='screenshots' else mode+'-') + period + '.log')
+    if log.exists():
+        raise SystemExit(f'请先归档已有日志 {log}')
     log.parent.mkdir(parents=True, exist_ok=True)
     args = [str(engine), str(ROOT / 'Rush.uproject'), '-game', '-RenderOffScreen',
             '-MetalOffscreenOnly', '-NoSound', '-unattended', '-NoSplash', '-NoLoadingScreen',
@@ -72,6 +76,10 @@ def capture(period, mode='screenshots'):
     if driving:
         args.remove('-ZJClean')
         args[args.index('-RushCheck=5')] = '-RushCheck=6'
+    if candidate:
+        args.append('-ZJCandidate')
+    if mode in ('angles','timing'):
+        args.append('-ZJ'+mode.title())
     if mode=='sequence':
         args.append('-ZJDense')
     if mode=='diagnostics':
@@ -81,10 +89,16 @@ def capture(period, mode='screenshots'):
     with log.open('wb') as output:
         subprocess.run(args, cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, check=True)
     images = list(screens.glob('*.png'))
+    if candidate and 'ZJ scene ready=1' not in log.read_text(errors='replace'):
+        raise SystemExit(f'候选样板未加载 {log}')
     if driving:
         valid = len(images) == 12 and 'Review ghost round trip' in log.read_text(errors='replace')
         if valid:
             driving_clips(target)
+    elif mode=='timing':
+        valid = 'ZJ_STATS 515 ' in log.read_text(errors='replace')
+    elif mode=='angles':
+        valid = len(images)==6
     elif mode=='sequence':
         found = {int(i.name.split('-')[0]) for i in images}
         valid = set(range(156,513,4)).issubset(found)
@@ -136,14 +150,17 @@ def section(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--capture', choices=['day','night'], help='先静音离屏采集中街极致档')
-    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics','driving'],default='screenshots',
-                        help='同机位截图、每四帧一次连续采样、固定 4240 米渲染分层或驾驶演示')
+    parser.add_argument('--candidate',action='store_true',help='G03-A03 候选，产出独立于正式版本')
+    parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics','angles','timing','driving'],default='screenshots',
+                        help='定点、连续采样、渲染分层、侧视、计时或驾驶演示')
     args = parser.parse_args()
     if args.capture:
-        capture(args.capture,args.mode)
+        capture(args.capture,args.mode,args.candidate)
     OUTPUT.mkdir(exist_ok=True)
     folders = [p for p in OUTPUT.iterdir() if p.is_dir() and re.fullmatch(r'\d+(?:\.\d+){0,2}',p.name)]
     folders.sort(key=lambda p: (p.name.count('.'), *map(int,p.name.split('.'))), reverse=True)
+    if (OUTPUT/'G03-A03').is_dir():
+        folders.insert(0,OUTPUT/'G03-A03')
     nav = ' '.join(f'<a href="#v{p.name}">{p.name}</a>' for p in folders)
     html = """<!doctype html><html lang="zh-CN"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>RUSH · 版本产出</title>

@@ -33,14 +33,21 @@ def perf(text):
         v=sorted(row[i] for row in steady)
         return [round(statistics.median(v),2),v[int(.95*len(v))]]
     return dict(n=len(steady),wall=metrics(1),game=metrics(2),render=metrics(3),gpu=metrics(4),
+                fps=round(1000/statistics.mean(row[1] for row in steady),2),
                 peakResidentMiB=max(row[5] for row in frames),streamingMiB=max(row[6] for row in frames),
                 poolMiB=max(row[7] for row in frames))
 
-def movie(folder,period):
+def clip_path(folder,period,through_exit):
+    # Keep the previous 6 second reference clip intact.
+    suffix='-through-exit' if through_exit else ''
+    return folder/'videos'/f'{period}{suffix}-15fps.mp4'
+
+
+def movie(folder,period,through_exit=False):
     # Only evenly spaced frames. The extra station shots would change speed.
     images=folder/'videos/frames/extreme'/period
-    frames=[next(images.glob(f'{n:03d}-drive-*.png')) for n in range(156,513,4)]
-    movie=folder/'videos'/f'{period}-15fps.mp4'
+    frames=[next(images.glob(f'{n:03d}-drive-*.png')) for n in range(156,537 if through_exit else 513,4)]
+    movie=clip_path(folder,period,through_exit)
     with subprocess.Popen(['ffmpeg','-v','error','-n','-f','image2pipe','-framerate','15','-c:v','png',
         '-i','pipe:0','-an','-c:v','libx264','-crf','14','-pix_fmt','yuv420p','-movflags','+faststart',str(movie)],stdin=subprocess.PIPE) as enc:
         for f in frames:enc.stdin.write(f.read_bytes())
@@ -50,13 +57,15 @@ def movie(folder,period):
 def comparison_movie(old,new,period):
     # Keep every original pixel. Side by side is one continuous stream, so
     # seeking and loop playback cannot drift between versions.
+    through_exit=new=='G03-A03'
+    last=536 if through_exit else 512
     runs=[]
     for version in (old,new):
         folder=OUT/version
         log=folder/'logs'/f'sequence-{period}.log'
         marks=SHOTS.findall(log.read_text(errors='replace'))
-        runs.append([m for m in marks if 156<=int(m[0][:3])<=512 and int(m[0][:3])%4==0])
-    expected=list(range(156,513,4))
+        runs.append([m for m in marks if 156<=int(m[0][:3])<=last and int(m[0][:3])%4==0])
+    expected=list(range(156,last+1,4))
     if runs[0]!=runs[1] or [int(m[0][:3]) for m in runs[0]]!=expected:
         raise ValueError(f'{period}: mismatched replay frames, stations or speeds')
     files=[]
@@ -65,8 +74,8 @@ def comparison_movie(old,new,period):
         for name,_,_ in runs[0]:
             with Image.open(folder/'videos/frames/extreme'/period/name) as frame:
                 if frame.size!=(1600,900):raise ValueError(name)
-        target=folder/'videos'/f'{period}-15fps.mp4'
-        if not target.exists():movie(folder,period)
+        target=clip_path(folder,period,through_exit)
+        if not target.exists():movie(folder,period,through_exit)
         files.append(str(target))
     destination=OUT/new/'videos'/f'{period}-compare.mp4'
     subprocess.run(['ffmpeg','-v','error','-n','-i',files[0],'-i',files[1],
@@ -75,7 +84,7 @@ def comparison_movie(old,new,period):
 
 def review(old,new):
     for version in (old,new):
-        assert re.fullmatch(r'\d+\.\d+\.\d+',version)
+        assert version=='G03-A03' or re.fullmatch(r'\d+\.\d+\.\d+',version)
     root=OUT/new
     rows=[]
     stats={}
@@ -84,6 +93,20 @@ def review(old,new):
         before,after=[(OUT/v/'logs'/f'{period}.log').read_text(errors='replace') for v in (old,new)]
         assert SHOTS.findall(before)==SHOTS.findall(after) and len(SHOTS.findall(after))==9,period
         stats[period]=perf(after)
+        if new=='G03-A03':
+            stats[period]={'editor_stations':stats[period],'baseline_stations':perf(before)}
+            for source in ['timing','packaged']:
+                timing=root/'logs'/f'{source}-{period}.log'
+                if not timing.exists():continue
+                raw=timing.read_text(errors='replace')
+                data=perf(raw)
+                required=['ZJ scene ready=1','r.ScreenPercentage:120',
+                          'r.Shadow.Virtual.Enable:1','r.DynamicGlobalIlluminationMethod:1',
+                          'r.ReflectionMethod:1','poolMB=6144']
+                if source=='packaged':required.append('Ray tracing 1 | RHI Metal')
+                if not all(item in raw for item in required) or data.get('n')!=328 or SHOTS.search(raw):
+                    raise ValueError(f'incomplete or invalid timing run: {timing}')
+                stats[period][source]=data
         for file,dist,speed in SHOTS.findall(after):
             pair=[OUT/v/'screenshots/extreme'/period/file for v in (old,new)]
             for f in pair:
@@ -105,13 +128,25 @@ def review(old,new):
     if not common:page=re.sub('<label>4240 m .*?</label>','<select id="passes" hidden></select>',page)
     if not (root/'diagnostics/night/MaterialAO.png').exists():
         page=re.sub('<a href="diagnostics/night/MaterialAO.png">.*?</a>','',page)
+    if new=='G03-A03':
+        page=page.replace('每段 6 秒','每段 6.4 秒，含 4544 m 出口')
     clips=[]
     for period,title in [('night','夜间'),('day','白天')]:
         path=f'videos/{period}-compare.mp4'
         if (root/path).exists():
+            name=clip_path(root,period,new=='G03-A03').name
             clips.append(f'<h3>{title}　{old} 左 · {new} 右</h3><video controls loop muted preload="metadata" src="{path}"></video>'
-                         f'<a href="../{old}/videos/{period}-15fps.mp4">{old} 单独播放</a> '
-                         f'<a href="videos/{period}-15fps.mp4">{new} 单独播放</a>')
+                         f'<a href="../{old}/videos/{name}">{old} 单独播放</a> '
+                         f'<a href="videos/{name}">{new} 单独播放</a>')
+    if new=='G03-A03':
+        views={4260:'明远书局',4274:'奉天书店',4283:'福顺绸缎',4303:'东明表行',4312:'盛京照相馆',4475:'大城百货'}
+        for station,shop in views.items():
+            paths=[f'angles/{period}/{station}m.png' for period in ('day','night')]
+            if all((root/f).exists() for f in paths):
+                clips.append(f'<h3>{station} m　{shop} · 白天与夜间</h3><div class="angles">')
+                for f in paths:
+                    clips.append(f'<a href="{f}"><img loading="lazy" src="{f}" alt="{shop}"></a>')
+                clips.append('</div>')
     page=page.replace('<!--MOVIES-->',''.join(clips))
     (root/'compare.html').write_text(page.replace('OLD_VERSION',old).replace('NEW_VERSION',new).replace('FRAME_LIST',json.dumps(frames,ensure_ascii=False)))
     print(stats)
@@ -123,6 +158,6 @@ if __name__=='__main__':
     parser.add_argument('--movie',choices=['night','day'])
     parser.add_argument('--pair',choices=['night','day'])
     a=parser.parse_args()
-    if a.movie:movie(OUT/a.after,a.movie)
+    if a.movie:movie(OUT/a.after,a.movie,a.after=='G03-A03')
     elif a.pair:comparison_movie(a.before,a.after,a.pair)
     else:review(a.before,a.after)

@@ -163,7 +163,14 @@ def tree(name,seed,height,spread,fan=False):
         p.pipe('Bark',(.39*cos(angle),.39*sin(angle),.028),(0,0,.51),.026,.084)
     base=max(2.06,height*.285)
     leader=Vector((r(-.12,.12),r(-.12,.12),base))
-    p.pipe('Bark',stem,leader,height*.023,height*.014,16)
+
+    # Tree 4 was crown-lifted along the kerb. Branches divide above
+    # the pedestrian clearance and droop over the planting bed.
+    weeping=name=='Tree4'
+    if weeping:
+        leader+=Vector((.39,.06,0))
+        p.pipe('Bark',stem,leader,height*.025,height*.013,16)
+    else:p.pipe('Bark',stem,leader,height*.023,height*.014,16)
     for j in range(23):
         az=j*2.399+r(-.48,.48)
         elev=j/23
@@ -172,10 +179,32 @@ def tree(name,seed,height,spread,fan=False):
         p.pipe('Bark',trunk,leader,height*.014*(1.-.94*elev),height*.014*(.966-.94*elev),12)
         radius=spread*r(.62,1.06)*(1-elev**(1.7 if fan else 3))
         tip=trunk+direction(az)*radius+Vector((0,0,(height-base)*(.23 if fan else .145)*r(.62,1.28)))
+        if weeping:
+            # A few ascending leaders with lateral sprays, clear of the walk.
+            tip+=Vector((.41*elev,.16*elev,r(.41,1.53)*(1-elev)+.79*elev))
         fork=trunk.lerp(tip,.52)+Vector((0,0,r(.015,.34)))+direction(az+pi/2)*r(-.27,.26)
         rad=.059*(1.-.71*elev)
         p.pipe('Bark',trunk,fork,rad,rad*.59,9)
         p.pipe('Bark',fork,tip,rad*.6,.009,7)
+        if weeping:
+            for k in range(14):
+                o=fork.lerp(tip,r(.16,1))
+                a=az+r(-1.57,1.57)
+                span=min(r(.18,1.24),o.z-2.09)
+                run=r(.22,.8)
+                wind=direction(.4)*r(.03,.41)
+                last=o
+                for t in range(1,19):
+                    f=t/18
+                    c=o+direction(a)*run*sin(f*1.66)+wind*f*f+Vector((0,0,span*(.48*f-1.44*f*f)))
+                    p.pipe('Bark',last,c,.005,.004,4)
+                    for side in (-1,1):
+                        theta=a+side*r(.44,1.41)
+                        mid=c+r(.042,.079)*direction(theta)+Vector((0,0,-r(.032,.084)))
+                        w=.021*direction(theta+pi/2)
+                        p.face('Tip' if t>15 and k%2 else 'Shade',[c,mid-w,2*mid-c,mid+w])
+                    last=c
+            continue
         for branch in range(10):
             node=fork.lerp(tip,r(.06,1))
             edge=node+direction(az+r(-2.15,2.15))*r(.27,.78)+Vector((0,0,r(-.162,.71)))
