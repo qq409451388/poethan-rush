@@ -8,7 +8,6 @@ from shops import stock
 
 # Clear widths vary with tenant, recessed entrances are full-height openings.
 LEASES={
-    2: ('bindery','Brick','Iron',[-9.5,-5,-1.55,1.55,5,9.5],2),
     3: ('silk','BlueBrick','Elm',[-10.5,-6.3,-2.1,2.1,6.3,10.5],2),
     4: ('studio','Lime','Jade',[-15,-9,-3,2,10.5,15],1),
     9: ('mall','Stone','Bronze',[-17.5,-11,-5.4,2,6.2,12,17.5],3),
@@ -193,34 +192,6 @@ def ribbon(p,g,points,base,h,frame,solid):
                 p.box('Pendant',(a[0]+b[0])/2,2.71,base+h-.454,abs(a[0]-b[0])*.42,.18,.048)
 
 
-def printworks(p,g,label,sign):
-    arcade(p,19,5,2)
-    # Two-storey reading room over the arcade and a narrower attic.
-    rooms(p,g,-9.5,9.5,0,4.38,4.74,
-          [(-8.4,-6.4,2),(-5.9,-3.8,2),(-2.78,2.78,5),(3.8,5.9,2),(6.4,8.4,2)],'Brick','Iron',.87,1.08)
-    for x in (-7.4,-4.85,4.85,7.4):
-        arch(p,x,-.16,8.04,1.025,.48,.24,'Stone','Lime')
-    oriel(p,g,0,4.81,2.69,3.31,'Jade')
-    rooms(p,g,-7.6,7.6,.48,9.12,2.96,[(-6.9,-4.1,3),(-2.68,2.68,4),(4.1,6.9,3)],'Brick','Oak',.61,.47)
-    shed(p,-3,3,.12,12.08,1.77,'Brick')
-    for x in [-8.66,8.66]:
-        p.box('Brick',x,2.83,10.96,.81,.88,4.13)
-        p.box('Stone',x,2.83,12.98,1.01,1.08,.22)
-    blade(p,sign,label,6.13,7.16,'Jade',.72)
-    sign(p,label,0,-1.86,4.13,.63,'Iron')
-    drains(p,-9.14,9.12)
-    # Service return visible from the crossing. Paired vents under the
-    # attic stair and a downpipe terminating at the yard grate.
-    for z in [2.65,6.7]:
-        for y in [1.27,2.54]:
-            p.box('Stone',9.53,y,z,.19,1.02,1.59)
-            p.box('Iron',9.64,y,z,.07,.87,1.39)
-            for k in range(12):p.box('Steel',9.701,y,z-.61+.109*k,.086,.8,.043)
-    p.pipe('Iron',(9.67,3.52,.12),(9.67,3.52,9.21),.077,n=16)
-    for z in [1,3,5,7,9]:p.box('Steel',9.61,3.52,z,.23,.17,.036)
-    p.box('Iron',9.67,3.52,.016,.31,.38,.032)
-
-
 def drapery(p,g,label,sign):
     gallery(p,21,5,False)
     rooms(p,g,-10.5,10.5,.32,4.38,4.08,
@@ -344,7 +315,7 @@ def emporium(p,g,label,sign):
 def build(num,label,sign):
     p,g=Part(),Part()
     lobby(p,g,num)
-    design={2:printworks,3:drapery,4:studio,9:emporium,13:library,14:horology}
+    design={3:drapery,4:studio,9:emporium,13:library,14:horology}
     design[num](p,g,label,sign)
     p.tex=[(u+num*.794,v) for u,v in p.tex]
     p.write('SM_Block'+str(num))

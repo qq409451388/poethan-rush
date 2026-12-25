@@ -11,6 +11,7 @@ AT=u.AssetToolsHelpers.get_asset_tools()
 EL=u.MaterialEditingLibrary
 E.make_directory(folder)
 sources=json.loads((here/'sources.json').read_text())
+sources.update(json.loads((here/'bookshop_sources.json').read_text()))
 def prop(o,k,v):
     o.set_editor_property(k,v)
 def load(n):
@@ -56,6 +57,11 @@ def ingest(path, nanite=False):
     return obj
 
 def textures():
+    if not E.does_asset_exist(folder+'/Print_Diffuse'):
+        ink=ingest(cache/'Print_Diffuse.png')
+        prop(ink,'srgb',True)
+        prop(ink,'never_stream',False)
+        save(ink)
     for name,src in sources.items():
         for slot,info in src['files'].items():
             if slot=='fbx':continue
@@ -76,10 +82,13 @@ def textures():
             u.log('ZJ TEX '+path.stem)
 if __name__=='__main__':
     u.SystemLibrary.execute_console_command(None,'Interchange.FeatureFlags.Import.FBX 0')
-    if not (os.getenv("ZJ_MATERIAL_ONLY") or os.getenv("ZJ_MESHES")):textures()
-    for script in ('materials.py','import_mesh.py'):
-        if script=="materials.py" and os.getenv("ZJ_MESHES"):continue
-        if script=="import_mesh.py" and os.getenv("ZJ_MATERIAL_ONLY"):continue
-        if (here/script).exists():
-            exec(compile((here/script).read_text(),script,'exec'))
+    shop=os.getenv('ZJ_BOOKSHOP')=='1'
+    if shop or not (os.getenv("ZJ_MATERIAL_ONLY") or os.getenv("ZJ_MESHES")):textures()
+    def run(script):
+        exec(compile((here/script).read_text(),script,'exec'),globals())
+    run('finishes.py')
+    run('material_library.py')
+    if shop:shop_materials()
+    elif not os.getenv("ZJ_MESHES"):run('materials.py')
+    if not os.getenv("ZJ_MATERIAL_ONLY"):run('import_mesh.py')
     u.log('ZJ DONE')

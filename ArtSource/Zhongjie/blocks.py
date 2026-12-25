@@ -63,6 +63,9 @@ def display(p,x,w,shop,r):
                     p.pipe('Oak' if shop=='Bread' else m,(a,1.29,z+.031),(a,1.29,z+h),.093,.071)
 
 def block(num,w,floors,count,kind,shop,text):
+    if num==2:
+        import bookshop
+        return bookshop.build(text,inscription)
     if num in courts.LEASES:
         assert courts.LEASES[num][3][-1]*2==w
         return courts.build(num,text,inscription)

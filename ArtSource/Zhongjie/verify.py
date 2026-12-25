@@ -17,6 +17,12 @@ for name,item in json.loads((here/'sources.json').read_text()).items():
         raw=root/'Saved/Zhongjie'/(name+'_'+slot+Path(info['url']).suffix)
         if raw.exists():assert hashlib.md5(raw.read_bytes()).hexdigest()==info['md5'],raw
 
+for name,item in json.loads((here/'bookshop_sources.json').read_text()).items():
+    assert item['license']=='CC0-1.0' and item['authors']
+    for slot,info in item['files'].items():
+        raw=root/'Saved/Zhongjie'/(name+'_'+slot+Path(info['url']).suffix)
+        if raw.exists():assert hashlib.md5(raw.read_bytes()).hexdigest()==info['md5'],raw
+        if slot!='fbx':package(name+'_'+slot)
 report=json.loads((here/'mesh_report.json').read_text())
 for name,meta in report.items():
     package(name)
@@ -59,7 +65,7 @@ print('CC0 sources, package references, road, pavement and building extents OK')
 # UE can retain obsolete slots on a reimport, silently mapping new faces to
 # unrelated emitters. These slots are structural, not optional accent colours.
 for i,required in {
-    2: {'Jade','Brick','Tile'},3: {'BlueBrick','Tile','SilkLamp'},
+    2: {'Joinery','Folio','Walnut','Earthen','Cornice','Sconce','AgedBrick','Stucco','Patina'},3: {'BlueBrick','Tile','SilkLamp'},
     4: {'Cast','BlueBrick','Jade','Office'},9: {'Bronze','Steel','Jade'},
     13:{'Cast','BlueBrick','Jade'},14:{'Bronze','Clock','Jade'}
 }.items():
@@ -71,4 +77,12 @@ for name,side in [('SM_ReadingWalk',1),('SM_TailorWalk',-1)]:
 packaging=(root/'Config/DefaultGame.ini').read_text()
 assert '+DirectoriesToAlwaysCook=(Path="/Game/Zhongjie")' in packaging
 assert '+AllowedConfigFiles=Rush/Config/Custom/Extreme/DefaultEngine.ini' in packaging
+
+a,b=report['SM_PrintWalk']['bounds_cm']
+assert a[0]==-1200 and b[0]==1200 and a[1]>=-600 and b[1]<=2500
+assert not report['SM_PrintWalk']['nanite_requested']  # narrow granite bevels, original triangles
+assert {'Smoke','Display'}<=set(report['SM_Pane2']['slots'])
+
+assert {'Folio','Cornice','Print','AgedBrick','Walnut','Sconce'}<=set(report['SM_Block2']['slots'])
+for name in ('MI_Cabin','MI_Vermilion','Print_Diffuse','M_Print','M_Atlas'):package(name)
 print('Lease material slots, pedestrian clearances and cook configuration OK')

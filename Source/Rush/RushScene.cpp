@@ -56,7 +56,22 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 #include "ZhongjieLight.inl"
 void ARushMode::BuildScene(){
     Scenery=Empty(GetWorld());
+    const double Begin=FPlatformTime::Seconds();
     bZhongjieReady=Track.Build(Scenery);
+    ScanSurfaces.Reset();
+    RoadLamps.Reset();
+    if(bZhongjieReady){
+        TInlineComponentArray<UStaticMeshComponent*> Parts(Scenery);
+        for(auto* Part:Parts)
+            if(Part->ComponentHasTag(TEXT("ZJScans")))ScanSurfaces.Add(Part);
+        if(IsRayTracingEnabled()&&GRHISupportsRayTracingShaders){
+            TInlineComponentArray<USpotLightComponent*> Spots(Scenery);
+            for(auto* Light:Spots)
+                if(Light->ComponentHasTag(TEXT("ZJRoadLamp")))RoadLamps.Add(Light);
+        }
+        UE_LOG(LogTemp,Display,TEXT("ZJ build %.2f ms, stream sets %d of %d meshes"),
+            1000.*(FPlatformTime::Seconds()-Begin),ScanSurfaces.Num(),Parts.Num());
+    }
     NextPrestream=0.;
     if(Track.Id==3&&Zhongjie::Profile())
         UE_LOG(LogTemp,Display,TEXT("ZJ scene ready=%d legacy lamps=%d"),int(bZhongjieReady),int(!bZhongjieReady));
@@ -144,7 +159,7 @@ void ARushMode::BuildScene(){
         auto* Rim=Part<UDirectionalLightComponent>(Scenery);
         Rim->SetRelativeRotation(FRotator(-25.,50.,0.));
         Rim->SetLightColor(Night?FLinearColor(.96f,.83f,1.f):FLinearColor(1.f,.86f,.72f));
-        Rim->SetIntensity(Night?1.14f:1.07f);
+        Rim->SetIntensity(Zhongjie::Profile()&&!North?.24f:(Night?1.14f:1.07f));
         Rim->SetLightingChannels(false,true,false);
         Rim->SetLightSourceAngle(11.f);Rim->SetCastShadows(false);Rim->RegisterComponent();
     }
@@ -176,9 +191,11 @@ void ARushMode::Illuminate(){
     const bool Night=Track.Id==0||(Track.Id==3&&!(bZhongjieReady&&Zhongjie::Day()));
     // Beishi at the start uses the same custom-UV surfaces as the sample.
     if(bZhongjieReady&&(S<185.||Zhongjie::Contains(S,425.))&&FPlatformTime::Seconds()>=NextPrestream){
-        TInlineComponentArray<UStaticMeshComponent*> Parts(Scenery);
-        for(auto* Part:Parts)
-            if(Part->ComponentHasTag(TEXT("ZJScans")))Part->PrestreamTextures(9.f,false);
+        // The representative components live as long as this scenery actor.
+        for(auto* Part:ScanSurfaces){
+            if(S<185.&&Part->ComponentHasTag(TEXT("ZJPrintOnly")))continue;
+            Part->PrestreamTextures(9.f,false);
+        }
         NextPrestream=FPlatformTime::Seconds()+4.;
     }
     if(!BackGlow)return;
@@ -186,6 +203,19 @@ void ARushMode::Illuminate(){
     BackGlow->SetVisibility(!bZhongjieReady&&(Night||Car.braking));
     BackGlow->SetIntensity(Car.braking?9.5f:1.55f);
     if(!Night)return;
+    // Tracing every pole forces full-view shadow denoising even when
+    // the car is beyond the cone. Retain VSM on the rest of the street.
+    if(!RoadLamps.IsEmpty()){
+        const FVector Here=Track.At(S,0.);
+        for(auto* Lamp:RoadLamps){
+            const bool Traced=Lamp->GetCastRaytracedShadow()==ECastRayTracedShadow::Enabled;
+            // Switch outside the 24.6 m light volume, with 4 m hysteresis.
+            const bool Near=FVector::DistSquared(Here,Lamp->GetComponentLocation())<
+                            FMath::Square(Traced?3600.:3200.);
+            if(Traced!=Near)Lamp->SetCastRaytracedShadows(Near?
+                ECastRayTracedShadow::Enabled:ECastRayTracedShadow::Disabled);
+        }
+    }
     const int Block=FMath::FloorToInt((S-20.)/40.);
     if(Block==LitBlock)return;
     LitBlock=Block;
@@ -224,7 +254,7 @@ void ARushMode::UpdateFinishes(){
     const bool Sample=bZhongjieReady;
     for(auto* M:{Body,Wheel[0],Wheel[1],Wheel[2],Wheel[3]}){
         for(int32 I=0;I<M->GetNumMaterials();++I)M->SetMaterial(I,StandardPaint[Index++]);
-        if(Sample)ZhongjieFinish(M);
+        if(Sample||(Track.Id!=3&&Zhongjie::Profile()))ZhongjieFinish(M);
     }
     if(ChassisTrim){
         for(int32 I=0;I<ChassisTrim->GetNumMaterials();++I)

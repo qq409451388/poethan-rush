@@ -1,55 +1,3 @@
-# Executed by import_ue.py. Mesh UV0 is in metres except the two scanned props.
-def new(name,cls,factory):
-    if E.does_asset_exist(folder+'/'+name):return load(name)
-    return AT.create_asset(name,folder,cls,factory())
-def start(name):
-    global mat
-    mat=new('M_'+name,u.Material,u.MaterialFactoryNew)
-    EL.delete_all_material_expressions(mat)
-    if name not in ('Glazing','Clear'):prop(mat,'used_with_nanite',True)
-    prop(mat,'used_with_instanced_static_meshes',True)
-def finish():
-    EL.layout_material_expressions(mat)
-    errors=EL.recompile_material(mat)
-    assert not errors,(mat.get_name(),errors)
-    save(mat)
-    u.log('ZJ MAT '+mat.get_name())
-def node(kind,**kw):
-    n=EL.create_material_expression(mat,getattr(u,'MaterialExpression'+kind),0,0)
-    for k,v in kw.items():prop(n,k,v)
-    return n
-def link(a,b,pin='',out=''):
-    assert EL.connect_material_expressions(a,out,b,pin),pin
-def out(a,name,pin=''):
-    assert EL.connect_material_property(a,pin,getattr(u.MaterialProperty,'MP_'+name)),name
-def scalar(k,v):
-    return node('ScalarParameter',parameter_name=k,default_value=v)
-def color(k,rgb):
-    return node('VectorParameter',parameter_name=k,default_value=u.LinearColor(*rgb,1))
-def code(body,n=3,**kwargs):
-    inputs=[]
-    for key in kwargs:
-        inp=u.CustomInput()
-        prop(inp,'input_name',key)
-        inputs.append(inp)
-    a=node('Custom',inputs=inputs,code=body,output_type=getattr(u.CustomMaterialOutputType,'CMOT_FLOAT'+str(n)))
-    for key,val in kwargs.items():link(val,a,key)
-    return a
-def instance(name,parent,**vals):
-    mi=new('MI_'+name,u.MaterialInstanceConstant,u.MaterialInstanceConstantFactoryNew)
-    EL.set_material_instance_parent(mi,load('M_'+parent))
-    for k,v in vals.items():
-        if isinstance(v,tuple): ok=EL.set_material_instance_vector_parameter_value(mi,k,u.LinearColor(*v,1))
-        elif isinstance(v,str):ok=EL.set_material_instance_texture_parameter_value(mi,k,load(v))
-        else:ok=EL.set_material_instance_scalar_parameter_value(mi,k,v)
-        assert ok,(name,k)
-    EL.update_material_instance(mi)
-    save(mi)
-types={'Diffuse':'COLOR','nor_dx':'NORMAL','arm':'MASKS'}
-def sample(src,slot,param=False):
-    kw=dict(texture=load(src+'_'+slot),sampler_type=getattr(u.MaterialSamplerType,'SAMPLERTYPE_'+types[slot]))
-    if param:return node('TextureSampleParameter2D',parameter_name=slot,**kw)
-    return node('TextureObject',**kw)
 start('Masonry')
 uv=node('TextureCoordinate')
 scaled=code('return UVm*Rate;',2,UVm=uv,Rate=scalar('TilesPerM',1))
@@ -123,7 +71,7 @@ for slot,k,v in [('METALLIC','Metal',.44),('ROUGHNESS','BaseRoughness',.31),
                  ('CUSTOM_DATA0','Coat',1),('CUSTOM_DATA1','TopRoughness',.082)]:
     out(scalar(k,v),slot)
 finish()
-instance('Vermilion','Clear',Tint=(.154,.008,.005),Metal=.41,BaseRoughness=.39,TopRoughness=.178)
+
 instance('Carbon','Clear',Tint=(.016,.019,.022),Metal=.17,BaseRoughness=.47,TopRoughness=.23)
 start('Glazing')
 prop(mat,'blend_mode',u.BlendMode.BLEND_TRANSLUCENT)
@@ -135,6 +83,7 @@ out(scalar('Density',.24),'OPACITY')
 finish()
 instance('Glass','Glazing',Density=.164,Tint=(.006,.009,.01),Rough=.082)
 instance('Smoke','Glazing',Density=.36,Tint=(.009,.014,.016),Rough=.092)
+shop_materials()
 start('Leaf')
 prop(mat,'two_sided',True)
 prop(mat,'shading_model',u.MaterialShadingModel.MSM_TWO_SIDED_FOLIAGE)

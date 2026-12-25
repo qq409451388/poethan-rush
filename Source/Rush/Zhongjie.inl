@@ -15,11 +15,12 @@
         Light->SetUseTemperature(true);
         Light->SetTemperature(K);
         Light->SetIntensity(Cd);
-        Light->SetSourceRadius(Street?24.f:17.f);
+        if(Street)Light->ComponentTags.Add(TEXT("ZJRoadLamp"));
+        Light->SetSourceRadius(Street?49.f:17.f);
         // A recessed fitting does not illuminate the outside fog column.
         if(!Street)Light->SetVolumetricScatteringIntensity(0.f);
         Light->ContactShadowLength=.04f;
-        Light->SetOuterConeAngle(Street?61.f:72.f);
+        Light->SetOuterConeAngle(Street?72.f:72.f);
         Light->SetInnerConeAngle(Street?32.f:41.f);
         Light->SetAttenuationRadius(Reach);
         Light->SetCastShadows(true);
@@ -81,12 +82,16 @@
 #undef ZJ_LOT
         };
         Add(TEXT("SM_Road"),0,0,0);
+        Add(TEXT("SM_PrintWalk"),36,-15,.15,180);
         Add(TEXT("SM_ReadingWalk"),0,0,.15);
         Add(TEXT("SM_TailorWalk"),0,0,.15);
         for(int D:{-1,1})
         {
             for(int X=0;X<320;X+=4)
+            {
+                if(D<0&&X>=24&&X<48)continue;
                 Add(TEXT("SM_Walk"),D>0?X:X+4,0,0,D>0?0:180);
+            }
             for(double X:{13.,55.7,98.6,146.,189.4,221.3,259.9,293.1})
                 Add(TEXT("SM_Sump"),X+(D<0?1.7:0.),8.79*D,0);
         }
@@ -148,7 +153,7 @@
         const TCHAR* Sky=Zhongjie::Day()?TEXT("/Game/Zhongjie/urban_street_04_hdri.urban_street_04_hdri"):
             TEXT("/Game/Zhongjie/rogland_moonlit_night_hdri.rogland_moonlit_night_hdri");
         if(!LoadObject<UTextureCube>(nullptr,Sky))return false;
-        for(const TCHAR* Name:{TEXT("Road"),TEXT("Vermilion"),TEXT("Carbon"),TEXT("Smoke"),TEXT("Glass"),
+        for(const TCHAR* Name:{TEXT("Road"),TEXT("Vermilion"),TEXT("Carbon"),TEXT("Smoke"),TEXT("Cabin"),TEXT("Glass"),
                                 TEXT("Reflector"),TEXT("Alloy"),TEXT("Steel"),TEXT("Rotor"),TEXT("Rubber")})
         {
             const FString Ref=FString::Printf(TEXT("/Game/Zhongjie/MI_%s.MI_%s"),Name,Name);
@@ -164,6 +169,7 @@
                 for(const auto& Material:ReturnShops[Slot][I]->GetStaticMaterials())
                     if(!Material.MaterialInterface)return false;
             }
+        const double LoadStart=FPlatformTime::Seconds();
         TMap<FString,UStaticMesh*> Assets;
         for(const auto& G:Groups)
         {
@@ -174,17 +180,22 @@
                 if(!Slot.MaterialInterface)return false;
             Assets.Add(G.Key,Asset);
         }
+        UE_LOG(LogTemp,Display,TEXT("ZJ mesh load %d packages %.2f ms"),Assets.Num(),
+            1000.*(FPlatformTime::Seconds()-LoadStart));
         for(const auto& G:Groups)
         {
             auto* ISM=NewPart<UInstancedStaticMeshComponent>();
             ISM->SetStaticMesh(Assets.FindChecked(G.Key));
+            if(G.Key==TEXT("SM_Road"))ISM->ComponentTags.Add(TEXT("ZJCarriageway"));
             const bool Pane=G.Key.StartsWith(TEXT("SM_Pane"));
             ISM->SetCastShadow(!Pane&&G.Key!=TEXT("SM_Road"));
             // One representative per shared scan set. The scene refreshes
             // these requests while in range instead of pinning every lot.
             if(G.Key==TEXT("SM_Road")||G.Key==TEXT("SM_Walk")||G.Key==TEXT("SM_Block2")||
-               G.Key==TEXT("SM_Block3")||G.Key==TEXT("SM_Block13")||G.Key==TEXT("tree_small_02_fbx"))
+               G.Key==TEXT("SM_PrintWalk")||G.Key==TEXT("SM_Block3")||G.Key==TEXT("SM_Block13")||G.Key==TEXT("tree_small_02_fbx"))
                 ISM->ComponentTags.Add(TEXT("ZJScans"));
+            if(G.Key==TEXT("SM_Block2")||G.Key==TEXT("SM_PrintWalk"))
+                ISM->ComponentTags.Add(TEXT("ZJPrintOnly"));
             const bool Small=G.Key==TEXT("SM_Grate")||G.Key==TEXT("SM_Grass")||G.Key==TEXT("SM_Sump")||G.Key==TEXT("SM_Post")||G.Key.EndsWith(TEXT("_fbx"));
             if(Small)ISM->SetCullDistances(19500,25000);
             else if(G.Key!=TEXT("SM_Road")&&G.Key!=TEXT("SM_Walk"))ISM->SetCullDistances(75000,96000);
@@ -194,7 +205,7 @@
         if(!Zhongjie::Day())for(double X:Lamps)
         {
             const double D=X<0?-1.:1.,S=Start+FMath::Abs(X);
-            ShopLight(P(S,D*8.01,7.29),P(S,D*3.42,0),4020,365,2020,true);
+            ShopLight(P(S,D*8.01,7.29),P(S,D*3.42,0),4020,275,2460,true);
         }
         if(!Zhongjie::Day())
         {
@@ -208,10 +219,14 @@
             for(double S:{10.8,22.,33.2})
                 ShopLight(P(S,17.79,5.14),P(S,19.36,7.02),3110,38,491,false);
             ShopLight(P(22.,16.32,5.82),P(22.,16.96,4.28),3140,83,402,false);
+            // Actual pendants inside the reading rooms. Partial blinds shield
+            // the glass and keep the upper rooms dimmer than the book cases.
+            ShopLight(P(4266.135,-16.79,7.30),P(4266.135,-18.3,5.27),3180,86,492,false);
+            ShopLight(P(4259.63,-16.79,10.81),P(4259.63,-18.3,9.32),3720,53,434,false);
             // Lit rooms behind windows. No free-standing facade uplights.
             for(auto L:Lots)
             {
-                if(L.Id%3==0)continue;
+                if(L.Id==2||L.Id%3==0)continue;
                 const double X=Start+L.X+(L.Dir>0?-3.7:2.9);
                 ShopLight(P(X,L.Dir*(L.Setback+.67),7.23),P(X,L.Dir*(L.Setback+2.06),6.12),
                           L.Id%2?3070:3870,31,367,false);
@@ -230,7 +245,18 @@
             // in local X. Leave the vestibule to the neighbouring fittings.
             switch(L.Id)
             {
-                case 2: for(double X:{-7.25,-3.275,3.275,7.25})Fitting(X,152,3340);break;
+                case 2:
+                {
+                    // Under the actual diffusers in bookshop.retail, clear of the case tops.
+                    constexpr double Shelves[][2]={{-7.45,1.06},{-4.15,1.36},{0,2.17},{5.65,.72},{7.88,3.57}};
+                    for(const auto& XY:Shelves)
+                    {
+                        const double X=C-XY[0],Y=-L.Setback-XY[1];
+                        const float Cd=Zhongjie::Day()?1370.f:(XY[0]==0?94.f:132.f);
+                        ShopLight(P(X,Y,3.14),P(X,Y-.68,.93),XY[0]>0?3610:3220,Cd,580,false);
+                    }
+                    break;
+                }
                 case 3: for(double X:{-8.4,-4.2,4.2,8.4})Fitting(X,137,2960);break;
                 case 4: for(double X:{-12.,-.5,6.25,12.75})Fitting(X,189,4270);break;
                 case 9: for(double X:{-14.25,-8.2,-1.7,9.1,14.75})Fitting(X,203,3910);break;

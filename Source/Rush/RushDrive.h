@@ -54,6 +54,8 @@ public:
     USpotLightComponent *Beams[2]={};
     USpotLightComponent *BackGlow=nullptr;
     bool bZhongjieReady=false;
+    TArray<UStaticMeshComponent*> ScanSurfaces;
+    TArray<USpotLightComponent*> RoadLamps;
     double NextPrestream=0.;
     int LitBlock=-100;
     ACameraActor* View=nullptr;

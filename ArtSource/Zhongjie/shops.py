@@ -52,35 +52,7 @@ def stock(p,g,kind,x,span,idx):
     b=p.box
     # Shop fitting locations follow the window schedule. Leave a 1.2 m aisle.
     width=span-.64
-    if kind=='bindery':
-        shelving(p,x,4.86,width,6,idx)
-        if idx==3:
-            # Maps in flat storage drawers, two large format prints on easels.
-            b('Oak',x,1.74,.519,width,.93,.866)
-            for j in range(6):
-                b('Elm',x,1.264,.186+.133*j,width-.076,.046,.115)
-                for d in [-.41,.41]:b('Bronze',x+d,1.216,.186+.133*j,.137,.053,.029)
-            for d in [-.52,.52]:
-                p.pipe('Oak',(x+d,1.63,.942),(x+d,1.63,2.07),.03)
-            studio_prints(p,x,1.556,1.64,2)
-            return
-        if idx==0:
-            # Printing press with platen, handwheel, screw and bed.
-            b('Jade',x,1.23,.55,1.12,.78,.98)
-            for d in [-1,1]:p.pipe('Iron',(x+d*.43,1.23,1),(x+d*.43,1.23,1.92),.052)
-            for z,m in [(1.04,'Iron'),(1.15,'Canvas'),(1.26,'Iron'),(1.9,'Jade')]:
-                b(m,x,1.23,z,.77 if z==1.15 else 1.03,.68,.11)
-            p.pipe('Steel',(x,1.23,1.3),(x,1.23,2.21),.049)
-            for k in range(24):
-                def rim(t):return (x+.41*cos(t*pi/12),1.23+.41*sin(t*pi/12),2.21)
-                p.pipe('Wine',rim(k),rim(k+1),.025)
-                if k%6==0:p.pipe('Iron',(x,1.23,2.21),rim(k),.022)
-        else:
-            b('Oak',x,1.1,.452,width*.83,.89,.75)
-            for a in range(-3,4):
-                for j in range((a*7)%5+2):
-                    b(('Canvas','Jade','Wine')[j%3],x+a*.32,1.03,.85+j*.051,.268,.384,.049)
-    elif kind=='silk':
+    if kind=='silk':
         b('Elm',x,4.8,1.31,width,.58,2.49)
         for k in range(5):
             z=.36+.47*k

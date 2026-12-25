@@ -41,3 +41,14 @@ Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 - `courts.py` 定义六栋独立剖面、楼板、幕墙、楼梯、雨棚、路边服务设施和屋面，复用 `frontage.py` 自制拱券、木廊、凸窗和项目已有字号。
 - `shops.py` 和 `pavement.py` 制作店内商品、装订机、布架、阅读桌、相机、表柜、影院柜台、过街设施、书箱、静置自行车和布车。自行车没有运动、交通或碰撞逻辑。
 - `model.py` 的垂枝树为原创几何，使用原有树皮扫描。地面和建筑扫描仍按米制 UV 采样。
+
+## 明远书局 A04 / G05 候选
+
+[新增清单](Zhongjie/bookshop_sources.json)记录 Poly Haven 各作者、2K 版本、原文件地址、尺寸、字节数和 MD5。使用 [CC0 许可](https://polyhaven.com/license)的资产本身。只交付处理后的 UE 资源和可重建源代码。未使用网站预览图、技能库画廊或其他游戏素材。
+
+- [城市住宅立面](https://polyhaven.com/a/modular_urban_apartments_facade)取独立墙窗、门扇、压条和檐口。原始模型的展示排布未导入游戏。自制转角、剖面、八角阁、弧形石栏、墙脚、招牌、门槛、雨棚和铺地。
+- [旧书架](https://polyhaven.com/a/wooden_bookshelf_worn)、[百科全书](https://polyhaven.com/a/book_encyclopedia_set_01)、[壁灯](https://polyhaven.com/a/industrial_wall_sconce)、[陶盆](https://polyhaven.com/a/planter_pot_clay)保留原图集。新书封和挂轴以项目现有汉字和原创建筑剪影烘焙。
+- [灰抹灰](https://polyhaven.com/a/grey_plaster_02)、[旧砖墙](https://polyhaven.com/a/worn_brick_wall)、[混凝土铺装](https://polyhaven.com/a/concrete_pavement_03)采用米制 UV，配合原有扫描木材与金属饰面。
+- 仅供审查的实景照片为 E2568 于 2024-10-02 拍摄的[中街白天](https://commons.wikimedia.org/wiki/File:Zhongjie_5.jpg)和[中街夜间](https://commons.wikimedia.org/wiki/File:Zhongjie_2.jpg)。两页标识 CC0。照片留在本地参考目录，无纹理或模型引用。
+
+详见[书局制作与验收](../Docs/Mingyuan.md)。

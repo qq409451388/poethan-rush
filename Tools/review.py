@@ -54,10 +54,14 @@ def movie(folder,period,through_exit=False):
         enc.stdin.close()
         if enc.wait():raise RuntimeError(movie)
 
+def has_exit(folder):
+    return all(any((folder/'videos/frames/extreme'/t).glob('536-drive-*.png')) for t in ('day','night'))
+
+
 def comparison_movie(old,new,period):
     # Keep every original pixel. Side by side is one continuous stream, so
     # seeking and loop playback cannot drift between versions.
-    through_exit=new=='G03-A03'
+    through_exit=has_exit(OUT/new) and has_exit(OUT/old)
     last=536 if through_exit else 512
     runs=[]
     for version in (old,new):
@@ -85,16 +89,36 @@ def comparison_movie(old,new,period):
 def review(old,new):
     for version in (old,new):
         assert version=='G03-A03' or re.fullmatch(r'\d+\.\d+\.\d+',version)
+    if old==new:raise ValueError('Identical comparison folders')
     root=OUT/new
+    through_exit=has_exit(root) and has_exit(OUT/old)
     rows=[]
     stats={}
     frames=[]
     for period in ['night','day']:
-        before,after=[(OUT/v/'logs'/f'{period}.log').read_text(errors='replace') for v in (old,new)]
-        assert SHOTS.findall(before)==SHOTS.findall(after) and len(SHOTS.findall(after))==9,period
+        def stations(v):
+            # Some merged builds have only a dense log. Match the separately
+            # archived station files by name and verify period, version and count.
+            log=OUT/v/'logs'/f'{period}.log'
+            if not log.exists():log=log.with_name(f'sequence-{period}.log')
+            raw=log.read_text(errors='replace')
+            if v!='G03-A03' and f'RUSH ready | {v}+' not in raw:
+                raise ValueError(f'Wrong build in {log}')
+            names={p.name for p in (OUT/v/'screenshots/extreme'/period).glob('*.png')}
+            return raw,[m for m in SHOTS.findall(raw) if m[0] in names]
+        before,old_marks=stations(old)
+        after,marks=stations(new)
+        if old_marks!=marks or len(marks)!=9:raise ValueError(f'Unmatched stations for {period}')
         stats[period]=perf(after)
-        if new=='G03-A03':
+        if new=='G03-A03' or (root/'logs'/f'packaged-{period}.log').exists():
             stats[period]={'editor_stations':stats[period],'baseline_stations':perf(before)}
+            baseline=OUT/old/'logs'/f'packaged-{period}.log'
+            if baseline.exists():
+                raw=baseline.read_text(errors='replace')
+                data=perf(raw)
+                if f'RUSH ready | {old}+' not in raw or SHOTS.search(raw) or data.get('n')!=328:
+                    raise ValueError(baseline)
+                stats[period]['baseline_packaged']=data
             for source in ['timing','packaged']:
                 timing=root/'logs'/f'{source}-{period}.log'
                 if not timing.exists():continue
@@ -103,11 +127,12 @@ def review(old,new):
                 required=['ZJ scene ready=1','r.ScreenPercentage:120',
                           'r.Shadow.Virtual.Enable:1','r.DynamicGlobalIlluminationMethod:1',
                           'r.ReflectionMethod:1','poolMB=6144']
+                if source=='packaged' and new!='G03-A03':required.append(f'RUSH ready | {new}+')
                 if source=='packaged':required.append('Ray tracing 1 | RHI Metal')
                 if not all(item in raw for item in required) or data.get('n')!=328 or SHOTS.search(raw):
                     raise ValueError(f'incomplete or invalid timing run: {timing}')
                 stats[period][source]=data
-        for file,dist,speed in SHOTS.findall(after):
+        for file,dist,speed in marks:
             pair=[OUT/v/'screenshots/extreme'/period/file for v in (old,new)]
             for f in pair:
                 with Image.open(f) as img:assert img.size==(1600,900)
@@ -128,18 +153,35 @@ def review(old,new):
     if not common:page=re.sub('<label>4240 m .*?</label>','<select id="passes" hidden></select>',page)
     if not (root/'diagnostics/night/MaterialAO.png').exists():
         page=re.sub('<a href="diagnostics/night/MaterialAO.png">.*?</a>','',page)
-    if new=='G03-A03':
+    if through_exit:
         page=page.replace('每段 6 秒','每段 6.4 秒，含 4544 m 出口')
     clips=[]
+    def panel(title,items):
+        if not all((root/p).is_file() for p,_ in items):return
+        clips.append(f'<h3>{title}</h3><div class="angles">')
+        for path,label in items:
+            clips.append(f'<div>{label}<a href="{path}"><img style="aspect-ratio:auto" loading="lazy" src="{path}" alt="{label}"></a></div>')
+        clips.append('</div>')
+    panel('明远书局 · 外形与用材',[
+        ('reference/Zhongjie_5.jpg','沈阳中街实景 · E2568 · 仅供参考'),
+        ('blender/corner.png','独立模型 · Blender Cycles 预览'),
+        ('angles/day/4262m.png','UE 游戏实拍 · 白天')])
+    for t,title in [('day','日'),('night','夜')]:
+        panel(f'明远书局 · 同机位{title}景',[
+            (f'../{old}/angles/{t}/4260m.png',old),(f'angles/{t}/4260m.png',new)])
+    panel('4281 m · 夜间冻结诊断 · 只遮掉指定层',[
+        (f'isolation/4281/{name}.png',label) for name,label in [
+            ('lit','原始着色'),('patches','关闭轮胎接触'),('carShadow','关闭车辆投影'),
+            ('streetShadow','关闭路灯投影'),('specular','关闭镜面'),('matteRoad','替换哑光路面')]])
     for period,title in [('night','夜间'),('day','白天')]:
         path=f'videos/{period}-compare.mp4'
         if (root/path).exists():
-            name=clip_path(root,period,new=='G03-A03').name
+            name=clip_path(root,period,through_exit).name
             clips.append(f'<h3>{title}　{old} 左 · {new} 右</h3><video controls loop muted preload="metadata" src="{path}"></video>'
                          f'<a href="../{old}/videos/{name}">{old} 单独播放</a> '
                          f'<a href="videos/{name}">{new} 单独播放</a>')
-    if new=='G03-A03':
-        views={4260:'明远书局',4274:'奉天书店',4283:'福顺绸缎',4303:'东明表行',4312:'盛京照相馆',4475:'大城百货'}
+    if (root/'angles').is_dir():
+        views={4261:'明远书局近景',4262:'明远书局中景',4260:'明远书局',4274:'奉天书店',4283:'福顺绸缎',4303:'东明表行',4312:'盛京照相馆',4475:'大城百货'}
         for station,shop in views.items():
             paths=[f'angles/{period}/{station}m.png' for period in ('day','night')]
             if all((root/f).exists() for f in paths):
@@ -158,6 +200,6 @@ if __name__=='__main__':
     parser.add_argument('--movie',choices=['night','day'])
     parser.add_argument('--pair',choices=['night','day'])
     a=parser.parse_args()
-    if a.movie:movie(OUT/a.after,a.movie,a.after=='G03-A03')
+    if a.movie:movie(OUT/a.after,a.movie,has_exit(OUT/a.after))
     elif a.pair:comparison_movie(a.before,a.after,a.pair)
     else:review(a.before,a.after)

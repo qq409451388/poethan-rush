@@ -393,35 +393,49 @@
   "SM_Block2": {
     "bounds_cm": [
       [
-        -983.0,
-        -211.09,
+        -959.5,
+        -212.832,
         -0.0
       ],
       [
-        983.0,
-        738.0,
-        1417.443
+        954.5,
+        765.5,
+        1745.0
       ]
     ],
-    "triangles": 10386,
+    "triangles": 9740,
     "slots": [
-      "Stone",
-      "Lime",
-      "Brick",
-      "Iron",
-      "Elm",
-      "Oak",
-      "Canvas",
-      "Wine",
-      "Jade",
-      "Porcelain",
-      "Steel",
-      "Opal",
-      "Bronze",
       "Cast",
+      "Stucco",
+      "Joinery",
+      "Fascia",
+      "Lime",
+      "Iron",
+      "Canvas",
+      "Elm",
       "Pendant",
+      "Wine",
+      "AgedBrick",
+      "Cornice",
       "Tile",
-      "Letter"
+      "Limestone",
+      "Patina",
+      "Shadow",
+      "Bronze",
+      "WalnutRail",
+      "Sconce",
+      "Letter",
+      "Walnut",
+      "Parchment",
+      "Jade",
+      "Print",
+      "Oak",
+      "Folio",
+      "Paper",
+      "Earthen",
+      "Shade",
+      "Tip",
+      "Steel"
     ],
     "nanite_requested": true
   },
@@ -964,20 +978,20 @@
   "SM_Pane2": {
     "bounds_cm": [
       [
-        -932.0,
-        -103.0,
-        9.5
+        -911.0,
+        -32.0,
+        66.0
       ],
       [
-        932.0,
-        102.4,
-        1161.0
+        915.0,
+        627.313,
+        1467.0
       ]
     ],
-    "triangles": 46,
+    "triangles": 474,
     "slots": [
-      "Glass",
-      "Smoke"
+      "Smoke",
+      "Display"
     ],
     "nanite_requested": false
   },
@@ -1870,5 +1884,28 @@
       "Wine"
     ],
     "nanite_requested": true
+  },
+  "SM_PrintWalk": {
+    "bounds_cm": [
+      [
+        -1200.0,
+        -600.0,
+        -27.8
+      ],
+      [
+        1200.0,
+        2500.0,
+        2.5
+      ]
+    ],
+    "triangles": 5436,
+    "slots": [
+      "Walk",
+      "Limestone",
+      "Paving",
+      "Iron",
+      "Bronze"
+    ],
+    "nanite_requested": false
   }
 }

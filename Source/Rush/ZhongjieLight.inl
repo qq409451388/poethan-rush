@@ -24,10 +24,10 @@ static void NorthLight(AActor* WorldRoot,FPostProcessSettings& PP,UDirectionalLi
     PP.LumenFrontLayerTranslucencyReflections=true;
     Sun->SetRelativeRotation(Day?FRotator(-39.,-66.,0.):FRotator(-28.,112.,0.));
     Sun->SetLightColor(Day?FLinearColor(1.f,.932f,.85f):FLinearColor(.65f,.767f,1.f));
-    Sun->SetIntensity(Day?42600.f:.26f);
+    Sun->SetIntensity(Day?40200.f:.26f);
     Sun->SetLightSourceAngle(Day?1.26f:.535f);
-    // Use one traced directional source on shader-capable hardware. Local
-    // sources retain VSM. This avoids marking the entire city in each clipmap.
+    // Use one traced directional source on shader-capable hardware. Shop
+    // fixtures retain VSM. This avoids marking the entire city in each clipmap.
     if(IsRayTracingEnabled()&&GRHISupportsRayTracingShaders)
         Sun->SetCastRaytracedShadows(ECastRayTracedShadow::Enabled);
     Sun->SetAtmosphereSunLight(true);
@@ -52,7 +52,7 @@ static void NorthLight(AActor* WorldRoot,FPostProcessSettings& PP,UDirectionalLi
     {
         Sky->SourceType=SLS_SpecifiedCubemap;
         Sky->SetCubemap(Cube);
-        Sky->SetIntensity(Day?9050.f:1.22f);
+        Sky->SetIntensity(Day?9720.f:1.32f);
     }
     else Sky->SetIntensity(1.f);
     UE_LOG(LogTemp,Display,TEXT("RUSH Extreme | Zhongjie %s | Ray tracing %d | RHI %s"),
@@ -64,7 +64,7 @@ static void ZhongjieFinish(UStaticMeshComponent* Mesh)
     struct FFinish {const TCHAR* Slot;const TCHAR* Instance;};
     static constexpr FFinish Finishes[]={
         {TEXT("Paint"),TEXT("Vermilion")},{TEXT("Carbon"),TEXT("Carbon")},
-        {TEXT("Glass"),TEXT("Smoke")},{TEXT("Lens"),TEXT("Glass")},
+        {TEXT("Glass"),TEXT("Cabin")},{TEXT("Lens"),TEXT("Glass")},
         {TEXT("Reflector"),TEXT("Reflector")},{TEXT("Rim"),TEXT("Alloy")},{TEXT("RimInner"),TEXT("Steel")},
         {TEXT("Disc"),TEXT("Rotor")},{TEXT("Tyre"),TEXT("Rubber")}
     };

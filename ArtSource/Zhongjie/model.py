@@ -52,7 +52,7 @@ class Part:
             l,h=i*tau*r/n,(i+1)*tau*r/n
             t=(b-a).length
             self.face(m,[low[i-1],low[i],high[i],high[i-1]],[(l,0),(h,0),(h,t),(l,t)])
-    def write(self,name):
+    def write(self,name,prepare=None):
         mesh=bpy.data.meshes.new(name)
         mesh.from_pydata(self.v,[],self.f)
         mesh.update()
@@ -71,6 +71,7 @@ class Part:
         bm.from_mesh(mesh)
         bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.002)
         bmesh.ops.triangulate(bm,faces=list(bm.faces))
+        if prepare:prepare(bm)
         bm.to_mesh(mesh)
         bm.free()
         mesh.update()

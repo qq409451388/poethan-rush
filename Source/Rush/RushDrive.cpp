@@ -21,7 +21,10 @@
 #include "HAL/IConsoleManager.h"
 #include "RenderTimer.h"
 #include "DynamicRHI.h"
+#include "Components/DirectionalLightComponent.h"
+#include "Components/SpotLightComponent.h"
 #include "ZhongjieReview.inl"
+#include "ZhongjieShadow.inl"
 ARushMode::ARushMode(){
     PrimaryActorTick.bCanEverTick=true;
     DefaultPawnClass=nullptr;
@@ -290,6 +293,11 @@ void ARushMode::Tick(float Dt){
             ReviewPass(GetWorld(),TestFrame);
             return;
         }
+        const int32 Freeze=ShadowFrame(bZhongjieReady);
+        if(Freeze&&TestFrame>Freeze){
+            ShadowAudit(*this,TestFrame-Freeze-1);
+            return;
+        }
         ReviewTiming(TestFrame);
         Menu.Open=TestFrame>=49&&TestFrame<61;
         if(TestFrame==61)ResetCar(Track.Practice());
@@ -516,6 +524,7 @@ void ARushMode::CaptureTest(){
         return;
     }
     if(TestMode==5){
+        if(ShadowFrame(bZhongjieReady))return;
         if(FParse::Param(FCommandLine::Get(),TEXT("ZJDiagnostic")))return;
         if(FParse::Param(FCommandLine::Get(),TEXT("ZJAngles"))){
             ReviewAngles(Track,View,TestFrame);

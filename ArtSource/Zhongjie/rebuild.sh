@@ -1,7 +1,7 @@
 #!/bin/bash
 # Run from a clean staging folder when changing texture sources.
 set -euo pipefail
-unset ZJ_MESHES ZJ_MATERIAL_ONLY
+unset ZJ_MESHES ZJ_MATERIAL_ONLY ZJ_BOOKSHOP
 cd "$(dirname "$0")/../.."
 ue="${UE_ROOT:-/Users/Shared/Epic Games/UE_5.9}/Engine/Binaries/Mac/UnrealEditor-Cmd"
 src="$PWD/ArtSource/Zhongjie"
@@ -21,7 +21,7 @@ if [[ ! -x "$stage/env/bin/python" ]]; then
     uv venv --python 3.11 "$stage/env"
 fi
 uv pip install --python "$stage/env/bin/python" bpy==4.3.0 'numpy<2'
-for file in model blocks props; do "$stage/env/bin/python" "$src/$file.py"; done
+for file in print_bake model blocks props; do "$stage/env/bin/python" "$src/$file.py"; done
 cmd=("$ue" "$stage/Art/Art.uproject" -run=pythonscript -unattended -NoSound -NoSplash -NoSlate -NoP4 -AllowCommandletRendering -RenderOffscreen -MetalOffscreenOnly -DisablePlugins=ModelContextProtocol,AndroidFileServer -stdout -FullStdOutLogOutput)
 "${cmd[@]}" -script="$src/import_ue.py" > "$stage/import-final.log" 2>&1
 grep 'ZJ DONE' "$stage/import-final.log"

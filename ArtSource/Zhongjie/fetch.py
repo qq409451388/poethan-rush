@@ -54,5 +54,7 @@ def download(arg):
 if __name__=='__main__':
     if '--catalog' in sys.argv: catalog()
     jobs=[(k,s,v) for k,a in json.loads(LOCK.read_text()).items() for s,v in a['files'].items()]
+    bookshop=json.loads((HERE/'bookshop_sources.json').read_text())
+    jobs.extend((n,k,v) for n,a in bookshop.items() for k,v in a['files'].items())
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         list(pool.map(download,jobs))

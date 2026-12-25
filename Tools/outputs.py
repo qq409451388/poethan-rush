@@ -37,7 +37,7 @@ def driving_clips(target):
                 raise SystemExit(f'编码失败，请检查 {out}')
 
 
-def capture(period, mode='screenshots', candidate=False):
+def capture(period, mode='screenshots', candidate=False, isolate=None):
     # Use an already compiled Development Editor. Never fall back to a visible launch.
     if sys.platform == 'darwin':
         default = '/Users/Shared/Epic Games/UE_5.9'
@@ -60,11 +60,17 @@ def capture(period, mode='screenshots', candidate=False):
     if driving and period != 'night':
         raise SystemExit('驾驶演示使用默认夜景。')
     screens = target / 'screenshots' if driving else target / dirs[mode] / period
+    if isolate:
+        if mode!='screenshots' or period!='night' or candidate:
+            raise SystemExit('投影排查仅支持当前版本默认夜间模式')
+        screens = target / 'isolation' / str({203:4240,249:4281,437:4460}[isolate])
     if driving and any((target / 'videos/frames').glob('*.png')):
         raise SystemExit('请先归档原有驾驶演示。')
     if any(screens.glob('*.png')):
         raise SystemExit(f'已存在截图，请先归档再重拍：{screens}')
     log = target / 'logs' / (('' if mode=='screenshots' else mode+'-') + period + '.log')
+    if isolate:
+        log = target / 'logs' / f'isolate-{isolate}.log'
     if log.exists():
         raise SystemExit(f'请先归档已有日志 {log}')
     log.parent.mkdir(parents=True, exist_ok=True)
@@ -76,6 +82,8 @@ def capture(period, mode='screenshots', candidate=False):
     if driving:
         args.remove('-ZJClean')
         args[args.index('-RushCheck=5')] = '-RushCheck=6'
+    if isolate:
+        args.append(f'-ZJShadow={isolate}')
     if candidate:
         args.append('-ZJCandidate')
     if mode in ('angles','timing'):
@@ -89,16 +97,21 @@ def capture(period, mode='screenshots', candidate=False):
     with log.open('wb') as output:
         subprocess.run(args, cwd=ROOT, stdout=output, stderr=subprocess.STDOUT, check=True)
     images = list(screens.glob('*.png'))
-    if candidate and 'ZJ scene ready=1' not in log.read_text(errors='replace'):
-        raise SystemExit(f'候选样板未加载 {log}')
-    if driving:
+    raw = log.read_text(errors='replace')
+    expected = re.search(r'^ProjectVersion=(.+)$', config, re.M).group(1)
+    if not driving and (f'RUSH ready | {expected} |' not in raw or 'ZJ scene ready=1' not in raw):
+        raise SystemExit(f'版本或样板加载状态不符 {log}')
+    if isolate:
+        valid = len(images)==13 and all(k in raw for k in (
+            'ZJ isolate restore','ZJ road control MI_Rubber','ZJ road control MI_Road'))
+    elif driving:
         valid = len(images) == 12 and 'Review ghost round trip' in log.read_text(errors='replace')
         if valid:
             driving_clips(target)
     elif mode=='timing':
         valid = 'ZJ_STATS 515 ' in log.read_text(errors='replace')
     elif mode=='angles':
-        valid = len(images)==6
+        valid = len(images)==8
     elif mode=='sequence':
         found = {int(i.name.split('-')[0]) for i in images}
         valid = set(range(156,513,4)).issubset(found)
@@ -153,9 +166,12 @@ def main():
     parser.add_argument('--candidate',action='store_true',help='G03-A03 候选，产出独立于正式版本')
     parser.add_argument('--mode', choices=['screenshots','sequence','diagnostics','angles','timing','driving'],default='screenshots',
                         help='定点、连续采样、渲染分层、侧视、计时或驾驶演示')
+    parser.add_argument('--isolate',type=int,choices=[203,249,437],help='配合 --capture night 逐层检查车尾投影')
     args = parser.parse_args()
+    if args.isolate and not args.capture:
+        parser.error('--isolate 需要 --capture night')
     if args.capture:
-        capture(args.capture,args.mode,args.candidate)
+        capture(args.capture,args.mode,args.candidate,args.isolate)
     OUTPUT.mkdir(exist_ok=True)
     folders = [p for p in OUTPUT.iterdir() if p.is_dir() and re.fullmatch(r'\d+(?:\.\d+){0,2}',p.name)]
     folders.sort(key=lambda p: (p.name.count('.'), *map(int,p.name.split('.'))), reverse=True)
