@@ -46,3 +46,6 @@ History/Web/Rebuilt/
 **/node_modules/
 **/__pycache__/
 *.pyc
+
+# Local per-version builds, checks and screenshots
+/outputs/
