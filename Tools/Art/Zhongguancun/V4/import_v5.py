@@ -78,7 +78,7 @@ def material(k,r,textures):
  out(base,'BASE_COLOR');out(rough,'ROUGHNESS');out(metal,'METALLIC')
  if r.get('emission_strength',0)>0:out(code('return C.rgb*Power;',C=base,Power=scalar('EmissionStrength',r['emission_strength'])),'EMISSIVE_COLOR')
  EL.layout_material_expressions(mat);errors=EL.recompile_material(mat);assert not errors,(k,errors);save(mat);return mat
-if __name__=='__main__':
+def execute_import():
  # No overwrites of any candidate path; partial failed runs require manual inspection.
  paths=[name_tex(f) for f in sorted(used)]+['M_'+k for k in slots]+[e['asset_id'] for e in entries]
  assert len(set(paths))==len(paths)
@@ -107,3 +107,5 @@ if __name__=='__main__':
   result['status']='editor_candidate_imported; actual visual/performance review pending'
  finally:
   REPORT.parent.mkdir(parents=True,exist_ok=True);REPORT.write_text(json.dumps(result,indent=2))
+
+if __name__=='__main__':execute_import()

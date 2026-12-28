@@ -17,3 +17,7 @@ This inventory separates named visual-reference targets from nearby location-onl
 
 ## Acceptance
 A named model requires exterior photo references from at least two directions, approximately correct massing and distinct roof/ground-floor/silhouette, placement consistent with intended driving sightlines, and actual engine rendering. Anonymous filler is explicitly not a modeled real building.
+
+## V6 参考更新
+- 海兴大厦：已有[两方向公开外观](https://www.xzlsd.com/office_detail/1829.html)和15层双塔/4层裙房说明；新增可独立FBX、实际离屏前后视图。非测绘。
+- 长远天地：[21层联体工程描述](https://www.changyuantiandi.cn/)、[正向外观](https://www.bj.ztx0755.com/chuangyiyuan/2-1689.html)及[侧向照片](https://esf.fang.com/newsecond/news/20903770.htm)；新增可编辑原创建筑。与时代网络同一原创赛道终点街区可见，真实街道位置和全部可见楼仍待验证。见 V6/README.md。

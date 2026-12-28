@@ -1,0 +1,337 @@
+[
+  {
+    "asset_id": "ZGC_DANLING_MS_WEST",
+    "file": "V4/heroes/ZGC_DANLING_MS_WEST.fbx",
+    "sha256": "10d0ef38f0d5dcb742944610f279d18b784d8d595a889a317d8aec6f60016f52",
+    "bounds_m": [
+      [
+        -24.500001907348633,
+        -16.500001907348633,
+        0.0
+      ],
+      [
+        24.500001907348633,
+        12.960000991821289,
+        69.125
+      ]
+    ],
+    "triangle_count": 78288,
+    "slots": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "station_m": 75.0,
+    "side_m": 43.0,
+    "conservative_aabb_road_clearance_m": 25.899998092651366,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_DANLING_MS_EAST",
+    "file": "V4/heroes/ZGC_DANLING_MS_EAST.fbx",
+    "sha256": "c7634542be492ca95a2f7991e65f5a440ccbf76d7ebe4c420602881b29e62d9a",
+    "bounds_m": [
+      [
+        -21.500001907348633,
+        -18.000001907348633,
+        0.0
+      ],
+      [
+        21.500001907348633,
+        14.460000991821289,
+        75.125
+      ]
+    ],
+    "triangle_count": 80544,
+    "slots": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "station_m": 134.0,
+    "side_m": 45.0,
+    "conservative_aabb_road_clearance_m": 26.399998092651366,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_DANLING_SOHO_STUDY",
+    "file": "V4/heroes/ZGC_DANLING_SOHO_STUDY.fbx",
+    "sha256": "b875aab18e19356475208b7238181e13c5e69da8670e97ab53915fe6934db5cf",
+    "bounds_m": [
+      [
+        -29.225000381469727,
+        -12.725001335144043,
+        0.0
+      ],
+      [
+        18.725000381469727,
+        12.72500228881836,
+        53.57500076293945
+      ]
+    ],
+    "triangle_count": 48516,
+    "slots": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Leaf_0",
+      "Leaf_1",
+      "Leaf_2",
+      "Leaf_3",
+      "Leaf_4",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Planter_Concrete",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "station_m": 172.0,
+    "side_m": -46.0,
+    "conservative_aabb_road_clearance_m": 32.67499771118164,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+    "file": "V4/heroes/ZGC_DANLING_FINANCE_STUDY.fbx",
+    "sha256": "2c5d791aa4531fa47b0cfe412f06e752e8c9907d75c7f0c3c5d8733ec58154a8",
+    "bounds_m": [
+      [
+        -32.0,
+        -14.50000286102295,
+        0.0
+      ],
+      [
+        32.0,
+        16.500001907348633,
+        57.57500076293945
+      ]
+    ],
+    "triangle_count": 29844,
+    "slots": [
+      "Bronze",
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "station_m": 95.0,
+    "side_m": -46.0,
+    "conservative_aabb_road_clearance_m": 28.899998092651366,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "file": "V4/heroes/ZGC_HAIDIAN_ERA_NETWORK_STUDY.fbx",
+    "sha256": "181f1347064aba30f3cbbab637aedf8117b6a76c33be5b44e77baf631e78ee6d",
+    "bounds_m": [
+      [
+        -48.125,
+        -14.950004577636719,
+        0.0
+      ],
+      [
+        51.274993896484375,
+        32.44499969482422,
+        40.040000915527344
+      ]
+    ],
+    "triangle_count": 169137,
+    "slots": [
+      "AC_Fin",
+      "Aluminum",
+      "Ceramic_Shop",
+      "Dark_Wood",
+      "Glass_Door",
+      "Green_Awning",
+      "Interior_Dark",
+      "Lamp_Diffuser",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Ochre_Awning",
+      "Pale_Blind",
+      "Porcelain_Joint",
+      "Red_Awning",
+      "Shop_Glass",
+      "Sign_White",
+      "Steel_Satin",
+      "Stone_Gray",
+      "Stone_Light",
+      "Tile_Gray",
+      "Tile_Ivory",
+      "V4_RoofSign_Red",
+      "V5_Era_Glass_0",
+      "V5_Era_Glass_1",
+      "V5_Era_Glass_2",
+      "V5_Era_Glass_3",
+      "V5_Era_Sill",
+      "V5_Recess_Frame",
+      "Warm_Interior",
+      "White_Plastic",
+      "Wood"
+    ],
+    "station_m": 8095.0,
+    "side_m": 47.0,
+    "conservative_aabb_road_clearance_m": 22.547695837467135,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY",
+    "file": "V4/heroes/ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY.fbx",
+    "sha256": "0ff74fbd7744671db6bc732f2b20e6a94b606d9c7ba9b155fefb94e2af55e776",
+    "bounds_m": [
+      [
+        -17.500001907348633,
+        -14.500001907348633,
+        0.0
+      ],
+      [
+        17.000001907348633,
+        14.500001907348633,
+        83.94999694824219
+      ]
+    ],
+    "triangle_count": 29808,
+    "slots": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Metal_Charcoal",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Gray",
+      "Tile_Gray",
+      "V4_ResidentialStone"
+    ],
+    "station_m": 8180.0,
+    "side_m": 73.0,
+    "conservative_aabb_road_clearance_m": 57.47868623810732,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_DANLING_CEC_HERO",
+    "file": "CEC/ZGC_DANLING_CEC_HERO.fbx",
+    "sha256": "215c93bbd1bb9ba86420d652e87e872d4f74c45fb4a3766455d846629bfe11f1",
+    "bounds_m": [
+      [
+        -65.4800033569336,
+        -19.0000057220459,
+        -0.20000000298023224
+      ],
+      [
+        48.47999954223633,
+        25.500003814697266,
+        97.4000015258789
+      ]
+    ],
+    "triangle_count": 61734,
+    "slots": [
+      "CEC_Blinds",
+      "CEC_Glass_A",
+      "CEC_Glass_B",
+      "CEC_Glass_C",
+      "CEC_Limestone",
+      "CEC_Office_Lit",
+      "CEC_Satin",
+      "CEC_Spandrel",
+      "Glass_Cyan",
+      "Lamp_Diffuser",
+      "Leaf_0",
+      "Leaf_1",
+      "Leaf_2",
+      "Leaf_3",
+      "Leaf_4",
+      "Lobby_Stone",
+      "Paving",
+      "Planter_Concrete",
+      "Shop_Glass",
+      "Soil",
+      "Stone_Gray",
+      "Warm_Interior",
+      "Wood"
+    ],
+    "station_m": 260.0,
+    "side_m": 54.0,
+    "conservative_aabb_road_clearance_m": 34.39999237060547,
+    "yaw_offset_deg": 0.0
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_HAIXING_STUDY",
+    "file": "V6/fbx/ZGC_HAIDIAN_HAIXING_STUDY.fbx",
+    "sha256": "9e9b6456ac8aafce559a60d9d347e6a9f818f209baaad1a55ee629a19d9839dc",
+    "bounds_m": [
+      [
+        -48.375,
+        -25.500003814697266,
+        0.0
+      ],
+      [
+        48.375,
+        25.500003814697266,
+        58.25838851928711
+      ]
+    ],
+    "triangle_count": 97136,
+    "slots": [
+      "V6_BrownBase",
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_RedSign",
+      "V6_Sandstone",
+      "V6_SilverPanel",
+      "V6_WarmOffice"
+    ],
+    "station_m": 8100,
+    "side_m": -50,
+    "yaw_offset_deg": 180,
+    "conservative_aabb_road_clearance_m": 17.967739324218712
+  },
+  {
+    "asset_id": "ZGC_SUZHOU_CHANGYUAN_STUDY",
+    "file": "V6/fbx/ZGC_SUZHOU_CHANGYUAN_STUDY.fbx",
+    "sha256": "ea3c7ec4082061e7d38d498131fcbf59e2dbca1c3e99b797171a37db5f0f4227",
+    "bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "triangle_count": 46400,
+    "slots": [
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_SilverPanel",
+      "V6_WhiteSign"
+    ],
+    "station_m": 8270,
+    "side_m": -56,
+    "yaw_offset_deg": 180,
+    "conservative_aabb_road_clearance_m": 23.624828921738175
+  }
+]

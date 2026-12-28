@@ -1,0 +1,484 @@
+{
+  "status": "exact authored route + nine actual hero FBX placement; two localized corridor studies, non-surveyed and UE untested",
+  "road_sha256": "0d53a60381a839bd1ad2570b8dd6968973b6ed876af9d207cfabe8f509271211",
+  "hero_receipts": [
+    {
+      "asset": "ZGC_DANLING_MS_WEST",
+      "station_m": 75,
+      "side_m": 43.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "10d0ef38f0d5dcb742944610f279d18b784d8d595a889a317d8aec6f60016f52",
+      "meshes": 9,
+      "triangles": 78288,
+      "world_aabb_m": [
+        49.9,
+        25.899998092651366,
+        100.1,
+        56.55999908447266
+      ],
+      "clearance_m": 25.899998092651366,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_DANLING_MS_EAST",
+      "station_m": 134,
+      "side_m": 45.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "c7634542be492ca95a2f7991e65f5a440ccbf76d7ebe4c420602881b29e62d9a",
+      "meshes": 9,
+      "triangles": 80544,
+      "world_aabb_m": [
+        111.9,
+        26.399998092651366,
+        156.1,
+        60.05999908447266
+      ],
+      "clearance_m": 26.399998092651366,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_DANLING_SOHO_STUDY",
+      "station_m": 172,
+      "side_m": -46.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "b875aab18e19356475208b7238181e13c5e69da8670e97ab53915fe6934db5cf",
+      "meshes": 14,
+      "triangles": 48516,
+      "world_aabb_m": [
+        142.17499389648438,
+        -59.32500228881836,
+        191.32500610351562,
+        -32.67499771118164
+      ],
+      "clearance_m": 32.67499771118164,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_DANLING_FINANCE_STUDY",
+      "station_m": 95,
+      "side_m": -46.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "2c5d791aa4531fa47b0cfe412f06e752e8c9907d75c7f0c3c5d8733ec58154a8",
+      "meshes": 10,
+      "triangles": 29844,
+      "world_aabb_m": [
+        62.4,
+        -61.10000381469727,
+        127.6,
+        -28.899998092651366
+      ],
+      "clearance_m": 28.899998092651366,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+      "station_m": 8095,
+      "side_m": 47.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "181f1347064aba30f3cbbab637aedf8117b6a76c33be5b44e77baf631e78ee6d",
+      "meshes": 41,
+      "triangles": 169137,
+      "world_aabb_m": [
+        -7.44547472000122,
+        -275.83147583007815,
+        96.5992218017578,
+        -219.50499572753907
+      ],
+      "clearance_m": 22.547695837467135,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY",
+      "station_m": 8180,
+      "side_m": 73.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "0ff74fbd7744671db6bc732f2b20e6a94b606d9c7ba9b155fefb94e2af55e776",
+      "meshes": 10,
+      "triangles": 29808,
+      "world_aabb_m": [
+        104.35665740966797,
+        -247.99300537109374,
+        140.40352783203124,
+        -217.37947692871094
+      ],
+      "clearance_m": 57.47868623810732,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_DANLING_CEC_HERO",
+      "station_m": 260,
+      "side_m": 54.0,
+      "yaw_offset_deg": 0.0,
+      "sha256": "215c93bbd1bb9ba86420d652e87e872d4f74c45fb4a3766455d846629bfe11f1",
+      "meshes": 23,
+      "triangles": 61734,
+      "world_aabb_m": [
+        193.91998901367188,
+        34.39999237060547,
+        309.08001098632815,
+        80.1
+      ],
+      "clearance_m": 34.39999237060547,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_HAIDIAN_HAIXING_STUDY",
+      "station_m": 8100,
+      "side_m": -50,
+      "yaw_offset_deg": 180,
+      "sha256": "9e9b6456ac8aafce559a60d9d347e6a9f818f209baaad1a55ee629a19d9839dc",
+      "meshes": 8,
+      "triangles": 97136,
+      "world_aabb_m": [
+        -10.88128433227539,
+        -382.9865966796875,
+        90.5921875,
+        -323.7356323242187
+      ],
+      "clearance_m": 17.967739324218712,
+      "unbound_slots": []
+    },
+    {
+      "asset": "ZGC_SUZHOU_CHANGYUAN_STUDY",
+      "station_m": 8270,
+      "side_m": -56,
+      "yaw_offset_deg": 180,
+      "sha256": "ea3c7ec4082061e7d38d498131fcbf59e2dbca1c3e99b797171a37db5f0f4227",
+      "meshes": 5,
+      "triangles": 46400,
+      "world_aabb_m": [
+        174.17244567871094,
+        -388.1365905761719,
+        266.1489501953125,
+        -328.69098510742185
+      ],
+      "clearance_m": 23.624828921738175,
+      "unbound_slots": []
+    }
+  ],
+  "anonymous_context": [
+    {
+      "station_m": 430,
+      "side_m": 42,
+      "height_m": 52,
+      "style": 1,
+      "clearance_m": 25.360611882201596,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 480,
+      "side_m": -52,
+      "height_m": 40,
+      "style": 2,
+      "clearance_m": 32.215966972071,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 565,
+      "side_m": 48,
+      "height_m": 46,
+      "style": 3,
+      "clearance_m": 17.530436296812848,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 625,
+      "side_m": -57,
+      "height_m": 33,
+      "style": 0,
+      "clearance_m": 27.581276308715555,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 7860,
+      "side_m": 47,
+      "height_m": 43,
+      "style": 2,
+      "clearance_m": 27.820778981238103,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 7910,
+      "side_m": -55,
+      "height_m": 35,
+      "style": 3,
+      "clearance_m": 34.66339162147287,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 8340,
+      "side_m": 62,
+      "height_m": 35,
+      "style": 1,
+      "clearance_m": 31.036435872665137,
+      "label": "anonymous original context, not surveyed"
+    },
+    {
+      "station_m": 8390,
+      "side_m": -62,
+      "height_m": 51,
+      "style": 0,
+      "clearance_m": 26.143398777714275,
+      "label": "anonymous original context, not surveyed"
+    }
+  ],
+  "tree_instances": 103,
+  "street_lights": 72,
+  "parked_vehicles": [
+    [
+      40,
+      23.1
+    ],
+    [
+      53,
+      -23.1
+    ],
+    [
+      66,
+      -23.1
+    ],
+    [
+      79,
+      -23.1
+    ],
+    [
+      92,
+      -23.1
+    ],
+    [
+      105,
+      23.1
+    ],
+    [
+      118,
+      -23.1
+    ],
+    [
+      118,
+      23.1
+    ],
+    [
+      131,
+      -23.1
+    ],
+    [
+      131,
+      23.1
+    ],
+    [
+      144,
+      -23.1
+    ],
+    [
+      157,
+      -23.1
+    ],
+    [
+      157,
+      23.1
+    ],
+    [
+      170,
+      23.1
+    ],
+    [
+      183,
+      -23.1
+    ],
+    [
+      183,
+      23.1
+    ],
+    [
+      196,
+      -23.1
+    ],
+    [
+      196,
+      23.1
+    ],
+    [
+      209,
+      -23.1
+    ],
+    [
+      222,
+      -23.1
+    ],
+    [
+      222,
+      23.1
+    ],
+    [
+      235,
+      23.1
+    ],
+    [
+      248,
+      -23.1
+    ],
+    [
+      248,
+      23.1
+    ],
+    [
+      261,
+      -23.1
+    ],
+    [
+      261,
+      23.1
+    ],
+    [
+      274,
+      -23.1
+    ],
+    [
+      287,
+      -23.1
+    ],
+    [
+      287,
+      23.1
+    ],
+    [
+      300,
+      23.1
+    ],
+    [
+      313,
+      -23.1
+    ],
+    [
+      313,
+      23.1
+    ],
+    [
+      7978,
+      23.1
+    ],
+    [
+      7991,
+      -23.1
+    ],
+    [
+      7991,
+      23.1
+    ],
+    [
+      8004,
+      -23.1
+    ],
+    [
+      8004,
+      23.1
+    ],
+    [
+      8017,
+      -23.1
+    ],
+    [
+      8030,
+      -23.1
+    ],
+    [
+      8030,
+      23.1
+    ],
+    [
+      8043,
+      23.1
+    ],
+    [
+      8095,
+      23.1
+    ],
+    [
+      8108,
+      23.1
+    ],
+    [
+      8121,
+      23.1
+    ],
+    [
+      8134,
+      23.1
+    ],
+    [
+      8160,
+      -23.1
+    ],
+    [
+      8160,
+      23.1
+    ],
+    [
+      8173,
+      23.1
+    ],
+    [
+      8186,
+      -23.1
+    ],
+    [
+      8186,
+      23.1
+    ],
+    [
+      8199,
+      -23.1
+    ],
+    [
+      8199,
+      23.1
+    ],
+    [
+      8212,
+      -23.1
+    ],
+    [
+      8225,
+      -23.1
+    ],
+    [
+      8225,
+      23.1
+    ],
+    [
+      8238,
+      23.1
+    ],
+    [
+      8251,
+      23.1
+    ],
+    [
+      8264,
+      23.1
+    ],
+    [
+      8277,
+      -23.1
+    ]
+  ],
+  "bus_shelters": [
+    [
+      78,
+      -15.6
+    ],
+    [
+      225,
+      15.6
+    ],
+    [
+      8058,
+      15.6
+    ],
+    [
+      8168,
+      -15.6
+    ]
+  ],
+  "remaining_route": "placeholder ground, not complete scenery"
+}

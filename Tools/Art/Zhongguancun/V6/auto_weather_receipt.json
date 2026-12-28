@@ -1,0 +1,60 @@
+[
+  {
+    "state": {
+      "hour": 19.75,
+      "sun_direction": [
+        -0.8832472293267056,
+        0.4130007908125577,
+        -0.22204656870778183
+      ],
+      "elevation_rad": -0.22391293781719449,
+      "azimuth_rad": -1.1334082331414101,
+      "daylight": 0.0,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 1.0,
+      "sun_energy": 0.0,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.09
+    },
+    "image": "zgc_19.75_clear.png",
+    "sha256": "ca695728564f749a60de6dab68728887e02b98bcb76ab59d5d2835cd4a1fd9bd",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": false,
+    "status": "actual Blender offline; no UE"
+  },
+  {
+    "state": {
+      "hour": 13.25,
+      "sun_direction": [
+        -0.31655607755465215,
+        -0.46640559267511733,
+        0.8259891481639365
+      ],
+      "elevation_rad": 0.9719547362227251,
+      "azimuth_rad": -2.5452957919236123,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.5376999999999998,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "zgc_13.25_rain.png",
+    "sha256": "80501c0c35f8d3b446930e18b18013b1ae50ad7dcb7dd9afaf33d914242c92e2",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": false,
+    "status": "actual Blender offline; no UE"
+  }
+]

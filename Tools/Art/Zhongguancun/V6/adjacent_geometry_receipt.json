@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "ZGC_HAIDIAN_HAIXING_STUDY",
+    "objects": 8,
+    "bounds_m": [
+      [
+        -48.375,
+        -25.5,
+        0.0
+      ],
+      [
+        48.375,
+        25.5,
+        58.25838851928711
+      ]
+    ],
+    "triangles": 97136,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "ZGC_SUZHOU_CHANGYUAN_STUDY",
+    "objects": 5,
+    "bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "triangles": 46400,
+    "zero_degenerate_faces": 0
+  }
+]

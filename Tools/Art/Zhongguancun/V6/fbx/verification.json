@@ -1,0 +1,40 @@
+[
+  {
+    "asset": "ZGC_HAIDIAN_HAIXING_STUDY",
+    "triangle_count": 97136,
+    "bounds_m": [
+      [
+        -48.375,
+        -25.500003814697266,
+        0.0
+      ],
+      [
+        48.375,
+        25.500003814697266,
+        58.25838851928711
+      ]
+    ],
+    "sha256": "9e9b6456ac8aafce559a60d9d347e6a9f818f209baaad1a55ee629a19d9839dc",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "ZGC_SUZHOU_CHANGYUAN_STUDY",
+    "triangle_count": 46400,
+    "bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "sha256": "ea3c7ec4082061e7d38d498131fcbf59e2dbca1c3e99b797171a37db5f0f4227",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  }
+]

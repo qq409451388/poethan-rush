@@ -8,7 +8,7 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from environment_state import state
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--map',choices=['zgc','miaofeng','sanya'],required=True);p.add_argument('--hours',required=True)
-p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5)
+p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5);p.add_argument('--storm-hdri',action='store_true',help='Opt-in CC0 packed overcast sky for rain, only if source exists')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);a.output.mkdir(parents=True,exist_ok=True);s=bpy.context.scene
 cams=dict(zgc='V4_Haidian_Drive',miaofeng='MF_Drive_CutBank',sanya='SY_Drive_Beach');cam=bpy.data.objects[a.camera or cams[a.map]];s.camera=cam
 s.render.resolution_x=a.width;s.render.resolution_y=round(a.width*9/16);s.render.resolution_percentage=100;s.cycles.samples=a.samples;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=a.threads
@@ -17,11 +17,22 @@ for o in list(bpy.data.objects):
 def light(name,kind,loc=(0,0,0),color=(1,1,1),energy=0):
  d=bpy.data.lights.new('AUTO_Environment_'+name,kind);d.energy=energy;d.color=color
  o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=loc;return o
-sun=bpy.data.objects.get(dict(zgc='Sun',miaofeng='MF_Sun',sanya='SY_Sun')[a.map])
+zgc_route=a.map=='zgc' and cam.name.startswith('V6_')
+sun=bpy.data.objects.get('V6_Sun' if zgc_route else dict(zgc='Sun',miaofeng='MF_Sun',sanya='SY_Sun')[a.map])
 if sun is None:sun=light('Sun','SUN')
 moon=light('Moon','SUN',color=(.46,.61,1.));moon.rotation_euler=(-Vector((-.5,.35,.79))).to_track_quat('-Z','Y').to_euler()
 lights=[]
-if a.map=='zgc':
+if zgc_route:
+ # V6 exact authored route lights (no old straight-block light coordinates).
+ for o in list(bpy.data.objects):
+  if o.type=='LIGHT' and o.name.startswith('V6_StreetLamp'):lights.append((o,1350.))
+ route=list(csv.DictReader((Path(__file__).resolve().parent/'Zhongguancun/Route/route.csv').open()));q=route[8095];h=float(q['heading_rad']);X=Vector((math.cos(h),math.sin(h),0));Y=Vector((-math.sin(h),math.cos(h),0));pivot=Vector(tuple(float(q[k]) for k in ('x_m','y_m','z_m')))+Y*47
+ # Source V5 Era building has active storefronts along its negative local Y facade.
+ for j in range(16):
+  pos=pivot+X*(-44+j*5.7)+Y*(-15.2)+Vector((0,0,3.55))
+  if (pos-cam.location).length>220:continue
+  o=light('EraShop','AREA',pos,(1,.77,.51));o.data.shape='RECTANGLE';o.data.size=3.5;o.data.size_y=1.3;o.rotation_euler=(-Y*.38+Vector((0,0,-1))).to_track_quat('-Z','Y').to_euler();lights.append((o,230.))
+elif a.map=='zgc':
  for o in list(bpy.data.objects):
   if o.type=='LIGHT' and o.name.startswith('Lamp_'):lights.append((o,1200.))
  for j in range(16):
@@ -49,6 +60,14 @@ daybg=n.new('ShaderNodeBackground');l.new(sky.outputs[0],daybg.inputs['Color'])
 nightbg=n.new('ShaderNodeBackground');nightbg.inputs['Color'].default_value=(.028,.043,.082,1);nightbg.inputs['Strength'].default_value=.85
 blend=n.new('ShaderNodeMixShader');l.new(nightbg.outputs[0],blend.inputs[1]);l.new(daybg.outputs[0],blend.inputs[2])
 out=n.new('ShaderNodeOutputWorld');l.new(blend.outputs[0],out.inputs[0])
+# Opt-in storm world uses locked CC0 pure-sky image only (no city backdrop).
+storm=None
+if a.storm_hdri and a.weather=='rain':
+ im=next((im for im in bpy.data.images if 'kloofendal_overcast_puresky' in im.name),None)
+ assert im and im.packed_file,'locked packed overcast sky missing'
+ tex=n.new('ShaderNodeTexEnvironment');tex.image=im
+ storm=n.new('ShaderNodeMixRGB');storm.blend_type='MIX';storm.inputs[0].default_value=.94
+ l.new(sky.outputs[0],storm.inputs[1]);l.new(tex.outputs[0],storm.inputs[2]);l.new(storm.outputs[0],daybg.inputs['Color'])
 reflection=None
 if a.map=='zgc':
  im=next((q for q in bpy.data.images if 'urban_street_01' in q.name),None)
@@ -78,19 +97,19 @@ for hour in map(float,a.hours.split(',')):
     q=m.node_tree.nodes.get(key)
     if q:q.outputs[0].default_value=v
  day=st['daylight'];cloud=st['cloud'];sky.sun_elevation=max(math.radians(.5),st['elevation_rad']);sky.sun_rotation=st['azimuth_rad'];sky.dust_density=.95+1.2*cloud;sky.air_density=1.0+cloud*.20
- daybg.inputs['Strength'].default_value=st['ambient_gain'];blend.inputs[0].default_value=day
+ daybg.inputs['Strength'].default_value=(.40 if storm else st['ambient_gain']);blend.inputs[0].default_value=day
  sun.rotation_euler=(-Vector(st['sun_direction'])).to_track_quat('-Z','Y').to_euler();sun.data.energy=st['sun_energy'];warm=(1.,.73+.22*day,.48+.43*day);sun.data.color=warm
  moon.data.energy=st['moon_energy']
  if reflection:reflection.inputs['Strength'].default_value=.9*day*(1-.55*cloud)+.018*(1-day)
  for light0,power in lights:light0.data.energy=power*st['lamps']
- for mat,power in [('Office_Lit',1.8),('Lamp_Diffuser',4.0),('V4_TrafficRed',.9)]:
+ for mat,power in [('Office_Lit',1.8),('V6_WarmOffice',1.8),('Lamp_Diffuser',4.0),('V4_TrafficRed',.9)]:
   m=bpy.data.materials.get(mat)
   if m and m.use_nodes:
    node=m.node_tree.nodes.get('Principled BSDF')
    if node:node.inputs['Emission Strength'].default_value=power*st['lamps']
- s.view_settings.exposure=.15+.35*(1-day)-.08*cloud
+ s.view_settings.exposure=(-.25 if storm else .15)+.35*(1-day)-.08*cloud
  particles=precip(a.weather,min(1,max(0,a.intensity)))
  f=a.output/f'{a.map}_{st["hour"]:05.2f}_{a.weather}.png';s.render.filepath=str(f);bpy.ops.render.render(write_still=True)
- receipt.append(dict(state=st,image=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),pixels=[s.render.resolution_x,s.render.resolution_y],samples=a.samples,status='actual Blender offline; no UE'))
+ receipt.append(dict(state=st,image=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),pixels=[s.render.resolution_x,s.render.resolution_y],samples=a.samples,storm_hdri=bool(storm),status='actual Blender offline; no UE'))
  if particles:bpy.data.objects.remove(particles,do_unlink=True)
 (a.output/'auto_environment_receipt.json').write_text(json.dumps(receipt,indent=2))
