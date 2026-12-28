@@ -1,7 +1,7 @@
 """Offscreen actual asset renders. Original weather meshes, CC0 sky lighting.
 Rain/snow are fictional visual modes in Sanya; no changes to driving physics.
 """
-import bpy,sys,math,random
+import bpy,sys,math,random,csv
 from pathlib import Path
 from mathutils import Vector
 out=Path(sys.argv[sys.argv.index('--')+1])
@@ -74,8 +74,20 @@ weather(.05,0);render('SY_Drive_Beach','09_beach_dusk.png',48)
 for link in list(bg.inputs['Color'].links):l.remove(link)
 bg.inputs['Color'].default_value=(.038,.058,.115,1);bg.inputs['Strength'].default_value=.75
 sun.data.energy=.12;sun.data.color=(.44,.58,1.);weather(0,0)
+# Match the actual modeled street-lamp head locations, not arbitrary light blobs.
+route=list(csv.DictReader((Path(__file__).resolve().parent/'route/sanya.csv').open()))
+org=Vector(tuple(float(route[2500][a]) for a in ('x_m','y_m','z_m')))
+for station in range(2515,4268,46):
+    if not 2550<=station<=3030:continue # camera-local preview lighting scope
+    row=route[station];h=float(row['heading_rad']);base=Vector(tuple(float(row[a]) for a in ('x_m','y_m','z_m')))-org
+    for side in (-1,1):
+        pos=base+Vector((-math.sin(h)*side*9.48,math.cos(h)*side*9.48,6.76))
+        d=bpy.data.lights.new('SY_PREVIEW_StreetLamp','SPOT');d.energy=1350;d.color=(1,.82,.59);d.spot_size=math.radians(105);d.spot_blend=.55;d.shadow_soft_size=.18
+        o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=pos
+        direction=Vector((math.sin(h)*side*.35,-math.cos(h)*side*.35,-1))
+        o.rotation_euler=direction.to_track_quat('-Z','Y').to_euler()
 cam=bpy.data.objects['SY_Drive_Beach'];q=cam.matrix_world.to_quaternion();f=q@Vector((0,0,-1));r=q@Vector((1,0,0))
 for side in (-1,1):
-    d=bpy.data.lights.new('SY_PREVIEW_Headlight','SPOT');d.energy=550;d.color=(1.,.88,.71);d.spot_size=math.radians(63);d.spot_blend=.5;d.shadow_soft_size=.13
-    o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=cam.location-f*1.1+r*.65*side+Vector((0,0,-1.45));o.rotation_euler=(f+Vector((0,0,-.06))).to_track_quat('-Z','Y').to_euler()
-render('SY_Drive_Beach','10_beach_night.png',48)
+    d=bpy.data.lights.new('SY_PREVIEW_Headlight','SPOT');d.energy=2400;d.color=(1.,.88,.71);d.spot_size=math.radians(63);d.spot_blend=.5;d.shadow_soft_size=.13
+    o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=cam.location+f*1.1+r*.65*side+Vector((0,0,-1.35));o.rotation_euler=(f+Vector((0,0,-.06))).to_track_quat('-Z','Y').to_euler()
+render('SY_Drive_Beach','11_beach_night_lampproof.png',48)

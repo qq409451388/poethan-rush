@@ -28,5 +28,35 @@
     "sha256": "6a3cc3b747edeb7f5ad8b37d17e1e9dc30a53715d2ca56d8b221df2b61ac7157",
     "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
     "reviewed": true
+  },
+  {
+    "file": "07_beach_rain.png",
+    "sha256": "f2c7836cf6fd1de2ee7ba812d3db722d9b803cc1bee50b22beabacc1bbd980eb",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "08_beach_fictional_snow.png",
+    "sha256": "a2f4c8e6b7dba9be66a88873ce221e5d66d86a06194df9de4d8c67fbeb89eb60",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "09_beach_dusk.png",
+    "sha256": "77ec5d5b19f3aa67e42e1d065abe9a3bae70763757188eeaf3670e8756792a7d",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "10_beach_night.png",
+    "sha256": "b639c745fdf5b32abe9e39666bac3b3f04ca6716c75742fe664229e6a4b6c859",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "11_beach_night_lampproof.png",
+    "sha256": "1105e8fff28c010e150e3bf888101c79470def3f8331fde0f2d8ba12c8a57630",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
   }
 ]
