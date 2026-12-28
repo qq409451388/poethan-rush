@@ -1,0 +1,249 @@
+[
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD1",
+    "triangle_count": 153667,
+    "bounds_m": [
+      [
+        -1.3785688877105713,
+        -2.959723472595215,
+        -0.00026297805015929043
+      ],
+      [
+        1.650773286819458,
+        1.376145601272583,
+        4.6480231285095215
+      ]
+    ],
+    "sha256": "8d69ab3d115017d94a4a2e08ab97dd5a64084a4156df5859f72c98b63a48102e",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD2",
+    "triangle_count": 54455,
+    "bounds_m": [
+      [
+        -1.381960391998291,
+        -2.9235963821411133,
+        -0.0021630097180604935
+      ],
+      [
+        1.6807184219360352,
+        1.4002553224563599,
+        4.656426429748535
+      ]
+    ],
+    "sha256": "01ec1f8e6fe3fbd1e23e1bfcc1fdecbcff5139b0409d69d7089497887fa229c8",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD1",
+    "triangle_count": 153695,
+    "bounds_m": [
+      [
+        -1.0253242254257202,
+        -3.4526660442352295,
+        -0.0002387018466833979
+      ],
+      [
+        1.7065666913986206,
+        1.5051904916763306,
+        4.9672112464904785
+      ]
+    ],
+    "sha256": "0d3911a4ead905566151c68cb18f64ba5ff42db0cfe36889497dcb3935c06267",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD2",
+    "triangle_count": 54488,
+    "bounds_m": [
+      [
+        -1.0975899696350098,
+        -3.4126029014587402,
+        -0.0025878348387777805
+      ],
+      [
+        1.8187898397445679,
+        1.516456127166748,
+        5.010727405548096
+      ]
+    ],
+    "sha256": "f5d5c0ee027ab3d4ddc2751cd5625baa47643aecfbe81cb11eaf4cab9b8068d1",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD0",
+    "triangle_count": 80533,
+    "bounds_m": [
+      [
+        -0.37148839235305786,
+        -0.36099326610565186,
+        0.0
+      ],
+      [
+        0.42926546931266785,
+        0.3789898157119751,
+        1.3042221069335938
+      ]
+    ],
+    "sha256": "52a8867eb1b07db738a695882a49cb8f8d63129402c1dd8bcfbec3d05c2e6995",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD1",
+    "triangle_count": 32526,
+    "bounds_m": [
+      [
+        -0.3778916895389557,
+        -0.3676513135433197,
+        0.0
+      ],
+      [
+        0.4330199062824249,
+        0.3932839334011078,
+        1.312709093093872
+      ]
+    ],
+    "sha256": "e43399970aa07b8ca42b1d85f0da9c5bdf418be98417a1f9436ae36a5b8e2cce",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD2",
+    "triangle_count": 11444,
+    "bounds_m": [
+      [
+        -0.368282675743103,
+        -0.35281720757484436,
+        0.0
+      ],
+      [
+        0.4331558048725128,
+        0.3920343518257141,
+        1.3202309608459473
+      ]
+    ],
+    "sha256": "5df59eb33f24e2d96a637e698d91e33f37b2c695d4fdd41a0fafcc67de241edf",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD0",
+    "triangle_count": 80485,
+    "bounds_m": [
+      [
+        -0.27501577138900757,
+        -0.4024278521537781,
+        0.0
+      ],
+      [
+        0.2691158950328827,
+        0.33564162254333496,
+        1.0507164001464844
+      ]
+    ],
+    "sha256": "ff55e33d6ee3595c56cd8b9f66544145c9df878c3c83410a5ee2c83a34e077c8",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD1",
+    "triangle_count": 32476,
+    "bounds_m": [
+      [
+        -0.2896950840950012,
+        -0.40998825430870056,
+        0.0
+      ],
+      [
+        0.26194626092910767,
+        0.34627804160118103,
+        1.0548115968704224
+      ]
+    ],
+    "sha256": "c8817f40281328ac4e93ed85c5bd1f453dc5e25c370416006cd40f9e5af4a499",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD2",
+    "triangle_count": 11449,
+    "bounds_m": [
+      [
+        -0.259398490190506,
+        -0.41136425733566284,
+        0.0
+      ],
+      [
+        0.2731630206108093,
+        0.3430519104003906,
+        1.0290625095367432
+      ]
+    ],
+    "sha256": "19caa83899b0040f8b558a813956260d51d8e0c2fe74a40ee3aaf4a15ac70c9e",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD0",
+    "triangle_count": 80525,
+    "bounds_m": [
+      [
+        -0.2361392080783844,
+        -0.26421138644218445,
+        0.0
+      ],
+      [
+        0.2870151102542877,
+        0.3252778649330139,
+        0.9658975005149841
+      ]
+    ],
+    "sha256": "7a58b0195e73383c8f8c1ba8ff2c380dc8b72315b29db837ac324ab8d87199ce",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD1",
+    "triangle_count": 32345,
+    "bounds_m": [
+      [
+        -0.23955300450325012,
+        -0.2709827423095703,
+        0.0
+      ],
+      [
+        0.2908667325973511,
+        0.3296917974948883,
+        0.9679508209228516
+      ]
+    ],
+    "sha256": "7239d9ff07875713eab6437e20e1492b2a76f18c9a26949089b1d1adaab4fe87",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD2",
+    "triangle_count": 11450,
+    "bounds_m": [
+      [
+        -0.24245022237300873,
+        -0.27829280495643616,
+        0.0
+      ],
+      [
+        0.28760749101638794,
+        0.34744542837142944,
+        0.9603780508041382
+      ]
+    ],
+    "sha256": "15482e106ec54ea33c73beea3e68b1a0e8548e3288961b051b59211468d7f468",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  }
+]

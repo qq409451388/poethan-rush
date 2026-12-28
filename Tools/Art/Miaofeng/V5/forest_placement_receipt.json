@@ -1,0 +1,23 @@
+{
+  "scope_m": [
+    1000,
+    1280
+  ],
+  "replacement_count": 135,
+  "new_count": 46,
+  "total_actual_placements": 181,
+  "lod_counts": {
+    "LOD0": 15,
+    "LOD1": 76,
+    "LOD2": 90
+  },
+  "rejected_clearance": 9,
+  "min_road_centerline_clearance_m": 7.913040668323223,
+  "village_seam_stations": [
+    1365,
+    1426
+  ],
+  "seam_side_m": 6.7,
+  "road_half_width_m": 5.8,
+  "status": "real geometry candidate; UE performance/visual acceptance pending"
+}

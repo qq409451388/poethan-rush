@@ -1,0 +1,97 @@
+[
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD3",
+    "triangle_count": 4,
+    "bounds_m": [
+      [
+        -2.4516637325286865,
+        -3.3873729705810547,
+        -0.32274842262268066
+      ],
+      [
+        2.799682378768921,
+        1.8639731407165527,
+        4.928597450256348
+      ]
+    ],
+    "sha256": "7726013ce00423ef25b2c2ab620bb8a56e6d78b56fe47d37ad124eadf697d8e9",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD3",
+    "triangle_count": 4,
+    "bounds_m": [
+      [
+        -2.473325490951538,
+        -3.766965866088867,
+        -0.34540891647338867
+      ],
+      [
+        3.1472132205963135,
+        1.853572964668274,
+        5.275129795074463
+      ]
+    ],
+    "sha256": "0c6a5ad934133881b0b14856244eb48cf5d55cb5768b9f64b0b057c0c42ccd95",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD3",
+    "triangle_count": 4,
+    "bounds_m": [
+      [
+        -0.7145180702209473,
+        -0.7344083189964294,
+        -0.09129554033279419
+      ],
+      [
+        0.7722951173782349,
+        0.7524048686027527,
+        1.3955175876617432
+      ]
+    ],
+    "sha256": "4ef901bf13f3483a55b1be3085bcb23e03a7c6b6092b9b763f807344015d0465",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD3",
+    "triangle_count": 4,
+    "bounds_m": [
+      [
+        -0.6018583178520203,
+        -0.6323014497756958,
+        -0.07355016469955444
+      ],
+      [
+        0.595958411693573,
+        0.5655152797698975,
+        1.1242666244506836
+      ]
+    ],
+    "sha256": "a61bd9e7add368c014f785c181218e0337df9b9c346901f570da60b3ba09c97e",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD3",
+    "triangle_count": 4,
+    "bounds_m": [
+      [
+        -0.5251235961914062,
+        -0.520028293132782,
+        -0.06761279702186584
+      ],
+      [
+        0.5759994983673096,
+        0.5810948014259338,
+        1.0335103273391724
+      ]
+    ],
+    "sha256": "04752a368386eca0daddb441000db3b3361dcaa0787c829f37ebf27f72b4e5ac",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  }
+]

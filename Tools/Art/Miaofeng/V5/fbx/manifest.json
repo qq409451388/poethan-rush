@@ -1,0 +1,175 @@
+[
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD1",
+    "file": "MF_V5_Broadleaf_A_LOD1.fbx",
+    "sha256": "8d69ab3d115017d94a4a2e08ab97dd5a64084a4156df5859f72c98b63a48102e",
+    "objects": 3,
+    "triangles": 153667,
+    "bytes": 5710028,
+    "materials": [
+      "MF_V5_tree_small_02_branches",
+      "MF_V5_tree_small_02_leaves",
+      "MF_V5_tree_small_02_trunk"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD2",
+    "file": "MF_V5_Broadleaf_A_LOD2.fbx",
+    "sha256": "01ec1f8e6fe3fbd1e23e1bfcc1fdecbcff5139b0409d69d7089497887fa229c8",
+    "objects": 3,
+    "triangles": 54455,
+    "bytes": 2100924,
+    "materials": [
+      "MF_V5_tree_small_02_branches",
+      "MF_V5_tree_small_02_leaves",
+      "MF_V5_tree_small_02_trunk"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD1",
+    "file": "MF_V5_Broadleaf_B_LOD1.fbx",
+    "sha256": "0d3911a4ead905566151c68cb18f64ba5ff42db0cfe36889497dcb3935c06267",
+    "objects": 3,
+    "triangles": 153695,
+    "bytes": 5722524,
+    "materials": [
+      "MF_V5_tree_small_02_branches",
+      "MF_V5_tree_small_02_leaves",
+      "MF_V5_tree_small_02_trunk"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD2",
+    "file": "MF_V5_Broadleaf_B_LOD2.fbx",
+    "sha256": "f5d5c0ee027ab3d4ddc2751cd5625baa47643aecfbe81cb11eaf4cab9b8068d1",
+    "objects": 3,
+    "triangles": 54488,
+    "bytes": 2129500,
+    "materials": [
+      "MF_V5_tree_small_02_branches",
+      "MF_V5_tree_small_02_leaves",
+      "MF_V5_tree_small_02_trunk"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD0",
+    "file": "MF_V5_Pine_A_LOD0.fbx",
+    "sha256": "52a8867eb1b07db738a695882a49cb8f8d63129402c1dd8bcfbec3d05c2e6995",
+    "objects": 2,
+    "triangles": 80533,
+    "bytes": 3402668,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD1",
+    "file": "MF_V5_Pine_A_LOD1.fbx",
+    "sha256": "e43399970aa07b8ca42b1d85f0da9c5bdf418be98417a1f9436ae36a5b8e2cce",
+    "objects": 2,
+    "triangles": 32526,
+    "bytes": 1406012,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD2",
+    "file": "MF_V5_Pine_A_LOD2.fbx",
+    "sha256": "5df59eb33f24e2d96a637e698d91e33f37b2c695d4fdd41a0fafcc67de241edf",
+    "objects": 2,
+    "triangles": 11444,
+    "bytes": 516364,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD0",
+    "file": "MF_V5_Pine_B_LOD0.fbx",
+    "sha256": "ff55e33d6ee3595c56cd8b9f66544145c9df878c3c83410a5ee2c83a34e077c8",
+    "objects": 2,
+    "triangles": 80485,
+    "bytes": 3398844,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD1",
+    "file": "MF_V5_Pine_B_LOD1.fbx",
+    "sha256": "c8817f40281328ac4e93ed85c5bd1f453dc5e25c370416006cd40f9e5af4a499",
+    "objects": 2,
+    "triangles": 32476,
+    "bytes": 1395516,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD2",
+    "file": "MF_V5_Pine_B_LOD2.fbx",
+    "sha256": "19caa83899b0040f8b558a813956260d51d8e0c2fe74a40ee3aaf4a15ac70c9e",
+    "objects": 2,
+    "triangles": 11449,
+    "bytes": 520684,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD0",
+    "file": "MF_V5_Pine_C_LOD0.fbx",
+    "sha256": "7a58b0195e73383c8f8c1ba8ff2c380dc8b72315b29db837ac324ab8d87199ce",
+    "objects": 2,
+    "triangles": 80525,
+    "bytes": 3453260,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD1",
+    "file": "MF_V5_Pine_C_LOD1.fbx",
+    "sha256": "7239d9ff07875713eab6437e20e1492b2a76f18c9a26949089b1d1adaab4fe87",
+    "objects": 2,
+    "triangles": 32345,
+    "bytes": 1426156,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD2",
+    "file": "MF_V5_Pine_C_LOD2.fbx",
+    "sha256": "15482e106ec54ea33c73beea3e68b1a0e8548e3288961b051b59211468d7f468",
+    "objects": 2,
+    "triangles": 11450,
+    "bytes": 509324,
+    "materials": [
+      "MF_V5_pine_sapling_small_bark",
+      "MF_V5_pine_sapling_small_twig"
+    ],
+    "source_license": "CC0 Poly Haven; authored game LOD derivative"
+  }
+]

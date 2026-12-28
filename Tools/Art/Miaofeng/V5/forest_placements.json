@@ -1,0 +1,3890 @@
+{
+  "placements": [
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        259.52703857421875,
+        246.72552490234375,
+        -12.589399337768555
+      ],
+      "scale": 1.6941006348631436,
+      "yaw_rad": 3.076855,
+      "conservative_aabb_road_centerline_clearance_m": 32.702437111112594
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        264.8941345214844,
+        248.19369506835938,
+        -10.857831954956055
+      ],
+      "scale": 1.3230119840903118,
+      "yaw_rad": 5.325844,
+      "conservative_aabb_road_centerline_clearance_m": 29.88369935580699
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        241.66845703125,
+        250.86061096191406,
+        -16.757368087768555
+      ],
+      "scale": 1.5871636976038008,
+      "yaw_rad": 3.039938,
+      "conservative_aabb_road_centerline_clearance_m": 40.232713147064295
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        259.82318115234375,
+        248.60366821289062,
+        -11.671796798706055
+      ],
+      "scale": 1.8244220024702307,
+      "yaw_rad": 2.434772,
+      "conservative_aabb_road_centerline_clearance_m": 28.179920250636478
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        245.33383178710938,
+        259.8363952636719,
+        -13.116376876831055
+      ],
+      "scale": 1.5578999248606873,
+      "yaw_rad": 1.618977,
+      "conservative_aabb_road_centerline_clearance_m": 31.457258346740463
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        236.1322784423828,
+        263.666259765625,
+        -14.890302658081055
+      ],
+      "scale": 1.4581029120776003,
+      "yaw_rad": 2.698992,
+      "conservative_aabb_road_centerline_clearance_m": 30.148220148543192
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        256.1167907714844,
+        265.59222412109375,
+        -7.725019454956055
+      ],
+      "scale": 1.4519242419343108,
+      "yaw_rad": 4.599202,
+      "conservative_aabb_road_centerline_clearance_m": 22.75011079627036
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        233.74044799804688,
+        267.9434509277344,
+        -13.713422775268555
+      ],
+      "scale": 1.5000882978367116,
+      "yaw_rad": 5.777745,
+      "conservative_aabb_road_centerline_clearance_m": 28.950156177875353
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        237.40499877929688,
+        270.2646179199219,
+        -10.711469650268555
+      ],
+      "scale": 1.1751098477149824,
+      "yaw_rad": 2.481127,
+      "conservative_aabb_road_centerline_clearance_m": 24.02537802552645
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        263.4563903808594,
+        267.4343566894531,
+        -2.6238231658935547
+      ],
+      "scale": 1.8014631841908888,
+      "yaw_rad": 4.047498,
+      "conservative_aabb_road_centerline_clearance_m": 13.913309778832156
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        269.7400207519531,
+        267.1328430175781,
+        0.04780761897563934
+      ],
+      "scale": 1.1056143702874788,
+      "yaw_rad": 1.437334,
+      "conservative_aabb_road_centerline_clearance_m": 12.782027978590948
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        214.8419189453125,
+        275.98101806640625,
+        -9.531782150268555
+      ],
+      "scale": 1.072257054454463,
+      "yaw_rad": 5.998667,
+      "conservative_aabb_road_centerline_clearance_m": 24.245467208780767
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        220.36981201171875,
+        275.4747009277344,
+        -10.977216720581055
+      ],
+      "scale": 1.2186707486004347,
+      "yaw_rad": 0.606757,
+      "conservative_aabb_road_centerline_clearance_m": 23.86374910064767
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        229.39779663085938,
+        275.81951904296875,
+        -10.343183517456055
+      ],
+      "scale": 1.5625838320816765,
+      "yaw_rad": 4.778797,
+      "conservative_aabb_road_centerline_clearance_m": 23.446263346610685
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        246.77919006347656,
+        275.7770690917969,
+        -3.8732128143310547
+      ],
+      "scale": 1.6184627152778617,
+      "yaw_rad": 3.228822,
+      "conservative_aabb_road_centerline_clearance_m": 14.990782016138246
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        261.4884948730469,
+        274.45587158203125,
+        1.2263964414596558
+      ],
+      "scale": 1.275675497294118,
+      "yaw_rad": 5.077274,
+      "conservative_aabb_road_centerline_clearance_m": 12.233444656549082
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        266.4786071777344,
+        274.11273193359375,
+        4.513139724731445
+      ],
+      "scale": 1.0444055358892645,
+      "yaw_rad": 4.646969,
+      "conservative_aabb_road_centerline_clearance_m": 10.922097646958703
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD0",
+      "species": "Broadleaf_A",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        199.32937622070312,
+        278.20654296875,
+        -3.8541698455810547
+      ],
+      "scale": 1.3495817427636185,
+      "yaw_rad": 4.990202,
+      "conservative_aabb_road_centerline_clearance_m": 18.291068826431037
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD0",
+      "species": "Broadleaf_A",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        203.27108764648438,
+        279.5684509277344,
+        -1.8456250429153442
+      ],
+      "scale": 1.163375404646605,
+      "yaw_rad": 3.088585,
+      "conservative_aabb_road_centerline_clearance_m": 17.341935813078507
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        211.86911010742188,
+        279.041748046875,
+        -5.278608322143555
+      ],
+      "scale": 1.861614828315678,
+      "yaw_rad": 0.313867,
+      "conservative_aabb_road_centerline_clearance_m": 19.266030890327308
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        216.5562286376953,
+        281.9951171875,
+        -3.6892528533935547
+      ],
+      "scale": 1.2557764942838936,
+      "yaw_rad": 2.231104,
+      "conservative_aabb_road_centerline_clearance_m": 16.268013446976244
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        222.91357421875,
+        281.9563293457031,
+        -6.459272384643555
+      ],
+      "scale": 1.680300705511434,
+      "yaw_rad": 0.380123,
+      "conservative_aabb_road_centerline_clearance_m": 16.65195983649675
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        232.5975341796875,
+        278.7482604980469,
+        -8.190717697143555
+      ],
+      "scale": 1.7477283502917318,
+      "yaw_rad": 1.064296,
+      "conservative_aabb_road_centerline_clearance_m": 17.251514478963617
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        245.3404083251953,
+        280.3504943847656,
+        -0.12382324039936066
+      ],
+      "scale": 1.7834089823152068,
+      "yaw_rad": 6.003875,
+      "conservative_aabb_road_centerline_clearance_m": 13.04280026099567
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        254.67819213867188,
+        280.6705017089844,
+        3.1940479278564453
+      ],
+      "scale": 1.5755629939483415,
+      "yaw_rad": 6.185063,
+      "conservative_aabb_road_centerline_clearance_m": 9.65765254164869
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        258.0880126953125,
+        279.5890197753906,
+        3.8651905059814453
+      ],
+      "scale": 1.3263390779011712,
+      "yaw_rad": 4.042111,
+      "conservative_aabb_road_centerline_clearance_m": 8.068759943590678
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD0",
+      "species": "Broadleaf_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        201.02340698242188,
+        285.63525390625,
+        1.9279345273971558
+      ],
+      "scale": 1.6697049269264028,
+      "yaw_rad": 0.357817,
+      "conservative_aabb_road_centerline_clearance_m": 10.994947134943398
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD0",
+      "species": "Broadleaf_A",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        203.18069458007812,
+        286.36297607421875,
+        2.1201953887939453
+      ],
+      "scale": 1.3483915055859228,
+      "yaw_rad": 1.686368,
+      "conservative_aabb_road_centerline_clearance_m": 11.438626114395142
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        214.96278381347656,
+        285.170166015625,
+        -0.5510693192481995
+      ],
+      "scale": 1.2979846734210092,
+      "yaw_rad": 3.939241,
+      "conservative_aabb_road_centerline_clearance_m": 12.818046035764729
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        219.47119140625,
+        289.7336120605469,
+        3.5519580841064453
+      ],
+      "scale": 1.1197551475327154,
+      "yaw_rad": 3.993796,
+      "conservative_aabb_road_centerline_clearance_m": 9.162841796875
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        233.30307006835938,
+        285.2662048339844,
+        -0.8325634598731995
+      ],
+      "scale": 1.4970432641132807,
+      "yaw_rad": 1.962533,
+      "conservative_aabb_road_centerline_clearance_m": 10.268536683355666
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        211.6351776123047,
+        290.49951171875,
+        4.979082107543945
+      ],
+      "scale": 1.469021887621939,
+      "yaw_rad": 4.637772,
+      "conservative_aabb_road_centerline_clearance_m": 9.1115256722639
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        271.0390625,
+        304.6625061035156,
+        20.242143630981445
+      ],
+      "scale": 1.1187096282186815,
+      "yaw_rad": 5.747672,
+      "conservative_aabb_road_centerline_clearance_m": 10.28159082063949
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        260.43646240234375,
+        308.0211486816406,
+        17.368974685668945
+      ],
+      "scale": 1.3944012396757899,
+      "yaw_rad": 0.541318,
+      "conservative_aabb_road_centerline_clearance_m": 8.622737689431627
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        262.2291564941406,
+        311.8570861816406,
+        20.914628982543945
+      ],
+      "scale": 1.1534315016983598,
+      "yaw_rad": 4.822312,
+      "conservative_aabb_road_centerline_clearance_m": 14.43032432459432
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        262.2715759277344,
+        315.4530029296875,
+        24.306108474731445
+      ],
+      "scale": 1.4228266555130777,
+      "yaw_rad": 6.272329,
+      "conservative_aabb_road_centerline_clearance_m": 16.477628594374956
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        193.80670166015625,
+        321.3988342285156,
+        24.300981521606445
+      ],
+      "scale": 1.9256580522638105,
+      "yaw_rad": 1.898492,
+      "conservative_aabb_road_centerline_clearance_m": 17.205833333532503
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        217.99253845214844,
+        323.84429931640625,
+        25.745317459106445
+      ],
+      "scale": 1.9866751936984368,
+      "yaw_rad": 1.118646,
+      "conservative_aabb_road_centerline_clearance_m": 16.7222900390625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        234.9080352783203,
+        320.58197021484375,
+        22.839921951293945
+      ],
+      "scale": 1.9134835796912306,
+      "yaw_rad": 2.750176,
+      "conservative_aabb_road_centerline_clearance_m": 15.580053247016114
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        260.4608459472656,
+        325.3418884277344,
+        27.971391677856445
+      ],
+      "scale": 1.557424529378435,
+      "yaw_rad": 1.37565,
+      "conservative_aabb_road_centerline_clearance_m": 26.577405444547253
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        196.6768798828125,
+        327.260986328125,
+        28.738481521606445
+      ],
+      "scale": 1.7409854195400474,
+      "yaw_rad": 0.540652,
+      "conservative_aabb_road_centerline_clearance_m": 20.478968738078127
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        204.19580078125,
+        329.5646667480469,
+        31.126420974731445
+      ],
+      "scale": 1.5646030791321286,
+      "yaw_rad": 0.479329,
+      "conservative_aabb_road_centerline_clearance_m": 22.559408078136265
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        224.62631225585938,
+        328.5663146972656,
+        26.002153396606445
+      ],
+      "scale": 1.5932974428596498,
+      "yaw_rad": 5.699265,
+      "conservative_aabb_road_centerline_clearance_m": 20.205372741708675
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        235.48182678222656,
+        331.4211120605469,
+        25.460771560668945
+      ],
+      "scale": 1.678066768025006,
+      "yaw_rad": 2.459474,
+      "conservative_aabb_road_centerline_clearance_m": 26.808994371254194
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        237.94261169433594,
+        328.9647216796875,
+        27.434038162231445
+      ],
+      "scale": 1.9054612064826495,
+      "yaw_rad": 3.342542,
+      "conservative_aabb_road_centerline_clearance_m": 24.076391791296853
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        211.8243408203125,
+        335.8785400390625,
+        29.357744216918945
+      ],
+      "scale": 1.1718379977465019,
+      "yaw_rad": 4.537419,
+      "conservative_aabb_road_centerline_clearance_m": 31.48428290310543
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        226.06385803222656,
+        334.9229431152344,
+        26.775835037231445
+      ],
+      "scale": 1.2475109058773441,
+      "yaw_rad": 5.474804,
+      "conservative_aabb_road_centerline_clearance_m": 28.652088677227216
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        232.0772705078125,
+        336.113037109375,
+        26.686113357543945
+      ],
+      "scale": 1.4754226799152619,
+      "yaw_rad": 4.163444,
+      "conservative_aabb_road_centerline_clearance_m": 30.989373444735392
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        240.04196166992188,
+        331.8653259277344,
+        29.729936599731445
+      ],
+      "scale": 1.357375542903689,
+      "yaw_rad": 1.759711,
+      "conservative_aabb_road_centerline_clearance_m": 28.885072107595924
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        243.22332763671875,
+        332.4030456542969,
+        27.904008865356445
+      ],
+      "scale": 1.323158762811197,
+      "yaw_rad": 2.436524,
+      "conservative_aabb_road_centerline_clearance_m": 29.53531301541648
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        257.2275390625,
+        332.8388671875,
+        29.429277420043945
+      ],
+      "scale": 1.4714984646091085,
+      "yaw_rad": 4.654174,
+      "conservative_aabb_road_centerline_clearance_m": 32.235681736528804
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        209.91802978515625,
+        342.5651550292969,
+        30.901201248168945
+      ],
+      "scale": 1.3875938828486067,
+      "yaw_rad": 3.236149,
+      "conservative_aabb_road_centerline_clearance_m": 38.3024538449932
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        219.34857177734375,
+        337.1997375488281,
+        28.366655349731445
+      ],
+      "scale": 1.512727057153084,
+      "yaw_rad": 4.048176,
+      "conservative_aabb_road_centerline_clearance_m": 31.47052001953125
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        222.72906494140625,
+        339.4114074707031,
+        29.998247146606445
+      ],
+      "scale": 1.2050881603356471,
+      "yaw_rad": 1.667224,
+      "conservative_aabb_road_centerline_clearance_m": 35.332271580372314
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        247.52931213378906,
+        339.2132263183594,
+        29.102006912231445
+      ],
+      "scale": 1.7997415336675595,
+      "yaw_rad": 5.820499,
+      "conservative_aabb_road_centerline_clearance_m": 33.21902108176107
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        254.71841430664062,
+        338.6723937988281,
+        31.831499099731445
+      ],
+      "scale": 1.5542566200300922,
+      "yaw_rad": 4.578626,
+      "conservative_aabb_road_centerline_clearance_m": 37.26463463806076
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        215.29403686523438,
+        346.97967529296875,
+        31.888750076293945
+      ],
+      "scale": 1.4050963479284608,
+      "yaw_rad": 0.908253,
+      "conservative_aabb_road_centerline_clearance_m": 40.601470947265625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        221.8081817626953,
+        345.2502746582031,
+        32.06977844238281
+      ],
+      "scale": 1.6321892199617511,
+      "yaw_rad": 3.437171,
+      "conservative_aabb_road_centerline_clearance_m": 39.795806884765625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        226.5638885498047,
+        346.1854553222656,
+        33.43147277832031
+      ],
+      "scale": 1.254610872205865,
+      "yaw_rad": 2.818407,
+      "conservative_aabb_road_centerline_clearance_m": 41.79428598880468
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        231.667724609375,
+        346.9360656738281,
+        34.78913879394531
+      ],
+      "scale": 1.2649201050725052,
+      "yaw_rad": 4.876804,
+      "conservative_aabb_road_centerline_clearance_m": 41.95142339690305
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        250.71249389648438,
+        347.3309631347656,
+        34.20051574707031
+      ],
+      "scale": 1.3279970953942535,
+      "yaw_rad": 2.659978,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        219.1088104248047,
+        352.1102294921875,
+        33.29853820800781
+      ],
+      "scale": 1.40914919434222,
+      "yaw_rad": 5.445857,
+      "conservative_aabb_road_centerline_clearance_m": 45.29998779296875
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        239.059814453125,
+        349.23272705078125,
+        34.72334289550781
+      ],
+      "scale": 1.1964727289571704,
+      "yaw_rad": 1.055686,
+      "conservative_aabb_road_centerline_clearance_m": 45.00471212127963
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        244.81256103515625,
+        354.6031494140625,
+        34.30830383300781
+      ],
+      "scale": 1.56310562128288,
+      "yaw_rad": 5.040164,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        225.2466278076172,
+        355.9261169433594,
+        35.83528137207031
+      ],
+      "scale": 1.2995543252657837,
+      "yaw_rad": 2.308078,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        235.6909942626953,
+        358.27117919921875,
+        36.41389465332031
+      ],
+      "scale": 1.7688128274916626,
+      "yaw_rad": 1.531723,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        229.61468505859375,
+        367.1148376464844,
+        41.14875793457031
+      ],
+      "scale": 1.1610181523194294,
+      "yaw_rad": 6.060141,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD0",
+      "species": "Pine_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        194.36514282226562,
+        283.501708984375,
+        -0.37553223967552185
+      ],
+      "scale": 1.3246986703887895,
+      "yaw_rad": 3.950483,
+      "conservative_aabb_road_centerline_clearance_m": 14.432889707356955
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD0",
+      "species": "Pine_C",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        190.12725830078125,
+        313.0691223144531,
+        18.006181716918945
+      ],
+      "scale": 1.5210692699629593,
+      "yaw_rad": 3.250793,
+      "conservative_aabb_road_centerline_clearance_m": 13.770381641717881
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD0",
+      "species": "Broadleaf_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        200.77920532226562,
+        285.7158203125,
+        2.0182666778564453
+      ],
+      "scale": 0.953619521132911,
+      "yaw_rad": 0.899082,
+      "conservative_aabb_road_centerline_clearance_m": 12.175351526392255
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD0",
+      "species": "Broadleaf_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        195.4197998046875,
+        310.34356689453125,
+        11.370317459106445
+      ],
+      "scale": 0.8786555374115812,
+      "yaw_rad": 1.5244,
+      "conservative_aabb_road_centerline_clearance_m": 8.84474895302195
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD0",
+      "species": "Pine_C",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        203.48890686035156,
+        289.92181396484375,
+        5.238359451293945
+      ],
+      "scale": 1.5179611768254837,
+      "yaw_rad": 5.584373,
+      "conservative_aabb_road_centerline_clearance_m": 10.404418390974532
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        199.46847534179688,
+        312.9206848144531,
+        14.214921951293945
+      ],
+      "scale": 0.9892074317706809,
+      "yaw_rad": 2.967708,
+      "conservative_aabb_road_centerline_clearance_m": 10.378265443328091
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD0",
+      "species": "Broadleaf_A",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        206.9889678955078,
+        290.4725646972656,
+        5.334428787231445
+      ],
+      "scale": 1.1094462208725948,
+      "yaw_rad": 4.318871,
+      "conservative_aabb_road_centerline_clearance_m": 7.913040668323223
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        208.57278442382812,
+        312.18609619140625,
+        11.275712966918945
+      ],
+      "scale": 1.0371599329864634,
+      "yaw_rad": 4.507672,
+      "conservative_aabb_road_centerline_clearance_m": 8.243006794614114
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        217.39669799804688,
+        314.40960693359375,
+        14.242631912231445
+      ],
+      "scale": 1.0394103619631607,
+      "yaw_rad": 1.80706,
+      "conservative_aabb_road_centerline_clearance_m": 10.388824462890625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        221.02708435058594,
+        288.0575866699219,
+        1.0255907773971558
+      ],
+      "scale": 0.8906785151441408,
+      "yaw_rad": 2.477203,
+      "conservative_aabb_road_centerline_clearance_m": 11.089660077406457
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        221.96908569335938,
+        316.580322265625,
+        18.280107498168945
+      ],
+      "scale": 1.0682301970050512,
+      "yaw_rad": 4.206647,
+      "conservative_aabb_road_centerline_clearance_m": 11.9136962890625
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD1",
+      "species": "Pine_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        228.22731018066406,
+        290.919677734375,
+        6.091997146606445
+      ],
+      "scale": 1.2801765363397108,
+      "yaw_rad": 5.226264,
+      "conservative_aabb_road_centerline_clearance_m": 10.054788778120745
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        231.299072265625,
+        287.5882873535156,
+        1.5965136289596558
+      ],
+      "scale": 1.0709718209116483,
+      "yaw_rad": 1.724947,
+      "conservative_aabb_road_centerline_clearance_m": 10.907193944040182
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        235.68128967285156,
+        315.33203125,
+        17.174272537231445
+      ],
+      "scale": 1.1101261814538084,
+      "yaw_rad": 2.138663,
+      "conservative_aabb_road_centerline_clearance_m": 11.984036597894697
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD1",
+      "species": "Pine_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        239.69688415527344,
+        311.9993896484375,
+        14.490556716918945
+      ],
+      "scale": 1.3596335637220385,
+      "yaw_rad": 0.366427,
+      "conservative_aabb_road_centerline_clearance_m": 11.083929630860656
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        244.6374053955078,
+        313.3236389160156,
+        17.875322341918945
+      ],
+      "scale": 0.9130173582236734,
+      "yaw_rad": 3.8448,
+      "conservative_aabb_road_centerline_clearance_m": 11.472453836776856
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        242.25466918945312,
+        288.4779968261719,
+        7.128374099731445
+      ],
+      "scale": 1.297087716796389,
+      "yaw_rad": 0.710541,
+      "conservative_aabb_road_centerline_clearance_m": 9.749859858025436
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        248.40736389160156,
+        309.8501892089844,
+        14.327470779418945
+      ],
+      "scale": 1.0162114581504338,
+      "yaw_rad": 1.505771,
+      "conservative_aabb_road_centerline_clearance_m": 9.860532982340176
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        253.0301971435547,
+        309.5357360839844,
+        15.596269607543945
+      ],
+      "scale": 1.141524821931113,
+      "yaw_rad": 2.492129,
+      "conservative_aabb_road_centerline_clearance_m": 12.094321781397149
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        247.50039672851562,
+        282.2004699707031,
+        1.7925585508346558
+      ],
+      "scale": 1.1044251761032806,
+      "yaw_rad": 4.365451,
+      "conservative_aabb_road_centerline_clearance_m": 11.83202922446516
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        257.2396240234375,
+        278.9009704589844,
+        2.1006641387939453
+      ],
+      "scale": 0.8891544935385807,
+      "yaw_rad": 0.372319,
+      "conservative_aabb_road_centerline_clearance_m": 11.128805550122678
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD2",
+      "species": "Pine_C",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        268.2308349609375,
+        299.68829345703125,
+        11.907426834106445
+      ],
+      "scale": 1.0219186370322513,
+      "yaw_rad": 0.953305,
+      "conservative_aabb_road_centerline_clearance_m": 9.260916317259369
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        259.9930725097656,
+        276.8071594238281,
+        2.2459278106689453
+      ],
+      "scale": 1.389548750449328,
+      "yaw_rad": 0.722925,
+      "conservative_aabb_road_centerline_clearance_m": 13.137937626375924
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        272.777099609375,
+        270.92724609375,
+        6.798295974731445
+      ],
+      "scale": 1.3247711398211417,
+      "yaw_rad": 0.110232,
+      "conservative_aabb_road_centerline_clearance_m": 10.86756788328681
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD0",
+      "species": "Pine_C",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        185.25482177734375,
+        309.4477233886719,
+        13.523393630981445
+      ],
+      "scale": 1.519534310083349,
+      "yaw_rad": 0.602982,
+      "conservative_aabb_road_centerline_clearance_m": 11.586477982925011
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD0",
+      "species": "Broadleaf_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        187.40650939941406,
+        314.2475280761719,
+        20.291337966918945
+      ],
+      "scale": 0.9986013157944914,
+      "yaw_rad": 1.551067,
+      "conservative_aabb_road_centerline_clearance_m": 14.250712648677222
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD0",
+      "species": "Pine_B",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        190.83786010742188,
+        314.9597473144531,
+        21.320390701293945
+      ],
+      "scale": 1.199770788616711,
+      "yaw_rad": 3.505622,
+      "conservative_aabb_road_centerline_clearance_m": 15.466375006350225
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD0",
+      "species": "Broadleaf_A",
+      "lod": 0,
+      "reason": "replace near original",
+      "location_m": [
+        195.3196258544922,
+        310.80389404296875,
+        12.200151443481445
+      ],
+      "scale": 0.857997904085534,
+      "yaw_rad": 4.603392,
+      "conservative_aabb_road_centerline_clearance_m": 9.15870406693258
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        198.1475067138672,
+        313.86663818359375,
+        16.284257888793945
+      ],
+      "scale": 0.984446234175607,
+      "yaw_rad": 3.061249,
+      "conservative_aabb_road_centerline_clearance_m": 11.665723121812178
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD1",
+      "species": "Pine_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        197.27066040039062,
+        318.59490966796875,
+        23.972246170043945
+      ],
+      "scale": 1.2197611292067965,
+      "yaw_rad": 3.81535,
+      "conservative_aabb_road_centerline_clearance_m": 17.620921515307167
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        196.42129516601562,
+        323.17498779296875,
+        26.363115310668945
+      ],
+      "scale": 1.054460793019831,
+      "yaw_rad": 3.513896,
+      "conservative_aabb_road_centerline_clearance_m": 20.512363972538296
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        200.95875549316406,
+        318.0534973144531,
+        22.972124099731445
+      ],
+      "scale": 1.1028570609697241,
+      "yaw_rad": 4.918495,
+      "conservative_aabb_road_centerline_clearance_m": 14.393051222843898
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD1",
+      "species": "Pine_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        200.05447387695312,
+        323.9389953613281,
+        28.630327224731445
+      ],
+      "scale": 1.2683275942875492,
+      "yaw_rad": 2.844552,
+      "conservative_aabb_road_centerline_clearance_m": 22.34384060008514
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        205.07948303222656,
+        313.411865234375,
+        14.069658279418945
+      ],
+      "scale": 1.0789256456942864,
+      "yaw_rad": 4.766633,
+      "conservative_aabb_road_centerline_clearance_m": 9.8048161217647
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        208.49749755859375,
+        313.01446533203125,
+        12.774980545043945
+      ],
+      "scale": 0.9534835606871277,
+      "yaw_rad": 2.346581,
+      "conservative_aabb_road_centerline_clearance_m": 9.099936439497199
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        208.02455139160156,
+        318.2186584472656,
+        21.571489334106445
+      ],
+      "scale": 0.881881314060841,
+      "yaw_rad": 5.94019,
+      "conservative_aabb_road_centerline_clearance_m": 13.309260615110652
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        207.41722106933594,
+        324.9013366699219,
+        28.062334060668945
+      ],
+      "scale": 0.9149059035246988,
+      "yaw_rad": 6.09091,
+      "conservative_aabb_road_centerline_clearance_m": 19.56482533206232
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        214.9949188232422,
+        319.6577453613281,
+        19.928544998168945
+      ],
+      "scale": 0.8270295652169026,
+      "yaw_rad": 3.499078,
+      "conservative_aabb_road_centerline_clearance_m": 15.723592923567004
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        214.77919006347656,
+        327.1440734863281,
+        27.641679763793945
+      ],
+      "scale": 0.8967603555784804,
+      "yaw_rad": 5.73997,
+      "conservative_aabb_road_centerline_clearance_m": 21.830291748046875
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        218.5221710205078,
+        314.6950378417969,
+        14.672441482543945
+      ],
+      "scale": 1.0086025250054227,
+      "yaw_rad": 3.560812,
+      "conservative_aabb_road_centerline_clearance_m": 10.314849853515625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        218.53158569335938,
+        319.17059326171875,
+        19.510210037231445
+      ],
+      "scale": 0.9339848925387527,
+      "yaw_rad": 3.331326,
+      "conservative_aabb_road_centerline_clearance_m": 15.196502685546875
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        218.54733276367188,
+        326.657958984375,
+        24.504350662231445
+      ],
+      "scale": 1.1459472568151245,
+      "yaw_rad": 3.055822,
+      "conservative_aabb_road_centerline_clearance_m": 23.96514892578125
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD1",
+      "species": "Pine_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        221.8984375,
+        314.44140625,
+        14.585893630981445
+      ],
+      "scale": 1.2728272778125527,
+      "yaw_rad": 1.528476,
+      "conservative_aabb_road_centerline_clearance_m": 11.810699462890625
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        222.30075073242188,
+        326.62310791015625,
+        26.125200271606445
+      ],
+      "scale": 0.8318802997010423,
+      "yaw_rad": 5.580447,
+      "conservative_aabb_road_centerline_clearance_m": 21.57378937016222
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        228.63623046875,
+        313.988037109375,
+        14.738603591918945
+      ],
+      "scale": 1.0659865564545774,
+      "yaw_rad": 3.282489,
+      "conservative_aabb_road_centerline_clearance_m": 10.307597661237052
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        229.1107177734375,
+        318.9761962890625,
+        22.852861404418945
+      ],
+      "scale": 0.9465996542442568,
+      "yaw_rad": 0.329132,
+      "conservative_aabb_road_centerline_clearance_m": 13.99013221175824
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        231.84677124023438,
+        312.4652099609375,
+        12.974687576293945
+      ],
+      "scale": 1.3678170349892607,
+      "yaw_rad": 5.199878,
+      "conservative_aabb_road_centerline_clearance_m": 10.452277071540053
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD1",
+      "species": "Pine_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        232.6187744140625,
+        318.57208251953125,
+        22.602006912231445
+      ],
+      "scale": 1.499862783352613,
+      "yaw_rad": 3.54714,
+      "conservative_aabb_road_centerline_clearance_m": 16.48619100946293
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        233.29995727539062,
+        323.9606628417969,
+        26.329423904418945
+      ],
+      "scale": 0.9402543530485654,
+      "yaw_rad": 3.342085,
+      "conservative_aabb_road_centerline_clearance_m": 20.661745534136948
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD1",
+      "species": "Pine_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        235.1734161376953,
+        312.11669921875,
+        13.247758865356445
+      ],
+      "scale": 1.2667257839808563,
+      "yaw_rad": 5.449509,
+      "conservative_aabb_road_centerline_clearance_m": 10.348697603800348
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        237.2429656982422,
+        325.2189636230469,
+        26.091264724731445
+      ],
+      "scale": 0.8448705864364029,
+      "yaw_rad": 5.828876,
+      "conservative_aabb_road_centerline_clearance_m": 21.270626335966238
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD1",
+      "species": "Broadleaf_B",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        238.689453125,
+        312.7080383300781,
+        14.992876052856445
+      ],
+      "scale": 1.069622371420046,
+      "yaw_rad": 2.593799,
+      "conservative_aabb_road_centerline_clearance_m": 9.995774099841679
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "replace near original",
+      "location_m": [
+        242.14111328125,
+        312.6567077636719,
+        15.935869216918945
+      ],
+      "scale": 1.083955644732553,
+      "yaw_rad": 6.134588,
+      "conservative_aabb_road_centerline_clearance_m": 12.586987285628922
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        244.49166870117188,
+        323.2435607910156,
+        25.515825271606445
+      ],
+      "scale": 1.0284546511876305,
+      "yaw_rad": 3.776301,
+      "conservative_aabb_road_centerline_clearance_m": 20.781840966882886
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        246.72817993164062,
+        316.8886413574219,
+        20.630571365356445
+      ],
+      "scale": 0.9355369711681002,
+      "yaw_rad": 2.599546,
+      "conservative_aabb_road_centerline_clearance_m": 15.940426405085056
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        247.7872772216797,
+        321.0469055175781,
+        22.528276443481445
+      ],
+      "scale": 0.8583132607848466,
+      "yaw_rad": 4.585186,
+      "conservative_aabb_road_centerline_clearance_m": 20.05351684203887
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        248.78277587890625,
+        311.1542053222656,
+        15.777910232543945
+      ],
+      "scale": 0.8819751811123148,
+      "yaw_rad": 2.683611,
+      "conservative_aabb_road_centerline_clearance_m": 11.071974907398344
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        251.73057556152344,
+        321.39373779296875,
+        23.652299880981445
+      ],
+      "scale": 0.8722819047732117,
+      "yaw_rad": 1.477107,
+      "conservative_aabb_road_centerline_clearance_m": 22.073314806311732
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        251.92799377441406,
+        309.80810546875,
+        15.585039138793945
+      ],
+      "scale": 1.0603541063198936,
+      "yaw_rad": 4.003924,
+      "conservative_aabb_road_centerline_clearance_m": 9.222325547466593
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        255.51539611816406,
+        320.9606018066406,
+        24.075151443481445
+      ],
+      "scale": 0.8560530754794484,
+      "yaw_rad": 4.057328,
+      "conservative_aabb_road_centerline_clearance_m": 21.870588368077446
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        258.54296875,
+        318.2634582519531,
+        23.144975662231445
+      ],
+      "scale": 0.912248148076065,
+      "yaw_rad": 2.708276,
+      "conservative_aabb_road_centerline_clearance_m": 20.692865882892143
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        260.4189147949219,
+        312.8824768066406,
+        20.366167068481445
+      ],
+      "scale": 1.0705581576901737,
+      "yaw_rad": 3.653171,
+      "conservative_aabb_road_centerline_clearance_m": 15.392376132344499
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        262.4893493652344,
+        318.1728515625,
+        22.964677810668945
+      ],
+      "scale": 0.8691776226773954,
+      "yaw_rad": 1.21656,
+      "conservative_aabb_road_centerline_clearance_m": 21.789503878716605
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD2",
+      "species": "Pine_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        260.550537109375,
+        304.1011657714844,
+        12.822710037231445
+      ],
+      "scale": 1.3370219157707532,
+      "yaw_rad": 0.519153,
+      "conservative_aabb_road_centerline_clearance_m": 9.658839058888864
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        263.0372619628906,
+        309.9187316894531,
+        20.512041091918945
+      ],
+      "scale": 1.0844856708472987,
+      "yaw_rad": 4.821766,
+      "conservative_aabb_road_centerline_clearance_m": 13.149679600853032
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD2",
+      "species": "Pine_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        265.2904357910156,
+        315.1898193359375,
+        24.810991287231445
+      ],
+      "scale": 1.5757902089076457,
+      "yaw_rad": 4.900207,
+      "conservative_aabb_road_centerline_clearance_m": 21.744475482847164
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        268.64129638671875,
+        313.6313781738281,
+        24.241899490356445
+      ],
+      "scale": 0.8945520362069286,
+      "yaw_rad": 4.952636,
+      "conservative_aabb_road_centerline_clearance_m": 19.042796457562723
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "replace near original",
+      "location_m": [
+        273.0383605957031,
+        299.1952209472656,
+        15.161577224731445
+      ],
+      "scale": 1.6093201734184222,
+      "yaw_rad": 5.110977,
+      "conservative_aabb_road_centerline_clearance_m": 10.566115824723784
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD0",
+      "species": "Broadleaf_B",
+      "lod": 0,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        193.951416015625,
+        314.5559387207031,
+        19.848119735717773
+      ],
+      "scale": 1.1976906934808542,
+      "yaw_rad": 4.090195459323786,
+      "conservative_aabb_road_centerline_clearance_m": 11.790941287495606
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        201.46705627441406,
+        326.9632873535156,
+        29.947607040405273
+      ],
+      "scale": 1.2451195861411863,
+      "yaw_rad": 4.334925734334533,
+      "conservative_aabb_road_centerline_clearance_m": 23.01883749144617
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        210.63327026367188,
+        316.39691162109375,
+        18.311498641967773
+      ],
+      "scale": 2.7365490298514965,
+      "yaw_rad": 5.362598696228339,
+      "conservative_aabb_road_centerline_clearance_m": 13.21117816695577
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD1",
+      "species": "Pine_C",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        210.7378692626953,
+        327.7501220703125,
+        29.005712509155273
+      ],
+      "scale": 3.0051743397400923,
+      "yaw_rad": 1.1424051507324613,
+      "conservative_aabb_road_centerline_clearance_m": 24.638099127174314
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        209.6830596923828,
+        332.4632873535156,
+        31.038915634155273
+      ],
+      "scale": 1.257016737702083,
+      "yaw_rad": 5.765627512191084,
+      "conservative_aabb_road_centerline_clearance_m": 26.054518031469218
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD1",
+      "species": "Broadleaf_A",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        216.94534301757812,
+        333.0292663574219,
+        26.493627548217773
+      ],
+      "scale": 0.9510106652931541,
+      "yaw_rad": 2.370795013910366,
+      "conservative_aabb_road_centerline_clearance_m": 28.8841552734375
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD1",
+      "species": "Pine_A",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        214.2994842529297,
+        340.8591003417969,
+        29.951635360717773
+      ],
+      "scale": 2.141043791008619,
+      "yaw_rad": 6.211145668699549,
+      "conservative_aabb_road_centerline_clearance_m": 37.750214153284055
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD1",
+      "species": "Pine_A",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        219.79893493652344,
+        331.7752990722656,
+        23.932226181030273
+      ],
+      "scale": 2.7498374906865766,
+      "yaw_rad": 4.835889133982141,
+      "conservative_aabb_road_centerline_clearance_m": 28.17673075756422
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        227.95751953125,
+        342.4573974609375,
+        31.622533798217773
+      ],
+      "scale": 1.4647493230070392,
+      "yaw_rad": 5.776398531952723,
+      "conservative_aabb_road_centerline_clearance_m": 35.35322768971298
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        226.78909301757812,
+        361.447998046875,
+        38.422828674316406
+      ],
+      "scale": 1.0466727411822516,
+      "yaw_rad": 0.6344701537567589,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD1",
+      "species": "Pine_B",
+      "lod": 1,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        229.8887939453125,
+        329.0831604003906,
+        25.287084579467773
+      ],
+      "scale": 1.8133858420216984,
+      "yaw_rad": 6.055067908163596,
+      "conservative_aabb_road_centerline_clearance_m": 26.445514694632816
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD2",
+      "species": "Pine_C",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        231.005859375,
+        340.0909118652344,
+        31.014623641967773
+      ],
+      "scale": 2.0386023042565466,
+      "yaw_rad": 6.23744209013533,
+      "conservative_aabb_road_centerline_clearance_m": 37.76005218024251
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        233.69395446777344,
+        352.0955505371094,
+        37.072242736816406
+      ],
+      "scale": 1.0043868659112802,
+      "yaw_rad": 2.527056241308938,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_C_LOD2",
+      "species": "Pine_C",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        235.97740173339844,
+        365.02313232421875,
+        39.167823791503906
+      ],
+      "scale": 2.506659581683512,
+      "yaw_rad": 0.1267346298032678,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        237.41159057617188,
+        333.9001159667969,
+        29.049901962280273
+      ],
+      "scale": 1.1213204702129287,
+      "yaw_rad": 0.9653073085096854,
+      "conservative_aabb_road_centerline_clearance_m": 29.56665614377569
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        238.865234375,
+        343.81494140625,
+        32.826881408691406
+      ],
+      "scale": 1.0498699485294078,
+      "yaw_rad": 1.3439975028443565,
+      "conservative_aabb_road_centerline_clearance_m": 40.70893288581119
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        241.14459228515625,
+        352.62823486328125,
+        35.631080627441406
+      ],
+      "scale": 1.4617099243619123,
+      "yaw_rad": 0.17116918805486253,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        241.34266662597656,
+        359.8836364746094,
+        34.494117736816406
+      ],
+      "scale": 3.0108346607520984,
+      "yaw_rad": 6.247553074634747,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        242.32371520996094,
+        327.24407958984375,
+        26.102392196655273
+      ],
+      "scale": 1.1042688477826812,
+      "yaw_rad": 2.425144647289387,
+      "conservative_aabb_road_centerline_clearance_m": 24.789375065580295
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD2",
+      "species": "Pine_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        242.69361877441406,
+        340.49151611328125,
+        28.553686141967773
+      ],
+      "scale": 2.1565591974402336,
+      "yaw_rad": 2.598179334899812,
+      "conservative_aabb_road_centerline_clearance_m": 39.32125748104067
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        247.15345764160156,
+        363.1021728515625,
+        34.476417541503906
+      ],
+      "scale": 1.4494737628646628,
+      "yaw_rad": 2.3521182157381086,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD2",
+      "species": "Pine_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        246.5083770751953,
+        330.390625,
+        27.293310165405273
+      ],
+      "scale": 2.8051632951874117,
+      "yaw_rad": 4.502022115533628,
+      "conservative_aabb_road_centerline_clearance_m": 30.037905096773432
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        247.09832763671875,
+        335.4180908203125,
+        27.819433212280273
+      ],
+      "scale": 1.0162920836750071,
+      "yaw_rad": 2.659379870074553,
+      "conservative_aabb_road_centerline_clearance_m": 33.94564349200859
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        251.1000213623047,
+        340.9100341796875,
+        31.288427352905273
+      ],
+      "scale": 1.0490030848256933,
+      "yaw_rad": 2.243413116982741,
+      "conservative_aabb_road_centerline_clearance_m": 40.134135843574946
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        253.117919921875,
+        352.0789489746094,
+        35.738624572753906
+      ],
+      "scale": 1.2323337514925705,
+      "yaw_rad": 5.413477722303995,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        252.123779296875,
+        356.83367919921875,
+        34.975318908691406
+      ],
+      "scale": 1.447268043503195,
+      "yaw_rad": 5.246877656150959,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        254.92514038085938,
+        362.4254150390625,
+        36.348609924316406
+      ],
+      "scale": 1.3693348729841315,
+      "yaw_rad": 0.874703308064317,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        257.4413757324219,
+        350.41009521484375,
+        35.775367736816406
+      ],
+      "scale": 2.4207056586580613,
+      "yaw_rad": 5.020016968051849,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        258.9222717285156,
+        355.8894348144531,
+        36.199928283691406
+      ],
+      "scale": 1.1592588164571116,
+      "yaw_rad": 6.022564048210498,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        263.34466552734375,
+        341.4857482910156,
+        35.677101135253906
+      ],
+      "scale": 1.3839886668762997,
+      "yaw_rad": 2.387664998037295,
+      "conservative_aabb_road_centerline_clearance_m": 43.00082985980511
+    },
+    {
+      "prototype": "MF_V5_Pine_B_LOD2",
+      "species": "Pine_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        265.6193542480469,
+        350.06207275390625,
+        36.721290588378906
+      ],
+      "scale": 2.5431131784449312,
+      "yaw_rad": 2.470787061822294,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        256.10992431640625,
+        311.33258056640625,
+        18.411108016967773
+      ],
+      "scale": 1.3190460007403744,
+      "yaw_rad": 3.1814666176367568,
+      "conservative_aabb_road_centerline_clearance_m": 12.978563389939604
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        269.6564636230469,
+        345.8650817871094,
+        35.260719299316406
+      ],
+      "scale": 1.4406862495259714,
+      "yaw_rad": 4.2478344699921715,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        273.78466796875,
+        357.97296142578125,
+        37.274269104003906
+      ],
+      "scale": 0.9451568912650983,
+      "yaw_rad": 6.091041064396008,
+      "conservative_aabb_road_centerline_clearance_m": 50
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        267.86907958984375,
+        324.7221374511719,
+        28.489355087280273
+      ],
+      "scale": 1.3558945892598642,
+      "yaw_rad": 4.446792080051533,
+      "conservative_aabb_road_centerline_clearance_m": 28.160617623261658
+    },
+    {
+      "prototype": "MF_V5_Pine_A_LOD2",
+      "species": "Pine_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        270.25762939453125,
+        330.95587158203125,
+        30.357641220092773
+      ],
+      "scale": 2.7407739923730805,
+      "yaw_rad": 3.567987478808383,
+      "conservative_aabb_road_centerline_clearance_m": 37.05978584343733
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        273.3860778808594,
+        320.0787048339844,
+        26.167211532592773
+      ],
+      "scale": 0.9475782601781086,
+      "yaw_rad": 0.2997977206823485,
+      "conservative_aabb_road_centerline_clearance_m": 26.645057656472108
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        275.7184753417969,
+        331.5063781738281,
+        29.134740829467773
+      ],
+      "scale": 1.0401031880902436,
+      "yaw_rad": 0.8704069294907508,
+      "conservative_aabb_road_centerline_clearance_m": 37.97900545707269
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        277.9441833496094,
+        333.8516540527344,
+        31.425634384155273
+      ],
+      "scale": 1.2861906467179005,
+      "yaw_rad": 4.181221625931977,
+      "conservative_aabb_road_centerline_clearance_m": 40.40357983459745
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        272.217529296875,
+        309.91571044921875,
+        21.615331649780273
+      ],
+      "scale": 1.4253895872086704,
+      "yaw_rad": 0.41513783666948917,
+      "conservative_aabb_road_centerline_clearance_m": 15.408203447797415
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        277.9902038574219,
+        323.97576904296875,
+        29.338842391967773
+      ],
+      "scale": 0.9862376334559937,
+      "yaw_rad": 5.187360782827672,
+      "conservative_aabb_road_centerline_clearance_m": 31.929359537736534
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        284.76953125,
+        332.2521057128906,
+        32.071876525878906
+      ],
+      "scale": 1.179246200437579,
+      "yaw_rad": 1.400794100330514,
+      "conservative_aabb_road_centerline_clearance_m": 43.483888152468744
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        279.4342346191406,
+        313.08172607421875,
+        27.224340438842773
+      ],
+      "scale": 1.0975600990725924,
+      "yaw_rad": 5.761207467678888,
+      "conservative_aabb_road_centerline_clearance_m": 22.262457186672908
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_B_LOD2",
+      "species": "Broadleaf_B",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        283.7063293457031,
+        319.942626953125,
+        26.802465438842773
+      ],
+      "scale": 1.4419313647257996,
+      "yaw_rad": 0.6351783582596233,
+      "conservative_aabb_road_centerline_clearance_m": 29.46254342572853
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        285.8518981933594,
+        313.9228210449219,
+        28.227270126342773
+      ],
+      "scale": 1.1038194790483007,
+      "yaw_rad": 0.8111815560826616,
+      "conservative_aabb_road_centerline_clearance_m": 26.945949740497984
+    },
+    {
+      "prototype": "MF_V5_Broadleaf_A_LOD2",
+      "species": "Broadleaf_A",
+      "lod": 2,
+      "reason": "new visible bank cluster",
+      "location_m": [
+        291.19952392578125,
+        311.053955078125,
+        28.947240829467773
+      ],
+      "scale": 1.0595783444711255,
+      "yaw_rad": 2.59959105555604,
+      "conservative_aabb_road_centerline_clearance_m": 28.481200054106125
+    }
+  ],
+  "replaced": [
+    {
+      "original_index": 6273,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        259.52703857421875,
+        246.72552490234375,
+        -12.732276916503906
+      ]
+    },
+    {
+      "original_index": 6274,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        264.8941345214844,
+        248.19369506835938,
+        -10.988548278808594
+      ]
+    },
+    {
+      "original_index": 6351,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        241.66845703125,
+        250.86061096191406,
+        -16.690523147583008
+      ]
+    },
+    {
+      "original_index": 6354,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        259.82318115234375,
+        248.60366821289062,
+        -11.85387134552002
+      ]
+    },
+    {
+      "original_index": 6430,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        245.33383178710938,
+        259.8363952636719,
+        -13.237515449523926
+      ]
+    },
+    {
+      "original_index": 6503,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        236.1322784423828,
+        263.666259765625,
+        -15.114668846130371
+      ]
+    },
+    {
+      "original_index": 6505,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        256.1167907714844,
+        265.59222412109375,
+        -7.922439098358154
+      ]
+    },
+    {
+      "original_index": 6581,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        233.74044799804688,
+        267.9434509277344,
+        -13.851774215698242
+      ]
+    },
+    {
+      "original_index": 6582,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        237.40499877929688,
+        270.2646179199219,
+        -10.808232307434082
+      ]
+    },
+    {
+      "original_index": 6583,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        263.4563903808594,
+        267.4343566894531,
+        -2.734503984451294
+      ]
+    },
+    {
+      "original_index": 6584,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        269.7400207519531,
+        267.1328430175781,
+        -0.12525199353694916
+      ]
+    },
+    {
+      "original_index": 6658,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        214.8419189453125,
+        275.98101806640625,
+        -9.640795707702637
+      ]
+    },
+    {
+      "original_index": 6659,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        220.36981201171875,
+        275.4747009277344,
+        -11.268272399902344
+      ]
+    },
+    {
+      "original_index": 6660,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        229.39779663085938,
+        275.81951904296875,
+        -10.487177848815918
+      ]
+    },
+    {
+      "original_index": 6662,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        246.77919006347656,
+        275.7770690917969,
+        -4.113391876220703
+      ]
+    },
+    {
+      "original_index": 6665,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        261.4884948730469,
+        274.45587158203125,
+        1.1712230443954468
+      ]
+    },
+    {
+      "original_index": 6666,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        266.4786071777344,
+        274.11273193359375,
+        4.344770908355713
+      ]
+    },
+    {
+      "original_index": 6732,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        199.32937622070312,
+        278.20654296875,
+        -3.8681681156158447
+      ]
+    },
+    {
+      "original_index": 6733,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        203.27108764648438,
+        279.5684509277344,
+        -1.8573609590530396
+      ]
+    },
+    {
+      "original_index": 6734,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        211.86911010742188,
+        279.041748046875,
+        -5.573667049407959
+      ]
+    },
+    {
+      "original_index": 6735,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        216.5562286376953,
+        281.9951171875,
+        -3.875035047531128
+      ]
+    },
+    {
+      "original_index": 6736,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        222.91357421875,
+        281.9563293457031,
+        -6.674468040466309
+      ]
+    },
+    {
+      "original_index": 6738,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        232.5975341796875,
+        278.7482604980469,
+        -8.384781837463379
+      ]
+    },
+    {
+      "original_index": 6740,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        245.3404083251953,
+        280.3504943847656,
+        -0.19238699972629547
+      ]
+    },
+    {
+      "original_index": 6741,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        254.67819213867188,
+        280.6705017089844,
+        3.0402679443359375
+      ]
+    },
+    {
+      "original_index": 6742,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        258.0880126953125,
+        279.5890197753906,
+        3.6236979961395264
+      ]
+    },
+    {
+      "original_index": 6809,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        201.02340698242188,
+        285.63525390625,
+        1.5921549797058105
+      ]
+    },
+    {
+      "original_index": 6810,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        203.18069458007812,
+        286.36297607421875,
+        2.02069091796875
+      ]
+    },
+    {
+      "original_index": 6811,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        214.96278381347656,
+        285.170166015625,
+        -0.6370930075645447
+      ]
+    },
+    {
+      "original_index": 6812,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        219.47119140625,
+        289.7336120605469,
+        3.4571890830993652
+      ]
+    },
+    {
+      "original_index": 6813,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        233.30307006835938,
+        285.2662048339844,
+        -0.9814580082893372
+      ]
+    },
+    {
+      "original_index": 6872,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        211.6351776123047,
+        290.49951171875,
+        4.796367168426514
+      ]
+    },
+    {
+      "original_index": 7014,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        271.0390625,
+        304.6625061035156,
+        20.231855392456055
+      ]
+    },
+    {
+      "original_index": 7087,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        260.43646240234375,
+        308.0211486816406,
+        17.446144104003906
+      ]
+    },
+    {
+      "original_index": 7088,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        262.2291564941406,
+        311.8570861816406,
+        20.707988739013672
+      ]
+    },
+    {
+      "original_index": 7164,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        262.2715759277344,
+        315.4530029296875,
+        24.320446014404297
+      ]
+    },
+    {
+      "original_index": 7244,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        193.80670166015625,
+        321.3988342285156,
+        23.54745101928711
+      ]
+    },
+    {
+      "original_index": 7246,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        217.99253845214844,
+        323.84429931640625,
+        25.660829544067383
+      ]
+    },
+    {
+      "original_index": 7247,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        234.9080352783203,
+        320.58197021484375,
+        22.625747680664062
+      ]
+    },
+    {
+      "original_index": 7248,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        260.4608459472656,
+        325.3418884277344,
+        27.829742431640625
+      ]
+    },
+    {
+      "original_index": 7323,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        196.6768798828125,
+        327.260986328125,
+        28.62425422668457
+      ]
+    },
+    {
+      "original_index": 7324,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        204.19580078125,
+        329.5646667480469,
+        31.083972930908203
+      ]
+    },
+    {
+      "original_index": 7325,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        224.62631225585938,
+        328.5663146972656,
+        25.968088150024414
+      ]
+    },
+    {
+      "original_index": 7327,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        235.48182678222656,
+        331.4211120605469,
+        25.26462173461914
+      ]
+    },
+    {
+      "original_index": 7328,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        237.94261169433594,
+        328.9647216796875,
+        27.464284896850586
+      ]
+    },
+    {
+      "original_index": 7407,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        211.8243408203125,
+        335.8785400390625,
+        29.23685646057129
+      ]
+    },
+    {
+      "original_index": 7408,
+      "original_prototype": "MF_Tree_1_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        226.06385803222656,
+        334.9229431152344,
+        26.756576538085938
+      ]
+    },
+    {
+      "original_index": 7409,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        232.0772705078125,
+        336.113037109375,
+        26.550947189331055
+      ]
+    },
+    {
+      "original_index": 7410,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        240.04196166992188,
+        331.8653259277344,
+        29.82562255859375
+      ]
+    },
+    {
+      "original_index": 7411,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        243.22332763671875,
+        332.4030456542969,
+        27.937829971313477
+      ]
+    },
+    {
+      "original_index": 7413,
+      "original_prototype": "MF_Tree_2_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        257.2275390625,
+        332.8388671875,
+        29.170791625976562
+      ]
+    },
+    {
+      "original_index": 7489,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        209.91802978515625,
+        342.5651550292969,
+        30.591524124145508
+      ]
+    },
+    {
+      "original_index": 7490,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        219.34857177734375,
+        337.1997375488281,
+        28.02464485168457
+      ]
+    },
+    {
+      "original_index": 7491,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        222.72906494140625,
+        339.4114074707031,
+        30.273422241210938
+      ]
+    },
+    {
+      "original_index": 7494,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        247.52931213378906,
+        339.2132263183594,
+        28.789852142333984
+      ]
+    },
+    {
+      "original_index": 7495,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        254.71841430664062,
+        338.6723937988281,
+        31.58980369567871
+      ]
+    },
+    {
+      "original_index": 7563,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        215.29403686523438,
+        346.97967529296875,
+        31.543331146240234
+      ]
+    },
+    {
+      "original_index": 7564,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        221.8081817626953,
+        345.2502746582031,
+        31.974653244018555
+      ]
+    },
+    {
+      "original_index": 7565,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        226.5638885498047,
+        346.1854553222656,
+        33.516075134277344
+      ]
+    },
+    {
+      "original_index": 7566,
+      "original_prototype": "MF_Tree_2_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        231.667724609375,
+        346.9360656738281,
+        34.43260955810547
+      ]
+    },
+    {
+      "original_index": 7568,
+      "original_prototype": "MF_Tree_0_0",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        250.71249389648438,
+        347.3309631347656,
+        34.17330551147461
+      ]
+    },
+    {
+      "original_index": 7637,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        219.1088104248047,
+        352.1102294921875,
+        33.12469482421875
+      ]
+    },
+    {
+      "original_index": 7639,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        239.059814453125,
+        349.23272705078125,
+        34.65452194213867
+      ]
+    },
+    {
+      "original_index": 7640,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        244.81256103515625,
+        354.6031494140625,
+        33.942325592041016
+      ]
+    },
+    {
+      "original_index": 7712,
+      "original_prototype": "MF_Tree_0_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        225.2466278076172,
+        355.9261169433594,
+        35.44308090209961
+      ]
+    },
+    {
+      "original_index": 7713,
+      "original_prototype": "MF_Tree_1_1",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        235.6909942626953,
+        358.27117919921875,
+        36.28905487060547
+      ]
+    },
+    {
+      "original_index": 7850,
+      "original_prototype": "MF_Tree_2_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        229.61468505859375,
+        367.1148376464844,
+        41.15488815307617
+      ]
+    },
+    {
+      "original_index": 9670,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        194.36514282226562,
+        283.501708984375,
+        -0.46767398715019226
+      ]
+    },
+    {
+      "original_index": 9672,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        190.12725830078125,
+        313.0691223144531,
+        17.9416446685791
+      ]
+    },
+    {
+      "original_index": 9673,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        200.77920532226562,
+        285.7158203125,
+        1.815835952758789
+      ]
+    },
+    {
+      "original_index": 9674,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        195.4197998046875,
+        310.34356689453125,
+        11.323351860046387
+      ]
+    },
+    {
+      "original_index": 9675,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        203.48890686035156,
+        289.92181396484375,
+        5.147600173950195
+      ]
+    },
+    {
+      "original_index": 9676,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        199.46847534179688,
+        312.9206848144531,
+        14.21577262878418
+      ]
+    },
+    {
+      "original_index": 9677,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        206.9889678955078,
+        290.4725646972656,
+        5.256406784057617
+      ]
+    },
+    {
+      "original_index": 9678,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        208.57278442382812,
+        312.18609619140625,
+        11.236296653747559
+      ]
+    },
+    {
+      "original_index": 9680,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        217.39669799804688,
+        314.40960693359375,
+        14.238489151000977
+      ]
+    },
+    {
+      "original_index": 9681,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        221.02708435058594,
+        288.0575866699219,
+        1.0052440166473389
+      ]
+    },
+    {
+      "original_index": 9682,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        221.96908569335938,
+        316.580322265625,
+        18.28729820251465
+      ]
+    },
+    {
+      "original_index": 9683,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        228.22731018066406,
+        290.919677734375,
+        6.056213855743408
+      ]
+    },
+    {
+      "original_index": 9684,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        231.299072265625,
+        287.5882873535156,
+        1.4928090572357178
+      ]
+    },
+    {
+      "original_index": 9685,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        235.68128967285156,
+        315.33203125,
+        16.8890323638916
+      ]
+    },
+    {
+      "original_index": 9686,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        239.69688415527344,
+        311.9993896484375,
+        14.450837135314941
+      ]
+    },
+    {
+      "original_index": 9688,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        244.6374053955078,
+        313.3236389160156,
+        17.794952392578125
+      ]
+    },
+    {
+      "original_index": 9689,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        242.25466918945312,
+        288.4779968261719,
+        7.078567981719971
+      ]
+    },
+    {
+      "original_index": 9690,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        248.40736389160156,
+        309.8501892089844,
+        14.300749778747559
+      ]
+    },
+    {
+      "original_index": 9691,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        253.0301971435547,
+        309.5357360839844,
+        15.517504692077637
+      ]
+    },
+    {
+      "original_index": 9692,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        247.50039672851562,
+        282.2004699707031,
+        1.7871609926223755
+      ]
+    },
+    {
+      "original_index": 9694,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        257.2396240234375,
+        278.9009704589844,
+        1.9643419981002808
+      ]
+    },
+    {
+      "original_index": 9695,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        268.2308349609375,
+        299.68829345703125,
+        11.878950119018555
+      ]
+    },
+    {
+      "original_index": 9696,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        259.9930725097656,
+        276.8071594238281,
+        2.20278000831604
+      ]
+    },
+    {
+      "original_index": 9699,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        272.777099609375,
+        270.92724609375,
+        6.785770893096924
+      ]
+    },
+    {
+      "original_index": 10078,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        185.25482177734375,
+        309.4477233886719,
+        13.413176536560059
+      ]
+    },
+    {
+      "original_index": 10079,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        187.40650939941406,
+        314.2475280761719,
+        20.568721771240234
+      ]
+    },
+    {
+      "original_index": 10081,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        190.83786010742188,
+        314.9597473144531,
+        21.33676528930664
+      ]
+    },
+    {
+      "original_index": 10082,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        195.3196258544922,
+        310.80389404296875,
+        12.137627601623535
+      ]
+    },
+    {
+      "original_index": 10083,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        198.1475067138672,
+        313.86663818359375,
+        16.087467193603516
+      ]
+    },
+    {
+      "original_index": 10084,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        197.27066040039062,
+        318.59490966796875,
+        23.774057388305664
+      ]
+    },
+    {
+      "original_index": 10085,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        196.42129516601562,
+        323.17498779296875,
+        26.071744918823242
+      ]
+    },
+    {
+      "original_index": 10086,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        200.95875549316406,
+        318.0534973144531,
+        22.88774871826172
+      ]
+    },
+    {
+      "original_index": 10087,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        200.05447387695312,
+        323.9389953613281,
+        28.612266540527344
+      ]
+    },
+    {
+      "original_index": 10088,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        205.07948303222656,
+        313.411865234375,
+        13.978108406066895
+      ]
+    },
+    {
+      "original_index": 10089,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        208.49749755859375,
+        313.01446533203125,
+        12.701787948608398
+      ]
+    },
+    {
+      "original_index": 10090,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        208.02455139160156,
+        318.2186584472656,
+        21.67578125
+      ]
+    },
+    {
+      "original_index": 10091,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        207.41722106933594,
+        324.9013366699219,
+        27.861064910888672
+      ]
+    },
+    {
+      "original_index": 10092,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        214.9949188232422,
+        319.6577453613281,
+        19.577932357788086
+      ]
+    },
+    {
+      "original_index": 10093,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        214.77919006347656,
+        327.1440734863281,
+        27.71881675720215
+      ]
+    },
+    {
+      "original_index": 10094,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        218.5221710205078,
+        314.6950378417969,
+        14.556886672973633
+      ]
+    },
+    {
+      "original_index": 10095,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        218.53158569335938,
+        319.17059326171875,
+        19.37557029724121
+      ]
+    },
+    {
+      "original_index": 10096,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        218.54733276367188,
+        326.657958984375,
+        24.11143684387207
+      ]
+    },
+    {
+      "original_index": 10097,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        221.8984375,
+        314.44140625,
+        14.491222381591797
+      ]
+    },
+    {
+      "original_index": 10098,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        222.30075073242188,
+        326.62310791015625,
+        25.894119262695312
+      ]
+    },
+    {
+      "original_index": 10101,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        228.63623046875,
+        313.988037109375,
+        14.705174446105957
+      ]
+    },
+    {
+      "original_index": 10102,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        229.1107177734375,
+        318.9761962890625,
+        23.02359962463379
+      ]
+    },
+    {
+      "original_index": 10103,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        231.84677124023438,
+        312.4652099609375,
+        12.912384986877441
+      ]
+    },
+    {
+      "original_index": 10104,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        232.6187744140625,
+        318.57208251953125,
+        22.750804901123047
+      ]
+    },
+    {
+      "original_index": 10105,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        233.29995727539062,
+        323.9606628417969,
+        26.20098304748535
+      ]
+    },
+    {
+      "original_index": 10106,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        235.1734161376953,
+        312.11669921875,
+        13.17825984954834
+      ]
+    },
+    {
+      "original_index": 10107,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        237.2429656982422,
+        325.2189636230469,
+        25.81084442138672
+      ]
+    },
+    {
+      "original_index": 10108,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        238.689453125,
+        312.7080383300781,
+        15.001976013183594
+      ]
+    },
+    {
+      "original_index": 10110,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        242.14111328125,
+        312.6567077636719,
+        15.790291786193848
+      ]
+    },
+    {
+      "original_index": 10111,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        244.49166870117188,
+        323.2435607910156,
+        25.27381134033203
+      ]
+    },
+    {
+      "original_index": 10112,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        246.72817993164062,
+        316.8886413574219,
+        20.40221405029297
+      ]
+    },
+    {
+      "original_index": 10113,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        247.7872772216797,
+        321.0469055175781,
+        22.363210678100586
+      ]
+    },
+    {
+      "original_index": 10114,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        248.78277587890625,
+        311.1542053222656,
+        15.64775562286377
+      ]
+    },
+    {
+      "original_index": 10116,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        251.73057556152344,
+        321.39373779296875,
+        23.04857063293457
+      ]
+    },
+    {
+      "original_index": 10117,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        251.92799377441406,
+        309.80810546875,
+        15.550894737243652
+      ]
+    },
+    {
+      "original_index": 10118,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        255.51539611816406,
+        320.9606018066406,
+        23.825441360473633
+      ]
+    },
+    {
+      "original_index": 10119,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        258.54296875,
+        318.2634582519531,
+        23.229740142822266
+      ]
+    },
+    {
+      "original_index": 10120,
+      "original_prototype": "MF_Tree_1_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        260.4189147949219,
+        312.8824768066406,
+        20.194366455078125
+      ]
+    },
+    {
+      "original_index": 10121,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        262.4893493652344,
+        318.1728515625,
+        22.6824951171875
+      ]
+    },
+    {
+      "original_index": 10122,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        260.550537109375,
+        304.1011657714844,
+        12.761392593383789
+      ]
+    },
+    {
+      "original_index": 10123,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        263.0372619628906,
+        309.9187316894531,
+        20.817081451416016
+      ]
+    },
+    {
+      "original_index": 10124,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        265.2904357910156,
+        315.1898193359375,
+        24.69095230102539
+      ]
+    },
+    {
+      "original_index": 10126,
+      "original_prototype": "MF_Tree_0_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        268.64129638671875,
+        313.6313781738281,
+        24.254480361938477
+      ]
+    },
+    {
+      "original_index": 10131,
+      "original_prototype": "MF_Tree_3_0_mid",
+      "hidden_mesh_objects": 2,
+      "location_m": [
+        273.0383605957031,
+        299.1952209472656,
+        15.157835960388184
+      ]
+    }
+  ]
+}

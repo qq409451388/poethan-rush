@@ -1,0 +1,122 @@
+[
+  {
+    "species": "Broadleaf_A",
+    "source": "actual LOD0 albedo and alpha orthographic render; no baked light",
+    "size_m": 5.251346327456412,
+    "center_m": [
+      0.1740093231201172,
+      -0.7616999745368958,
+      2.302924633026123
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "file": "MF_V5_Broadleaf_A_view0_albedo.png",
+        "sha256": "5d2e96f99158c7df7a7073c41cb7857b4e220633f25e93860a52a74df70aaa9b"
+      },
+      {
+        "angle": 90,
+        "file": "MF_V5_Broadleaf_A_view90_albedo.png",
+        "sha256": "3bd1363ae327e640230077cc8cb2291c8683b3ca3a1f838cecffddaa760feff1"
+      }
+    ],
+    "mesh_triangles": 4,
+    "role": "crossed-plane LOD3 far candidate; inspect silhouette; not engine-tested"
+  },
+  {
+    "species": "Broadleaf_B",
+    "source": "actual LOD0 albedo and alpha orthographic render; no baked light",
+    "size_m": 5.620538567639887,
+    "center_m": [
+      0.3369438052177429,
+      -0.9566963911056519,
+      2.464860439300537
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "file": "MF_V5_Broadleaf_B_view0_albedo.png",
+        "sha256": "f706da743e7830924685320b39e90efe310cdfb82ff961d26f8508a66b2ee821"
+      },
+      {
+        "angle": 90,
+        "file": "MF_V5_Broadleaf_B_view90_albedo.png",
+        "sha256": "f6220bd602e99d00d2474546b7499bf5975617a4818afc4558aa7f43a4396ed1"
+      }
+    ],
+    "mesh_triangles": 4,
+    "role": "crossed-plane LOD3 far candidate; inspect silhouette; not engine-tested"
+  },
+  {
+    "species": "Pine_A",
+    "source": "actual LOD0 albedo and alpha orthographic render; no baked light",
+    "size_m": 1.4868132019042968,
+    "center_m": [
+      0.028888538479804993,
+      0.008998259902000427,
+      0.6521110534667969
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "file": "MF_V5_Pine_A_view0_albedo.png",
+        "sha256": "cc140a97a7356fa4c30236426257d67263e96fd06ad0a44a5a3604c85d430f4e"
+      },
+      {
+        "angle": 90,
+        "file": "MF_V5_Pine_A_view90_albedo.png",
+        "sha256": "fb46a4d8896495e3bf9a4df9690b9c2c7d77e68ec7ec5d28dca913f41f0d1586"
+      }
+    ],
+    "mesh_triangles": 4,
+    "role": "crossed-plane LOD3 far candidate; inspect silhouette; not engine-tested"
+  },
+  {
+    "species": "Pine_B",
+    "source": "actual LOD0 albedo and alpha orthographic render; no baked light",
+    "size_m": 1.197816696166992,
+    "center_m": [
+      -0.002949938178062439,
+      -0.03339311480522156,
+      0.5253582000732422
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "file": "MF_V5_Pine_B_view0_albedo.png",
+        "sha256": "702c87d2dbf5f4d256da1faa8b058767613d5ff44312e47cc612342f40d180c0"
+      },
+      {
+        "angle": 90,
+        "file": "MF_V5_Pine_B_view90_albedo.png",
+        "sha256": "d9bfec9f45f63799ab1892950682031a0689ee9ef2e35b2a9314cb12cd0340ca"
+      }
+    ],
+    "mesh_triangles": 4,
+    "role": "crossed-plane LOD3 far candidate; inspect silhouette; not engine-tested"
+  },
+  {
+    "species": "Pine_C",
+    "source": "actual LOD0 albedo and alpha orthographic render; no baked light",
+    "size_m": 1.1011231505870818,
+    "center_m": [
+      0.02543795108795166,
+      0.030533239245414734,
+      0.48294875025749207
+    ],
+    "views": [
+      {
+        "angle": 0,
+        "file": "MF_V5_Pine_C_view0_albedo.png",
+        "sha256": "f52ce73c591013d0c47164922327b2c6a37619511e82ec097f34135406f74d6e"
+      },
+      {
+        "angle": 90,
+        "file": "MF_V5_Pine_C_view90_albedo.png",
+        "sha256": "e141ed125a82bec7800bf2b60dfedfcd7ea867bd6975696eed2a3ecfca816b3a"
+      }
+    ],
+    "mesh_triangles": 4,
+    "role": "crossed-plane LOD3 far candidate; inspect silhouette; not engine-tested"
+  }
+]

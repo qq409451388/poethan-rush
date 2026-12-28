@@ -1,0 +1,362 @@
+[
+  {
+    "asset": "MF_V5_Pine_A_LOD0",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_a",
+    "lod": 0,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_A_LOD0_bark",
+        "triangles": 540,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_A_LOD0_twig",
+        "triangles": 79993,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 80533,
+    "leaf_components": 4750
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD1",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_a",
+    "lod": 1,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_A_LOD1_bark",
+        "triangles": 540,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_A_LOD1_twig",
+        "triangles": 31986,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 32526,
+    "leaf_components": 1979
+  },
+  {
+    "asset": "MF_V5_Pine_A_LOD2",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_a",
+    "lod": 2,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_A_LOD2_bark",
+        "triangles": 450,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_A_LOD2_twig",
+        "triangles": 10994,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 11444,
+    "leaf_components": 694
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD0",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_b",
+    "lod": 0,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_B_LOD0_bark",
+        "triangles": 486,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_B_LOD0_twig",
+        "triangles": 79999,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 80485,
+    "leaf_components": 4795
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD1",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_b",
+    "lod": 1,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_B_LOD1_bark",
+        "triangles": 486,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_B_LOD1_twig",
+        "triangles": 31990,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 32476,
+    "leaf_components": 1947
+  },
+  {
+    "asset": "MF_V5_Pine_B_LOD2",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_b",
+    "lod": 2,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_B_LOD2_bark",
+        "triangles": 450,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_B_LOD2_twig",
+        "triangles": 10999,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 11449,
+    "leaf_components": 717
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD0",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_c",
+    "lod": 0,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_C_LOD0_bark",
+        "triangles": 528,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_C_LOD0_twig",
+        "triangles": 79997,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 80525,
+    "leaf_components": 4859
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD1",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_c",
+    "lod": 1,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_C_LOD1_bark",
+        "triangles": 528,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_C_LOD1_twig",
+        "triangles": 31817,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 32345,
+    "leaf_components": 2030
+  },
+  {
+    "asset": "MF_V5_Pine_C_LOD2",
+    "source": "pine_sapling_small",
+    "source_object": "pine_sapling_small_c",
+    "lod": 2,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Pine_C_LOD2_bark",
+        "triangles": 450,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Pine_C_LOD2_twig",
+        "triangles": 11000,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 11450,
+    "leaf_components": 625
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 0,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_A_LOD0_branches",
+        "triangles": 18000,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD0_leaves",
+        "triangles": 399917,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD0_trunk",
+        "triangles": 8500,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 426417,
+    "leaf_components": 5663
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD1",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 1,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_A_LOD1_branches",
+        "triangles": 5500,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD1_leaves",
+        "triangles": 144967,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD1_trunk",
+        "triangles": 3200,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 153667,
+    "leaf_components": 2201
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD2",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 2,
+    "variant": 0,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_A_LOD2_branches",
+        "triangles": 1598,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD2_leaves",
+        "triangles": 51958,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_A_LOD2_trunk",
+        "triangles": 899,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 54455,
+    "leaf_components": 855
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 0,
+    "variant": 1,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_B_LOD0_branches",
+        "triangles": 18000,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD0_leaves",
+        "triangles": 399885,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD0_trunk",
+        "triangles": 8500,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 426385,
+    "leaf_components": 5769
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD1",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 1,
+    "variant": 1,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_B_LOD1_branches",
+        "triangles": 5500,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD1_leaves",
+        "triangles": 144995,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD1_trunk",
+        "triangles": 3200,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 153695,
+    "leaf_components": 2235
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD2",
+    "source": "tree_small_02",
+    "source_object": "tree_small_02_LOD0",
+    "lod": 2,
+    "variant": 1,
+    "target_geometry": "preserved atlas/connected source leaf islands; decimated branch/trunk",
+    "parts": [
+      {
+        "name": "MF_V5_Broadleaf_B_LOD2_branches",
+        "triangles": 1598,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD2_leaves",
+        "triangles": 51991,
+        "small_or_zero_area": 0
+      },
+      {
+        "name": "MF_V5_Broadleaf_B_LOD2_trunk",
+        "triangles": 899,
+        "small_or_zero_area": 0
+      }
+    ],
+    "triangle_count": 54488,
+    "leaf_components": 879
+  }
+]

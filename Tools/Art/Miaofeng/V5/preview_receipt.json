@@ -1,0 +1,58 @@
+[
+  {
+    "stage": "miaofeng-v5-tree",
+    "file": "original_broadleaf_reference.png",
+    "sha256": "6028b5b5ed9a48fbe5696563287e5a0069879201834d4aac411b47f77a62ebe8",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5-tree",
+    "file": "tree_01_broadleaf_LODs.png",
+    "sha256": "6b3a8f3ee6f17de382421e39ed6db015c9bf4842e3d5d5641d7a3dd91ee4d522",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5-tree",
+    "file": "tree_02_pine_LODs.png",
+    "sha256": "2ae1dbfced95630f80fc7fc0d3488fc47bd24fe52db992ffeeea9ec0c0dd96bc",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5b-tree",
+    "file": "tree_01_broadleaf_LODs.png",
+    "sha256": "4adc92e22738b163e53fb61dd8db536ee86c514bdda9f3100940ebd9d6f07a09",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5b-tree",
+    "file": "tree_02_pine_LODs.png",
+    "sha256": "b8683bf4c2a8a6016927f83177d095d823512542c59e08f418cf21726f75710c",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5",
+    "file": "v5_cutbank_day.png",
+    "sha256": "4106603b7b356f758d381b1bb9434d3244ade71c888a1829d01d58971fb87600",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5b",
+    "file": "v5_cutbank_day.png",
+    "sha256": "417455b6dc28987f07901454dcb4b8a6511ac47a9f37c45d5c52caf72d92f333",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v5b",
+    "file": "v5_village_seam_day.png",
+    "sha256": "b5d1bdb56b76463d6554fed7285fc69488d1c845bdb6e2943961d1189277a386",
+    "capture": "Actual Blender offline render; source review, not runtime",
+    "reviewed": true
+  }
+]

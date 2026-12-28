@@ -1,0 +1,154 @@
+[
+  {
+    "combined_private": {
+      "asset": "MF_V5_Broadleaf_A_LOD0",
+      "file": "MF_V5_Broadleaf_A_LOD0.fbx",
+      "sha256": "7d35d7e8897594ed2f81f09762a9ca987eb99bb6151b7d974658bb92cc9334ba",
+      "objects": 3,
+      "triangles": 426417,
+      "bytes": 15569516,
+      "materials": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "source_license": "CC0 Poly Haven; authored game LOD derivative"
+    },
+    "public_parts": [
+      {
+        "asset": "MF_V5_Broadleaf_A_LOD0_Structure",
+        "file": "MF_V5_Broadleaf_A_LOD0_Structure.fbx",
+        "sha256": "c00b62bbc095e30fa067158ceae77fd30c40d54defea429a3748e8347859e56f",
+        "objects": 2,
+        "triangles": 26500,
+        "materials": [
+          "MF_V5_tree_small_02_branches",
+          "MF_V5_tree_small_02_trunk"
+        ],
+        "bytes": 1084796
+      },
+      {
+        "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart00",
+        "file": "MF_V5_Broadleaf_A_LOD0_LeavesPart00.fbx",
+        "sha256": "4a4bcfdf666d3bf394c646bb72a3f0a3539052ed4f53f95feb59ace3c11ee84f",
+        "objects": 1,
+        "triangles": 99989,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3629884
+      },
+      {
+        "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart01",
+        "file": "MF_V5_Broadleaf_A_LOD0_LeavesPart01.fbx",
+        "sha256": "b24d7df75087b9bed1c413df636f48b74cc72f56401b814142bdf99d990e31aa",
+        "objects": 1,
+        "triangles": 99976,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3625292
+      },
+      {
+        "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart02",
+        "file": "MF_V5_Broadleaf_A_LOD0_LeavesPart02.fbx",
+        "sha256": "e00481766acb0a756bc67956921e1379090bf399c6d236e5c07099a52f0fd6d3",
+        "objects": 1,
+        "triangles": 99976,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3626604
+      },
+      {
+        "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart03",
+        "file": "MF_V5_Broadleaf_A_LOD0_LeavesPart03.fbx",
+        "sha256": "b0812dfd00506f0ba693ec3da9bfcaa41c4c7de604e2b1350c958f1825c9e765",
+        "objects": 1,
+        "triangles": 99976,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3625212
+      }
+    ],
+    "assembled_triangles": 426417,
+    "assembly": "identity transform, shared origin, no geometry removed"
+  },
+  {
+    "combined_private": {
+      "asset": "MF_V5_Broadleaf_B_LOD0",
+      "file": "MF_V5_Broadleaf_B_LOD0.fbx",
+      "sha256": "48a08cd394e78b1d6a36a38018dc4451d83b4f3016975b2bdc2574bf164854a7",
+      "objects": 3,
+      "triangles": 426385,
+      "bytes": 15547148,
+      "materials": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "source_license": "CC0 Poly Haven; authored game LOD derivative"
+    },
+    "public_parts": [
+      {
+        "asset": "MF_V5_Broadleaf_B_LOD0_Structure",
+        "file": "MF_V5_Broadleaf_B_LOD0_Structure.fbx",
+        "sha256": "cb0c16f27c722f5476e31aa57894833ee5cb6d5a9ab98a0c4c1b16f10a78f057",
+        "objects": 2,
+        "triangles": 26500,
+        "materials": [
+          "MF_V5_tree_small_02_branches",
+          "MF_V5_tree_small_02_trunk"
+        ],
+        "bytes": 1086892
+      },
+      {
+        "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart00",
+        "file": "MF_V5_Broadleaf_B_LOD0_LeavesPart00.fbx",
+        "sha256": "1097e5ceac53ab3b1e7752e0c17289ceb7c56b1e7f88ff8373153f2f1e5fb3ae",
+        "objects": 1,
+        "triangles": 99975,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3625292
+      },
+      {
+        "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart01",
+        "file": "MF_V5_Broadleaf_B_LOD0_LeavesPart01.fbx",
+        "sha256": "1384755efa0b14aa7bb9205aa04d5796d3fb3e965e8c28004338e621174f9a6c",
+        "objects": 1,
+        "triangles": 99962,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3620556
+      },
+      {
+        "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart02",
+        "file": "MF_V5_Broadleaf_B_LOD0_LeavesPart02.fbx",
+        "sha256": "d1737bbb652276380554b09afc3009d29022841925e417c5c8fbc2127fa6a351",
+        "objects": 1,
+        "triangles": 99974,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3616588
+      },
+      {
+        "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart03",
+        "file": "MF_V5_Broadleaf_B_LOD0_LeavesPart03.fbx",
+        "sha256": "50d8a35dee08189aa29fb86b3e728b4928affcd0e8adcbe6b49ec01a3125962c",
+        "objects": 1,
+        "triangles": 99974,
+        "materials": [
+          "MF_V5_tree_small_02_leaves"
+        ],
+        "bytes": 3619996
+      }
+    ],
+    "assembled_triangles": 426385,
+    "assembly": "identity transform, shared origin, no geometry removed"
+  }
+]

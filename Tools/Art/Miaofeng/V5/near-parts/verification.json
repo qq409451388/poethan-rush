@@ -1,0 +1,192 @@
+[
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0_Structure",
+    "triangle_count": 26500,
+    "bounds_m": [
+      [
+        -1.0973396301269531,
+        -2.798661470413208,
+        -0.00029733445262536407
+      ],
+      [
+        1.4161854982376099,
+        1.2571125030517578,
+        4.416608810424805
+      ]
+    ],
+    "sha256": "c00b62bbc095e30fa067158ceae77fd30c40d54defea429a3748e8347859e56f",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart00",
+    "triangle_count": 99989,
+    "bounds_m": [
+      [
+        -1.2984838485717773,
+        -2.950758934020996,
+        1.4436355829238892
+      ],
+      [
+        1.6944434642791748,
+        1.4273591041564941,
+        4.593857765197754
+      ]
+    ],
+    "sha256": "4a4bcfdf666d3bf394c646bb72a3f0a3539052ed4f53f95feb59ace3c11ee84f",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart01",
+    "triangle_count": 99976,
+    "bounds_m": [
+      [
+        -1.34642493724823,
+        -2.9002816677093506,
+        1.4606910943984985
+      ],
+      [
+        1.618469476699829,
+        1.3719372749328613,
+        4.554622173309326
+      ]
+    ],
+    "sha256": "b24d7df75087b9bed1c413df636f48b74cc72f56401b814142bdf99d990e31aa",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart02",
+    "triangle_count": 99976,
+    "bounds_m": [
+      [
+        -1.3137263059616089,
+        -2.874471664428711,
+        1.4166122674942017
+      ],
+      [
+        1.622796893119812,
+        1.3862648010253906,
+        4.606146812438965
+      ]
+    ],
+    "sha256": "e00481766acb0a756bc67956921e1379090bf399c6d236e5c07099a52f0fd6d3",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_A_LOD0_LeavesPart03",
+    "triangle_count": 99976,
+    "bounds_m": [
+      [
+        -1.3132076263427734,
+        -2.8407280445098877,
+        1.4798473119735718
+      ],
+      [
+        1.6435720920562744,
+        1.3899837732315063,
+        4.592297554016113
+      ]
+    ],
+    "sha256": "b0812dfd00506f0ba693ec3da9bfcaa41c4c7de604e2b1350c958f1825c9e765",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0_Structure",
+    "triangle_count": 26500,
+    "bounds_m": [
+      [
+        -0.8182048201560974,
+        -3.2618982791900635,
+        -0.0002881009131669998
+      ],
+      [
+        1.504334807395935,
+        1.32672917842865,
+        4.7257080078125
+      ]
+    ],
+    "sha256": "cb0c16f27c722f5476e31aa57894833ee5cb6d5a9ab98a0c4c1b16f10a78f057",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart00",
+    "triangle_count": 99975,
+    "bounds_m": [
+      [
+        -1.0856804847717285,
+        -3.360731840133667,
+        1.5446901321411133
+      ],
+      [
+        1.73041832447052,
+        1.482973575592041,
+        4.928577423095703
+      ]
+    ],
+    "sha256": "1097e5ceac53ab3b1e7752e0c17289ceb7c56b1e7f88ff8373153f2f1e5fb3ae",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart01",
+    "triangle_count": 99962,
+    "bounds_m": [
+      [
+        -1.0491836071014404,
+        -3.352935791015625,
+        1.5891636610031128
+      ],
+      [
+        1.6883633136749268,
+        1.4540863037109375,
+        4.930008888244629
+      ]
+    ],
+    "sha256": "1384755efa0b14aa7bb9205aa04d5796d3fb3e965e8c28004338e621174f9a6c",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart02",
+    "triangle_count": 99974,
+    "bounds_m": [
+      [
+        -1.025813341140747,
+        -3.304628372192383,
+        1.6165788173675537
+      ],
+      [
+        1.749630093574524,
+        1.4644230604171753,
+        4.916672229766846
+      ]
+    ],
+    "sha256": "d1737bbb652276380554b09afc3009d29022841925e417c5c8fbc2127fa6a351",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "MF_V5_Broadleaf_B_LOD0_LeavesPart03",
+    "triangle_count": 99974,
+    "bounds_m": [
+      [
+        -1.0015041828155518,
+        -3.3963663578033447,
+        1.562961220741272
+      ],
+      [
+        1.7595679759979248,
+        1.4150984287261963,
+        4.8937296867370605
+      ]
+    ],
+    "sha256": "50d8a35dee08189aa29fb86b3e728b4928affcd0e8adcbe6b49ec01a3125962c",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  }
+]

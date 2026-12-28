@@ -1,0 +1,191 @@
+[
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/tree_small_02_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/tree_small_02/tree_small_02_1k.fbx",
+    "bytes": 75484924,
+    "md5": "92f8065b9b9ceb1893595e6712814171",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_branch_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_diff_1k.png",
+    "bytes": 1277270,
+    "md5": "2da9ea379228636c4fda2fde9a11d760",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_branch_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_nor_gl_1k.png",
+    "bytes": 5754879,
+    "md5": "4b6ae81428061986d42f205d03ec1989",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_branch_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_branch_rough_1k.png",
+    "bytes": 421614,
+    "md5": "6189ac57979c248f9eb362ca04c5619e",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_diff_1k.jpg",
+    "bytes": 863246,
+    "md5": "a7287a3f4e7f0d4577cb949b245f5b14",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+    "bytes": 264711,
+    "md5": "63199ba87a9e8928424bd8c3b8017bd0",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_diff_1k.png",
+    "bytes": 2338424,
+    "md5": "2c667193084725e8553062ddbdc73c7d",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_nor_gl_1k.png",
+    "bytes": 4903387,
+    "md5": "e81c5d7e7fc09af321e8c5ac5b4948f2",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_rough_1k.png",
+    "bytes": 1043665,
+    "md5": "49c08fb74ed781e9632b543b8e19c8cb",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/tree_small_02/tree_small_02_nor_gl_1k.exr",
+    "bytes": 2462999,
+    "md5": "eccf7df1617a8d6d841dff98bf58dc3a",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "tree_small_02",
+    "file": "tree_small_02/textures/tree_small_02_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/tree_small_02/tree_small_02_rough_1k.exr",
+    "bytes": 978557,
+    "md5": "af3b33e4b262b8ac40a94ee5d93ce13e",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/tree_small_02"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/pine_sapling_small_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/pine_sapling_small/pine_sapling_small_1k.fbx",
+    "bytes": 16125980,
+    "md5": "61d20ab0eb32e3d0c459960dffa3f955",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_bark_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_bark_diff_1k.png",
+    "bytes": 5568559,
+    "md5": "63688d7bcdd5ff5500f12bde192b197a",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_twig_mask_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_mask_1k.png",
+    "bytes": 149491,
+    "md5": "07f39f7450a4c5d9d812cf7cf73bceb6",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_bark_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_bark_rough_1k.png",
+    "bytes": 2488380,
+    "md5": "dca69b84d7846af93fbb31d0c1dafd2e",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_twig_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_alpha_1k.png",
+    "bytes": 159896,
+    "md5": "9890eccee0444fd263dad2133338583f",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_twig_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_rough_1k.png",
+    "bytes": 835523,
+    "md5": "d4f7050fd60d51360c5515a969ffdf77",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_bark_disp_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_bark_disp_1k.png",
+    "bytes": 1633203,
+    "md5": "a085234cf5c6697b53187347dafad026",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_nor_gl_1k.png",
+    "bytes": 2570882,
+    "md5": "a2ea7fd10403a9bdde0ec78ab2dcddc7",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_twig_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_twig_diff_1k.png",
+    "bytes": 2475084,
+    "md5": "a85d23a577e4c9aa16338a60f076e038",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  },
+  {
+    "asset": "pine_sapling_small",
+    "file": "pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pine_sapling_small/pine_sapling_small_bark_nor_gl_1k.png",
+    "bytes": 5640903,
+    "md5": "a0e2bfeda173e20c494d79c6125effa5",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pine_sapling_small"
+  }
+]
