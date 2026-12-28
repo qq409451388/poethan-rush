@@ -11,7 +11,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROUTES = ("Beijing", "Coast", "Pass", "Shenyang")
-TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check", "session09check", "drive11check")
+TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check", "session09check", "drive11check", "zgccheck")
 
 
 def extract_track(source, build):
@@ -26,7 +26,7 @@ def extract_track(source, build):
         raise ValueError("Check the track declarations and scenery boundary in run.py") from exc
 
     # Make each curve table accessible for independent geometric checks.
-    parts = [declaration, methods]
+    parts = ['#include "RushCourseCatalog.h"', '#include "RushZgcRouteData.h"', declaration, methods]
     for route in ROUTES:
         table = re.search(
             rf"static constexpr double {route}\[\]\[4\]\s*=\s*\{{.*?\}};",
@@ -61,7 +61,7 @@ def main():
     msvc = Path(tool).name.lower() in {"cl", "cl.exe", "clang-cl", "clang-cl.exe"}
     with tempfile.TemporaryDirectory(prefix=".checks-", dir=HERE) as tmp:
         build = Path(tmp)
-        if "course05check" in tests or "training07check" in tests or "session09check" in tests or "drive11check" in tests:
+        if "course05check" in tests or "training07check" in tests or "session09check" in tests or "drive11check" in tests or "zgccheck" in tests:
             extract_track(source, build)
         for test in tests:
             print(f"\n--- {test} ---", flush=True)

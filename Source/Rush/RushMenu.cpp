@@ -114,7 +114,8 @@ void ARushMode::MenuInput(APlayerController* PC)
     }else if(ShowHelp)Check(UI::Back);
     else if(Done||Paused){Check(UI::Resume);Check(UI::Reset);Check(UI::SheetQuit);}
     else {
-        for(int I=0;I<=UI::Quit;++I)Check(I);
+        for(int I=0;I<RushCourses::SelectableCount;++I)Check(I);
+        for(int I=UI::Start;I<=UI::Quit;++I)Check(I);
         Check(UI::Practice);Check(UI::Garage);
     }
     const int32 Action=Menu.Hover;
@@ -131,7 +132,10 @@ void ARushMode::MenuInput(APlayerController* PC)
         }else Menu.Cycle(Action);
         return;
     }
-    if(Action<UI::Start)ChangeCourse(Action);
+    if(Action<UI::Start){
+        const int32 Id=RushCourses::IdAtRow(Action);
+        if(Id>=0)ChangeCourse(Id,Id==FRushTrack::Training?0:-1);
+    }
     else if(Action>=UI::Balanced&&Action<=UI::Extreme)Menu.Pending=Action;
     else switch(Action){
         case UI::Garage:Menu.Draft=Car;Menu.DraftGhost=ShowGhost;Menu.WriteError=false;Menu.InGarage=true;break;

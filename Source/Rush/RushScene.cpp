@@ -73,7 +73,7 @@ void ARushMode::BuildScene(){
     NextPrestream=0.;
     if(Track.Id==3&&Zhongjie::Profile())
         UE_LOG(LogTemp,Display,TEXT("ZJ scene ready=%d legacy lamps=%d"),int(bZhongjieReady),int(!bZhongjieReady));
-    if(!Track.IsTraining())Ambient05(*this,true);
+    if(!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,true);
     const bool North=Track.Id==3, Night=Track.Id==0||North, Autumn=Track.Id==2;
     const bool Extreme=bZhongjieReady;
     if(!View)View=GetWorld()->SpawnActor<ACameraActor>();
@@ -191,7 +191,7 @@ void ARushMode::BuildScene(){
     Mist->SetTranslucentSortPriority(1);
 }
 void ARushMode::Illuminate(){
-    if(!Track.IsTraining())Ambient05(*this,false);
+    if(!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,false);
     if(Environment)Environment->Position(Track,S);
     const float Light=Environment?Environment->Lamps:(Track.Id==0||Track.Id==3?1.f:0.f);
     const bool Night=Light>0.f;

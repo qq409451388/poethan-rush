@@ -55,9 +55,10 @@ void ARushMode::StartPlay(){
         if(!PC->GetHUD()) PC->ClientSetHUD(ARushHUD::StaticClass());
     }
     Animate(.01f);
-    UE_LOG(LogTemp,Display,TEXT("RUSH ready | %s | M4 / 4 tracks + training / 120 Hz | mode %d"),*RushVersion::Full(),TestMode);
+    UE_LOG(LogTemp,Display,TEXT("RUSH ready | %s | M4 / 2 retained courses + ZGC preview + training / 120 Hz | mode %d"),*RushVersion::Full(),TestMode);
 }
 void ARushMode::ChangeCourse(int Next,int32 StartStation){
+    if(!TestMode&&!RushCourses::IsSelectable(Next))return;
     if(Next!=Track.Id){
         AmbientNodes.Reset();StreetLights.Reset();LitBlock=-100;
         Scenery->Destroy();
@@ -73,7 +74,7 @@ void ARushMode::ResetCar(double Distance,int32 StartStation){
     Car=FM4Dynamics{};
     static_cast<FVehicleConfig&>(Car)=Config;
     Race={};
-    Race.Practice=!Track.IsTraining()&&Distance>0;
+    Race.Practice=Track.IsPreview()||(!Track.IsTraining()&&Distance>0);
     if(auto* Controller=Cast<ARushController>(GetWorld()->GetFirstPlayerController()))Controller->Driving.Sync();
     S=Distance;Side=-2.12;MaxKmh=Hit=BoostMix=CamOffset=0;
     Station=FMath::Clamp(StartStation,0,RushGround::StationCount-1);
@@ -203,14 +204,20 @@ void ARushMode::Tick(float Dt){
             return;
         }
     }
-    if(Tap(EKeys::One)||Tap(EKeys::NumPadOne))ChangeCourse(0);
-    else if(Tap(EKeys::Two)||Tap(EKeys::NumPadTwo))ChangeCourse(1);
-    else if(Tap(EKeys::Three)||Tap(EKeys::NumPadThree))ChangeCourse(2);
-    else if(Tap(EKeys::Four)||Tap(EKeys::NumPadFour))ChangeCourse(3);
-    else if(Tap(EKeys::Five)||Tap(EKeys::NumPadFive))ChangeCourse(FRushTrack::Training,0);
-    else if(Ready&&!ShowHelp&&!Paused){
-        if(Tap(EKeys::Right))ChangeCourse((Track.Id+1)%FRushTrack::Count);
-        else if(Tap(EKeys::Left))ChangeCourse((Track.Id+FRushTrack::Count-1)%FRushTrack::Count);
+    // Keep historic screenshot/diagnostic scripts on their original key/ID
+    // mapping; normal play shares the catalog used by the menu and HUD.
+    int32 Row=-1;
+    if(Tap(EKeys::One)||Tap(EKeys::NumPadOne))Row=0;
+    else if(Tap(EKeys::Two)||Tap(EKeys::NumPadTwo))Row=1;
+    else if(Tap(EKeys::Three)||Tap(EKeys::NumPadThree))Row=2;
+    else if(Tap(EKeys::Four)||Tap(EKeys::NumPadFour))Row=3;
+    else if(TestMode&&(Tap(EKeys::Five)||Tap(EKeys::NumPadFive)))Row=4;
+    if(Row>=0){
+        const int32 Next=TestMode?Row:RushCourses::IdAtRow(Row);
+        ChangeCourse(Next,Next==FRushTrack::Training?0:-1);
+    }else if(Ready&&!ShowHelp&&!Paused){
+        if(Tap(EKeys::Right))ChangeCourse(TestMode?(Track.Id+1)%5:RushCourses::Cycle(Track.Id,1));
+        else if(Tap(EKeys::Left))ChangeCourse(TestMode?(Track.Id+4)%5:RushCourses::Cycle(Track.Id,-1));
     }
     if(Tap(EKeys::R))ResetCar(0,0);
     if(Tap(EKeys::T)){

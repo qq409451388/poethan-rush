@@ -1,0 +1,125 @@
+[
+  {
+    "asset_id": "ZGC_DANLING_MS_WEST",
+    "bounds_m": [
+      [
+        -24.500001907348633,
+        -16.500001907348633,
+        0.0
+      ],
+      [
+        24.500001907348633,
+        12.960000991821289,
+        69.125
+      ]
+    ],
+    "triangle_count": 78288,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true,
+    "file": "hero-assets/ZGC_DANLING_MS_WEST.fbx",
+    "sha256": "bdd41ad703a2a4be22e7b1bac4f882ab3624e43be965c21d87adc10c74c659a7"
+  },
+  {
+    "asset_id": "ZGC_DANLING_MS_EAST",
+    "bounds_m": [
+      [
+        -21.500001907348633,
+        -18.000001907348633,
+        0.0
+      ],
+      [
+        21.500001907348633,
+        14.460000991821289,
+        75.125
+      ]
+    ],
+    "triangle_count": 80544,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true,
+    "file": "hero-assets/ZGC_DANLING_MS_EAST.fbx",
+    "sha256": "a805f524dbef7d01d67e9fa7f68297e73169a914588cf8f84acbb6a17b355fad"
+  },
+  {
+    "asset_id": "ZGC_DANLING_SOHO_STUDY",
+    "bounds_m": [
+      [
+        -29.225000381469727,
+        -12.725001335144043,
+        0.0
+      ],
+      [
+        18.725000381469727,
+        12.72500228881836,
+        53.57500076293945
+      ]
+    ],
+    "triangle_count": 48516,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true,
+    "file": "hero-assets/ZGC_DANLING_SOHO_STUDY.fbx",
+    "sha256": "ee7d52346b7a13ee8a4101de058c0e189f7ee861fc495777a7f9c5a1731419dc"
+  },
+  {
+    "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+    "bounds_m": [
+      [
+        -32.0,
+        -14.50000286102295,
+        0.0
+      ],
+      [
+        32.0,
+        16.500001907348633,
+        57.57500076293945
+      ]
+    ],
+    "triangle_count": 29844,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true,
+    "file": "hero-assets/ZGC_DANLING_FINANCE_STUDY.fbx",
+    "sha256": "bf411f9e61e01b43fb6912502b9264066e10dcff95c8d53f58c48ded7619b2bd"
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "bounds_m": [
+      [
+        -47.0,
+        -14.520004272460938,
+        0.0
+      ],
+      [
+        51.225006103515625,
+        32.44499969482422,
+        40.040000915527344
+      ]
+    ],
+    "triangle_count": 77464,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true,
+    "file": "hero-assets/ZGC_HAIDIAN_ERA_NETWORK_STUDY.fbx",
+    "sha256": "5aa0264c181d50670d64c98210cfa31f4c93d6822fd44244c4aa319b18d2b7f1"
+  },
+  {
+    "asset_id": "ZGC_DANLING_CEC_HERO",
+    "file": "CEC/ZGC_DANLING_CEC_HERO.fbx",
+    "bounds_m": [
+      [
+        -65.4800033569336,
+        -19.0000057220459,
+        -0.20000000298023224
+      ],
+      [
+        48.47999954223633,
+        25.500003814697266,
+        97.4000015258789
+      ]
+    ],
+    "triangle_count": 61734,
+    "sha256": "215c93bbd1bb9ba86420d652e87e872d4f74c45fb4a3766455d846629bfe11f1"
+  }
+]

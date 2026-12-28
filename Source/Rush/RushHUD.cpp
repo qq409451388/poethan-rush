@@ -32,7 +32,8 @@ static constexpr FRouteLabel Courses[]={
     {TEXT("三亚海岸"),TEXT("SANYA"),TEXT("中等"),TEXT("12.0 KM"),2},
     {TEXT("妙峰山山路"),TEXT("MIAOFENG"),TEXT("困难"),TEXT("9.6 KM"),3},
     {TEXT("沈阳中街"),TEXT("SHENYANG"),TEXT("中等"),TEXT("10.5 KM"),2},
-    {TEXT("汽车训练场"),TEXT("TRAINING"),TEXT("自由"),TEXT("FREE"),0}
+    {TEXT("汽车训练场"),TEXT("TRAINING"),TEXT("自由"),TEXT("FREE"),0},
+    {TEXT("中关村（预览）"),TEXT("ZHONGGUANCUN"),TEXT("测试"),TEXT("8.6 KM"),3}
 };
 static_assert(UE_ARRAY_COUNT(Courses)==FRushTrack::Count);
 const FRouteLabel& Course(const ARushMode& Mode)
@@ -133,7 +134,7 @@ struct FOverlay
         const TCHAR* Details[]={TEXT("85%   ·   优先帧率，降低阴影与雾采样"),
             TEXT("120%   ·   原版屏幕空间反射与间接光"),
             TEXT("135%   ·   提高渲染分辨率与间接光采样"),
-            TEXT("120%   ·   Lumen、虚拟阴影与中街样板")};
+            TEXT("120%   ·   高画质配置（样板仅历史诊断）")};
         for(int I=UI::Balanced;I<=UI::Extreme;I++){
             const auto Box=UI::Bounds(I,W,H);
             const bool Selected=M.Pending==I;
@@ -161,20 +162,21 @@ struct FOverlay
         Label(TEXT("M4 COMPETITION"),L+5,Y+194,41,White,false,TEXT("BlackItalic"),-10);
         Label(TEXT("选择赛道"),L+6,Y+275,24,White);
         Label(TEXT("点击切换"),L+397,Y+275,21,Blue);
-        for(int32 J=0;J<int32(UE_ARRAY_COUNT(Courses));++J)
+        for(int32 J=0;J<RushCourses::SelectableCount;++J)
         {
-            const bool Active=Mode.Track.Id==J;
+            const int32 Id=RushCourses::IdAtRow(J);
+            const bool Active=Mode.Track.Id==Id;
             const float Row=Y+334+J*68.f;
             const Ink Main=Active ? Navy : White;
             const Ink Sub=Active ? Navy : Blue;
             Bar(L,Row-31,503,62,Active ? Lime : Mode.Menu.Hover==J?Fade(Cyan,.39f):Fade(Navy,.66f),12);
             Bar(L+58,Row-15,2,30,Fade(Main,.24f),6);
             Label(FString::FromInt(J+1),L+33,Row,26,Active ? Navy : Lime,true,TEXT("BlackItalic"));
-            Label(Courses[J].Name,L+81,Row,26,Main);
+            Label(Courses[Id].Name,L+81,Row,26,Main);
             for(int32 K=0;K<3;++K)
-                Bar(L+297+K*8.f,Row+9-(K+1)*6,5,(K+1)*6,K<Courses[J].Difficulty?Main:Fade(Main,.22f),2);
-            Label(Courses[J].Grade,L+330,Row,21,Sub);
-            Label(Courses[J].Distance,L+443,Row,23,Main,true,TEXT("BlackItalic"));
+                Bar(L+297+K*8.f,Row+9-(K+1)*6,5,(K+1)*6,K<Courses[Id].Difficulty?Main:Fade(Main,.22f),2);
+            Label(Courses[Id].Grade,L+330,Row,21,Sub);
+            Label(Courses[Id].Distance,L+443,Row,23,Main,true,TEXT("BlackItalic"));
         }
         MenuButton(Mode,FRushMenu::Start,TEXT("开始驾驶"),true);
         MenuButton(Mode,FRushMenu::Settings,TEXT("画质设置"));
@@ -512,7 +514,14 @@ struct FOverlay
             {5500,TEXT("中街东口"),0},{6250,TEXT("张氏帅府"),1},{7180,TEXT("抚近门"),0},
             {8220,TEXT("东中街"),-1},{9200,TEXT("大悦城"),1},{10400,TEXT("黎明广场"),0}
         };
-        const auto Sites=Mode.Track.Id==0?MakeArrayView(Beijing):Mode.Track.Id==1?MakeArrayView(Coast):
+        static constexpr FSite Zhongguancun[]={
+            {75,TEXT("微软大厦"),1},{95,TEXT("互联网金融中心"),-1},{172,TEXT("丹棱 SOHO"),-1},
+            {260,TEXT("中国电子大厦"),1},{1136,TEXT("中关村街区"),0},{1997,TEXT("北大东侧路段"),0},
+            {2733,TEXT("清华西路段"),0},{4012,TEXT("颐和园路段"),0},{5508,TEXT("立交预览"),0},
+            {8095,TEXT("时代网络大厦"),1},{8600,TEXT("冲线"),0}
+        };
+        const auto Sites=Mode.Track.IsPreview()?MakeArrayView(Zhongguancun):
+            Mode.Track.Id==0?MakeArrayView(Beijing):Mode.Track.Id==1?MakeArrayView(Coast):
             Mode.Track.Id==2?MakeArrayView(Mountain):MakeArrayView(Shenyang);
         for(int32 J=0;J<Sites.Num();++J)
         {
@@ -707,7 +716,7 @@ struct FOverlay
         if (Mode.ShowHelp) {
             struct FHelpRow { const TCHAR* Keys; const TCHAR* Text; };
             static const FHelpRow Rows[]={
-                {TEXT("1  /  2  /  3  /  4  /  5"),TEXT("1–4 计时赛，5 训练场，赛前 ← / → 切换")},
+                {TEXT("1  /  2  /  3  /  4"),TEXT("1 中关村预览，2–3 计时赛，4 训练场")},
                 {TEXT("↑ ↓ ← →   /   WASD"),TEXT("加速、左右转向，刹停后按住 S / ↓ 倒车")},
                 {TEXT("Shift  +  A / D  或  ← / →"),TEXT("起漂，反打收车，空格手刹")},
                 {TEXT("W  /  ↑"),TEXT("大角度补油续漂，回正补油小喷")},

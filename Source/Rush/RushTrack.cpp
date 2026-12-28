@@ -1,4 +1,5 @@
 #include "RushTrack.h"
+#include "RushZgcRouteData.h"
 #include "Materials/MaterialParameterCollection.h"
 #include "RushPaint.h"
 #include "Zhongjie.h"
@@ -15,6 +16,8 @@
 #include "Materials/MaterialInstanceDynamic.h"
 #include "ProceduralMeshComponent.h"
 
+static_assert(RushCourses::ZhongguancunLength==RushZgc::Length);
+
 FRushTrack::FRushTrack()
 {
     Select(1);
@@ -24,6 +27,13 @@ void FRushTrack::Select(int32 Course)
     Id=FMath::Clamp(Course,0,Count-1);
     Centre.Reset();Angles.Reset();
     if(IsTraining())return;
+    if(IsPreview()){
+        for(const auto& P:RushZgc::Samples){
+            Centre.Add(FVector2D(P.X,P.Y));
+            Angles.Add(P.Heading);
+        }
+        return;
+    }
     Centre.Add(FVector2D::ZeroVector);
     Angles.Add(0.);
     for(int32 I=0; I<Length(); ++I)
@@ -38,6 +48,11 @@ void FRushTrack::Select(int32 Course)
 double FRushTrack::Curve(double S) const
 {
     if(IsTraining())return 0.;
+    if(IsPreview()){
+        S=FMath::Clamp(S,0.,Length());
+        const int32 I=FMath::Min(RushZgc::Length-1,static_cast<int32>(S));
+        return FMath::Lerp(RushZgc::Samples[I].Curve,RushZgc::Samples[I+1].Curve,S-I);
+    }
     // Ease curvature in and out; no instantaneous steering steps on entry.
     // Start, end, transition length, integrated heading change (degrees).
     static constexpr double Beijing[][4]={
@@ -90,12 +105,22 @@ double FRushTrack::Curve(double S) const
 }
 double FRushTrack::Elevation(double S) const
 {
+    if(IsPreview()){
+        S=FMath::Clamp(S,0.,Length());
+        const int32 I=FMath::Min(RushZgc::Length-1,static_cast<int32>(S));
+        return FMath::Lerp(RushZgc::Samples[I].Z,RushZgc::Samples[I+1].Z,S-I);
+    }
     if(Id!=2)return 0.;
     const double A=UE_TWO_PI*S/9600.;
     return .05*S+6.*FMath::Sin(6.*A)+3.9*FMath::Sin(13.*A);
 }
 double FRushTrack::Grade(double S) const
 {
+    if(IsPreview()){
+        S=FMath::Clamp(S,0.,Length());
+        const int32 I=FMath::Min(RushZgc::Length-1,static_cast<int32>(S));
+        return FMath::Lerp(RushZgc::Samples[I].Grade,RushZgc::Samples[I+1].Grade,S-I);
+    }
     if(Id!=2)return 0.;
     const double A=UE_TWO_PI*S/9600.;
     return .05+UE_TWO_PI/9600.*(36.*FMath::Cos(6.*A)+50.7*FMath::Cos(13.*A));
@@ -544,7 +569,7 @@ struct FCourse
     {
         auto Shore=[](double S){return -24.+3.9*FMath::Sin(S*.011)+2.3*FMath::Sin(S*.037);};
         const double Width=Path.Half();
-        for(int32 J=-120;J<Path.Length()+300;J+=2)
+        for(int32 J=Path.IsPreview()?-20:-120;J<Path.Length()+(Path.IsPreview()?20:300);J+=2)
         {
             const double S=J,T=J+2.;
             auto Strip=[&](Ink C,double Y0,double Y1,double Z0,double Z1)
@@ -575,7 +600,11 @@ struct FCourse
                 Strip(Zinc,D*(Width+.24)-.24,D*(Width+.24)+.24,-.012,-.012);
             if(Path.Id!=1)
             {
-                if(Path.Id==0||Path.Id==3){
+                if(Path.IsPreview()){
+                    // Never use the 240 m old boulevard offsets on a 32 m radius.
+                    Strip(0x777773,-22.,-9.48,-.14,-.075);
+                    Strip(0x777773,9.48,22.,-.075,-.14);
+                }else if(Path.Id==0||Path.Id==3){
                     Strip(0x525662,-240.,-9.48,-.28,-.075);
                     Strip(0x525662,9.48,240.,-.075,-.28);
                 }
@@ -1264,9 +1293,24 @@ struct FCourse
     #include "PassLife05.inl"
     #include "Districts05.inl"
     #include "Training07.inl"
+    #include "ZhongguancunPreview.inl"
     void Build()
     {
         if(Path.IsTraining()){TrainingGround();return;}
+        if(Path.IsPreview()){
+            Pavement();
+            Gantry(0.,TEXT("RUSH  /  ZGC PREVIEW"),Teal,true);
+            Gantry(Path.Length(),TEXT("FINISH"),Orange,true);
+            for(int32 S=250;S<Path.Length();S+=250){
+                Box(Zinc,S,-11.,1.41,.16,.16,2.82);
+                Box(Navy,S,-11.,2.64,.2,3.08,1.17);
+                Caption(FString::Printf(TEXT("%.2f km"),S*.001),S-.125,-10.94,2.64,.64);
+            }
+            CommitSurfaces();CommitParts();
+            ZhongguancunPreviewAssets();
+            CommitParts();
+            return;
+        }
         Sample=BuildZhongjie();
         Pavement();
         Markers();
