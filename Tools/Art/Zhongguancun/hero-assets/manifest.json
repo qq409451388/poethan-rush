@@ -1,0 +1,151 @@
+[
+  {
+    "asset_id": "ZGC_DANLING_MS_WEST",
+    "file": "ZGC_DANLING_MS_WEST.fbx",
+    "sha256": "bdd41ad703a2a4be22e7b1bac4f882ab3624e43be965c21d87adc10c74c659a7",
+    "size_bytes": 1007708,
+    "preview_placement_m": [
+      -27,
+      37,
+      0
+    ],
+    "objects": 9,
+    "triangles": 78288,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres"
+  },
+  {
+    "asset_id": "ZGC_DANLING_MS_EAST",
+    "file": "ZGC_DANLING_MS_EAST.fbx",
+    "sha256": "a805f524dbef7d01d67e9fa7f68297e73169a914588cf8f84acbb6a17b355fad",
+    "size_bytes": 1030876,
+    "preview_placement_m": [
+      33,
+      40,
+      0
+    ],
+    "objects": 9,
+    "triangles": 80544,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres"
+  },
+  {
+    "asset_id": "ZGC_DANLING_SOHO_STUDY",
+    "file": "ZGC_DANLING_SOHO_STUDY.fbx",
+    "sha256": "ee7d52346b7a13ee8a4101de058c0e189f7ee861fc495777a7f9c5a1731419dc",
+    "size_bytes": 673532,
+    "preview_placement_m": [
+      71,
+      -39,
+      0
+    ],
+    "objects": 14,
+    "triangles": 48516,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Leaf_0",
+      "Leaf_1",
+      "Leaf_2",
+      "Leaf_3",
+      "Leaf_4",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Planter_Concrete",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres"
+  },
+  {
+    "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+    "file": "ZGC_DANLING_FINANCE_STUDY.fbx",
+    "sha256": "bf411f9e61e01b43fb6912502b9264066e10dcff95c8d53f58c48ded7619b2bd",
+    "size_bytes": 408508,
+    "preview_placement_m": [
+      -24,
+      -43,
+      0
+    ],
+    "objects": 10,
+    "triangles": 29844,
+    "material_slot_names": [
+      "Bronze",
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres"
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "file": "ZGC_HAIDIAN_ERA_NETWORK_STUDY.fbx",
+    "sha256": "5aa0264c181d50670d64c98210cfa31f4c93d6822fd44244c4aa319b18d2b7f1",
+    "size_bytes": 1293148,
+    "preview_placement_m": [
+      330,
+      38,
+      0
+    ],
+    "objects": 27,
+    "triangles": 77464,
+    "material_slot_names": [
+      "AC_Fin",
+      "Ceramic_Shop",
+      "Curtain_Dark",
+      "Dark_Wood",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Green_Awning",
+      "Interior_Dark",
+      "Lamp_Diffuser",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Ochre_Awning",
+      "Office_Lit",
+      "Pale_Blind",
+      "Porcelain_Joint",
+      "Red_Awning",
+      "Shop_Glass",
+      "Sign_White",
+      "Steel_Satin",
+      "Stone_Gray",
+      "Stone_Light",
+      "Tile_Gray",
+      "Tile_Ivory",
+      "Warm_Interior",
+      "White_Plastic",
+      "Wood"
+    ],
+    "pivot": "lot center ground; metres"
+  }
+]
