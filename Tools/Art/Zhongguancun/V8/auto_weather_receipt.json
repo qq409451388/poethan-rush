@@ -1,0 +1,64 @@
+[
+  {
+    "state": {
+      "hour": 13.5,
+      "sun_direction": [
+        -0.37686961114246337,
+        -0.4518140525641478,
+        0.8085996278152061
+      ],
+      "elevation_rad": 0.9417680762578117,
+      "azimuth_rad": -2.4463870661225586,
+      "daylight": 1.0,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 0.0,
+      "sun_energy": 2.83,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.0
+    },
+    "image": "zgc_13.50_clear.png",
+    "sha256": "43deb883b3012fbd0d9e38c7c5af34cef8b6ccc61470b50b2ebe6036569fd691",
+    "pixels": [
+      1120,
+      630
+    ],
+    "samples": 24,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "公司街区日间真实照明测试；偏亮，写实度仍不足"
+  },
+  {
+    "state": {
+      "hour": 19.25,
+      "sun_direction": [
+        -0.9325441330876342,
+        0.3365005459825906,
+        -0.1308771270973319
+      ],
+      "elevation_rad": -0.1312536652352154,
+      "azimuth_rad": -1.2244960659480184,
+      "daylight": 0.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 1.0,
+      "sun_energy": 0.0,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0315
+    },
+    "image": "zgc_19.25_rain.png",
+    "sha256": "b8d9ee20907936242c280796ae7153734150d5a76175c440f78fa1d9998634f1",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": true,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "实际海兴裙楼灯光、雨线及湿反光；噪点和照明仍未达标"
+  }
+]

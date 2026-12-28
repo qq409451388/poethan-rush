@@ -1,0 +1,182 @@
+[
+  {
+    "stage": "V7c_before",
+    "file": "V6_CompanyDrive_V7c_baseline.png",
+    "sha256": "2c127e4a9ec0cef0518cbf07e54d77661f39c47eb65058b02987208473d11c1f",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V7c_before",
+    "file": "V6_CompanyReverse_V7c_baseline.png",
+    "sha256": "30a0230dd3dfd5d3c9702487b4ad2fa72076157d03bcd48b2721c172a6b30d5b",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V8b_after",
+    "file": "V6_CompanyDrive_V8b.png",
+    "sha256": "40e139ad5c7e90d6b48cbca7bbf786778a7339c4b2f9422f4d8e2d61f69e905c",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V8b_after",
+    "file": "V6_CompanyReverse_V8b.png",
+    "sha256": "4460592bc21b82b52a170b4b5b3b58e7402ed521d9ce190b2c14698708ac80d1",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V8b_after",
+    "file": "V8_EraStreetDetail_V8b.png",
+    "sha256": "5fc5bca1b9265ca1da62b3cbef51deb20b07fbc76fd557685b9974f4412b32d5",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V8b_after",
+    "file": "V8_HaixingStreetDetail_V8b.png",
+    "sha256": "82ac0d1bfe33ce515fcd20269f9ad1077ca3851075ed7e2def7a56a1c1e44bbf",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_hero",
+    "file": "ZGC_HAIDIAN_HAIXING_V8_STUDY_ground_recessed.png",
+    "sha256": "41c0d26406e79bf9f2350736568eff8a65ab7e34ec6f8ac7cac9ad9fed6bfb94",
+    "pixels": [
+      1280,
+      800
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_hero",
+    "file": "ZGC_HAIDIAN_HAIXING_V8_STUDY_whole_recessed.png",
+    "sha256": "a25738b31ece9fd0e705546be8c258d9a313ab5129805742ce2cb3d6992ad991",
+    "pixels": [
+      1280,
+      800
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_hero",
+    "file": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY_ground.png",
+    "sha256": "c10975a80da7f63cc96a853a94c5ae5d5353e00bdd7af84f96cfeeb1abc28651",
+    "pixels": [
+      1280,
+      800
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_hero",
+    "file": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY_whole.png",
+    "sha256": "5099c280ee65254ee7fdb6e0774c5fb3e761825b29f0906bf765bb030c996c8d",
+    "pixels": [
+      1280,
+      800
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_Bench.png",
+    "sha256": "018052e2ac5890c3bca6d7eb162f370499ad9c020e51c066ee8ac3c9df035ce0",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_Bench_repaired.png",
+    "sha256": "f1a365790a489e857dd819d95e9aa7942f64ece5d90dc1c3a48fedf0033203f4",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_Bin.png",
+    "sha256": "2d6a2e58eca29d04c60b15d41de48fee2ad05bf99a1b83eea61f89e8dc4646f5",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_BinRusted.png",
+    "sha256": "018a2c4a8603e9e6b8737c9bad9f7354cd864b5b4af1488b53080c48809257b7",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_CafePlant.png",
+    "sha256": "c9ae9d74faa6165f03f18ef3eed0f407a846165be224b7074ed9f7314c98b0ff",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_CafeSet.png",
+    "sha256": "dee70ac36e86fe547e6656177e04106df6c56a259d433be4bddb732361cfc4af",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_Manhole.png",
+    "sha256": "409657a9ee1bb75e30fb5fe87ac34f511b8b606a5f104e756feb2ed9c2ce32cb",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "independent_CC0_props",
+    "file": "RUSH_V8_PlazaLamp.png",
+    "sha256": "e88f9924044efa097a28b92bd0aa0dd8af69421bb7329df389eda445656f45b5",
+    "pixels": [
+      720,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  }
+]

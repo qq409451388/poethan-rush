@@ -9,3 +9,9 @@
     blender -b <final/Sanya_V6b_Coastal_Garden_Refined.blend> -P "$P/Source/water_weather.py" -- <final>
     blender -b <final/Sanya_V6b_Coastal_Garden_Final.blend> -P Tools/Art/export_candidate_groups.py -- sanya6 <final/fbx>
     blender -b -P Tools/Art/verify_candidate_groups.py -- <final/fbx>
+ 
+最终局部 V6b 修正（实际近景验收）：第一次木棚近景暴露长凳靠背缺支撑，已加12组实际倾斜金属后靠支撑及连接件，真实同机位重渲染后已目视确认靠背连到座椅（基础造型仍简单）。最终4组实际FBX重导通过，不用初版3组冒充最终。新修复脚本：
+    blender -b <final/Sanya_V6b_Coastal_Garden_Final.blend> -P "$P/Source/fix_pergola_bench_supports.py" -- <final> <out> Tools/Art/Sanya/route/sanya.csv
+    blender -b <final/Sanya_V6b_Coastal_Garden_Final2.blend> -P Tools/Art/export_candidate_groups.py -- sanya6 <final/fbx>
+    blender -b -P Tools/Art/verify_candidate_groups.py -- <final/fbx>
+最后真实17:15雨天海边木棚与19:45虚构雪夜驾车机位离屏渲染，海水雨天粗糙度、雪粒和陆地雪实际可见，低照度仍不达标，三亚雪天只是天气兼容示范不是当地常见天气。

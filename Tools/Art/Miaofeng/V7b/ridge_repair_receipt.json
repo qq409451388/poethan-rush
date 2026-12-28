@@ -1,0 +1,2025 @@
+{
+  "scope": "actual ray-diagnosed distant ridge near scene xy(1950,475)m; 6m grid limited far smoothing only",
+  "affected_vertices": 2818,
+  "max_height_change_m": 14.5579833984375,
+  "vertices_within_70m_unchanged": true,
+  "actual_route_ground_rays": 48005,
+  "minimum_ground_gap_m": 0.17364630774999057,
+  "original_road_hashes_unchanged": true,
+  "new_forest_instances_reanchored": [
+    {
+      "object": "MF_V7_FarCanopy.2529",
+      "before": 152.96102905273438,
+      "after": 152.89547729492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2575",
+      "before": 151.75961303710938,
+      "after": 151.68161010742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2576",
+      "before": 152.69454956054688,
+      "after": 152.59347534179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2577",
+      "before": 153.03500366210938,
+      "after": 152.94223022460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2578",
+      "before": 153.91232299804688,
+      "after": 153.83639526367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2623",
+      "before": 152.25595092773438,
+      "after": 152.15756225585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2624",
+      "before": 152.64401245117188,
+      "after": 152.53842163085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2625",
+      "before": 153.24179077148438,
+      "after": 153.14157104492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2628",
+      "before": 155.52694702148438,
+      "after": 155.59921264648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2629",
+      "before": 156.42807006835938,
+      "after": 156.52658081054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2630",
+      "before": 159.01217651367188,
+      "after": 159.13278198242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2631",
+      "before": 161.22689819335938,
+      "after": 161.31002807617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2632",
+      "before": 163.25814819335938,
+      "after": 163.34298706054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2633",
+      "before": 165.84225463867188,
+      "after": 165.91415405273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2666",
+      "before": 152.49862670898438,
+      "after": 152.38815307617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2667",
+      "before": 152.80392456054688,
+      "after": 152.69406127929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2670",
+      "before": 154.60494995117188,
+      "after": 154.75192260742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2671",
+      "before": 155.57528686523438,
+      "after": 155.74276733398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2672",
+      "before": 155.91989135742188,
+      "after": 156.20370483398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2673",
+      "before": 157.24545288085938,
+      "after": 157.46615600585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2674",
+      "before": 158.65243530273438,
+      "after": 158.87777709960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2675",
+      "before": 160.56295776367188,
+      "after": 160.76852416992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2676",
+      "before": 163.06149291992188,
+      "after": 163.23214721679688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2677",
+      "before": 167.28964233398438,
+      "after": 167.43905639648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2678",
+      "before": 169.53073120117188,
+      "after": 169.62228393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2711",
+      "before": 151.89694213867188,
+      "after": 151.82748413085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2712",
+      "before": 152.25131225585938,
+      "after": 152.15890502929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2714",
+      "before": 153.47860717773438,
+      "after": 153.72677612304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2715",
+      "before": 154.04061889648438,
+      "after": 154.34017944335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2716",
+      "before": 154.72689819335938,
+      "after": 155.20126342773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2717",
+      "before": 156.05990600585938,
+      "after": 156.57650756835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2718",
+      "before": 157.20407104492188,
+      "after": 157.75045776367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2719",
+      "before": 159.12033081054688,
+      "after": 159.53036499023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2720",
+      "before": 164.19259643554688,
+      "after": 164.55758666992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2721",
+      "before": 166.04122924804688,
+      "after": 166.27719116210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2722",
+      "before": 171.24496459960938,
+      "after": 171.40744018554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2723",
+      "before": 173.31759643554688,
+      "after": 173.38400268554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2750",
+      "before": 152.24423217773438,
+      "after": 152.16354370117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2751",
+      "before": 152.60653686523438,
+      "after": 152.67916870117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2752",
+      "before": 153.20382690429688,
+      "after": 153.59994506835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2753",
+      "before": 154.48886108398438,
+      "after": 155.22396850585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2754",
+      "before": 156.11288452148438,
+      "after": 156.79220581054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2755",
+      "before": 157.04672241210938,
+      "after": 157.88766479492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2756",
+      "before": 159.23483276367188,
+      "after": 160.03244018554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2757",
+      "before": 161.06466674804688,
+      "after": 161.71945190429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2758",
+      "before": 165.89633178710938,
+      "after": 166.40670776367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2759",
+      "before": 168.56649780273438,
+      "after": 168.93344116210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2760",
+      "before": 170.89767456054688,
+      "after": 171.12777709960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2761",
+      "before": 178.47164916992188,
+      "after": 178.59005737304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2785",
+      "before": 152.41842651367188,
+      "after": 152.66647338867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2786",
+      "before": 153.09103393554688,
+      "after": 153.78634643554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2787",
+      "before": 153.87118530273438,
+      "after": 154.69345092773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2788",
+      "before": 154.56405639648438,
+      "after": 155.59579467773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2789",
+      "before": 157.27474975585938,
+      "after": 158.39328002929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2790",
+      "before": 161.23312377929688,
+      "after": 162.08114624023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2791",
+      "before": 164.13607788085938,
+      "after": 164.98800659179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2792",
+      "before": 167.63668823242188,
+      "after": 168.28341674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2793",
+      "before": 173.17965698242188,
+      "after": 173.51132202148438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2794",
+      "before": 174.88705444335938,
+      "after": 175.16696166992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2795",
+      "before": 179.72640991210938,
+      "after": 179.88156127929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2796",
+      "before": 183.05734252929688,
+      "after": 183.21273803710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2797",
+      "before": 186.73129272460938,
+      "after": 186.82052612304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2809",
+      "before": 152.15499877929688,
+      "after": 152.51937866210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2810",
+      "before": 152.92111206054688,
+      "after": 153.81332397460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2811",
+      "before": 154.64743041992188,
+      "after": 155.87631225585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2812",
+      "before": 156.79037475585938,
+      "after": 158.06906127929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2813",
+      "before": 158.74240112304688,
+      "after": 160.11093139648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2814",
+      "before": 161.28329467773438,
+      "after": 162.53134155273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2815",
+      "before": 164.20822143554688,
+      "after": 165.29306030273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2816",
+      "before": 166.37960815429688,
+      "after": 167.26889038085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2817",
+      "before": 168.85507202148438,
+      "after": 169.68905639648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2818",
+      "before": 174.45553588867188,
+      "after": 174.87631225585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2819",
+      "before": 178.19027709960938,
+      "after": 178.49740600585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2820",
+      "before": 180.00033569335938,
+      "after": 180.22702026367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2821",
+      "before": 183.74398803710938,
+      "after": 183.95932006835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2822",
+      "before": 189.04464721679688,
+      "after": 189.14096069335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2827",
+      "before": 151.88461303710938,
+      "after": 152.03280639648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2828",
+      "before": 152.33261108398438,
+      "after": 152.86788940429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2829",
+      "before": 154.18954467773438,
+      "after": 155.58724975585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2830",
+      "before": 155.93368530273438,
+      "after": 157.60519409179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2831",
+      "before": 157.45407104492188,
+      "after": 159.09591674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2832",
+      "before": 159.38925170898438,
+      "after": 160.90414428710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2833",
+      "before": 161.16952514648438,
+      "after": 162.57821655273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2834",
+      "before": 166.32894897460938,
+      "after": 167.55563354492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2835",
+      "before": 169.23617553710938,
+      "after": 170.24618530273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2836",
+      "before": 178.30465698242188,
+      "after": 178.74142456054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2837",
+      "before": 181.99191284179688,
+      "after": 182.28012084960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2838",
+      "before": 185.27926635742188,
+      "after": 185.51022338867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2839",
+      "before": 187.95822143554688,
+      "after": 188.18478393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2840",
+      "before": 193.71041870117188,
+      "after": 193.82614135742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2843",
+      "before": 151.90829467773438,
+      "after": 151.99423217773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2844",
+      "before": 158.16976928710938,
+      "after": 160.04220581054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2845",
+      "before": 160.91232299804688,
+      "after": 162.60812377929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2846",
+      "before": 164.40365600585938,
+      "after": 165.90255737304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2847",
+      "before": 170.94198608398438,
+      "after": 172.11312866210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2848",
+      "before": 173.84555053710938,
+      "after": 174.73593139648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2849",
+      "before": 184.23764038085938,
+      "after": 184.49960327148438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2850",
+      "before": 186.57919311523438,
+      "after": 186.78195190429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2851",
+      "before": 191.62655639648438,
+      "after": 191.81820678710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2854",
+      "before": 152.64157104492188,
+      "after": 152.85983276367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2855",
+      "before": 152.65402221679688,
+      "after": 153.00631713867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2856",
+      "before": 154.24227905273438,
+      "after": 155.41561889648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2857",
+      "before": 156.35995483398438,
+      "after": 158.00595092773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2858",
+      "before": 158.08993530273438,
+      "after": 160.01156616210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2859",
+      "before": 159.93173217773438,
+      "after": 161.93270874023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2860",
+      "before": 161.51181030273438,
+      "after": 163.41574096679688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2861",
+      "before": 174.05319213867188,
+      "after": 175.26461791992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2862",
+      "before": 175.12179565429688,
+      "after": 176.21969604492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2863",
+      "before": 179.31393432617188,
+      "after": 180.00717163085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2864",
+      "before": 190.06430053710938,
+      "after": 190.15841674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2865",
+      "before": 191.34127807617188,
+      "after": 191.46481323242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2866",
+      "before": 195.17550659179688,
+      "after": 195.30917358398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2871",
+      "before": 153.96066284179688,
+      "after": 154.42892456054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2872",
+      "before": 158.15780639648438,
+      "after": 159.79757690429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2873",
+      "before": 162.99472045898438,
+      "after": 164.99386596679688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2874",
+      "before": 171.41622924804688,
+      "after": 172.92733764648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2875",
+      "before": 179.71408081054688,
+      "after": 180.60885620117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2876",
+      "before": 180.94198608398438,
+      "after": 181.65512084960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2877",
+      "before": 186.50216674804688,
+      "after": 186.79843139648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2878",
+      "before": 189.56344604492188,
+      "after": 189.65170288085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2879",
+      "before": 193.63058471679688,
+      "after": 193.53427124023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2880",
+      "before": 197.51217651367188,
+      "after": 197.39205932617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2882",
+      "before": 203.31173706054688,
+      "after": 203.24191284179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2883",
+      "before": 206.16024780273438,
+      "after": 206.05087280273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2884",
+      "before": 208.13632202148438,
+      "after": 208.01998901367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2885",
+      "before": 211.61264038085938,
+      "after": 211.46664428710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2886",
+      "before": 154.12362670898438,
+      "after": 154.28634643554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2887",
+      "before": 155.25143432617188,
+      "after": 155.74545288085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2888",
+      "before": 155.95675659179688,
+      "after": 156.71383666992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2889",
+      "before": 157.99533081054688,
+      "after": 159.22128295898438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2890",
+      "before": 159.91036987304688,
+      "after": 161.54904174804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2891",
+      "before": 165.90280151367188,
+      "after": 167.80880737304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2892",
+      "before": 170.12619018554688,
+      "after": 171.82345581054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2893",
+      "before": 174.61544799804688,
+      "after": 176.00973510742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2894",
+      "before": 181.19113159179688,
+      "after": 182.05282592773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2895",
+      "before": 184.16561889648438,
+      "after": 184.77267456054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2896",
+      "before": 188.56015014648438,
+      "after": 188.78561401367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2898",
+      "before": 194.20822143554688,
+      "after": 194.01412963867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2899",
+      "before": 196.99899291992188,
+      "after": 196.68698120117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2900",
+      "before": 200.60861206054688,
+      "after": 200.29513549804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2901",
+      "before": 207.36276245117188,
+      "after": 207.10311889648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2902",
+      "before": 209.94186401367188,
+      "after": 209.72860717773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2903",
+      "before": 211.47189331054688,
+      "after": 211.27462768554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2905",
+      "before": 156.21115112304688,
+      "after": 156.40963745117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2906",
+      "before": 157.91513061523438,
+      "after": 158.79306030273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2907",
+      "before": 160.09164428710938,
+      "after": 161.43661499023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2908",
+      "before": 161.78292846679688,
+      "after": 163.32858276367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2909",
+      "before": 162.94039916992188,
+      "after": 164.69223022460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2910",
+      "before": 171.70858764648438,
+      "after": 173.28073120117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2911",
+      "before": 172.67562866210938,
+      "after": 174.19076538085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2912",
+      "before": 178.93453979492188,
+      "after": 180.02499389648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2913",
+      "before": 188.37509155273438,
+      "after": 188.65109252929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2914",
+      "before": 195.49386596679688,
+      "after": 195.16500854492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2915",
+      "before": 199.43734741210938,
+      "after": 198.86068725585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2916",
+      "before": 204.84994506835938,
+      "after": 204.11813354492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2917",
+      "before": 207.03634643554688,
+      "after": 206.47860717773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2918",
+      "before": 209.69821166992188,
+      "after": 209.25460815429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2919",
+      "before": 212.76303100585938,
+      "after": 212.40060424804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2920",
+      "before": 217.66818237304688,
+      "after": 217.23165893554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2921",
+      "before": 155.52719116210938,
+      "after": 155.59445190429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2922",
+      "before": 157.12008666992188,
+      "after": 157.26583862304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2923",
+      "before": 157.97042846679688,
+      "after": 158.23263549804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2924",
+      "before": 160.88912963867188,
+      "after": 161.77853393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2925",
+      "before": 164.72555541992188,
+      "after": 165.96847534179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2926",
+      "before": 166.87374877929688,
+      "after": 168.40695190429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2927",
+      "before": 168.57736206054688,
+      "after": 170.16732788085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2928",
+      "before": 169.82882690429688,
+      "after": 171.42807006835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2929",
+      "before": 179.53439331054688,
+      "after": 180.50387573242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2930",
+      "before": 181.55136108398438,
+      "after": 182.42453002929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2931",
+      "before": 188.12094116210938,
+      "after": 188.43490600585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2932",
+      "before": 190.52609252929688,
+      "after": 190.63522338867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2933",
+      "before": 195.03146362304688,
+      "after": 194.73312377929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2934",
+      "before": 199.82833862304688,
+      "after": 199.07858276367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2935",
+      "before": 202.20590209960938,
+      "after": 201.29782104492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2936",
+      "before": 205.11007690429688,
+      "after": 204.03976440429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2937",
+      "before": 209.37106323242188,
+      "after": 208.29953002929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2938",
+      "before": 211.15634155273438,
+      "after": 210.26425170898438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2939",
+      "before": 212.82943725585938,
+      "after": 212.07162475585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2940",
+      "before": 214.13107299804688,
+      "after": 213.53439331054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2941",
+      "before": 220.40853881835938,
+      "after": 219.81979370117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2942",
+      "before": 160.77194213867188,
+      "after": 161.04843139648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2943",
+      "before": 160.40219116210938,
+      "after": 160.81015014648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2944",
+      "before": 166.72286987304688,
+      "after": 167.74118041992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2945",
+      "before": 178.97396850585938,
+      "after": 179.89572143554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2946",
+      "before": 180.44577026367188,
+      "after": 181.29684448242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2947",
+      "before": 185.10934448242188,
+      "after": 185.64242553710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2948",
+      "before": 189.26022338867188,
+      "after": 189.47970581054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2949",
+      "before": 192.60202026367188,
+      "after": 192.52157592773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2950",
+      "before": 195.43954467773438,
+      "after": 195.09506225585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2951",
+      "before": 200.89266967773438,
+      "after": 200.03829956054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2952",
+      "before": 203.81588745117188,
+      "after": 202.70919799804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2953",
+      "before": 206.59298706054688,
+      "after": 205.30978393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2954",
+      "before": 209.44332885742188,
+      "after": 208.02340698242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2955",
+      "before": 212.08419799804688,
+      "after": 210.92330932617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2956",
+      "before": 214.69088745117188,
+      "after": 213.56076049804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2957",
+      "before": 218.25070190429688,
+      "after": 217.30294799804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2958",
+      "before": 218.08212280273438,
+      "after": 217.26962280273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2959",
+      "before": 220.93710327148438,
+      "after": 220.06295776367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2960",
+      "before": 221.36093139648438,
+      "after": 220.63790893554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2961",
+      "before": 159.62033081054688,
+      "after": 159.69796752929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2962",
+      "before": 161.53305053710938,
+      "after": 161.67453002929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2963",
+      "before": 166.28158569335938,
+      "after": 166.80953979492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2964",
+      "before": 166.31222534179688,
+      "after": 166.98471069335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2965",
+      "before": 176.93148803710938,
+      "after": 177.84725952148438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2966",
+      "before": 180.70162963867188,
+      "after": 181.44760131835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2968",
+      "before": 192.53353881835938,
+      "after": 192.44210815429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2969",
+      "before": 196.04306030273438,
+      "after": 195.66915893554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2970",
+      "before": 203.51632690429688,
+      "after": 202.41061401367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2971",
+      "before": 205.69577026367188,
+      "after": 204.38461303710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2972",
+      "before": 209.33041381835938,
+      "after": 207.68295288085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2973",
+      "before": 211.12875366210938,
+      "after": 209.34298706054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2974",
+      "before": 212.98092651367188,
+      "after": 211.27169799804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2975",
+      "before": 214.54782104492188,
+      "after": 213.01193237304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2976",
+      "before": 217.27926635742188,
+      "after": 215.97348022460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2977",
+      "before": 221.34640502929688,
+      "after": 220.19515991210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2978",
+      "before": 222.36715698242188,
+      "after": 221.29415893554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2979",
+      "before": 223.26681518554688,
+      "after": 222.33688354492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2980",
+      "before": 164.27609252929688,
+      "after": 164.39181518554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2981",
+      "before": 165.88497924804688,
+      "after": 166.15109252929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2982",
+      "before": 171.74630737304688,
+      "after": 172.41940307617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2983",
+      "before": 178.95370483398438,
+      "after": 179.60421752929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2984",
+      "before": 188.59408569335938,
+      "after": 188.70285034179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2985",
+      "before": 196.03878784179688,
+      "after": 195.60629272460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2986",
+      "before": 198.56002807617188,
+      "after": 197.92697143554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2987",
+      "before": 207.85226440429688,
+      "after": 206.33798217773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.2988",
+      "before": 213.42221069335938,
+      "after": 211.41818237304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2989",
+      "before": 213.94064331054688,
+      "after": 211.95431518554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2990",
+      "before": 217.62521362304688,
+      "after": 215.71359252929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2991",
+      "before": 219.13607788085938,
+      "after": 217.60006713867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.2992",
+      "before": 221.73153686523438,
+      "after": 220.27865600585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2993",
+      "before": 223.20346069335938,
+      "after": 222.04330444335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.2994",
+      "before": 225.88217163085938,
+      "after": 224.88009643554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2995",
+      "before": 173.26193237304688,
+      "after": 173.65451049804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2996",
+      "before": 174.24057006835938,
+      "after": 174.79415893554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2997",
+      "before": 178.74813842773438,
+      "after": 179.22238159179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2998",
+      "before": 182.79025268554688,
+      "after": 183.10861206054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.2999",
+      "before": 186.26303100585938,
+      "after": 186.39254760742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3001",
+      "before": 191.91622924804688,
+      "after": 191.73861694335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3002",
+      "before": 197.04940795898438,
+      "after": 196.49105834960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3003",
+      "before": 205.76193237304688,
+      "after": 204.50045776367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3004",
+      "before": 210.78292846679688,
+      "after": 209.06698608398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3005",
+      "before": 213.55209350585938,
+      "after": 211.54989624023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3006",
+      "before": 218.47811889648438,
+      "after": 216.12594604492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3007",
+      "before": 219.12582397460938,
+      "after": 216.84957885742188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3008",
+      "before": 221.79953002929688,
+      "after": 219.79025268554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3009",
+      "before": 221.75851440429688,
+      "after": 220.09518432617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3010",
+      "before": 223.31564331054688,
+      "after": 221.85702514648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3011",
+      "before": 224.37435913085938,
+      "after": 223.09872436523438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3012",
+      "before": 226.11349487304688,
+      "after": 225.03341674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3013",
+      "before": 226.86691284179688,
+      "after": 225.95004272460938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3014",
+      "before": 175.39682006835938,
+      "after": 175.69296264648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3015",
+      "before": 181.64779663085938,
+      "after": 181.90841674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3016",
+      "before": 185.56759643554688,
+      "after": 185.66049194335938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3017",
+      "before": 189.66561889648438,
+      "after": 189.50509643554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3018",
+      "before": 195.71273803710938,
+      "after": 195.19760131835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3019",
+      "before": 202.73751831054688,
+      "after": 201.69149780273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3020",
+      "before": 204.33078002929688,
+      "after": 203.17953491210938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3021",
+      "before": 207.81637573242188,
+      "after": 206.37948608398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3022",
+      "before": 214.72982788085938,
+      "after": 212.70724487304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3023",
+      "before": 215.81661987304688,
+      "after": 213.68124389648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3024",
+      "before": 220.88034057617188,
+      "after": 218.48361206054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3025",
+      "before": 222.53427124023438,
+      "after": 220.27743530273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3026",
+      "before": 222.38619995117188,
+      "after": 220.27877807617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3027",
+      "before": 224.27059936523438,
+      "after": 222.71652221679688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3028",
+      "before": 225.80599975585938,
+      "after": 224.58822631835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3029",
+      "before": 226.52670288085938,
+      "after": 225.48068237304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3030",
+      "before": 227.33847045898438,
+      "after": 226.58126831054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3031",
+      "before": 188.65731811523438,
+      "after": 188.40255737304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3032",
+      "before": 189.68710327148438,
+      "after": 189.42721557617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3033",
+      "before": 193.14743041992188,
+      "after": 192.69406127929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3034",
+      "before": 198.55172729492188,
+      "after": 197.75985717773438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3035",
+      "before": 201.63363647460938,
+      "after": 200.62460327148438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3036",
+      "before": 206.24935913085938,
+      "after": 204.96505737304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3037",
+      "before": 208.41415405273438,
+      "after": 206.97286987304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3038",
+      "before": 212.36532592773438,
+      "after": 210.63998413085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3039",
+      "before": 219.73959350585938,
+      "after": 217.46932983398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3040",
+      "before": 220.55294799804688,
+      "after": 218.22372436523438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3041",
+      "before": 222.32553100585938,
+      "after": 219.99362182617188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3042",
+      "before": 224.39437866210938,
+      "after": 222.46823120117188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3043",
+      "before": 225.70455932617188,
+      "after": 224.44210815429688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3044",
+      "before": 225.84201049804688,
+      "after": 224.65756225585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3045",
+      "before": 226.62252807617188,
+      "after": 225.80709838867188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3046",
+      "before": 227.71896362304688,
+      "after": 227.53219604492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3048",
+      "before": 195.39474487304688,
+      "after": 194.67306518554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3049",
+      "before": 198.56649780273438,
+      "after": 197.70492553710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3050",
+      "before": 205.05856323242188,
+      "after": 203.82467651367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3051",
+      "before": 209.82455444335938,
+      "after": 208.32858276367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3052",
+      "before": 212.37496948242188,
+      "after": 210.71640014648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3053",
+      "before": 216.18014526367188,
+      "after": 214.26473999023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3054",
+      "before": 217.37814331054688,
+      "after": 215.35433959960938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3055",
+      "before": 223.07247924804688,
+      "after": 220.93478393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3056",
+      "before": 224.33102416992188,
+      "after": 222.39279174804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3057",
+      "before": 225.44674682617188,
+      "after": 224.16537475585938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3058",
+      "before": 225.94345092773438,
+      "after": 224.96029663085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3059",
+      "before": 226.94723510742188,
+      "after": 226.80563354492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3060",
+      "before": 227.60519409179688,
+      "after": 227.99447631835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3061",
+      "before": 227.92892456054688,
+      "after": 228.59591674804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3062",
+      "before": 228.21554565429688,
+      "after": 228.84774780273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3063",
+      "before": 201.32040405273438,
+      "after": 200.25570678710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3064",
+      "before": 207.29122924804688,
+      "after": 205.96798706054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3065",
+      "before": 207.71859741210938,
+      "after": 206.35873413085938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3066",
+      "before": 214.77352905273438,
+      "after": 213.03903198242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3067",
+      "before": 218.64572143554688,
+      "after": 216.91818237304688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3068",
+      "before": 221.46383666992188,
+      "after": 219.83883666992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3069",
+      "before": 221.25119018554688,
+      "after": 219.30831909179688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3070",
+      "before": 224.64999389648438,
+      "after": 223.55856323242188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3071",
+      "before": 225.62277221679688,
+      "after": 225.16952514648438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3072",
+      "before": 225.86837768554688,
+      "after": 225.29000854492188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3073",
+      "before": 226.64901733398438,
+      "after": 227.28134155273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3074",
+      "before": 227.31747436523438,
+      "after": 229.02389526367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3075",
+      "before": 227.70346069335938,
+      "after": 229.38009643554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3076",
+      "before": 228.27194213867188,
+      "after": 230.87789916992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3077",
+      "before": 211.64340209960938,
+      "after": 210.27999877929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3078",
+      "before": 214.41342163085938,
+      "after": 212.93795776367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3079",
+      "before": 217.77511596679688,
+      "after": 216.54220581054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3080",
+      "before": 219.24911499023438,
+      "after": 218.00009155273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3081",
+      "before": 222.32186889648438,
+      "after": 221.49008178710938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3082",
+      "before": 224.17562866210938,
+      "after": 223.64718627929688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3083",
+      "before": 225.98434448242188,
+      "after": 228.02352905273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3084",
+      "before": 226.93698120117188,
+      "after": 230.49728393554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3085",
+      "before": 227.38070678710938,
+      "after": 232.13717651367188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3086",
+      "before": 227.80783081054688,
+      "after": 231.79122924804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3087",
+      "before": 227.95040893554688,
+      "after": 233.79513549804688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3088",
+      "before": 217.89425659179688,
+      "after": 217.38204956054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3089",
+      "before": 220.63888549804688,
+      "after": 220.29806518554688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3090",
+      "before": 223.25997924804688,
+      "after": 224.03829956054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3091",
+      "before": 224.32406616210938,
+      "after": 225.14413452148438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3092",
+      "before": 225.38107299804688,
+      "after": 227.65487670898438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3093",
+      "before": 225.80978393554688,
+      "after": 229.20480346679688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3094",
+      "before": 226.37313842773438,
+      "after": 229.92636108398438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3095",
+      "before": 219.42318725585938,
+      "after": 219.78231811523438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3096",
+      "before": 221.97384643554688,
+      "after": 223.01034545898438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3097",
+      "before": 223.32247924804688,
+      "after": 225.89755249023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3098",
+      "before": 223.90780639648438,
+      "after": 227.54916381835938
+    },
+    {
+      "object": "MF_V7_FarCanopy.3099",
+      "before": 225.04232788085938,
+      "after": 229.40133666992188
+    },
+    {
+      "object": "MF_V7_FarCanopy.3100",
+      "before": 227.32553100585938,
+      "after": 231.79989624023438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3101",
+      "before": 221.39706420898438,
+      "after": 224.42501831054688
+    },
+    {
+      "object": "MF_V7_FarCanopy.3102",
+      "before": 228.72872924804688,
+      "after": 228.48056030273438
+    },
+    {
+      "object": "MF_V7_FarCanopy.3103",
+      "before": 235.76608276367188,
+      "after": 230.78890991210938
+    }
+  ],
+  "earlier_V6_instances_reanchored": [
+    {
+      "object": "MF_V6_FarForest.629",
+      "before": 152.6020050048828,
+      "after": 152.4978790283203
+    },
+    {
+      "object": "MF_V6_FarForest.636",
+      "before": 153.2824249267578,
+      "after": 153.7420196533203
+    },
+    {
+      "object": "MF_V6_FarForest.638",
+      "before": 157.3092803955078,
+      "after": 157.7721710205078
+    },
+    {
+      "object": "MF_V6_FarForest.653",
+      "before": 184.4969024658203,
+      "after": 183.7997589111328
+    },
+    {
+      "object": "MF_V6_FarForest.654",
+      "before": 175.7129669189453,
+      "after": 175.4110870361328
+    },
+    {
+      "object": "MF_V6_FarForest.655",
+      "before": 181.4994659423828,
+      "after": 180.9306182861328
+    },
+    {
+      "object": "MF_V6_FarForest.661",
+      "before": 172.9973907470703,
+      "after": 172.7235870361328
+    },
+    {
+      "object": "MF_V6_FarForest.663",
+      "before": 178.5886993408203,
+      "after": 178.0529327392578
+    },
+    {
+      "object": "MF_V6_FarForest.669",
+      "before": 186.0607452392578,
+      "after": 185.3260040283203
+    },
+    {
+      "object": "MF_V6_FarForest.671",
+      "before": 178.3522491455078,
+      "after": 177.9461212158203
+    },
+    {
+      "object": "MF_V6_FarForest.676",
+      "before": 151.1973419189453,
+      "after": 151.2769317626953
+    },
+    {
+      "object": "MF_V6_FarForest.677",
+      "before": 155.3365020751953,
+      "after": 155.5326690673828
+    },
+    {
+      "object": "MF_V6_FarForest.678",
+      "before": 151.9317169189453,
+      "after": 152.0796661376953
+    },
+    {
+      "object": "MF_V6_FarForest.679",
+      "before": 161.5536651611328,
+      "after": 161.7727813720703
+    },
+    {
+      "object": "MF_V6_FarForest.684",
+      "before": 152.4593048095703,
+      "after": 152.6973419189453
+    },
+    {
+      "object": "MF_V6_FarForest.685",
+      "before": 184.2591094970703,
+      "after": 179.8958282470703
+    },
+    {
+      "object": "MF_V6_FarForest.687",
+      "before": 161.9232940673828,
+      "after": 162.0232696533203
+    },
+    {
+      "object": "MF_V6_FarForest.692",
+      "before": 146.9842071533203,
+      "after": 147.0697784423828
+    },
+    {
+      "object": "MF_V6_FarForest.693",
+      "before": 164.7307891845703,
+      "after": 164.1239776611328
+    },
+    {
+      "object": "MF_V6_FarForest.694",
+      "before": 150.8101348876953,
+      "after": 150.9809112548828
+    },
+    {
+      "object": "MF_V6_FarForest.701",
+      "before": 151.3148956298828,
+      "after": 151.3865509033203
+    },
+    {
+      "object": "MF_V6_FarForest.703",
+      "before": 174.0310821533203,
+      "after": 171.8185577392578
+    },
+    {
+      "object": "MF_V6_FarForest.709",
+      "before": 165.6535186767578,
+      "after": 164.8054962158203
+    },
+    {
+      "object": "MF_V6_FarForest.717",
+      "before": 174.4619903564453,
+      "after": 171.7504425048828
+    },
+    {
+      "object": "MF_V6_FarForest.719",
+      "before": 161.5689239501953,
+      "after": 161.2832794189453
+    },
+    {
+      "object": "MF_V6_FarForest.724",
+      "before": 166.5032501220703,
+      "after": 165.6848907470703
+    },
+    {
+      "object": "MF_V6_FarForest.726",
+      "before": 178.8828887939453,
+      "after": 174.0786895751953
+    },
+    {
+      "object": "MF_V6_FarForest.727",
+      "before": 172.3109893798828,
+      "after": 170.0955352783203
+    },
+    {
+      "object": "MF_V6_FarForest.732",
+      "before": 165.8660430908203,
+      "after": 165.3909454345703
+    },
+    {
+      "object": "MF_V6_FarForest.733",
+      "before": 168.1912384033203,
+      "after": 167.2233428955078
+    },
+    {
+      "object": "MF_V6_FarForest.734",
+      "before": 169.4854278564453,
+      "after": 168.2373809814453
+    },
+    {
+      "object": "MF_V6_FarForest.735",
+      "before": 169.0309600830078,
+      "after": 167.8772735595703
+    },
+    {
+      "object": "MF_V6_FarForest.740",
+      "before": 167.6613311767578,
+      "after": 167.3754425048828
+    },
+    {
+      "object": "MF_V6_FarForest.741",
+      "before": 168.1038360595703,
+      "after": 167.2296905517578
+    },
+    {
+      "object": "MF_V6_FarForest.749",
+      "before": 165.0800323486328,
+      "after": 164.8423614501953
+    },
+    {
+      "object": "MF_V6_FarForest.751",
+      "before": 166.9436798095703,
+      "after": 166.2090606689453
+    },
+    {
+      "object": "MF_V6_FarForest.756",
+      "before": 175.2034454345703,
+      "after": 173.7923126220703
+    },
+    {
+      "object": "MF_V6_FarForest.758",
+      "before": 165.5198516845703,
+      "after": 165.2825469970703
+    },
+    {
+      "object": "MF_V6_FarForest.764",
+      "before": 183.7887725830078,
+      "after": 178.4340362548828
+    },
+    {
+      "object": "MF_V6_FarForest.765",
+      "before": 184.1555938720703,
+      "after": 180.0972442626953
+    },
+    {
+      "object": "MF_V6_FarForest.766",
+      "before": 182.1765899658203,
+      "after": 180.4823760986328
+    },
+    {
+      "object": "MF_V6_FarForest.767",
+      "before": 176.5406036376953,
+      "after": 176.2938995361328
+    },
+    {
+      "object": "MF_V6_FarForest.772",
+      "before": 194.5779571533203,
+      "after": 188.3029327392578
+    },
+    {
+      "object": "MF_V6_FarForest.773",
+      "before": 181.7786407470703,
+      "after": 181.5944366455078
+    },
+    {
+      "object": "MF_V6_FarForest.774",
+      "before": 197.1258087158203,
+      "after": 187.8589630126953
+    },
+    {
+      "object": "MF_V6_FarForest.775",
+      "before": 185.6458282470703,
+      "after": 184.8957061767578
+    },
+    {
+      "object": "MF_V6_FarForest.780",
+      "before": 184.8430938720703,
+      "after": 184.4839630126953
+    },
+    {
+      "object": "MF_V6_FarForest.782",
+      "before": 183.5384063720703,
+      "after": 183.2743682861328
+    },
+    {
+      "object": "MF_V6_FarForest.788",
+      "before": 165.8196563720703,
+      "after": 165.9080352783203
+    },
+    {
+      "object": "MF_V6_FarForest.790",
+      "before": 183.9837188720703,
+      "after": 183.8634796142578
+    },
+    {
+      "object": "MF_V6_FarForest.791",
+      "before": 172.2580108642578,
+      "after": 172.4641876220703
+    },
+    {
+      "object": "MF_V6_FarForest.798",
+      "before": 159.1522979736328,
+      "after": 159.7409210205078
+    },
+    {
+      "object": "MF_V6_FarForest.799",
+      "before": 165.7523956298828,
+      "after": 166.8285675048828
+    },
+    {
+      "object": "MF_V6_FarForest.804",
+      "before": 162.6331329345703,
+      "after": 163.9746856689453
+    },
+    {
+      "object": "MF_V6_FarForest.805",
+      "before": 155.4722442626953,
+      "after": 156.1923370361328
+    },
+    {
+      "object": "MF_V6_FarForest.807",
+      "before": 152.5944366455078,
+      "after": 152.7437286376953
+    },
+    {
+      "object": "MF_V6_FarForest.812",
+      "before": 156.4868927001953,
+      "after": 157.2779083251953
+    },
+    {
+      "object": "MF_V6_FarForest.813",
+      "before": 163.2713165283203,
+      "after": 165.0543975830078
+    },
+    {
+      "object": "MF_V6_FarForest.815",
+      "before": 156.3108673095703,
+      "after": 157.1809844970703
+    },
+    {
+      "object": "MF_V6_FarForest.820",
+      "before": 177.5742950439453,
+      "after": 178.1819610595703
+    },
+    {
+      "object": "MF_V6_FarForest.822",
+      "before": 172.5442657470703,
+      "after": 173.5182647705078
+    },
+    {
+      "object": "MF_V6_FarForest.823",
+      "before": 184.9060821533203,
+      "after": 185.6223907470703
+    },
+    {
+      "object": "MF_V6_FarForest.837",
+      "before": 195.7649688720703,
+      "after": 195.8581085205078
+    }
+  ],
+  "maximum_root_error_m": 6.713867187500833e-06,
+  "status": "actual candidate; not UE"
+}

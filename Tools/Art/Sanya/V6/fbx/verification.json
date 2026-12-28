@@ -4,7 +4,7 @@
     "triangles": 3276,
     "objects": 4,
     "bounds_error_m": 7.62939453125e-06,
-    "sha256": "9df70ab3b483909116edf0a7cd51e5a17561c3f6ff46f03b4703fcc8e6715d08",
+    "sha256": "73e6a3a7d5816094ecb905a978624bff7460b685187ec7e9c5e0e3176ef0aba1",
     "materials": [
       "SY_BrushedMetal",
       "SY_DarkMetal",
@@ -19,7 +19,7 @@
     "triangles": 17248,
     "objects": 2,
     "bounds_error_m": 7.62939453125e-06,
-    "sha256": "a297ea53719f13f5dbc4c668105d6067b0d6e0355501991c9ba543fe7786b268",
+    "sha256": "dd67de45abe4c24f70fc5f8f206aa993bdfdfbb534299815809fcd7cf1fa0f2f",
     "materials": [
       "SY_BrushedMetal",
       "SY_WeatheredWood"
@@ -32,10 +32,23 @@
     "triangles": 7938,
     "objects": 2,
     "bounds_error_m": 1.52587890625e-05,
-    "sha256": "d0264a00d35144ea70f455674c5c5c3dbe6b88580f24dac632f77b3bfe211ec5",
+    "sha256": "a9003b635f3e91103abc03e0192a7dfbe5b0154c858b8720d3dec66b49757dbf",
     "materials": [
       "SY_V4_StoneEdge",
       "SY_V6_Mulch"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V6b_BenchBackSupports",
+    "triangles": 2304,
+    "objects": 2,
+    "bounds_error_m": 7.62939453125e-06,
+    "sha256": "545f7e8613a2fea4fc61c211d641f42600e28ff199c3d343055109b9a47b189a",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal"
     ],
     "zero_degenerate_faces": 0,
     "pass_roundtrip": true

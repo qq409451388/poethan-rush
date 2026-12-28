@@ -1,0 +1,64 @@
+[
+  {
+    "state": {
+      "hour": 17.25,
+      "sun_direction": [
+        -0.9658849481813537,
+        0.10453974447039338,
+        0.23693397540827354
+      ],
+      "elevation_rad": 0.2392087443218808,
+      "azimuth_rad": -1.4629839101976378,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.16820340900921507,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "sanya_17.25_rain.png",
+    "sha256": "41479417ed122e77da902eac20e89058167124286eea0f60d7581f6c0c679ad3",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": true,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "实际新增靠背支撑、雨线和青色湿海面；仍欠细节"
+  },
+  {
+    "state": {
+      "hour": 19.75,
+      "sun_direction": [
+        -0.8832472293267056,
+        0.3016314880697877,
+        -0.3590164025382451
+      ],
+      "elevation_rad": -0.3672138227742529,
+      "azimuth_rad": -1.2417112723469856,
+      "daylight": 0.0,
+      "cloud": 1.0,
+      "rain": 0.0,
+      "snow": 1.0,
+      "lamps": 1.0,
+      "sun_energy": 0.0,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0315
+    },
+    "image": "sanya_19.75_snow.png",
+    "sha256": "e82aa3a4c9a87e5d45661a76e45f5c9546a2325642334d00440c5ee7fb057b91",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": true,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "虚构三亚雪夜，实际雪粒、灯光及陆地覆盖可见；未验收"
+  }
+]

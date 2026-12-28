@@ -1,0 +1,102 @@
+[
+  {
+    "stage": "V6_initial",
+    "file": "SY_V5_GardenDrive.png",
+    "sha256": "a0206e3b2b2b94fd7f25ef91975b8cee05bc7c6de3eee3234f7cd7489f44d732",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6_initial",
+    "file": "SY_V6_GardenDrive.png",
+    "sha256": "247f5f0cebaa198f8e2054c9a17be45e885fcde8820408e0ac242a43f2f283b7",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6_initial",
+    "file": "SY_V6_GardenWalk.png",
+    "sha256": "613874495173d72fa7c213fd3029bbced7b06d74b816102f5a0f465726d1e7da",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6_initial",
+    "file": "SY_V6_SeasidePergola.png",
+    "sha256": "eddcdde752af671c82bf329d88c2e7e728becbd9a787ccaf8b5bf44f6a7c2fce",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_before_bench_support",
+    "file": "SY_V5_GardenDrive.png",
+    "sha256": "51ce28971e6432ff1cb49c83076e0774378415ffddac3f4ec8e0ee179675b3a5",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_final2",
+    "file": "SY_V5_GardenDrive_support_fixed.png",
+    "sha256": "afb7ec682bbc556721c87cf2c0e2b3dde7b9ade072c8314eb1295c0d084377be",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_before_bench_support",
+    "file": "SY_V6_GardenDrive.png",
+    "sha256": "4f7a7f317473077a19a2d0dd14a7d9163d005c499acbe4bc5d86eeb68241472a",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_before_bench_support",
+    "file": "SY_V6_GardenWalk.png",
+    "sha256": "85a454cf88476dac4462dedf69f9483954b61a465a48d0a6a4398de6e86d2d24",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_before_bench_support",
+    "file": "SY_V6_SeasidePergola.png",
+    "sha256": "5a97d350760dc24b35aea7d1bc5e94db9d775a65f265f251e60d9b23b4a9c131",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  },
+  {
+    "stage": "V6b_final2",
+    "file": "SY_V6_SeasidePergola_support_fixed.png",
+    "sha256": "bbb9e132754d4e451df85621fb5c6e410b81ba56e2cb9c4f17b7adb70edfad0b",
+    "pixels": [
+      1280,
+      720
+    ],
+    "render": "actual Blender offline; not Unreal"
+  }
+]

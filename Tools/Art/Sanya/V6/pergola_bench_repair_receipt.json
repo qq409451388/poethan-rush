@@ -1,0 +1,201 @@
+{
+  "pergolas": 3,
+  "backrest_supports": 12,
+  "new_group": "SY_V6b_BenchBackSupports",
+  "actual_contact_points": [
+    {
+      "station_m": 4846,
+      "bench_center_x": -2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2137.48193359375,
+        252.32879638671875,
+        0.6033025979995728
+      ],
+      "upper_back_contact": [
+        2137.392333984375,
+        252.08470153808594,
+        1.3033026456832886
+      ],
+      "member_span_m": 0.7467331892318907
+    },
+    {
+      "station_m": 4846,
+      "bench_center_x": -2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2138.946533203125,
+        251.79144287109375,
+        0.6033025979995728
+      ],
+      "upper_back_contact": [
+        2138.85693359375,
+        251.54734802246094,
+        1.3033026456832886
+      ],
+      "member_span_m": 0.7467331892318907
+    },
+    {
+      "station_m": 4846,
+      "bench_center_x": 2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2141.800537109375,
+        250.74429321289062,
+        0.6033025979995728
+      ],
+      "upper_back_contact": [
+        2141.7109375,
+        250.5001983642578,
+        1.3033026456832886
+      ],
+      "member_span_m": 0.7467331892318907
+    },
+    {
+      "station_m": 4846,
+      "bench_center_x": 2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2143.264892578125,
+        250.20692443847656,
+        0.6033025979995728
+      ],
+      "upper_back_contact": [
+        2143.175537109375,
+        249.9628448486328,
+        1.3033026456832886
+      ],
+      "member_span_m": 0.7466989454359859
+    },
+    {
+      "station_m": 5015,
+      "bench_center_x": -2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2265.349365234375,
+        163.13453674316406,
+        0.6324163675308228
+      ],
+      "upper_back_contact": [
+        2265.1630859375,
+        162.95327758789062,
+        1.3324164152145386
+      ],
+      "member_span_m": 0.7466960069018996
+    },
+    {
+      "station_m": 5015,
+      "bench_center_x": -2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2266.43701171875,
+        162.01609802246094,
+        0.6324163675308228
+      ],
+      "upper_back_contact": [
+        2266.25048828125,
+        161.8348388671875,
+        1.3324164152145386
+      ],
+      "member_span_m": 0.7467569504302011
+    },
+    {
+      "station_m": 5015,
+      "bench_center_x": 2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2268.55615234375,
+        159.83656311035156,
+        0.6324163675308228
+      ],
+      "upper_back_contact": [
+        2268.369873046875,
+        159.6553192138672,
+        1.3324164152145386
+      ],
+      "member_span_m": 0.7466923025364254
+    },
+    {
+      "station_m": 5015,
+      "bench_center_x": 2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2269.643798828125,
+        158.71812438964844,
+        0.6324163675308228
+      ],
+      "upper_back_contact": [
+        2269.457275390625,
+        158.53688049316406,
+        1.3324164152145386
+      ],
+      "member_span_m": 0.746753246367045
+    },
+    {
+      "station_m": 5112,
+      "bench_center_x": -2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2332.704833984375,
+        93.43286895751953,
+        0.7326666116714478
+      ],
+      "upper_back_contact": [
+        2332.51806640625,
+        93.25214385986328,
+        1.4326666593551636
+      ],
+      "member_span_m": 0.7466885283054288
+    },
+    {
+      "station_m": 5112,
+      "bench_center_x": -2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2333.789306640625,
+        92.31138610839844,
+        0.7326666116714478
+      ],
+      "upper_back_contact": [
+        2333.602294921875,
+        92.13066101074219,
+        1.4326666593551636
+      ],
+      "member_span_m": 0.746749632081649
+    },
+    {
+      "station_m": 5112,
+      "bench_center_x": 2.3,
+      "post_side_x": -0.78,
+      "lower_seat_contact": [
+        2335.90234375,
+        90.12593078613281,
+        0.7326666116714478
+      ],
+      "upper_back_contact": [
+        2335.715576171875,
+        89.94520568847656,
+        1.4326666593551636
+      ],
+      "member_span_m": 0.7466885283054288
+    },
+    {
+      "station_m": 5112,
+      "bench_center_x": 2.3,
+      "post_side_x": 0.78,
+      "lower_seat_contact": [
+        2336.98681640625,
+        89.00444793701172,
+        0.7326666116714478
+      ],
+      "upper_back_contact": [
+        2336.7998046875,
+        88.82372283935547,
+        1.4326666593551636
+      ],
+      "member_span_m": 0.746749632081649
+    }
+  ],
+  "reason": "isolated close image showed unsupported bench slats; actual physical metal supports added",
+  "status": "real mesh, not UE"
+}
