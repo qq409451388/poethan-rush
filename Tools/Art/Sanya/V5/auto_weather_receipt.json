@@ -1,0 +1,64 @@
+[
+  {
+    "state": {
+      "hour": 19.75,
+      "sun_direction": [
+        -0.8832472293267056,
+        0.3016314880697877,
+        -0.3590164025382451
+      ],
+      "elevation_rad": -0.3672138227742529,
+      "azimuth_rad": -1.2417112723469856,
+      "daylight": 0.0,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 1.0,
+      "sun_energy": 0.0,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.09
+    },
+    "image": "sanya_19.75_clear.png",
+    "sha256": "532f0a460dc4d2e80f521ba04f1fd00f72b3b9b220b34028df055fcc4f0fd5e9",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "夜间路灯和车灯照明实际可见；天光偏亮且酒店无足够室内发光，尚未验收"
+  },
+  {
+    "state": {
+      "hour": 17.25,
+      "sun_direction": [
+        -0.9658849481813537,
+        0.10453974447039338,
+        0.23693397540827354
+      ],
+      "elevation_rad": 0.2392087443218808,
+      "azimuth_rad": -1.4629839101976378,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.16820340900921507,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "sanya_17.25_rain.png",
+    "sha256": "1c5354191f7a288cc1be399080f7c2b4c782473599daa427f938e95e8bf7445d",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": true,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "雨线、阴天、道路湿反光实际可见；远景光雾和酒店细节不足，尚未验收"
+  }
+]

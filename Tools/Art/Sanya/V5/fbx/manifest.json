@@ -1,0 +1,703 @@
+[
+  {
+    "asset": "SY_V5_BayApartments",
+    "group": "SY_V5_BayApartments",
+    "file": "SY_V5_BayApartments.fbx",
+    "sha256": "7a681aac36b5e548d3772a916a5fadbc0609ac79032caecb16ba98a111331c3c",
+    "triangles": 24216,
+    "objects": 9,
+    "bounds_m": [
+      [
+        -24.0244140625,
+        -18.9932861328125,
+        0.1094958484172821
+      ],
+      [
+        24.0244140625,
+        18.9932861328125,
+        48.76949691772461
+      ]
+    ],
+    "pivot_game_m": [
+      4880.84033203125,
+      438.9991149902344,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 507532,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_0_2500",
+    "group": "SY_V5_Coast_0_2500",
+    "file": "SY_V5_Coast_0_2500.fbx",
+    "sha256": "0d3c37951dd43bd833415542e5e6ba6f1fb3b3f3bc444f63fd1cf46e8d56336e",
+    "triangles": 70200,
+    "objects": 6,
+    "bounds_m": [
+      [
+        -1260.11279296875,
+        -337.6899108886719,
+        -7.800000190734863
+      ],
+      [
+        1260.11279296875,
+        337.6899108886719,
+        20.830059051513672
+      ]
+    ],
+    "pivot_game_m": [
+      -1131.77978515625,
+      130.15234375,
+      0.0
+    ],
+    "materials": [
+      "SY_DrySand_CC0",
+      "SY_Foam",
+      "SY_LushGround_CC0",
+      "SY_Sea",
+      "SY_WetSand_CC0"
+    ],
+    "bytes": 1794124,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part00",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part00.fbx",
+    "sha256": "aea83a19c22102122e3de476859b620436ffa78d64f3d9ce558f07c24460483d",
+    "triangles": 23160,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3480.35107421875,
+        -402.8199462890625,
+        -1.1200000047683716
+      ],
+      [
+        3618.5908203125,
+        339.2505187988281,
+        0.04500000178813934
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_DrySand_CC0"
+    ],
+    "bytes": 639228,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part01",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part01.fbx",
+    "sha256": "79609e085d9345894a5481e600cb2bcf9cdad677edb0a057e55dd1dc63497f29",
+    "triangles": 15440,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3470.60986328125,
+        -409.3161315917969,
+        -1.649999976158142
+      ],
+      [
+        3618.5908203125,
+        328.9232482910156,
+        -1.1200000047683716
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_WetSand_CC0"
+    ],
+    "bytes": 441900,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part02",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part02.fbx",
+    "sha256": "30e3920a497d35abc6000b666f3d61f4cec1821c4af9a1a86eb71f553aeed42e",
+    "triangles": 23160,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3466.7451171875,
+        -471.7861633300781,
+        -7.800000190734863
+      ],
+      [
+        3618.5908203125,
+        322.4232482910156,
+        -1.649999976158142
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_DrySand_CC0"
+    ],
+    "bytes": 589452,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part03",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part03.fbx",
+    "sha256": "6959b0db4dfd62047c814af7950d7685f8fe019611b184a80a2cd789711ba5e4",
+    "triangles": 38600,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3618.59130859375,
+        -348.5112609863281,
+        0.03999999910593033
+      ],
+      [
+        3618.5908203125,
+        571.75048828125,
+        20.980653762817383
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_LushGround_CC0"
+    ],
+    "bytes": 833500,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part04",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part04.fbx",
+    "sha256": "84504da02e426826d858c567d8b5fb7afb6b5bf2e0f7d7d6d8c15e5c826ce541",
+    "triangles": 100360,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3468.2314453125,
+        -571.75048828125,
+        -1.62185537815094
+      ],
+      [
+        3618.5908203125,
+        324.9232482910156,
+        -1.4182785749435425
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_Sea"
+    ],
+    "bytes": 2428460,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part05",
+    "group": "SY_V5_Coast_4280_12000",
+    "file": "SY_V5_Coast_4280_12000_Part05.fbx",
+    "sha256": "853126434e31257a5b5d271f2a5c26a27c926dcbd34ad3aca5ce000a0c5760e9",
+    "triangles": 16016,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3466.07421875,
+        -415.9559020996094,
+        -1.6024789810180664
+      ],
+      [
+        3618.5908203125,
+        324.3271179199219,
+        -1.3992031812667847
+      ]
+    ],
+    "pivot_game_m": [
+      5163.2294921875,
+      362.0465393066406,
+      0.0
+    ],
+    "materials": [
+      "SY_Foam"
+    ],
+    "bytes": 642044,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_CoastalFurniture",
+    "group": "SY_V5_CoastalFurniture",
+    "file": "SY_V5_CoastalFurniture.fbx",
+    "sha256": "019cd826488a60ecc99423eda55751e3eefe2f346112de626377865f6a8be40c",
+    "triangles": 40848,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -5568.90625,
+        -373.2157897949219,
+        -0.004999986384063959
+      ],
+      [
+        5568.90625,
+        373.2157897949219,
+        7.162999153137207
+      ]
+    ],
+    "pivot_game_m": [
+      3185.9638671875,
+      356.2763366699219,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_WeatheredWood"
+    ],
+    "bytes": 1017948,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_CoastalShelters",
+    "group": "SY_V5_CoastalShelters",
+    "file": "SY_V5_CoastalShelters.fbx",
+    "sha256": "10392e41822eff2ef39190600f9c3630e064190288020764a68ca87a55ef3cd6",
+    "triangles": 8928,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -5146.66015625,
+        -358.6117858886719,
+        -1.4162814617156982
+      ],
+      [
+        5146.66015625,
+        358.6117858886719,
+        4.2446746826171875
+      ]
+    ],
+    "pivot_game_m": [
+      3261.660400390625,
+      338.3852844238281,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_Shell",
+      "SY_WeatheredWood"
+    ],
+    "bytes": 261980,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_DistantSea",
+    "group": "SY_V5_DistantSea",
+    "file": "SY_V5_DistantSea.fbx",
+    "sha256": "294510873427c9d2fb95ced5fc4be96de9275959babc2262eb955e466785a07e",
+    "triangles": 2,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -11586.8564453125,
+        -6457.3759765625,
+        -1.659999966621399
+      ],
+      [
+        11586.8564453125,
+        6457.3759765625,
+        -1.659999966621399
+      ]
+    ],
+    "pivot_game_m": [
+      3194.9638671875,
+      261.4208984375,
+      0.0
+    ],
+    "materials": [
+      "SY_Sea"
+    ],
+    "bytes": 15980,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_GardenHotel_A",
+    "group": "SY_V5_GardenHotel_A",
+    "file": "SY_V5_GardenHotel_A.fbx",
+    "sha256": "3044132a713d132fd15f80126c612ee6e335af2ee8dba76e3cf81ca534a0f02e",
+    "triangles": 16188,
+    "objects": 10,
+    "bounds_m": [
+      [
+        -29.989501953125,
+        -24.426834106445312,
+        0.10950347781181335
+      ],
+      [
+        29.989501953125,
+        24.42681884765625,
+        31.519502639770508
+      ]
+    ],
+    "pivot_game_m": [
+      -1117.6805419921875,
+      254.5087890625,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 328524,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_LocalPlanterEdges",
+    "group": "SY_V5_LocalPlanterEdges",
+    "file": "SY_V5_LocalPlanterEdges.fbx",
+    "sha256": "75ba68ee55381835ed321b0dbf26cd8a08f218afb321e8a189c0614745b0390a",
+    "triangles": 456,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -801.262451171875,
+        -111.7964859008789,
+        0.004999997094273567
+      ],
+      [
+        801.262451171875,
+        111.79647827148438,
+        0.23499999940395355
+      ]
+    ],
+    "pivot_game_m": [
+      829.572021484375,
+      -61.603614807128906,
+      0.0
+    ],
+    "materials": [
+      "SY_V4_StoneEdge"
+    ],
+    "bytes": 25900,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_MarinaApartment",
+    "group": "SY_V5_MarinaApartment",
+    "file": "SY_V5_MarinaApartment.fbx",
+    "sha256": "f00d35d8ccef0b7c3fc4f71171b47223e99785d5ffef2f55118838beadc8d999",
+    "triangles": 25788,
+    "objects": 9,
+    "bounds_m": [
+      [
+        -23.0,
+        -16.76250457763672,
+        0.10050079226493835
+      ],
+      [
+        23.0,
+        16.762496948242188,
+        52.21049880981445
+      ]
+    ],
+    "pivot_game_m": [
+      -639.5322265625,
+      143.36233520507812,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 331052,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_OffshoreRidge_Study",
+    "group": "SY_V5_OffshoreRidge_Study",
+    "file": "SY_V5_OffshoreRidge_Study.fbx",
+    "sha256": "b9f8c270c8f99de354136a2a889d00aa60d0b14b8a51e85973a41a58956c426a",
+    "triangles": 40960,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -4437.376953125,
+        -474.7903137207031,
+        -1.7699999809265137
+      ],
+      [
+        4437.376953125,
+        474.790283203125,
+        80.43977355957031
+      ]
+    ],
+    "pivot_game_m": [
+      2873.53662109375,
+      -396.7116394042969,
+      0.0
+    ],
+    "materials": [
+      "SY_V5b_RidgeRockGrass"
+    ],
+    "bytes": 1043916,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_ParkResort",
+    "group": "SY_V5_ParkResort",
+    "file": "SY_V5_ParkResort.fbx",
+    "sha256": "8b37cca3b31acad165014113750607afe5409ceac15720bb8302d0b29afed9fd",
+    "triangles": 14028,
+    "objects": 10,
+    "bounds_m": [
+      [
+        -34.06982421875,
+        -30.901702880859375,
+        0.12450286746025085
+      ],
+      [
+        34.06982421875,
+        30.901702880859375,
+        24.634502410888672
+      ]
+    ],
+    "pivot_game_m": [
+      2263.13037109375,
+      290.82269287109375,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 327260,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_ResortFinish",
+    "group": "SY_V5_ResortFinish",
+    "file": "SY_V5_ResortFinish.fbx",
+    "sha256": "593ddb1aa08e2712ca1123d82c9027c68b87bc2c1791e5f37bf5c4e711e0b2ab",
+    "triangles": 20460,
+    "objects": 10,
+    "bounds_m": [
+      [
+        -32.78857421875,
+        -31.41326904296875,
+        0.1229998767375946
+      ],
+      [
+        32.78857421875,
+        31.41326904296875,
+        31.53299903869629
+      ]
+    ],
+    "pivot_game_m": [
+      7632.0185546875,
+      550.7752685546875,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 412892,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Road_0_2500",
+    "group": "SY_V5_Road_0_2500",
+    "file": "SY_V5_Road_0_2500.fbx",
+    "sha256": "fea1007b6328f12bafe431affc2e7a424863256c36777ac5364623da5ddda44c",
+    "triangles": 58580,
+    "objects": 8,
+    "bounds_m": [
+      [
+        -1200.6319580078125,
+        -142.14398193359375,
+        -0.03500000014901161
+      ],
+      [
+        1200.6319580078125,
+        142.14398193359375,
+        0.11999999731779099
+      ]
+    ],
+    "pivot_game_m": [
+      -1191.2606201171875,
+      126.40005493164062,
+      0.0
+    ],
+    "materials": [
+      "SY_Asphalt_CC0",
+      "SY_GraniteCurb",
+      "SY_PromenadePavers",
+      "SY_WhitePaint",
+      "SY_YellowPaint"
+    ],
+    "bytes": 1008060,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_Road_4280_12000",
+    "group": "SY_V5_Road_4280_12000",
+    "file": "SY_V5_Road_4280_12000.fbx",
+    "sha256": "5ec70247024521e53effd881bf2e71474cbf13c82fdb9a9d8a1b0f86bd61129e",
+    "triangles": 180860,
+    "objects": 8,
+    "bounds_m": [
+      [
+        -3559.34130859375,
+        -377.0809020996094,
+        -0.03500000014901161
+      ],
+      [
+        3559.3408203125,
+        377.08087158203125,
+        0.11999999731779099
+      ]
+    ],
+    "pivot_game_m": [
+      5222.4794921875,
+      357.41619873046875,
+      0.0
+    ],
+    "materials": [
+      "SY_Asphalt_CC0",
+      "SY_GraniteCurb",
+      "SY_PromenadePavers",
+      "SY_WhitePaint",
+      "SY_YellowPaint"
+    ],
+    "bytes": 3193100,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5_SeaviewTerraces",
+    "group": "SY_V5_SeaviewTerraces",
+    "file": "SY_V5_SeaviewTerraces.fbx",
+    "sha256": "3241f9a984f3c08993c15f95005d04ed876313eea8dd27fafcbad25e13ca9677",
+    "triangles": 21132,
+    "objects": 10,
+    "bounds_m": [
+      [
+        -30.43359375,
+        -23.037796020507812,
+        0.09900543093681335
+      ],
+      [
+        30.43359375,
+        23.03778076171875,
+        38.40900421142578
+      ]
+    ],
+    "pivot_game_m": [
+      3611.708740234375,
+      168.9713134765625,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "bytes": 467404,
+    "mode": "sanya5"
+  },
+  {
+    "asset": "SY_V5b_HeroGardenBeds",
+    "group": "SY_V5b_HeroGardenBeds",
+    "file": "SY_V5b_HeroGardenBeds.fbx",
+    "sha256": "e05a026ee3b833174c91a39d14b4d9f88eb696583279fadd9f27f34d8aa6beb2",
+    "triangles": 2184,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -175.09873962402344,
+        -45.47259521484375,
+        -0.2816488742828369
+      ],
+      [
+        175.0987548828125,
+        45.47260284423828,
+        0.3157501220703125
+      ]
+    ],
+    "pivot_game_m": [
+      295.1969909667969,
+      -167.8809051513672,
+      0.0
+    ],
+    "materials": [
+      "SY_LushGround_CC0",
+      "SY_V4_StoneEdge"
+    ],
+    "bytes": 83052,
+    "mode": "sanya5"
+  }
+]

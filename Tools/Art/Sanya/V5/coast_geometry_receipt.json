@@ -1,0 +1,285 @@
+{
+  "scope": "12 km real route geometry plus continuous original coast terrain; V4b preserved and six original signature resort candidates; not surveyed or UE play verified",
+  "route_sha256": "73375170908780079d30b049ad3c621f81a0e76401ee823f30e48ea07c7f0501",
+  "original_locked_range": [
+    2500,
+    4280
+  ],
+  "actual_road_extensions": [
+    {
+      "group": "SY_V5_Road_0_2500",
+      "start": 0,
+      "end": 2500,
+      "road_width_error_m": 5.955156435888398e-05,
+      "road_rows": 2501,
+      "road_faces": 2500
+    },
+    {
+      "group": "SY_V5_Road_4280_12000",
+      "start": 4280,
+      "end": 12000,
+      "road_width_error_m": 0.00035010784280942175,
+      "road_rows": 7721,
+      "road_faces": 7720
+    }
+  ],
+  "road_width_error_m": 0.00035010784280942175,
+  "coast_groups": [
+    {
+      "asset": "SY_V5_Coast_0_2500",
+      "start": 0,
+      "end": 2500,
+      "mesh_count": 6,
+      "triangles": 70200
+    },
+    {
+      "asset": "SY_V5_Coast_4280_12000",
+      "start": 4280,
+      "end": 12000,
+      "mesh_count": 6,
+      "triangles": 216736
+    }
+  ],
+  "scenic_lots": [
+    {
+      "asset": "SY_V5_GardenHotel_A",
+      "station_m": 1320,
+      "side_m": 58,
+      "clearance_m": 19.863599845365904,
+      "width": 52,
+      "depth": 32,
+      "height": 29,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_MarinaApartment",
+      "station_m": 1840,
+      "side_m": 52,
+      "clearance_m": 34.499994717320305,
+      "width": 46,
+      "depth": 31,
+      "height": 52,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ParkResort",
+      "station_m": 4930,
+      "side_m": 68,
+      "clearance_m": 18.708165914625006,
+      "width": 61,
+      "depth": 33,
+      "height": 24,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_SeaviewTerraces",
+      "station_m": 6450,
+      "side_m": 51,
+      "clearance_m": 19.501325889221768,
+      "width": 55,
+      "depth": 35,
+      "height": 37,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_BayApartments",
+      "station_m": 7850,
+      "side_m": 58,
+      "clearance_m": 37.024138566199156,
+      "width": 46,
+      "depth": 33,
+      "height": 48,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ResortFinish",
+      "station_m": 10820,
+      "side_m": 67,
+      "clearance_m": 17.277098697483364,
+      "width": 60,
+      "depth": 32,
+      "height": 31,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_510",
+      "station_m": 510,
+      "side_m": -25,
+      "clearance_m": 16.587898459255324,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_1220",
+      "station_m": 1220,
+      "side_m": -25,
+      "clearance_m": 14.336150468338342,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_2070",
+      "station_m": 2070,
+      "side_m": -25,
+      "clearance_m": 19.499997653285163,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_4680",
+      "station_m": 4680,
+      "side_m": -25,
+      "clearance_m": 15.892117877779553,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_6030",
+      "station_m": 6030,
+      "side_m": -25,
+      "clearance_m": 18.379255304349332,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_7480",
+      "station_m": 7480,
+      "side_m": -34,
+      "clearance_m": 19.641476323972356,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_8970",
+      "station_m": 8970,
+      "side_m": -34,
+      "clearance_m": 19.508043869994214,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_10250",
+      "station_m": 10250,
+      "side_m": -25,
+      "clearance_m": 17.33188916466165,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    },
+    {
+      "asset": "SY_V5_ShoreShelter_11620",
+      "station_m": 11620,
+      "side_m": -25,
+      "clearance_m": 19.499995270531258,
+      "width": 14,
+      "depth": 7,
+      "height": 4.9,
+      "original_non_surveyed": true
+    }
+  ],
+  "source_plant_placements": 5220,
+  "min_plant_aabb_clearance_m": 10.708838454358196,
+  "rejected_plant_placements": 162,
+  "plant_prototypes": [
+    "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "RUSH_V7_island_tree_01_LOD1",
+    "RUSH_V7_island_tree_01_LOD2",
+    "RUSH_V7_island_tree_02_LOD1",
+    "RUSH_V7_island_tree_02_LOD2",
+    "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "RUSH_V7_periwinkle_plant_0_LOD0",
+    "RUSH_V7_periwinkle_plant_1_LOD0",
+    "RUSH_V7_shrub_03_0_LOD0",
+    "RUSH_V7_shrub_03_1_LOD0",
+    "SY_V5_PalmPrototype_0",
+    "SY_V5_PalmPrototype_1",
+    "SY_V5_PalmPrototype_2",
+    "SY_V5_PalmPrototype_3",
+    "SY_V5_PalmPrototype_4",
+    "SY_V5_PalmPrototype_5"
+  ],
+  "new_lamps": 444,
+  "hero_garden_beds": [
+    [
+      2674,
+      -22.9,
+      -0.29164886474609375
+    ],
+    [
+      2698,
+      -22.9,
+      -0.21431732177734375
+    ],
+    [
+      2720,
+      -22.9,
+      -0.163543701171875
+    ],
+    [
+      2752,
+      26.4,
+      0.0657501220703125
+    ],
+    [
+      2752,
+      -22.9,
+      -0.25139617919921875
+    ],
+    [
+      2782,
+      -22.9,
+      -0.26483917236328125
+    ],
+    [
+      2822,
+      -22.9,
+      -0.21905517578125
+    ],
+    [
+      2860,
+      -22.9,
+      -0.206695556640625
+    ],
+    [
+      2892,
+      26.4,
+      0.0657501220703125
+    ],
+    [
+      2940,
+      26.4,
+      0.06574249267578125
+    ],
+    [
+      3020,
+      26.4,
+      0.06574249267578125
+    ],
+    [
+      3020,
+      -22.9,
+      -0.27034759521484375
+    ]
+  ],
+  "original_palm_note": "6 authored palm prototypes from locked sample kept; two CC0 external palm tests were rejected as stylized, not used",
+  "status": "actual Blender candidate; no full art/UE acceptance"
+}

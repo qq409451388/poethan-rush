@@ -1,0 +1,77 @@
+{
+  "actual_road_meshes": [
+    "SY_Road18m",
+    "SY_V5_Road_0_2500_Road18m",
+    "SY_V5_Road_4280_12000_Road18m"
+  ],
+  "route_stations": 12001,
+  "actual_BVH_hits": 60005,
+  "maximum_height_error_m": 2.86102294921875e-06,
+  "misses": 0,
+  "boundary_numeric_retries": 6,
+  "shared_endpoint_checks": [
+    {
+      "station_m": 2500,
+      "endpoints": [
+        {
+          "side_m": -9.0,
+          "two_nearest_mesh_endpoint_distances_m": [
+            [
+              0.0,
+              "SY_V5_Road_0_2500_Road18m"
+            ],
+            [
+              6.743495761743046e-07,
+              "SY_Road18m"
+            ]
+          ]
+        },
+        {
+          "side_m": 9.0,
+          "two_nearest_mesh_endpoint_distances_m": [
+            [
+              0.0,
+              "SY_V5_Road_0_2500_Road18m"
+            ],
+            [
+              6.743495761743046e-07,
+              "SY_Road18m"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "station_m": 4280,
+      "endpoints": [
+        {
+          "side_m": -9.0,
+          "two_nearest_mesh_endpoint_distances_m": [
+            [
+              0.00012212990259996125,
+              "SY_V5_Road_4280_12000_Road18m"
+            ],
+            [
+              0.00014495849609375,
+              "SY_Road18m"
+            ]
+          ]
+        },
+        {
+          "side_m": 9.0,
+          "two_nearest_mesh_endpoint_distances_m": [
+            [
+              0.0,
+              "SY_V5_Road_4280_12000_Road18m"
+            ],
+            [
+              0.00014495849609375,
+              "SY_Road18m"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "actual Blender static road continuity; no Unreal gameplay/collision"
+}

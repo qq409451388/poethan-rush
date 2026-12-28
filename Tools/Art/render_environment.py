@@ -8,7 +8,7 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from environment_state import state
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--map',choices=['zgc','miaofeng','sanya'],required=True);p.add_argument('--hours',required=True)
-p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5);p.add_argument('--storm-hdri',action='store_true',help='Opt-in CC0 packed overcast sky for rain or snow, only if source exists');p.add_argument('--plowed-snow',action='store_true',help='V6 exact route UV mask retaining clear road centre; visual only')
+p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5);p.add_argument('--storm-hdri',action='store_true',help='Opt-in CC0 packed overcast sky for rain or snow, only if source exists');p.add_argument('--plowed-snow',action='store_true',help='Exact ZGC route UV mask retaining clear road centre; visual only');p.add_argument('--route-csv',type=Path,help='Optional explicit original route for portable offline asset package')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);a.output.mkdir(parents=True,exist_ok=True);s=bpy.context.scene
 cams=dict(zgc='V4_Haidian_Drive',miaofeng='MF_Drive_CutBank',sanya='SY_Drive_Beach');cam=bpy.data.objects[a.camera or cams[a.map]];s.camera=cam
 s.render.resolution_x=a.width;s.render.resolution_y=round(a.width*9/16);s.render.resolution_percentage=100;s.cycles.samples=a.samples;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=a.threads
@@ -17,11 +17,11 @@ for o in list(bpy.data.objects):
 def light(name,kind,loc=(0,0,0),color=(1,1,1),energy=0):
  d=bpy.data.lights.new('AUTO_Environment_'+name,kind);d.energy=energy;d.color=color
  o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=loc;return o
-zgc_route=a.map=='zgc' and cam.name.startswith('V6_')
+zgc_route=a.map=='zgc' and cam.name.startswith(('V6_','V7_'))
 # Exact route mesh authored UV0.x is lateral metres / 2. Use a material-local
 # plowing mask: compacted center snow, accumulated edges. No physics/collision effect.
 if a.plowed_snow:
- assert zgc_route and a.weather=='snow','plowed mask supports exact V6 route UV only'
+ assert zgc_route and a.weather=='snow','plowed mask supports exact V6/V7 route UV only'
  roadway=next(o for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('ZGC_Road_Surface'))
  assert roadway.data.uv_layers and roadway.data.uv_layers.active
  mat=roadway.data.materials[0];assert mat.name.startswith('Asphalt') and mat.use_nodes
@@ -41,8 +41,10 @@ lights=[]
 if zgc_route:
  # V6 exact authored route lights (no old straight-block light coordinates).
  for o in list(bpy.data.objects):
-  if o.type=='LIGHT' and o.name.startswith('V6_StreetLamp'):lights.append((o,1350.))
- route=list(csv.DictReader((Path(__file__).resolve().parent/'Zhongguancun/Route/route.csv').open()));q=route[8095];h=float(q['heading_rad']);X=Vector((math.cos(h),math.sin(h),0));Y=Vector((-math.sin(h),math.cos(h),0));pivot=Vector(tuple(float(q[k]) for k in ('x_m','y_m','z_m')))+Y*47
+  if o.type=='LIGHT' and o.name.startswith(('V6_StreetLamp','V7_StreetLamp')):
+   if (o.location-cam.location).length<300:lights.append((o,1350.))
+   else:o.data.energy=0
+ route=list(csv.DictReader((a.route_csv or Path(__file__).resolve().parent/'Zhongguancun/Route/route.csv').open()));q=route[8095];h=float(q['heading_rad']);X=Vector((math.cos(h),math.sin(h),0));Y=Vector((-math.sin(h),math.cos(h),0));pivot=Vector(tuple(float(q[k]) for k in ('x_m','y_m','z_m')))+Y*47
  # Source V5 Era building has active storefronts along its negative local Y facade.
  for j in range(16):
   pos=pivot+X*(-44+j*5.7)+Y*(-15.2)+Vector((0,0,3.55))
@@ -54,7 +56,12 @@ elif a.map=='zgc':
  for j in range(16):
   o=light('Shop','AREA',(286+j*5.7,26.3,3.38),(1,.77,.51));o.data.shape='RECTANGLE';o.data.size=3.5;o.data.size_y=1.3;lights.append((o,150.))
 elif a.map=='sanya':
- route=list(csv.DictReader((Path(__file__).resolve().parent/'Sanya/route/sanya.csv').open()));org=Vector(tuple(float(route[2500][k]) for k in ('x_m','y_m','z_m')))
+ # Exact additional 12 km authored scene lamps, only camera-local preview.
+ for o in list(bpy.data.objects):
+  if o.type=='LIGHT' and o.name.startswith('SY_V5_StreetLamp'):
+   if (o.location-cam.location).length<300:lights.append((o,1350.))
+   else:o.data.energy=0
+ route=list(csv.DictReader((a.route_csv or Path(__file__).resolve().parent/'Sanya/route/sanya.csv').open()));org=Vector(tuple(float(route[2500][k]) for k in ('x_m','y_m','z_m')))
  # Exact authored lamp positions, not a generic screen effect. Camera-local preview.
  for i in range(2515,4268,46):
   q=route[i];pos=Vector(tuple(float(q[k]) for k in ('x_m','y_m','z_m')))-org

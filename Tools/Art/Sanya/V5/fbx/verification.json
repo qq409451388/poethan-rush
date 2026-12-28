@@ -1,0 +1,325 @@
+[
+  {
+    "asset": "SY_V5_BayApartments",
+    "triangles": 24216,
+    "objects": 9,
+    "bounds_error_m": 1.9073486328125e-06,
+    "sha256": "7a681aac36b5e548d3772a916a5fadbc0609ac79032caecb16ba98a111331c3c",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_0_2500",
+    "triangles": 70200,
+    "objects": 6,
+    "bounds_error_m": 0.0001220703125,
+    "sha256": "0d3c37951dd43bd833415542e5e6ba6f1fb3b3f3bc444f63fd1cf46e8d56336e",
+    "materials": [
+      "SY_DrySand_CC0",
+      "SY_Foam",
+      "SY_LushGround_CC0",
+      "SY_Sea",
+      "SY_WetSand_CC0"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part00",
+    "triangles": 23160,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "aea83a19c22102122e3de476859b620436ffa78d64f3d9ce558f07c24460483d",
+    "materials": [
+      "SY_DrySand_CC0"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part01",
+    "triangles": 15440,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "79609e085d9345894a5481e600cb2bcf9cdad677edb0a057e55dd1dc63497f29",
+    "materials": [
+      "SY_WetSand_CC0"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part02",
+    "triangles": 23160,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "30e3920a497d35abc6000b666f3d61f4cec1821c4af9a1a86eb71f553aeed42e",
+    "materials": [
+      "SY_DrySand_CC0"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part03",
+    "triangles": 38600,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "6959b0db4dfd62047c814af7950d7685f8fe019611b184a80a2cd789711ba5e4",
+    "materials": [
+      "SY_LushGround_CC0"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part04",
+    "triangles": 100360,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "84504da02e426826d858c567d8b5fb7afb6b5bf2e0f7d7d6d8c15e5c826ce541",
+    "materials": [
+      "SY_Sea"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Coast_4280_12000_Part05",
+    "triangles": 16016,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "853126434e31257a5b5d271f2a5c26a27c926dcbd34ad3aca5ce000a0c5760e9",
+    "materials": [
+      "SY_Foam"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_CoastalFurniture",
+    "triangles": 40848,
+    "objects": 4,
+    "bounds_error_m": 0.00048828125,
+    "sha256": "019cd826488a60ecc99423eda55751e3eefe2f346112de626377865f6a8be40c",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_WeatheredWood"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_CoastalShelters",
+    "triangles": 8928,
+    "objects": 4,
+    "bounds_error_m": 0.000457763671875,
+    "sha256": "10392e41822eff2ef39190600f9c3630e064190288020764a68ca87a55ef3cd6",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_Shell",
+      "SY_WeatheredWood"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_DistantSea",
+    "triangles": 2,
+    "objects": 1,
+    "bounds_error_m": 0.0009765625,
+    "sha256": "294510873427c9d2fb95ced5fc4be96de9275959babc2262eb955e466785a07e",
+    "materials": [
+      "SY_Sea"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_GardenHotel_A",
+    "triangles": 16188,
+    "objects": 10,
+    "bounds_error_m": 1.9073486328125e-06,
+    "sha256": "3044132a713d132fd15f80126c612ee6e335af2ee8dba76e3cf81ca534a0f02e",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_LocalPlanterEdges",
+    "triangles": 456,
+    "objects": 1,
+    "bounds_error_m": 6.866455078125e-05,
+    "sha256": "75ba68ee55381835ed321b0dbf26cd8a08f218afb321e8a189c0614745b0390a",
+    "materials": [
+      "SY_V4_StoneEdge"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_MarinaApartment",
+    "triangles": 25788,
+    "objects": 9,
+    "bounds_error_m": 1.9073486328125e-06,
+    "sha256": "f00d35d8ccef0b7c3fc4f71171b47223e99785d5ffef2f55118838beadc8d999",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_OffshoreRidge_Study",
+    "triangles": 40960,
+    "objects": 1,
+    "bounds_error_m": 0.000396728515625,
+    "sha256": "b9f8c270c8f99de354136a2a889d00aa60d0b14b8a51e85973a41a58956c426a",
+    "materials": [
+      "SY_V5b_RidgeRockGrass"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_ParkResort",
+    "triangles": 14028,
+    "objects": 10,
+    "bounds_error_m": 3.814697265625e-06,
+    "sha256": "8b37cca3b31acad165014113750607afe5409ceac15720bb8302d0b29afed9fd",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_ResortFinish",
+    "triangles": 20460,
+    "objects": 10,
+    "bounds_error_m": 3.814697265625e-06,
+    "sha256": "593ddb1aa08e2712ca1123d82c9027c68b87bc2c1791e5f37bf5c4e711e0b2ab",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Road_0_2500",
+    "triangles": 58580,
+    "objects": 8,
+    "bounds_error_m": 0.0001068115234375,
+    "sha256": "fea1007b6328f12bafe431affc2e7a424863256c36777ac5364623da5ddda44c",
+    "materials": [
+      "SY_Asphalt_CC0",
+      "SY_GraniteCurb",
+      "SY_PromenadePavers",
+      "SY_WhitePaint",
+      "SY_YellowPaint"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_Road_4280_12000",
+    "triangles": 180860,
+    "objects": 8,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "5ec70247024521e53effd881bf2e71474cbf13c82fdb9a9d8a1b0f86bd61129e",
+    "materials": [
+      "SY_Asphalt_CC0",
+      "SY_GraniteCurb",
+      "SY_PromenadePavers",
+      "SY_WhitePaint",
+      "SY_YellowPaint"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5_SeaviewTerraces",
+    "triangles": 21132,
+    "objects": 10,
+    "bounds_error_m": 1.9073486328125e-06,
+    "sha256": "3241f9a984f3c08993c15f95005d04ed876313eea8dd27fafcbad25e13ca9677",
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_DarkMetal",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V5b_HeroGardenBeds",
+    "triangles": 2184,
+    "objects": 2,
+    "bounds_error_m": 1.52587890625e-05,
+    "sha256": "e05a026ee3b833174c91a39d14b4d9f88eb696583279fadd9f27f34d8aa6beb2",
+    "materials": [
+      "SY_LushGround_CC0",
+      "SY_V4_StoneEdge"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

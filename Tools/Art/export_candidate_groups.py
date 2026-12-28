@@ -95,7 +95,7 @@ if MODE=='zgc7':
  (O/'terrain_tile_layout.json').write_text(json.dumps(dict(nx=nx,ny=ny,spacing_m=4,quads=(nx-1)*(ny-1),tiles=tiles,shared_boundary='same exact original float vertex coordinate, identical UV/exposure and TerrainMix'),indent=2)+'\n')
  groups=[c for c in bpy.data.collections if c.name.startswith('V7_') and c.name!='V7_GradeAwareTerrain' and len([o for o in c.objects if o.type=='MESH'])>0]
 elif MODE=='sanya5':
- groups=[c for c in bpy.data.collections if c.name.startswith('SY_V5_') and not c.name.startswith('SY_V5_PalmPrototype') and len([o for o in c.objects if o.type=='MESH'])>0]
+ groups=[c for c in bpy.data.collections if c.name.startswith(('SY_V5_','SY_V5b_')) and not c.name.startswith('SY_V5_PalmPrototype') and len([o for o in c.objects if o.type=='MESH'])>0]
 else:
  groups=[c for c in bpy.data.collections if c.name.startswith('RUSH_V7_') and len([o for o in c.objects if o.type=='MESH'])>0]
 for c in sorted(groups,key=lambda c:c.name):
