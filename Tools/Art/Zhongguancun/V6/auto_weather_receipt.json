@@ -56,5 +56,64 @@
     "samples": 24,
     "storm_hdri": false,
     "status": "actual Blender offline; no UE"
+  },
+  {
+    "state": {
+      "hour": 11.5,
+      "sun_direction": [
+        0.12854320606946854,
+        -0.4945844071411,
+        0.859571351538817
+      ],
+      "elevation_rad": 1.0344302632330802,
+      "azimuth_rad": 2.8873169042531726,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 0.0,
+      "snow": 1.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.5376999999999998,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "zgc_11.50_snow.png",
+    "sha256": "b0461cd4f57647dbbc47612cebee797089479523e38d5af80df4a1fcf13fc6b7",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 24,
+    "storm_hdri": false,
+    "status": "actual Blender offline; no UE"
+  },
+  {
+    "state": {
+      "hour": 11.5,
+      "sun_direction": [
+        0.12854320606946854,
+        -0.4945844071411,
+        0.859571351538817
+      ],
+      "elevation_rad": 1.0344302632330802,
+      "azimuth_rad": 2.8873169042531726,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 0.0,
+      "snow": 1.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.5376999999999998,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "zgc_11.50_snow.png",
+    "sha256": "4a327bb2ccc4d7446a86ace134101843c7a8cf362e1e00ccfd14250cefec1866",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 28,
+    "storm_hdri": true,
+    "plowed_snow": true,
+    "status": "actual Blender offline; no UE"
   }
 ]

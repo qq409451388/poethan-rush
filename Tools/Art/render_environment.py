@@ -8,7 +8,7 @@ from mathutils import Vector
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from environment_state import state
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--map',choices=['zgc','miaofeng','sanya'],required=True);p.add_argument('--hours',required=True)
-p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5);p.add_argument('--storm-hdri',action='store_true',help='Opt-in CC0 packed overcast sky for rain, only if source exists')
+p.add_argument('--weather',choices=['clear','rain','snow'],default='clear');p.add_argument('--intensity',type=float,default=1.0);p.add_argument('--camera');p.add_argument('--output',type=Path,required=True);p.add_argument('--samples',type=int,default=48);p.add_argument('--width',type=int,default=1280);p.add_argument('--threads',type=int,default=5);p.add_argument('--storm-hdri',action='store_true',help='Opt-in CC0 packed overcast sky for rain or snow, only if source exists');p.add_argument('--plowed-snow',action='store_true',help='V6 exact route UV mask retaining clear road centre; visual only')
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:]);a.output.mkdir(parents=True,exist_ok=True);s=bpy.context.scene
 cams=dict(zgc='V4_Haidian_Drive',miaofeng='MF_Drive_CutBank',sanya='SY_Drive_Beach');cam=bpy.data.objects[a.camera or cams[a.map]];s.camera=cam
 s.render.resolution_x=a.width;s.render.resolution_y=round(a.width*9/16);s.render.resolution_percentage=100;s.cycles.samples=a.samples;s.cycles.use_denoising=False;s.render.threads_mode='FIXED';s.render.threads=a.threads
@@ -18,6 +18,22 @@ def light(name,kind,loc=(0,0,0),color=(1,1,1),energy=0):
  d=bpy.data.lights.new('AUTO_Environment_'+name,kind);d.energy=energy;d.color=color
  o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=loc;return o
 zgc_route=a.map=='zgc' and cam.name.startswith('V6_')
+# Exact route mesh authored UV0.x is lateral metres / 2. Use a material-local
+# plowing mask: compacted center snow, accumulated edges. No physics/collision effect.
+if a.plowed_snow:
+ assert zgc_route and a.weather=='snow','plowed mask supports exact V6 route UV only'
+ roadway=next(o for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('ZGC_Road_Surface'))
+ assert roadway.data.uv_layers and roadway.data.uv_layers.active
+ mat=roadway.data.materials[0];assert mat.name.startswith('Asphalt') and mat.use_nodes
+ mat=mat.copy();mat.name='V6_Plowed_Asphalt';roadway.data.materials[0]=mat
+ n=mat.node_tree.nodes;l=mat.node_tree.links;val=n.get('SnowAmount');assert val
+ links=[(lk.to_socket) for lk in val.outputs[0].links];assert links
+ uv=n.new('ShaderNodeUVMap');uv.uv_map=roadway.data.uv_layers.active.name
+ sep=n.new('ShaderNodeSeparateXYZ');l.new(uv.outputs[0],sep.inputs[0])
+ ab=n.new('ShaderNodeMath');ab.operation='ABSOLUTE';l.new(sep.outputs['X'],ab.inputs[0])
+ mask=n.new('ShaderNodeMapRange');mask.clamp=True;mask.interpolation_type='SMOOTHERSTEP';mask.inputs['From Min'].default_value=3.1;mask.inputs['From Max'].default_value=4.5;mask.inputs['To Min'].default_value=.12;mask.inputs['To Max'].default_value=.94;l.new(ab.outputs[0],mask.inputs['Value'])
+ mix=n.new('ShaderNodeMath');mix.operation='MULTIPLY';l.new(val.outputs[0],mix.inputs[0]);l.new(mask.outputs[0],mix.inputs[1])
+ for dest in links:l.new(mix.outputs[0],dest)
 sun=bpy.data.objects.get('V6_Sun' if zgc_route else dict(zgc='Sun',miaofeng='MF_Sun',sanya='SY_Sun')[a.map])
 if sun is None:sun=light('Sun','SUN')
 moon=light('Moon','SUN',color=(.46,.61,1.));moon.rotation_euler=(-Vector((-.5,.35,.79))).to_track_quat('-Z','Y').to_euler()
@@ -62,7 +78,7 @@ blend=n.new('ShaderNodeMixShader');l.new(nightbg.outputs[0],blend.inputs[1]);l.n
 out=n.new('ShaderNodeOutputWorld');l.new(blend.outputs[0],out.inputs[0])
 # Opt-in storm world uses locked CC0 pure-sky image only (no city backdrop).
 storm=None
-if a.storm_hdri and a.weather=='rain':
+if a.storm_hdri and a.weather in ('rain','snow'):
  im=next((im for im in bpy.data.images if 'kloofendal_overcast_puresky' in im.name),None)
  assert im and im.packed_file,'locked packed overcast sky missing'
  tex=n.new('ShaderNodeTexEnvironment');tex.image=im
@@ -110,6 +126,6 @@ for hour in map(float,a.hours.split(',')):
  s.view_settings.exposure=(-.25 if storm else .15)+.35*(1-day)-.08*cloud
  particles=precip(a.weather,min(1,max(0,a.intensity)))
  f=a.output/f'{a.map}_{st["hour"]:05.2f}_{a.weather}.png';s.render.filepath=str(f);bpy.ops.render.render(write_still=True)
- receipt.append(dict(state=st,image=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),pixels=[s.render.resolution_x,s.render.resolution_y],samples=a.samples,storm_hdri=bool(storm),status='actual Blender offline; no UE'))
+ receipt.append(dict(state=st,image=f.name,sha256=hashlib.sha256(f.read_bytes()).hexdigest(),pixels=[s.render.resolution_x,s.render.resolution_y],samples=a.samples,storm_hdri=bool(storm),plowed_snow=a.plowed_snow,status='actual Blender offline; no UE'))
  if particles:bpy.data.objects.remove(particles,do_unlink=True)
 (a.output/'auto_environment_receipt.json').write_text(json.dumps(receipt,indent=2))
