@@ -1,0 +1,8 @@
+{
+  "objects": 9,
+  "triangles": 166264,
+  "road_width_error_m": 2.4158453015843406e-13,
+  "all_upward_nonzero_faces": true,
+  "game_collision": false,
+  "notes": "Independent road ribbon candidate, no landscape/buildings/bridge structures, no UE integration"
+}

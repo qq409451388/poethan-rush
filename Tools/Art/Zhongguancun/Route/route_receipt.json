@@ -1,0 +1,53 @@
+{
+  "length_m": 8600,
+  "sample_spacing_m": 1,
+  "sample_count": 8601,
+  "min_chord_m": 0.9999494006034798,
+  "max_chord_m": 1.0000000000008602,
+  "minimum_radius_m": 32.15003003263139,
+  "closest_nonlocal_sample_distance_m": 74.74209541264503,
+  "nearby_stations_m": [
+    348,
+    8600
+  ],
+  "sections": [
+    [
+      "Danling/start",
+      0
+    ],
+    [
+      "Zhongguancun S",
+      1136
+    ],
+    [
+      "PekingU East",
+      1997
+    ],
+    [
+      "Tsinghua West",
+      2733
+    ],
+    [
+      "Yiheyuan",
+      4012
+    ],
+    [
+      "Wanquanhe interchange",
+      5508
+    ],
+    [
+      "Haidian South / Era",
+      8095
+    ],
+    [
+      "Haidian Middle / finish",
+      8600
+    ]
+  ],
+  "width_m": 18,
+  "maximum_absolute_grade": 0.04417793701717354,
+  "nearest_search_cells": 5,
+  "nearest_cell_size_m": 50,
+  "max_curvature": 0.031104170011195253,
+  "status": "geometry study; not engine integrated; curvature continuity and roadside offsets need further engineering"
+}
