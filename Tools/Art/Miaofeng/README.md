@@ -37,3 +37,5 @@ blender -b "$PWD/outputs/miaofeng-study/Miaofeng_800_1900_Study.blend" -t 8 -P T
     blender -b <本地重生成的Miaofeng_800_1900_Study.blend> -P Tools/Art/Miaofeng/reassemble_locked.py -- <仓库Tools/Art/Miaofeng绝对路径> <新的本地输出目录>
  
 此步骤验证实际几何/UV/Exposure/材质槽、引用组和布置CSV，不冒充 Unreal 导入。之后使用 render_miaofeng.py 对锁定场景进行实际渲染，而非只验证参数。
+
+03:17 已完成锁定 V3 的全部 7 张实际离屏图并查看：三个驾驶视角、鸟瞰、雨、雪、改良双头灯夜图。夜图实际路面/近侧护栏和反光提示可读，远景仍很暗；雨图降低了粒子粗度，雪粒更小、覆盖方向有区分。依然不能作为 UE 实机或 AAA 视觉验收，村落黑色路肩接缝/大面积裸坡等未通过。对应真实截图摘要位于 locked_preview_receipt.json。

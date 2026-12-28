@@ -1,0 +1,44 @@
+[
+  {
+    "file": "01_cutbank_day.png",
+    "sha256": "76334384076391210ca97dcc93592d47768edb0b1bf5ddfb3b76885416bdd578",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "02_village_day.png",
+    "sha256": "b548927aca916b8a432ab7df3d295976914251bd2a055f87bce6e980917be59a",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "03_valley_day.png",
+    "sha256": "15fef49b0f40f0501441801c707a97806de252ea8d7446c91258deb9106aefaa",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "04_aerial_day.png",
+    "sha256": "1b008ede18e35a282baccad693f4a99e59bfb6db582d35e3b16e5e4e4a9033a9",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "05_cutbank_rain.png",
+    "sha256": "66cef75a74307b0dc0a1f32f435e906c03166f37717f62a135094dcfb06b6bf3",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "06_cutbank_snow.png",
+    "sha256": "d186f47a454d1321d94bb2530ea9e447d98ea592d35b66bf696c62cd4f8ae868",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "08_cutbank_night_headlamp.png",
+    "sha256": "949d1602caf872c065d033942d0c53f2d41e389832b7d5115681859f93d53373",
+    "capture": "Actual Blender offline; exact committed FBX/CSV reconstruction; not UE",
+    "reviewed": true
+  }
+]
