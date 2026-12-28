@@ -1,0 +1,86 @@
+[
+  {
+    "state": {
+      "hour": 5.5,
+      "sun_direction": [
+        0.9763825861650423,
+        0.21564820173032695,
+        0.013149088338735557
+      ],
+      "elevation_rad": 0.013149467277880664,
+      "azimuth_rad": 1.3534216305158737,
+      "daylight": 0.3636648481542208,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 0.756319552635718,
+      "sun_energy": 0.06646704651951871,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.05727016366612012
+    },
+    "image": "zgc_05.50_clear.png",
+    "sha256": "6eff665ad1f384e75b5df14fc579833deeec4795e1feb04b50c524ac0b1c78dc",
+    "pixels": [
+      768,
+      432
+    ],
+    "samples": 24,
+    "status": "actual Blender offline; no UE"
+  },
+  {
+    "state": {
+      "hour": 14.25,
+      "sun_direction": [
+        -0.5471298728205033,
+        -0.39331651957947517,
+        0.7388849827228241
+      ],
+      "elevation_rad": 0.8314141117705193,
+      "azimuth_rad": -2.1940763043343803,
+      "daylight": 1.0,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 0.0,
+      "sun_energy": 2.83,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.0
+    },
+    "image": "zgc_14.25_clear.png",
+    "sha256": "4193de0fa517aa8c1735e54637391024823c7fb6c857bdccb3cabe762281b465",
+    "pixels": [
+      768,
+      432
+    ],
+    "samples": 24,
+    "status": "actual Blender offline; no UE"
+  },
+  {
+    "state": {
+      "hour": 19.75,
+      "sun_direction": [
+        -0.8832472293267056,
+        0.4130007908125577,
+        -0.22204656870778183
+      ],
+      "elevation_rad": -0.22391293781719449,
+      "azimuth_rad": -1.1334082331414101,
+      "daylight": 0.0,
+      "cloud": 0.0,
+      "rain": 0.0,
+      "snow": 0.0,
+      "lamps": 1.0,
+      "sun_energy": 0.0,
+      "ambient_gain": 0.38,
+      "moon_energy": 0.09
+    },
+    "image": "zgc_19.75_clear.png",
+    "sha256": "53f3f70b54e7635d523e6d126288dbc3d69d1eb7b126bfdd8853c5b7f558f410",
+    "pixels": [
+      768,
+      432
+    ],
+    "samples": 24,
+    "status": "actual Blender offline; no UE"
+  }
+]

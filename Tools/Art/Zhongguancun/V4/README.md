@@ -37,3 +37,14 @@
 - 8 套现有无引擎 C++ 回归通过；V5 静态 preflight/lot 生成/opt-in fallback 检查通过，不能代替 UE 5.9 编译和实机渲染。
  
 参考： [时代网络大厦公开楼宇图片](https://www.jinglou8.com/bjxzl/?74.html)，[远中悦来公开街景](https://www.xzlsd.com/office_detail/471.html)，[人大高礼研究院微软大厦公开照片](https://gaoli.ruc.edu.cn/glxw/index.htm)，[Poly Haven CC0 许可](https://polyhaven.com/en/license)；UE graph 学习自项目既有 ArtSource/Zhongjie/material_library.py 与 climate.py（不复用被退出赛道布局）。
+ 
+## 四态天气真实离屏检查（02:50）
+ 
+同一驾驶相机的白天、雨、雪、夜四图均已实际渲染并逐图查看。雨天路面湿润与反射、雪条件下路肩和人行道积雪且车道中心保留可读标识、夜间真实路灯/店内/车头灯光及局部办公窗户发光已出现；但阴雨天空层次、雪遮蔽、夜间道路远处照明、真实建筑玻璃、CPU低采样噪点等仍不达标。该证据仅限 Blender 离屏；UE 中未实现/验证连续环境切换，也未改变驾驶物理。
+ 
+任意时刻离屏流水线：Tools/Art/render_environment.py + environment_state.py 对指定时间（可任意小数小时）、纬度近似、雨/雪强度连续求太阳、天光、月光和灯具强度，并控制可编辑模型 Wetness/SnowAmount 节点。实际连续数学检查覆盖 2 个纬度×4 个气候状态×1441 分钟样本；实际渲染 05:30 / 14:15 / 19:45 三个任意时刻中关村帧均已查看，日出、日间、夜间环境及真实灯光响应可见。低采样 768×432 有明显噪声，三张样本证明离屏任意时刻参数化，不代替连续动画或 UE 实机。可复现：
+ 
+    blender -b <Zhongguancun_WeatherReady.blend> -P Tools/Art/render_environment.py -- --map zgc --hours 5.5,14.25,19.75 --weather clear --output <本地目录> --samples 24 --width 768 --threads 3
+    python3 Tests/environment_preview_check.py
+ 
+该工具也提供妙峰山/三亚的地图相机与天气节点入口；中关村三时态已实际运行，另两地图的任意时刻工具仍需真实渲染验证。各地图原先独立四态工具证据保持原样。

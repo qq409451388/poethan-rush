@@ -24,3 +24,11 @@ blender -b "$PWD/outputs/sanya-study/Sanya_2500_4280_Study.blend" -t 5 -P Tools/
 - 实际同机位雨、虚构雪、暮、夜图已生成并查看。雨天路面有湿面反射，但雨滴存在感低；雪覆盖偏均匀；暮色仍过亮且色温不足；夜景首次过暗且路灯未真实照明，故不通过天气美术验收。
 
 - 夜间第二次实际渲染已将路灯与真实几何位置对齐，22 处预览路灯点及前灯的真实光斑可见，路面可读性有提升；建筑窗户、海岸氛围、灯头自身发光与间隔照明仍需优化。该夜景只证明局部离屏方案，不是全图实时灯光。
+
+## 锁定模型编辑场景恢复（02:44）
+ 
+原生成器重新生成的 geometry_receipt 数值一致。为保证最终编辑场景确实来自已提交的21组FBX而非不透明的重生成，使用 Miaofeng/reassemble_locked.py 对三亚同样逐组检验 SHA256、重导和 shader 重绑定；精确 6 原型/297 椰树布置条目（原CSV），见 locked_reassembly_receipt.json。
+ 
+    blender -b <本地重生成的Sanya_2500_4280_Study.blend> -P Tools/Art/Miaofeng/reassemble_locked.py -- <仓库Tools/Art/Sanya绝对路径> <新的本地输出目录>
+ 
+天空、真实纹理以及原始灯光/相机由生成器场景提供；FBX与布置CSV是几何权威。仍然未达到全图和 UE 视觉验收。

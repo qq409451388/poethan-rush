@@ -1,0 +1,139 @@
+{
+  "source": "Sanya",
+  "fbx_groups": 21,
+  "fbx": [
+    {
+      "file": "fbx/SY_Road.fbx",
+      "sha256": "e486ccf882c7dcb7876e8588b1c3b28c65f7f7d95094a93df3ba55bbc0825dec",
+      "objects": 5,
+      "triangles": 27460
+    },
+    {
+      "file": "fbx/SY_LandBeach.fbx",
+      "sha256": "a668bfd92a62ea445b8019b89258410e655ed69d991144cd3de007c5d45d4f53",
+      "objects": 7,
+      "triangles": 37380
+    },
+    {
+      "file": "fbx/SY_WaterSurf.fbx",
+      "sha256": "240dcffe896406bf4c363652253ce63f050fee891e17d8a258b27430373421b6",
+      "objects": 3,
+      "triangles": 28620
+    },
+    {
+      "file": "fbx/SY_Promenade.fbx",
+      "sha256": "f647c8c81e8455e94c0734acb1ebbefe71de6b0f1b69c1f83c28d0a6c938182b",
+      "objects": 12,
+      "triangles": 42095
+    },
+    {
+      "file": "fbx/SY_ResortHero_00.fbx",
+      "sha256": "f8722aa82d84e89e9c0168d3c718468787c8642183e440298e2377ea29581b21",
+      "objects": 8,
+      "triangles": 12348
+    },
+    {
+      "file": "fbx/SY_ResortHero_01.fbx",
+      "sha256": "0109e77d4eb32f4f8dd8c75fc57916da1ef7b3db5d92c44131f4b56bb018898e",
+      "objects": 8,
+      "triangles": 14604
+    },
+    {
+      "file": "fbx/SY_ResortHero_02.fbx",
+      "sha256": "6765c0c319c7a11b2b3a356cc5b1f0c8031734987cfdadcefdbea9dc1aceeb20",
+      "objects": 8,
+      "triangles": 15840
+    },
+    {
+      "file": "fbx/SY_ResortHero_03.fbx",
+      "sha256": "9fd66f58c6e186224adbe0c15615a39080c976bae3c6e158ec841605ddd0bf8d",
+      "objects": 8,
+      "triangles": 9552
+    },
+    {
+      "file": "fbx/SY_ResortHero_04.fbx",
+      "sha256": "a780bc490551210b5d49119279cdcd333def0590e59d3cc9e0c59eb6ddc0cdde",
+      "objects": 8,
+      "triangles": 2204
+    },
+    {
+      "file": "fbx/SY_ResortHero_05.fbx",
+      "sha256": "cb7983e1237431fd185cd84eccb6a756039c2801cfca9f7957a12791aa133436",
+      "objects": 8,
+      "triangles": 740
+    },
+    {
+      "file": "fbx/SY_ResortHero_06.fbx",
+      "sha256": "54933187246098e952edea9e052607370d83167604b5291c87abfd0e12cb67f7",
+      "objects": 8,
+      "triangles": 17460
+    },
+    {
+      "file": "fbx/SY_ResortHero_07.fbx",
+      "sha256": "550d80928f05fc70f2df0c79f4e3f524146dbe9dcf2340387c694638de3402a8",
+      "objects": 6,
+      "triangles": 14208
+    },
+    {
+      "file": "fbx/SY_Landmarks_00.fbx",
+      "sha256": "1a0015f325ebe4bcd61f1b53c12934b0cef1e391317d0355dc41e30758de1e56",
+      "objects": 8,
+      "triangles": 9824
+    },
+    {
+      "file": "fbx/SY_Landmarks_01.fbx",
+      "sha256": "a215a87cde3c513d78d611b3a0b52346c477da794fd6b8bd32e711f39270b1dc",
+      "objects": 6,
+      "triangles": 5824
+    },
+    {
+      "file": "fbx/SY_FarEnvironment.fbx",
+      "sha256": "0b6760d1030db467ef355047597ce396ad5a43d309c8b4fc8050a2dee7ec6086",
+      "objects": 16,
+      "triangles": 13876
+    },
+    {
+      "file": "fbx/SY_Palm_00.fbx",
+      "sha256": "8a2efe803ca3fec6671d8bdf55f6ace6af789d7acd1790b88ebd158948ef87f4",
+      "objects": 7,
+      "triangles": 13688
+    },
+    {
+      "file": "fbx/SY_Palm_01.fbx",
+      "sha256": "3603b7b36d4d236f32e097b253e42ac4a359f725c58e738c4109eb36c144c2f3",
+      "objects": 7,
+      "triangles": 15880
+    },
+    {
+      "file": "fbx/SY_Palm_02.fbx",
+      "sha256": "63e8543f57da7b7162cc44eddd4cd892c3c92c0d397f91c86156abf03270ba39",
+      "objects": 7,
+      "triangles": 13140
+    },
+    {
+      "file": "fbx/SY_Palm_03.fbx",
+      "sha256": "53805ce21258c8f18d9f640eede6650010dea753e0aa2acc722f85fa152add6e",
+      "objects": 7,
+      "triangles": 14182
+    },
+    {
+      "file": "fbx/SY_Palm_04.fbx",
+      "sha256": "15f16b684cdda8e49127afb357e72f3d68a55b41c2082fe66e0f65250d0b4387",
+      "objects": 7,
+      "triangles": 14182
+    },
+    {
+      "file": "fbx/SY_Palm_05.fbx",
+      "sha256": "ef682877d7a46267ee972950f5fbe45924addf9dd08087910b6c5d6b14ba70e5",
+      "objects": 7,
+      "triangles": 15296
+    }
+  ],
+  "placement_csv": "palm_placements.csv",
+  "placement_sha256": "8fb1e94646b8f9e7a7cc50746cc84b11774026c2aaa1db7b023b50f2c04bd3af",
+  "placement_count": 297,
+  "prototype_count": 6,
+  "instanced_mesh_objects": 2079,
+  "geometry_source": "exact committed FBX + placement CSV; shader graphs from regenerated source",
+  "status": "editor reconstruction; actual UE validation not performed"
+}

@@ -138,5 +138,40 @@
     "sha256": "5e77e46c7c7e2563f5ca3b21bb0ca249e49216c9f8a91a0a0b8c3b5705d1f72e",
     "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
     "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_V5_EraFront.png",
+    "sha256": "13149d4bdda5a3f11775dbb633e6764542ab7f7f3274c62377fee4700c962cb2",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "weather_01_day.png",
+    "sha256": "684f2d473763984f23a3eaa8328ceba4397435df35df6a40d9139b6c26c58962",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline not UE",
+    "samples": 48
+  },
+  {
+    "stage": "v5b",
+    "file": "weather_02_rain.png",
+    "sha256": "a4812857886c82dfc7c8a33c7381d7ac11b6bbe2e11ac07c5a4ad53478703f3e",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline not UE",
+    "samples": 48
+  },
+  {
+    "stage": "v5b",
+    "file": "weather_03_snow.png",
+    "sha256": "3f1c69b7d1c6d2c63fb1e16e4a035c16b08e0c86e4c8d493d7b53d4a7ed2a392",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline not UE",
+    "samples": 48
+  },
+  {
+    "stage": "v5b",
+    "file": "weather_04_night.png",
+    "sha256": "badc092bb68c7f2308f8b1de4ff142bc722899a1e33074ccdca06d0070b809f2",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline not UE",
+    "samples": 48
   }
 ]

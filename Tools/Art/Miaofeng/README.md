@@ -29,3 +29,11 @@ blender -b "$PWD/outputs/miaofeng-study/Miaofeng_800_1900_Study.blend" -t 8 -P T
 - 参考：[北京旅游网妙峰山盘山公路](https://www.visitbeijing.com.cn/article/47QlOAgXRYn)、[门头沟政府骑行路线](https://www.bjmtg.gov.cn/mtg11J205/bmdt52/202409/8bfb3565e5dd4393af8d5b5b132d7f0d.shtml)、[北京日报景区道路照片](https://xinwen.bjd.com.cn/content/s662dbb6ae4b0181b998bcb52.html)。
 
 - 雪景实际渲染覆盖山坡和树冠，路面中心仍可辨认，但近景雪粒过大；夜景实际渲染过暗、头灯照明范围不够，均不通过视觉验收。后续应修正真实渲染而不是仅检查参数开关。
+ 
+## 可重复组装锁定资产（02:42）
+ 
+重新从生成器构建曾出现 10,504 而非已提交的 10,450 植被布置条目；不把重生成结果冒充原版。现以已提交 41 组实际 FBX 的 SHA256 和 vegetation_placements.csv 为权威，逐组重导并重新绑定原 Blender shader，按原 CSV 精确重装 12 个树原型及 10,450 布置项。成功生成可编辑锁定场景，证据 locked_reassembly_receipt.json。旧生成器仍可用于派生新资产；锁定版本复原使用：
+ 
+    blender -b <本地重生成的Miaofeng_800_1900_Study.blend> -P Tools/Art/Miaofeng/reassemble_locked.py -- <仓库Tools/Art/Miaofeng绝对路径> <新的本地输出目录>
+ 
+此步骤验证实际几何/UV/Exposure/材质槽、引用组和布置CSV，不冒充 Unreal 导入。之后使用 render_miaofeng.py 对锁定场景进行实际渲染，而非只验证参数。
