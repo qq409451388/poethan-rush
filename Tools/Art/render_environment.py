@@ -17,7 +17,7 @@ for o in list(bpy.data.objects):
 def light(name,kind,loc=(0,0,0),color=(1,1,1),energy=0):
  d=bpy.data.lights.new('AUTO_Environment_'+name,kind);d.energy=energy;d.color=color
  o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.location=loc;return o
-zgc_route=a.map=='zgc' and cam.name.startswith(('V6_','V7_'))
+zgc_route=a.map=='zgc' and cam.name.startswith(('V6_','V7_','V8_'))
 # Exact route mesh authored UV0.x is lateral metres / 2. Use a material-local
 # plowing mask: compacted center snow, accumulated edges. No physics/collision effect.
 if a.plowed_snow:
@@ -41,8 +41,8 @@ lights=[]
 if zgc_route:
  # V6 exact authored route lights (no old straight-block light coordinates).
  for o in list(bpy.data.objects):
-  if o.type=='LIGHT' and o.name.startswith(('V6_StreetLamp','V7_StreetLamp')):
-   if (o.location-cam.location).length<300:lights.append((o,1350.))
+  if o.type=='LIGHT' and o.name.startswith(('V6_StreetLamp','V7_StreetLamp','V8_LobbyArea','V8_EraEntryFill')):
+   if (o.location-cam.location).length<300:lights.append((o,180. if o.name.startswith(('V8_LobbyArea','V8_EraEntryFill')) else 1350.))
    else:o.data.energy=0
  route=list(csv.DictReader((a.route_csv or Path(__file__).resolve().parent/'Zhongguancun/Route/route.csv').open()));q=route[8095];h=float(q['heading_rad']);X=Vector((math.cos(h),math.sin(h),0));Y=Vector((-math.sin(h),math.cos(h),0));pivot=Vector(tuple(float(q[k]) for k in ('x_m','y_m','z_m')))+Y*47
  # Source V5 Era building has active storefronts along its negative local Y facade.
@@ -125,7 +125,7 @@ for hour in map(float,a.hours.split(',')):
  moon.data.energy=st['moon_energy']
  if reflection:reflection.inputs['Strength'].default_value=.9*day*(1-.55*cloud)+.018*(1-day)
  for light0,power in lights:light0.data.energy=power*st['lamps']
- for mat,power in [('Office_Lit',1.8),('V6_WarmOffice',1.8),('Lamp_Diffuser',4.0),('V4_TrafficRed',.9)]:
+ for mat,power in [('Office_Lit',1.8),('V6_WarmOffice',1.8),('Lamp_Diffuser',4.0),('V4_TrafficRed',.9),('V8_LobbyLight',2.2)]:
   m=bpy.data.materials.get(mat)
   if m and m.use_nodes:
    node=m.node_tree.nodes.get('Principled BSDF')

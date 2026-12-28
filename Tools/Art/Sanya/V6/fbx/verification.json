@@ -1,0 +1,43 @@
+[
+  {
+    "asset": "SY_V6_BeachPergolas",
+    "triangles": 3276,
+    "objects": 4,
+    "bounds_error_m": 7.62939453125e-06,
+    "sha256": "9df70ab3b483909116edf0a7cd51e5a17561c3f6ff46f03b4703fcc8e6715d08",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal",
+      "SY_V4_StoneEdge",
+      "SY_WeatheredWood"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V6_PromenadeRopeRail",
+    "triangles": 17248,
+    "objects": 2,
+    "bounds_error_m": 7.62939453125e-06,
+    "sha256": "a297ea53719f13f5dbc4c668105d6067b0d6e0355501991c9ba543fe7786b268",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_WeatheredWood"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V6_TropicalGardenBeds",
+    "triangles": 7938,
+    "objects": 2,
+    "bounds_error_m": 1.52587890625e-05,
+    "sha256": "d0264a00d35144ea70f455674c5c5c3dbe6b88580f24dac632f77b3bfe211ec5",
+    "materials": [
+      "SY_V4_StoneEdge",
+      "SY_V6_Mulch"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

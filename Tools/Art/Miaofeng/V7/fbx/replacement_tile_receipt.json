@@ -1,0 +1,159 @@
+{
+  "tiles": [
+    {
+      "new": "MF_V7_Terrain_02_00",
+      "replaces": "MF_V6_Terrain_02_00",
+      "vertices": 16641,
+      "maximum_world_vertex_z_change_m": 0.0,
+      "actual_reimport_color_attributes": [
+        {
+          "name": "ForestCover",
+          "domain": "CORNER",
+          "min_red": 0.05951124057173729,
+          "max_red": 0.9559735059738159,
+          "nonzero_red": 65536
+        },
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 1257
+        },
+        {
+          "name": "Exposure",
+          "domain": "CORNER",
+          "min_red": 0.07227186113595963,
+          "max_red": 1.0,
+          "nonzero_red": 65536
+        }
+      ],
+      "forest_mask": [
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 1257
+        }
+      ]
+    },
+    {
+      "new": "MF_V7_Terrain_03_00",
+      "replaces": "MF_V6_Terrain_03_00",
+      "vertices": 16641,
+      "maximum_world_vertex_z_change_m": 0.0,
+      "actual_reimport_color_attributes": [
+        {
+          "name": "ForestCover",
+          "domain": "CORNER",
+          "min_red": 0.05951124057173729,
+          "max_red": 0.9559735059738159,
+          "nonzero_red": 65536
+        },
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 17999
+        },
+        {
+          "name": "Exposure",
+          "domain": "CORNER",
+          "min_red": 0.10461649298667908,
+          "max_red": 1.0,
+          "nonzero_red": 65536
+        }
+      ],
+      "forest_mask": [
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 17999
+        }
+      ]
+    },
+    {
+      "new": "MF_V7_Terrain_02_01",
+      "replaces": "MF_V6_Terrain_02_01",
+      "vertices": 16641,
+      "maximum_world_vertex_z_change_m": 0.0,
+      "actual_reimport_color_attributes": [
+        {
+          "name": "ForestCover",
+          "domain": "CORNER",
+          "min_red": 0.05951124057173729,
+          "max_red": 0.9559735059738159,
+          "nonzero_red": 65536
+        },
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 2537
+        },
+        {
+          "name": "Exposure",
+          "domain": "CORNER",
+          "min_red": 0.061246056109666824,
+          "max_red": 1.0,
+          "nonzero_red": 65536
+        }
+      ],
+      "forest_mask": [
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 2537
+        }
+      ]
+    },
+    {
+      "new": "MF_V7_Terrain_03_01",
+      "replaces": "MF_V6_Terrain_03_01",
+      "vertices": 16641,
+      "maximum_world_vertex_z_change_m": 0.0,
+      "actual_reimport_color_attributes": [
+        {
+          "name": "ForestCover",
+          "domain": "CORNER",
+          "min_red": 0.05951124057173729,
+          "max_red": 0.9559735059738159,
+          "nonzero_red": 65536
+        },
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 17823
+        },
+        {
+          "name": "Exposure",
+          "domain": "CORNER",
+          "min_red": 0.07227186113595963,
+          "max_red": 1.0,
+          "nonzero_red": 65536
+        }
+      ],
+      "forest_mask": [
+        {
+          "name": "MF_V7_ForestShade",
+          "domain": "CORNER",
+          "min_red": 0.0,
+          "max_red": 1.0,
+          "nonzero_red": 17823
+        }
+      ]
+    }
+  ],
+  "actual_shared_boundary_points": 513,
+  "maximum_vertical_seam_m": 0.0,
+  "status": "actual reimported source/replacement coordinate equality and retained color mask, not UE"
+}

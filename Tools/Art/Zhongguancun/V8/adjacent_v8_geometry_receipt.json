@@ -1,0 +1,118 @@
+[
+  {
+    "asset": "ZGC_HAIDIAN_HAIXING_V8_STUDY",
+    "source_asset": "ZGC_HAIDIAN_HAIXING_STUDY",
+    "original_bounds_m": [
+      [
+        -48.375,
+        -25.5,
+        0.0
+      ],
+      [
+        48.375,
+        25.5,
+        58.25838851928711
+      ]
+    ],
+    "refined_bounds_m": [
+      [
+        -48.375,
+        -25.5,
+        0.0
+      ],
+      [
+        48.375,
+        25.5,
+        58.25838851928711
+      ]
+    ],
+    "physically_opened_podium": [
+      {
+        "component_bounds_before": [
+          [
+            -47.67499923706055,
+            -18.674999237060547,
+            0.0
+          ],
+          [
+            47.67499923706055,
+            18.674999237060547,
+            14.199999809265137
+          ]
+        ],
+        "vertices_moved": [
+          5440,
+          5442,
+          5443,
+          5441
+        ],
+        "new_lower_height_m": 3.82
+      }
+    ],
+    "lower_glass_faces_rebound": 288,
+    "new_ground_interior_meshes": 15,
+    "actual_triangles": 144940,
+    "original_upper_storeys_silhouette_preserved": true,
+    "original_scenic_interiors_not_surveyed": true,
+    "recessed_upper_podium_panels": 144,
+    "recessed_glass_units": 144,
+    "moved_center_mullions": 144,
+    "recess_depth_m": 0.36
+  },
+  {
+    "asset": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY",
+    "source_asset": "ZGC_SUZHOU_CHANGYUAN_STUDY",
+    "original_bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "refined_bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "physically_opened_podium": [
+      {
+        "component_bounds_before": [
+          [
+            -42.29999923706055,
+            -19.799999237060547,
+            0.0
+          ],
+          [
+            42.29999923706055,
+            19.799999237060547,
+            10.0
+          ]
+        ],
+        "vertices_moved": [
+          16,
+          18,
+          19,
+          17
+        ],
+        "new_lower_height_m": 3.3
+      }
+    ],
+    "lower_glass_faces_rebound": 240,
+    "new_ground_interior_meshes": 15,
+    "actual_triangles": 79412,
+    "original_upper_storeys_silhouette_preserved": true,
+    "original_scenic_interiors_not_surveyed": true
+  }
+]

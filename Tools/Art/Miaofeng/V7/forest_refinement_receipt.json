@@ -1,0 +1,46 @@
+{
+  "scope": "real upper-forest localized V7 art candidate, route 2600\u20133370m; unchanged 9.6km road and terrain positions; non-surveyed",
+  "terrain_vertex_sha256": "22da326bd740be73cbc8fcd37a49b9a6dec100573e92d1dc81132a12c6431251",
+  "road_mesh_hashes": {
+    "MF_Road_11p6m": "c375eec4943ccf2272ed026aaccfb18b7b2e0db7ddbf1d6c2a60af69c01a7f2d",
+    "MF_V6_Road_0_800_Road_11p6m": "8d8091cf9caf273d9094c6682a2eb6c13c018a8e605cf832af05d7fee6e23723",
+    "MF_V6_Road_1900_9600_Road_11p6m": "f8536d5ba4a04ea8a3d8b913d6d67e71b49131533b84c604886587a7df5148ae"
+  },
+  "forest_canopy_tree_count": 4304,
+  "new_instances": 4753,
+  "source_models": [
+    "MF_V5_Broadleaf_A_LOD1",
+    "MF_V5_Broadleaf_A_LOD2",
+    "MF_V5_Broadleaf_A_LOD3",
+    "MF_V5_Broadleaf_B_LOD1",
+    "MF_V5_Broadleaf_B_LOD2",
+    "MF_V5_Broadleaf_B_LOD3",
+    "MF_V5_Pine_A_LOD1",
+    "MF_V5_Pine_A_LOD2",
+    "MF_V5_Pine_A_LOD3",
+    "MF_V5_Pine_B_LOD1",
+    "MF_V5_Pine_B_LOD2",
+    "MF_V5_Pine_B_LOD3",
+    "MF_V5_Pine_C_LOD1",
+    "MF_V5_Pine_C_LOD2",
+    "MF_V5_Pine_C_LOD3",
+    "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "RUSH_V7_jacaranda_tree_LOD1",
+    "RUSH_V7_jacaranda_tree_LOD2",
+    "RUSH_V7_periwinkle_plant_0_LOD0",
+    "RUSH_V7_shrub_03_0_LOD0",
+    "RUSH_V7_shrub_03_1_LOD0"
+  ],
+  "actual_root_ground_rays": 4753,
+  "maximum_root_error_m": 3.6621093749966693e-06,
+  "minimum_conservative_road_clearance_m": 7.187952164031174,
+  "forest_mask_vertices": 9929,
+  "rejected": {
+    "new_root": 254,
+    "existing_root": 263,
+    "road_clearance": 25,
+    "steep_cut": 9
+  },
+  "art_acceptance": "pending visual review, not UE"
+}

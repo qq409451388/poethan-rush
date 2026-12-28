@@ -1,0 +1,17 @@
+{
+  "material": "SY_Sea",
+  "wetness_range": [
+    0,
+    1
+  ],
+  "roughness_range": [
+    0.22,
+    0.39
+  ],
+  "fine_ripple_strength_range": [
+    0.32,
+    0.63
+  ],
+  "snow_semantics": "no snow accumulation on sea; snowfall particles and land accumulation use existing controller",
+  "scope": "visual only"
+}

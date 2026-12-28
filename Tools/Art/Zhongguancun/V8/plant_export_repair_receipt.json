@@ -1,0 +1,20 @@
+[
+  {
+    "part": "RUSH_V8_CafePlant_potted_plant_02_pot",
+    "before_triangles": 5184,
+    "after_triangles": 5184,
+    "removed_degenerate_triangles": 0
+  },
+  {
+    "part": "RUSH_V8_CafePlant_potted_plant_02_leaves",
+    "before_triangles": 10692,
+    "after_triangles": 10692,
+    "removed_degenerate_triangles": 0
+  },
+  {
+    "part": "RUSH_V8_CafePlant_potted_plant_02_dirt",
+    "before_triangles": 2156,
+    "after_triangles": 2156,
+    "removed_degenerate_triangles": 0
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "asset": "RUSH_V8_Bench",
+    "group": "RUSH_V8_Bench",
+    "file": "RUSH_V8_Bench.fbx",
+    "sha256": "d6df777304a16da3f378b72ffbbf8652aa56ac0ea401e1e1f62a4af17a973efa",
+    "triangles": 12500,
+    "objects": 10,
+    "bounds_m": [
+      [
+        -1.036095380783081,
+        -0.33519697189331055,
+        0.0
+      ],
+      [
+        1.036095380783081,
+        0.33519697189331055,
+        0.8669141530990601
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "modular_street_seating_armrests",
+      "modular_street_seating_supports",
+      "modular_street_seating_timber"
+    ],
+    "bytes": 374204,
+    "mode": "props8"
+  },
+  {
+    "asset": "RUSH_V8_Bin",
+    "group": "RUSH_V8_Bin",
+    "file": "RUSH_V8_Bin.fbx",
+    "sha256": "04bead8dc18f838b8d81932582070ca9f66a9036c1440ed7dce053e5ca1d9763",
+    "triangles": 4880,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -0.3255247175693512,
+        -0.2761845588684082,
+        0.0
+      ],
+      [
+        0.3255247473716736,
+        0.2761845588684082,
+        0.9061599373817444
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "metal_trash_can"
+    ],
+    "bytes": 156332,
+    "mode": "props8"
+  },
+  {
+    "asset": "RUSH_V8_BinRusted",
+    "group": "RUSH_V8_BinRusted",
+    "file": "RUSH_V8_BinRusted.fbx",
+    "sha256": "1f87a8999d95e35f1335345265c816945520105a806869c5cc433be5d20af88b",
+    "triangles": 5824,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -0.32267865538597107,
+        -0.274303138256073,
+        0.0
+      ],
+      [
+        0.32267865538597107,
+        0.274303138256073,
+        0.906157374382019
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "metal_trash_can_rust"
+    ],
+    "bytes": 202508,
+    "mode": "props8"
+  },
+  {
+    "asset": "RUSH_V8_CafePlant",
+    "group": "RUSH_V8_CafePlant",
+    "file": "RUSH_V8_CafePlant.fbx",
+    "sha256": "257c2d35503c9e22f63b932a40146475891f6142d44d1b86ed17d51e793619f6",
+    "triangles": 17896,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -0.35057851672172546,
+        -0.32869330048561096,
+        0.0
+      ],
+      [
+        0.35057851672172546,
+        0.3286932706832886,
+        0.8411787748336792
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "potted_plant_02_leaves",
+      "potted_plant_02_pot"
+    ],
+    "bytes": 624220,
+    "mode": "props8"
+  },
+  {
+    "asset": "RUSH_V8_CafeSet",
+    "group": "RUSH_V8_CafeSet",
+    "file": "RUSH_V8_CafeSet.fbx",
+    "sha256": "fbda177951f279d0a4a76b779d4ab2e54163c26e4276d0d24e47c701d2d096b9",
+    "triangles": 9828,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -0.37083256244659424,
+        -0.8586598634719849,
+        0.0
+      ],
+      [
+        0.37083256244659424,
+        0.8586598634719849,
+        0.8585816025733948
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "outdoor_table_chair_set_01_chair",
+      "outdoor_table_chair_set_01_table"
+    ],
+    "bytes": 333916,
+    "mode": "props8"
+  },
+  {
+    "asset": "RUSH_V8_Manhole",
+    "group": "RUSH_V8_Manhole",
+    "file": "RUSH_V8_Manhole.fbx",
+    "sha256": "bee8cceaf13ba3b52f95286779aba22aae5d56c0bfe4ad42f05b8c460050c400",
+    "triangles": 6301,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -0.3453802466392517,
+        -0.3453802466392517,
+        -0.06761780381202698
+      ],
+      [
+        0.3453802466392517,
+        0.3453802466392517,
+        0.0
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "water_manhole_cover"
+    ],
+    "bytes": 172268,
+    "mode": "props8"
+  }
+]

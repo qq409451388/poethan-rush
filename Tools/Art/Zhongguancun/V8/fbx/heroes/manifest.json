@@ -1,0 +1,103 @@
+[
+  {
+    "asset": "ZGC_HAIDIAN_HAIXING_V8_STUDY",
+    "group": "ZGC_HAIDIAN_HAIXING_V8_STUDY",
+    "file": "ZGC_HAIDIAN_HAIXING_V8_STUDY.fbx",
+    "sha256": "b6a8b107e15e20f6e1c8b4e040fbaec68c995d12dbffd7a1d1f4d9dac0b0d552",
+    "triangles": 144940,
+    "objects": 25,
+    "bounds_m": [
+      [
+        -48.375,
+        -25.5,
+        0.0
+      ],
+      [
+        48.375,
+        25.5,
+        58.25838851928711
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Interior_Dark",
+      "Lobby_Stone",
+      "Steel_Satin",
+      "V6_BrownBase",
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_RedSign",
+      "V6_Sandstone",
+      "V6_SilverPanel",
+      "V6_WarmOffice",
+      "V8_LobbyAccent",
+      "V8_LobbyBookBlue",
+      "V8_LobbyBookTan",
+      "V8_LobbyCream",
+      "V8_LobbyDark",
+      "V8_LobbyGlass",
+      "V8_LobbyLight",
+      "V8_LobbyMutedGreen",
+      "V8_LobbyPaper",
+      "V8_LobbySign",
+      "V8_LobbyTerracotta",
+      "V8_LobbyWood"
+    ],
+    "bytes": 2030572,
+    "mode": "zgc8hero"
+  },
+  {
+    "asset": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY",
+    "group": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY",
+    "file": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY.fbx",
+    "sha256": "0479b41c1749b715ffe287cb2ca5c980317d41bad2e307ad46a7406e27eddfec",
+    "triangles": 79412,
+    "objects": 20,
+    "bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Interior_Dark",
+      "Lobby_Stone",
+      "Steel_Satin",
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_SilverPanel",
+      "V6_WhiteSign",
+      "V8_LobbyAccent",
+      "V8_LobbyBookBlue",
+      "V8_LobbyBookTan",
+      "V8_LobbyCream",
+      "V8_LobbyDark",
+      "V8_LobbyGlass",
+      "V8_LobbyLight",
+      "V8_LobbyMutedGreen",
+      "V8_LobbyPaper",
+      "V8_LobbySign",
+      "V8_LobbyTerracotta",
+      "V8_LobbyWood"
+    ],
+    "bytes": 1299612,
+    "mode": "zgc8hero"
+  }
+]

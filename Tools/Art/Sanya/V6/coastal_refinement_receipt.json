@@ -1,0 +1,388 @@
+{
+  "scope": "actual coastal garden art refinement, 4770\u20135141m Sanya; 12km original road/coast retained, non-surveyed",
+  "road_sha256": {
+    "SY_Road18m": "b918b7f3ea6fd82decc57a81f11a70e021134085e5e70fe202fb279f271cf82a",
+    "SY_V5_Road_0_2500_Road18m": "3510c478f8d53ecc53a14806342cab3bc3dbb6ecbfa101feef210f9882a20d23",
+    "SY_V5_Road_4280_12000_Road18m": "97161e414866e22b029b4eb4a85b6461ec365f30b5d318d9782ced1b06f4c2d8"
+  },
+  "coast_geometry_hashes": {
+    "SY_DrySand": "31b63ab8f4cd0a7352b76a06d0e6e32e2a0f77c28792dc5c35da199f0702b077",
+    "SY_InlandGround": "3a7ebc345f0cc928d1f2c34fda29c6ab40b53a4476559993198e19106490f92c",
+    "SY_LandSidewalk": "e77cc24584037f74838d1ad066ffe074d5c68e5535a4a2e320fd3fc5e11480f5",
+    "SY_Promenade": "88b1bbe775671e0341917e47d1eed67860dce79d114bbfd31f4b9aa7408503cb",
+    "SY_WetSand": "619b8e5d7fd0f0ffd33b923fbae8bf078226ba4bba24e8e35d343e86d93378e4",
+    "SY_PromenadeLamps": "783e58810e48c80f8c6ba9f7c7e9d98193bfd249ebd7533ad985529ff8fd38b0",
+    "SY_PromenadePosts": "321629471db4fc1b1ba117cdde191ea937db04937121c9f1f0e798f169577c18",
+    "SY_PromenadeRail": "912d3afab937556599cccd077c032e0bae243d47da35889ca2d27365d2782c8d",
+    "SY_V5_Road_0_2500_Promenade": "7ae6a086e32df4e826f2e75c09b9bf5e9aee5c0e30a954049ab6548d34d0d8c0",
+    "SY_V5_Road_0_2500_LandSidewalk": "4631f0580e12c9eaf32c07f721ff724d969211301cffe6d4ec0ff5af44f4fca8",
+    "SY_V5_Road_4280_12000_Promenade": "2aa380ae902d25adf554f802ef1338cd3017c648dafce9dc5c5c95ee7e442d74",
+    "SY_V5_Road_4280_12000_LandSidewalk": "c9aa5c3b042fa29a7769258c7d2cb21adc13623aa5838202e5d7f3a849c9aa7d",
+    "SY_V5_Coast_0_2500_DrySand": "c39c4f4a0a278053fad0a1142003322b422aca063d7b81da485a7a0faf5cabc5",
+    "SY_V5_Coast_0_2500_WetSand": "34317e423e1a021a334224306d6e185d239f47a4a442a505294ede4d4309d884",
+    "SY_V5_Coast_0_2500_InlandRelief": "97dfa994ba6b695640f3bce4f3b5f12d6ecdf4697ce96f8c7e7646fc7d56dfef",
+    "SY_V5_Coast_4280_12000_DrySand": "def7395508ff5d40f27d01606cdd48ab1fa12f0823fe7fe4f57634a4246dfac6",
+    "SY_V5_Coast_4280_12000_WetSand": "7640e13c3fd1c75b0ade51b2b94530c32fc114171839e6d812ec7dd7ec1ddc71",
+    "SY_V5_Coast_4280_12000_InlandRelief": "0271372dbb44e1ee3eb682fb9ead093a1ca18f57cf56bbaa7fd3a97001b515d6"
+  },
+  "real_raised_garden_beds": [
+    {
+      "station": 4770,
+      "side_m": 20.1,
+      "length_m": 9.226176577955956,
+      "width_m": 4.126802658264777,
+      "ground_z_min": 0.04442596435546875,
+      "ground_z_max": 0.0533905029296875,
+      "top_z": 0.3733905029296875,
+      "minimum_road_distance_m": 18.045683189971314,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4770,
+      "side_m": -16.2,
+      "length_m": 11.1909860739818,
+      "width_m": 1.727125081086433,
+      "ground_z_min": 0.0949859619140625,
+      "ground_z_max": 0.09500885009765625,
+      "top_z": 0.41500885009765626,
+      "minimum_road_distance_m": 15.344550486283692,
+      "actual_plant_count": 11
+    },
+    {
+      "station": 4794,
+      "side_m": 20.1,
+      "length_m": 9.23323419841946,
+      "width_m": 3.5635049616190977,
+      "ground_z_min": 0.044952392578125,
+      "ground_z_max": 0.05255889892578125,
+      "top_z": 0.37255889892578126,
+      "minimum_road_distance_m": 18.326481493683403,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4818,
+      "side_m": 20.1,
+      "length_m": 12.921667060311902,
+      "width_m": 3.697331003249402,
+      "ground_z_min": 0.04482269287109375,
+      "ground_z_max": 0.052764892578125,
+      "top_z": 0.372764892578125,
+      "minimum_road_distance_m": 18.262903810285398,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4818,
+      "side_m": -16.2,
+      "length_m": 9.386620378374811,
+      "width_m": 1.7607901206822008,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.09500885009765625,
+      "top_z": 0.41500885009765626,
+      "minimum_road_distance_m": 15.326052935841673,
+      "actual_plant_count": 13
+    },
+    {
+      "station": 4842,
+      "side_m": 20.1,
+      "length_m": 12.557798030499816,
+      "width_m": 3.582141931895199,
+      "ground_z_min": 0.04492950439453125,
+      "ground_z_max": 0.0525970458984375,
+      "top_z": 0.3725970458984375,
+      "minimum_road_distance_m": 18.31990584229291,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4842,
+      "side_m": -16.2,
+      "length_m": 12.1477413835137,
+      "width_m": 1.7515179545506716,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.333413123221058,
+      "actual_plant_count": 12
+    },
+    {
+      "station": 4866,
+      "side_m": 20.1,
+      "length_m": 10.888553379921223,
+      "width_m": 4.173422720746981,
+      "ground_z_min": 0.0443878173828125,
+      "ground_z_max": 0.05345916748046875,
+      "top_z": 0.37345916748046876,
+      "minimum_road_distance_m": 18.023703081321454,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4890,
+      "side_m": 20.1,
+      "length_m": 11.102258618500308,
+      "width_m": 3.1418820059470907,
+      "ground_z_min": 0.04535675048828125,
+      "ground_z_max": 0.0519561767578125,
+      "top_z": 0.3719561767578125,
+      "minimum_road_distance_m": 18.538127737849788,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4890,
+      "side_m": -16.2,
+      "length_m": 9.336764890022831,
+      "width_m": 2.046013792371779,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.18389212938542,
+      "actual_plant_count": 11
+    },
+    {
+      "station": 4914,
+      "side_m": 20.1,
+      "length_m": 12.314662422447585,
+      "width_m": 3.240974274415419,
+      "ground_z_min": 0.04524993896484375,
+      "ground_z_max": 0.05210113525390625,
+      "top_z": 0.37210113525390626,
+      "minimum_road_distance_m": 18.489737911340338,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4914,
+      "side_m": -16.2,
+      "length_m": 9.522389888333322,
+      "width_m": 1.9551281547331905,
+      "ground_z_min": 0.0949859619140625,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.229260272853892,
+      "actual_plant_count": 9
+    },
+    {
+      "station": 4938,
+      "side_m": 20.1,
+      "length_m": 11.960729486875358,
+      "width_m": 3.1338693740361974,
+      "ground_z_min": 0.04534912109375,
+      "ground_z_max": 0.05194091796875,
+      "top_z": 0.37194091796875,
+      "minimum_road_distance_m": 18.542840798224773,
+      "actual_plant_count": 15
+    },
+    {
+      "station": 4962,
+      "side_m": 20.1,
+      "length_m": 11.64558278095511,
+      "width_m": 4.048940648954239,
+      "ground_z_min": 0.0444793701171875,
+      "ground_z_max": 0.05327606201171875,
+      "top_z": 0.37327606201171876,
+      "minimum_road_distance_m": 18.08632040251983,
+      "actual_plant_count": 17
+    },
+    {
+      "station": 4962,
+      "side_m": -16.2,
+      "length_m": 11.233037502756316,
+      "width_m": 1.6079416097048835,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.403896690095797,
+      "actual_plant_count": 13
+    },
+    {
+      "station": 4986,
+      "side_m": 20.1,
+      "length_m": 10.696237086169788,
+      "width_m": 3.7283461652806484,
+      "ground_z_min": 0.04479217529296875,
+      "ground_z_max": 0.0528106689453125,
+      "top_z": 0.3728106689453125,
+      "minimum_road_distance_m": 18.245366073543956,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 4986,
+      "side_m": -16.2,
+      "length_m": 12.040644397036674,
+      "width_m": 1.9543932632955539,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.09500885009765625,
+      "top_z": 0.41500885009765626,
+      "minimum_road_distance_m": 15.232275943228238,
+      "actual_plant_count": 13
+    },
+    {
+      "station": 5010,
+      "side_m": 20.1,
+      "length_m": 10.187112807857696,
+      "width_m": 3.615636188812775,
+      "ground_z_min": 0.04489898681640625,
+      "ground_z_max": 0.052642822265625,
+      "top_z": 0.372642822265625,
+      "minimum_road_distance_m": 18.30123892961163,
+      "actual_plant_count": 19
+    },
+    {
+      "station": 5034,
+      "side_m": 20.1,
+      "length_m": 9.583922471428798,
+      "width_m": 4.09606125865626,
+      "ground_z_min": 0.0444488525390625,
+      "ground_z_max": 0.05333709716796875,
+      "top_z": 0.37333709716796876,
+      "minimum_road_distance_m": 18.06131122702125,
+      "actual_plant_count": 16
+    },
+    {
+      "station": 5034,
+      "side_m": -16.2,
+      "length_m": 10.420667316265636,
+      "width_m": 1.605201206063986,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.09500885009765625,
+      "top_z": 0.41500885009765626,
+      "minimum_road_distance_m": 15.40459939420414,
+      "actual_plant_count": 11
+    },
+    {
+      "station": 5058,
+      "side_m": 20.1,
+      "length_m": 10.237525499962766,
+      "width_m": 3.4137205393884296,
+      "ground_z_min": 0.0450897216796875,
+      "ground_z_max": 0.0523529052734375,
+      "top_z": 0.3723529052734375,
+      "minimum_road_distance_m": 18.401887465148768,
+      "actual_plant_count": 15
+    },
+    {
+      "station": 5058,
+      "side_m": -16.2,
+      "length_m": 10.208666940473115,
+      "width_m": 1.8575963372961162,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.278448959969118,
+      "actual_plant_count": 10
+    },
+    {
+      "station": 5082,
+      "side_m": 20.1,
+      "length_m": 12.821974236153656,
+      "width_m": 4.10552596941354,
+      "ground_z_min": 0.04444122314453125,
+      "ground_z_max": 0.05335235595703125,
+      "top_z": 0.37335235595703126,
+      "minimum_road_distance_m": 18.059206197075127,
+      "actual_plant_count": 19
+    },
+    {
+      "station": 5106,
+      "side_m": 20.1,
+      "length_m": 11.56746457339042,
+      "width_m": 3.2414761858119894,
+      "ground_z_min": 0.04524993896484375,
+      "ground_z_max": 0.052093505859375,
+      "top_z": 0.372093505859375,
+      "minimum_road_distance_m": 18.488812628416213,
+      "actual_plant_count": 19
+    },
+    {
+      "station": 5106,
+      "side_m": -16.2,
+      "length_m": 12.38340265728732,
+      "width_m": 1.8659375608354412,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.09500885009765625,
+      "top_z": 0.41500885009765626,
+      "minimum_road_distance_m": 15.276638317386046,
+      "actual_plant_count": 12
+    },
+    {
+      "station": 5130,
+      "side_m": 20.1,
+      "length_m": 10.703047814936912,
+      "width_m": 4.010862868154049,
+      "ground_z_min": 0.044525146484375,
+      "ground_z_max": 0.05321502685546875,
+      "top_z": 0.37321502685546876,
+      "minimum_road_distance_m": 18.104620647698656,
+      "actual_plant_count": 18
+    },
+    {
+      "station": 5130,
+      "side_m": -16.2,
+      "length_m": 9.49466829941855,
+      "width_m": 1.8980116130156484,
+      "ground_z_min": 0.09499359130859375,
+      "ground_z_max": 0.0950164794921875,
+      "top_z": 0.4150164794921875,
+      "minimum_road_distance_m": 15.257646029975497,
+      "actual_plant_count": 11
+    }
+  ],
+  "real_pergolas": [
+    {
+      "station": 4846,
+      "side_m": -24.0,
+      "ground_corner_z": [
+        -0.8542633056640625,
+        -0.3309478759765625,
+        -0.8118820190429688,
+        -0.2866973876953125
+      ],
+      "deck_z": 0.11330261230468752,
+      "minimum_road_distance_m": 21.624345299087935
+    },
+    {
+      "station": 5015,
+      "side_m": -24.0,
+      "ground_corner_z": [
+        -0.6402664184570312,
+        -0.26868438720703125,
+        -0.662994384765625,
+        -0.2575836181640625
+      ],
+      "deck_z": 0.14241638183593752,
+      "minimum_road_distance_m": 21.64753450933922
+    },
+    {
+      "station": 5112,
+      "side_m": -24.0,
+      "ground_corner_z": [
+        -0.383270263671875,
+        -0.1853790283203125,
+        -0.3706817626953125,
+        -0.1573333740234375
+      ],
+      "deck_z": 0.24266662597656252,
+      "minimum_road_distance_m": 21.65183653297001
+    }
+  ],
+  "actual_source_instances": 523,
+  "minimum_conservative_road_clearance_m": 14.340981979726617,
+  "placement_prototypes": [
+    "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "RUSH_V7_island_tree_01_LOD1",
+    "RUSH_V7_island_tree_01_LOD2",
+    "RUSH_V7_island_tree_02_LOD1",
+    "RUSH_V7_island_tree_02_LOD2",
+    "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "RUSH_V7_periwinkle_plant_0_LOD0",
+    "RUSH_V7_periwinkle_plant_1_LOD0",
+    "RUSH_V7_shrub_03_0_LOD0",
+    "RUSH_V7_shrub_03_1_LOD0",
+    "RUSH_V8_CafeSet"
+  ],
+  "rejected_placements": [],
+  "water_shader": "actual source WaterDepth and geometry waves retained, depth-toned water and physical roughness, no photograph background",
+  "sand_shader": "actual locked coast sand texture warm tint; original wet/snow masks preserved",
+  "art_acceptance": "pending visual review; no UE"
+}

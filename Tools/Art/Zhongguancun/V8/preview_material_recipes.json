@@ -1,0 +1,674 @@
+{
+  "Interior_Dark": {
+    "base_color_linear": [
+      0.12999999523162842,
+      0.11500000208616257,
+      0.0949999988079071
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.75,
+    "wet_snow": false
+  },
+  "Lobby_Stone": {
+    "base_color_linear": [
+      0.18000000715255737,
+      0.20000000298023224,
+      0.20499999821186066
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.57,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.36,
+    "tint_range": [
+      [
+        0.075,
+        0.08,
+        0.08
+      ],
+      [
+        0.28,
+        0.3,
+        0.31
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Metal_Charcoal": {
+    "base_color_linear": [
+      0.04500000178813934,
+      0.052000001072883606,
+      0.05999999865889549
+    ],
+    "metallic": 0.699999988079071,
+    "mode": "opaque",
+    "roughness": 0.38999998569488525,
+    "wet_snow": true
+  },
+  "Paving": {
+    "base_color_linear": [
+      0.29,
+      0.29,
+      0.26
+    ],
+    "maps": {
+      "Diffuse": "concrete_pavement_02_diff_2k.jpg",
+      "arm": "concrete_pavement_02_arm_2k.jpg",
+      "nor_gl": "concrete_pavement_02_nor_gl_2k.jpg"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 0.7,
+    "roughness": 0.84,
+    "texture_weight": 0.88,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "Planter_Concrete": {
+    "base_color_linear": [
+      0.3499999940395355,
+      0.3700000047683716,
+      0.3499999940395355
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.86,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.7,
+    "tint_range": null,
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Soil": {
+    "base_color_linear": [
+      0.115,
+      0.082,
+      0.052
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.95,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "Steel_Satin": {
+    "base_color_linear": [
+      0.38999998569488525,
+      0.4300000071525574,
+      0.44999998807907104
+    ],
+    "metallic": 0.5799999833106995,
+    "mode": "opaque",
+    "roughness": 0.30000001192092896,
+    "wet_snow": true
+  },
+  "Stone_Gray": {
+    "base_color_linear": [
+      0.27000001072883606,
+      0.2800000011920929,
+      0.27000001072883606
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.75,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.64,
+    "tint_range": [
+      [
+        0.1,
+        0.12,
+        0.13
+      ],
+      [
+        0.36,
+        0.37,
+        0.36
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "V6_BrownBase": {
+    "base_color_linear": [
+      0.30000001192092896,
+      0.25,
+      0.18000000715255737
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.57,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.36,
+    "tint_range": [
+      [
+        0.075,
+        0.08,
+        0.08
+      ],
+      [
+        0.28,
+        0.3,
+        0.31
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "V6_CharcoalFin": {
+    "base_color_linear": [
+      0.04500000178813934,
+      0.052000001072883606,
+      0.05999999865889549
+    ],
+    "metallic": 0.4399999976158142,
+    "mode": "opaque",
+    "roughness": 0.38999998569488525,
+    "wet_snow": true
+  },
+  "V6_CurtainBlue": {
+    "base_color_linear": [
+      0.04800000041723251,
+      0.12999999523162842,
+      0.1899999976158142
+    ],
+    "coated_note": "Portable shader is approximate; Blender reflection/weather node graph retained in .blend.",
+    "metallic": 0.25999999046325684,
+    "mode": "coated_opaque",
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "V6_GlassShade": {
+    "base_color_linear": [
+      0.024000000208616257,
+      0.03999999910593033,
+      0.052000001072883606
+    ],
+    "coated_note": "Portable shader is approximate; Blender reflection/weather node graph retained in .blend.",
+    "metallic": 0.12999999523162842,
+    "mode": "coated_opaque",
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "V6_RedSign": {
+    "base_color_linear": [
+      0.5799999833106995,
+      0.026000000536441803,
+      0.017999999225139618
+    ],
+    "metallic": 0.10000000149011612,
+    "mode": "opaque",
+    "roughness": 0.41999998688697815,
+    "wet_snow": false
+  },
+  "V6_Sandstone": {
+    "base_color_linear": [
+      0.5799999833106995,
+      0.5099999904632568,
+      0.4000000059604645
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.76,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.55,
+    "tint_range": null,
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "V6_SilverPanel": {
+    "base_color_linear": [
+      0.38999998569488525,
+      0.4300000071525574,
+      0.44999998807907104
+    ],
+    "metallic": 0.6499999761581421,
+    "mode": "opaque",
+    "roughness": 0.30000001192092896,
+    "wet_snow": true
+  },
+  "V6_WarmOffice": {
+    "base_color_linear": [
+      0.4000000059604645,
+      0.28999999165534973,
+      0.14000000059604645
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.03999999910593033,
+    "mode": "opaque",
+    "roughness": 0.4099999964237213,
+    "wet_snow": false
+  },
+  "V6_WhiteSign": {
+    "base_color_linear": [
+      0.75,
+      0.7599999904632568,
+      0.7200000286102295
+    ],
+    "metallic": 0.05999999865889549,
+    "mode": "opaque",
+    "roughness": 0.41999998688697815,
+    "wet_snow": false
+  },
+  "V8_LobbyAccent": {
+    "base_color_linear": [
+      0.36,
+      0.07,
+      0.036
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.51,
+    "wet_snow": true
+  },
+  "V8_LobbyBookBlue": {
+    "base_color_linear": [
+      0.07,
+      0.18,
+      0.3
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.71,
+    "wet_snow": true
+  },
+  "V8_LobbyBookTan": {
+    "base_color_linear": [
+      0.38,
+      0.29,
+      0.16
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.71,
+    "wet_snow": true
+  },
+  "V8_LobbyCream": {
+    "base_color_linear": [
+      0.68,
+      0.65,
+      0.57
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.57,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.52,
+    "tint_range": null,
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": false
+  },
+  "V8_LobbyDark": {
+    "base_color_linear": [
+      0.055,
+      0.062,
+      0.069
+    ],
+    "metallic": 0.45,
+    "mode": "opaque",
+    "roughness": 0.44,
+    "wet_snow": true
+  },
+  "V8_LobbyGlass": {
+    "base_color_linear": [
+      0.15,
+      0.21,
+      0.23
+    ],
+    "coated_note": "Portable shader is approximate; Blender reflection/weather node graph retained in .blend.",
+    "metallic": 0.02,
+    "mode": "translucent",
+    "opacity": 0.28,
+    "roughness": 0.12,
+    "wet_snow": false
+  },
+  "V8_LobbyLight": {
+    "base_color_linear": [
+      0.93,
+      0.85,
+      0.67
+    ],
+    "emission_strength": 1.1,
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.32,
+    "wet_snow": false
+  },
+  "V8_LobbyMutedGreen": {
+    "base_color_linear": [
+      0.1,
+      0.22,
+      0.16
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.68,
+    "wet_snow": true
+  },
+  "V8_LobbyPaper": {
+    "base_color_linear": [
+      0.74,
+      0.7,
+      0.61
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.73,
+    "wet_snow": false
+  },
+  "V8_LobbySign": {
+    "base_color_linear": [
+      0.8,
+      0.76,
+      0.66
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.46,
+    "wet_snow": false
+  },
+  "V8_LobbyTerracotta": {
+    "base_color_linear": [
+      0.31,
+      0.095,
+      0.055
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.64,
+    "wet_snow": true
+  },
+  "V8_LobbyWood": {
+    "base_color_linear": [
+      0.22,
+      0.095,
+      0.035
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "roughness": 0.55,
+    "wet_snow": true
+  },
+  "V8_TactilePaving": {
+    "base_color_linear": [
+      0.72,
+      0.46,
+      0.1
+    ],
+    "maps": {
+      "Diffuse": "concrete_pavement_02_diff_2k.jpg",
+      "arm": "concrete_pavement_02_arm_2k.jpg",
+      "nor_gl": "concrete_pavement_02_nor_gl_2k.jpg"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 0.4,
+    "roughness": 0.84,
+    "texture_tint": [
+      0.85,
+      0.52,
+      0.12
+    ],
+    "texture_weight": 1.0,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "V8_WornPaint": {
+    "base_color_linear": [
+      0.56,
+      0.57,
+      0.53
+    ],
+    "metallic": 0,
+    "mode": "opaque",
+    "portable_note": "Blender wear-mask holes and small paint variation remain in .blend; UE material is a conservative opaque approximation.",
+    "roughness": 0.77,
+    "wet_snow": true
+  },
+  "metal_trash_can": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "metal_trash_can_diff_1k.jpg",
+      "metal": "metal_trash_can_metal_1k.exr",
+      "nor_gl": "metal_trash_can_nor_gl_1k.exr",
+      "rough": "metal_trash_can_rough_1k.exr"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "metal_trash_can_rust": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "metal_trash_can_rust_diff_1k.png",
+      "metal": "metal_trash_can_rust_metal_1k.png",
+      "nor_gl": "metal_trash_can_rust_nor_gl_1k.png",
+      "rough": "metal_trash_can_rust_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "modular_street_seating_armrests": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "modular_street_seating_armrests_diff_1k.png",
+      "metal": "modular_street_seating_armrests_metal_1k.png",
+      "nor_gl": "modular_street_seating_armrests_nor_gl_1k.png",
+      "rough": "modular_street_seating_armrests_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "modular_street_seating_supports": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "modular_street_seating_supports_diff_1k.png",
+      "metal": "modular_street_seating_supports_metal_1k.png",
+      "nor_gl": "modular_street_seating_supports_nor_gl_1k.png",
+      "rough": "modular_street_seating_supports_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "modular_street_seating_timber": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "modular_street_seating_timber_diff_1k.png",
+      "nor_gl": "modular_street_seating_timber_nor_gl_1k.png",
+      "rough": "modular_street_seating_timber_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "outdoor_table_chair_set_01_chair": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "outdoor_table_chair_set_01_chair_diff_1k.png",
+      "metal": "outdoor_table_chair_set_01_chair_metal_1k.png",
+      "nor_gl": "outdoor_table_chair_set_01_chair_nor_gl_1k.png",
+      "rough": "outdoor_table_chair_set_01_chair_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "outdoor_table_chair_set_01_table": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "outdoor_table_chair_set_01_table_diff_1k.png",
+      "metal": "outdoor_table_chair_set_01_table_metal_1k.png",
+      "nor_gl": "outdoor_table_chair_set_01_table_nor_gl_1k.png",
+      "rough": "outdoor_table_chair_set_01_table_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "potted_plant_02_leaves": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "potted_plant_02_leaves_diff_1k.png",
+      "alpha": "potted_plant_02_leaves_alpha_1k.png",
+      "nor_gl": "potted_plant_02_leaves_nor_gl_1k.png",
+      "rough": "potted_plant_02_leaves_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "masked",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": true,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "potted_plant_02_pot": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "potted_plant_02_pot_diff_1k.png",
+      "nor_gl": "potted_plant_02_pot_nor_gl_1k.png",
+      "rough": "potted_plant_02_pot_rough_1k.png"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "water_manhole_cover": {
+    "base_color_linear": [
+      1,
+      1,
+      1
+    ],
+    "maps": {
+      "Diffuse": "water_manhole_cover_diff_1k.jpg",
+      "metal": "water_manhole_cover_metal_1k.exr",
+      "nor_gl": "water_manhole_cover_nor_gl_1k.exr",
+      "rough": "water_manhole_cover_rough_1k.exr"
+    },
+    "metallic": 0,
+    "mode": "opaque",
+    "normal_strength": 1.0,
+    "roughness": 0.65,
+    "texture_weight": 1.0,
+    "two_sided": false,
+    "uv_scale": 1.0,
+    "wet_snow": true
+  }
+}

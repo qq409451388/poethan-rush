@@ -1,0 +1,430 @@
+[
+  {
+    "asset_id": "RUSH_V8_Bench",
+    "file": "fbx/props/RUSH_V8_Bench.fbx",
+    "sha256": "d6df777304a16da3f378b72ffbbf8652aa56ac0ea401e1e1f62a4af17a973efa",
+    "triangle_count": 12500,
+    "bounds_m": [
+      [
+        -1.036095380783081,
+        -0.33519697189331055,
+        0.0
+      ],
+      [
+        1.036095380783081,
+        0.33519697189331055,
+        0.8669141530990601
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "modular_street_seating_armrests",
+      "modular_street_seating_supports",
+      "modular_street_seating_timber"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "RUSH_V8_Bin",
+    "file": "fbx/props/RUSH_V8_Bin.fbx",
+    "sha256": "04bead8dc18f838b8d81932582070ca9f66a9036c1440ed7dce053e5ca1d9763",
+    "triangle_count": 4880,
+    "bounds_m": [
+      [
+        -0.3255247175693512,
+        -0.2761845588684082,
+        0.0
+      ],
+      [
+        0.3255247473716736,
+        0.2761845588684082,
+        0.9061599373817444
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "metal_trash_can"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "RUSH_V8_BinRusted",
+    "file": "fbx/props/RUSH_V8_BinRusted.fbx",
+    "sha256": "1f87a8999d95e35f1335345265c816945520105a806869c5cc433be5d20af88b",
+    "triangle_count": 5824,
+    "bounds_m": [
+      [
+        -0.32267865538597107,
+        -0.274303138256073,
+        0.0
+      ],
+      [
+        0.32267865538597107,
+        0.274303138256073,
+        0.906157374382019
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "metal_trash_can_rust"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "RUSH_V8_CafePlant",
+    "file": "fbx/props/RUSH_V8_CafePlant.fbx",
+    "sha256": "257c2d35503c9e22f63b932a40146475891f6142d44d1b86ed17d51e793619f6",
+    "triangle_count": 17896,
+    "bounds_m": [
+      [
+        -0.35057851672172546,
+        -0.32869330048561096,
+        0.0
+      ],
+      [
+        0.35057851672172546,
+        0.3286932706832886,
+        0.8411787748336792
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "potted_plant_02_leaves",
+      "potted_plant_02_pot"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "RUSH_V8_CafeSet",
+    "file": "fbx/props/RUSH_V8_CafeSet.fbx",
+    "sha256": "fbda177951f279d0a4a76b779d4ab2e54163c26e4276d0d24e47c701d2d096b9",
+    "triangle_count": 9828,
+    "bounds_m": [
+      [
+        -0.37083256244659424,
+        -0.8586598634719849,
+        0.0
+      ],
+      [
+        0.37083256244659424,
+        0.8586598634719849,
+        0.8585816025733948
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "outdoor_table_chair_set_01_chair",
+      "outdoor_table_chair_set_01_table"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "RUSH_V8_Manhole",
+    "file": "fbx/props/RUSH_V8_Manhole.fbx",
+    "sha256": "bee8cceaf13ba3b52f95286779aba22aae5d56c0bfe4ad42f05b8c460050c400",
+    "triangle_count": 6301,
+    "bounds_m": [
+      [
+        -0.3453802466392517,
+        -0.3453802466392517,
+        -0.06761780381202698
+      ],
+      [
+        0.3453802466392517,
+        0.3453802466392517,
+        0.0
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "water_manhole_cover"
+    ],
+    "group": "props"
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_HAIXING_V8_STUDY",
+    "file": "fbx/heroes/ZGC_HAIDIAN_HAIXING_V8_STUDY.fbx",
+    "sha256": "b6a8b107e15e20f6e1c8b4e040fbaec68c995d12dbffd7a1d1f4d9dac0b0d552",
+    "triangle_count": 144940,
+    "bounds_m": [
+      [
+        -48.375,
+        -25.5,
+        0.0
+      ],
+      [
+        48.375,
+        25.5,
+        58.25838851928711
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "Interior_Dark",
+      "Lobby_Stone",
+      "Steel_Satin",
+      "V6_BrownBase",
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_RedSign",
+      "V6_Sandstone",
+      "V6_SilverPanel",
+      "V6_WarmOffice",
+      "V8_LobbyAccent",
+      "V8_LobbyBookBlue",
+      "V8_LobbyBookTan",
+      "V8_LobbyCream",
+      "V8_LobbyDark",
+      "V8_LobbyGlass",
+      "V8_LobbyLight",
+      "V8_LobbyMutedGreen",
+      "V8_LobbyPaper",
+      "V8_LobbySign",
+      "V8_LobbyTerracotta",
+      "V8_LobbyWood"
+    ],
+    "group": "heroes"
+  },
+  {
+    "asset_id": "ZGC_SUZHOU_CHANGYUAN_V8_STUDY",
+    "file": "fbx/heroes/ZGC_SUZHOU_CHANGYUAN_V8_STUDY.fbx",
+    "sha256": "0479b41c1749b715ffe287cb2ca5c980317d41bad2e307ad46a7406e27eddfec",
+    "triangle_count": 79412,
+    "bounds_m": [
+      [
+        -42.790000915527344,
+        -24.280000686645508,
+        -0.05000000074505806
+      ],
+      [
+        42.790000915527344,
+        24.0,
+        76.0999984741211
+      ]
+    ],
+    "pivot_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "slots": [
+      "Interior_Dark",
+      "Lobby_Stone",
+      "Steel_Satin",
+      "V6_CharcoalFin",
+      "V6_CurtainBlue",
+      "V6_GlassShade",
+      "V6_SilverPanel",
+      "V6_WhiteSign",
+      "V8_LobbyAccent",
+      "V8_LobbyBookBlue",
+      "V8_LobbyBookTan",
+      "V8_LobbyCream",
+      "V8_LobbyDark",
+      "V8_LobbyGlass",
+      "V8_LobbyLight",
+      "V8_LobbyMutedGreen",
+      "V8_LobbyPaper",
+      "V8_LobbySign",
+      "V8_LobbyTerracotta",
+      "V8_LobbyWood"
+    ],
+    "group": "heroes"
+  },
+  {
+    "asset_id": "ZGC_V8_ForecourtPaving",
+    "file": "fbx/corridor/ZGC_V8_ForecourtPaving.fbx",
+    "sha256": "93c7f875e816a8cb8189b0e97bc912f8eacdc4ee215b7f8f5f693a0ac14255ba",
+    "triangle_count": 808,
+    "bounds_m": [
+      [
+        -154.21759033203125,
+        -33.067596435546875,
+        0.02500000037252903
+      ],
+      [
+        154.21759033203125,
+        33.06756591796875,
+        0.02500000037252903
+      ]
+    ],
+    "pivot_m": [
+      119.5390625,
+      -301.28656005859375,
+      0.0
+    ],
+    "slots": [
+      "Paving"
+    ],
+    "group": "corridor"
+  },
+  {
+    "asset_id": "ZGC_V8_PlanterBeds",
+    "file": "fbx/corridor/ZGC_V8_PlanterBeds.fbx",
+    "sha256": "ceade59af84a594dd028b39094284e83c996625bc175b5084469881e437cc331",
+    "triangle_count": 1368,
+    "bounds_m": [
+      [
+        -208.833251953125,
+        -35.674224853515625,
+        0.044999998062849045
+      ],
+      [
+        208.833251953125,
+        35.674224853515625,
+        0.6150000095367432
+      ]
+    ],
+    "pivot_m": [
+      93.2587661743164,
+      -292.2485046386719,
+      0.0
+    ],
+    "slots": [
+      "Planter_Concrete",
+      "Soil",
+      "Stone_Gray"
+    ],
+    "group": "corridor"
+  },
+  {
+    "asset_id": "ZGC_V8_StreetMarkings",
+    "file": "fbx/corridor/ZGC_V8_StreetMarkings.fbx",
+    "sha256": "fcadbb17785ff2c39af3144ccfd4f4bd7d2f877e942955ef8b836123b7813dac",
+    "triangle_count": 38,
+    "bounds_m": [
+      [
+        -4.296211242675781,
+        -8.596771240234375,
+        0.014999999664723873
+      ],
+      [
+        4.2962188720703125,
+        8.5968017578125,
+        0.014999999664723873
+      ]
+    ],
+    "pivot_m": [
+      91.1085205078125,
+      -305.7928466796875,
+      0.0
+    ],
+    "slots": [
+      "V8_WornPaint"
+    ],
+    "group": "corridor"
+  },
+  {
+    "asset_id": "ZGC_V8_TactileSidewalks",
+    "file": "fbx/corridor/ZGC_V8_TactileSidewalks.fbx",
+    "sha256": "910683392dfc595aed4a40f0ad40f4c9004fb1c57b630e357049b127b4b8856d",
+    "triangle_count": 82800,
+    "bounds_m": [
+      [
+        -283.9788818359375,
+        -35.337188720703125,
+        0.055000003427267075
+      ],
+      [
+        283.9788818359375,
+        35.33717346191406,
+        0.09600000083446503
+      ]
+    ],
+    "pivot_m": [
+      29.56098175048828,
+      -283.16192626953125,
+      0.0
+    ],
+    "slots": [
+      "V8_TactilePaving"
+    ],
+    "group": "corridor"
+  },
+  {
+    "asset_id": "ZGC_V8_TreePits",
+    "file": "fbx/corridor/ZGC_V8_TreePits.fbx",
+    "sha256": "e225dd25a214b13edd11313a5d3d0b3271aa004dc28e63e8d9bd8838d9bf162e",
+    "triangle_count": 12960,
+    "bounds_m": [
+      [
+        -267.0346984863281,
+        -37.2481689453125,
+        0.07000000029802322
+      ],
+      [
+        267.0346984863281,
+        37.2481689453125,
+        0.19500000774860382
+      ]
+    ],
+    "pivot_m": [
+      28.97936248779297,
+      -286.32000732421875,
+      0.0
+    ],
+    "slots": [
+      "Metal_Charcoal",
+      "Planter_Concrete",
+      "Soil",
+      "Stone_Gray"
+    ],
+    "group": "corridor"
+  },
+  {
+    "asset_id": "ZGC_V8_VerticalCurbFaces",
+    "file": "fbx/corridor/ZGC_V8_VerticalCurbFaces.fbx",
+    "sha256": "f9dd41a25f749a35ccd071652d28ec80d1a454727e299a57f0cc4f39b7a8ab08",
+    "triangle_count": 2360,
+    "bounds_m": [
+      [
+        -290.1729736328125,
+        -35.51025390625,
+        -0.027000000700354576
+      ],
+      [
+        290.1729736328125,
+        35.51023864746094,
+        0.11900000274181366
+      ]
+    ],
+    "pivot_m": [
+      25.971786499023438,
+      -281.27349853515625,
+      0.0
+    ],
+    "slots": [
+      "Stone_Gray"
+    ],
+    "group": "corridor"
+  }
+]

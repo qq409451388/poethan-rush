@@ -1,0 +1,187 @@
+[
+  {
+    "asset": "ZGC_V8_ForecourtPaving",
+    "group": "ZGC_V8_ForecourtPaving",
+    "file": "ZGC_V8_ForecourtPaving.fbx",
+    "sha256": "93c7f875e816a8cb8189b0e97bc912f8eacdc4ee215b7f8f5f693a0ac14255ba",
+    "triangles": 808,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -154.21759033203125,
+        -33.067596435546875,
+        0.02500000037252903
+      ],
+      [
+        154.21759033203125,
+        33.06756591796875,
+        0.02500000037252903
+      ]
+    ],
+    "pivot_game_m": [
+      119.5390625,
+      -301.28656005859375,
+      0.0
+    ],
+    "materials": [
+      "Paving"
+    ],
+    "bytes": 44012,
+    "mode": "zgc8"
+  },
+  {
+    "asset": "ZGC_V8_PlanterBeds",
+    "group": "ZGC_V8_PlanterBeds",
+    "file": "ZGC_V8_PlanterBeds.fbx",
+    "sha256": "ceade59af84a594dd028b39094284e83c996625bc175b5084469881e437cc331",
+    "triangles": 1368,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -208.833251953125,
+        -35.674224853515625,
+        0.044999998062849045
+      ],
+      [
+        208.833251953125,
+        35.674224853515625,
+        0.6150000095367432
+      ]
+    ],
+    "pivot_game_m": [
+      93.2587661743164,
+      -292.2485046386719,
+      0.0
+    ],
+    "materials": [
+      "Planter_Concrete",
+      "Soil",
+      "Stone_Gray"
+    ],
+    "bytes": 55148,
+    "mode": "zgc8"
+  },
+  {
+    "asset": "ZGC_V8_StreetMarkings",
+    "group": "ZGC_V8_StreetMarkings",
+    "file": "ZGC_V8_StreetMarkings.fbx",
+    "sha256": "fcadbb17785ff2c39af3144ccfd4f4bd7d2f877e942955ef8b836123b7813dac",
+    "triangles": 38,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -4.296211242675781,
+        -8.596771240234375,
+        0.014999999664723873
+      ],
+      [
+        4.2962188720703125,
+        8.5968017578125,
+        0.014999999664723873
+      ]
+    ],
+    "pivot_game_m": [
+      91.1085205078125,
+      -305.7928466796875,
+      0.0
+    ],
+    "materials": [
+      "V8_WornPaint"
+    ],
+    "bytes": 17036,
+    "mode": "zgc8"
+  },
+  {
+    "asset": "ZGC_V8_TactileSidewalks",
+    "group": "ZGC_V8_TactileSidewalks",
+    "file": "ZGC_V8_TactileSidewalks.fbx",
+    "sha256": "910683392dfc595aed4a40f0ad40f4c9004fb1c57b630e357049b127b4b8856d",
+    "triangles": 82800,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -283.9788818359375,
+        -35.337188720703125,
+        0.055000003427267075
+      ],
+      [
+        283.9788818359375,
+        35.33717346191406,
+        0.09600000083446503
+      ]
+    ],
+    "pivot_game_m": [
+      29.56098175048828,
+      -283.16192626953125,
+      0.0
+    ],
+    "materials": [
+      "V8_TactilePaving"
+    ],
+    "bytes": 1410252,
+    "mode": "zgc8"
+  },
+  {
+    "asset": "ZGC_V8_TreePits",
+    "group": "ZGC_V8_TreePits",
+    "file": "ZGC_V8_TreePits.fbx",
+    "sha256": "e225dd25a214b13edd11313a5d3d0b3271aa004dc28e63e8d9bd8838d9bf162e",
+    "triangles": 12960,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -267.0346984863281,
+        -37.2481689453125,
+        0.07000000029802322
+      ],
+      [
+        267.0346984863281,
+        37.2481689453125,
+        0.19500000774860382
+      ]
+    ],
+    "pivot_game_m": [
+      28.97936248779297,
+      -286.32000732421875,
+      0.0
+    ],
+    "materials": [
+      "Metal_Charcoal",
+      "Planter_Concrete",
+      "Soil",
+      "Stone_Gray"
+    ],
+    "bytes": 246716,
+    "mode": "zgc8"
+  },
+  {
+    "asset": "ZGC_V8_VerticalCurbFaces",
+    "group": "ZGC_V8_VerticalCurbFaces",
+    "file": "ZGC_V8_VerticalCurbFaces.fbx",
+    "sha256": "f9dd41a25f749a35ccd071652d28ec80d1a454727e299a57f0cc4f39b7a8ab08",
+    "triangles": 2360,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -290.1729736328125,
+        -35.51025390625,
+        -0.027000000700354576
+      ],
+      [
+        290.1729736328125,
+        35.51023864746094,
+        0.11900000274181366
+      ]
+    ],
+    "pivot_game_m": [
+      25.971786499023438,
+      -281.27349853515625,
+      0.0
+    ],
+    "materials": [
+      "Stone_Gray"
+    ],
+    "bytes": 84876,
+    "mode": "zgc8"
+  }
+]

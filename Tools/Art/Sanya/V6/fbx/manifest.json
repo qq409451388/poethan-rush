@@ -1,0 +1,97 @@
+[
+  {
+    "asset": "SY_V6_BeachPergolas",
+    "group": "SY_V6_BeachPergolas",
+    "file": "SY_V6_BeachPergolas.fbx",
+    "sha256": "9df70ab3b483909116edf0a7cd51e5a17561c3f6ff46f03b4703fcc8e6715d08",
+    "triangles": 3276,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -102.3798828125,
+        -85.62028503417969,
+        -0.9111377000808716
+      ],
+      [
+        102.379638671875,
+        85.62028503417969,
+        3.552666425704956
+      ]
+    ],
+    "pivot_game_m": [
+      2238.93701171875,
+      173.6049041748047,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal",
+      "SY_V4_StoneEdge",
+      "SY_WeatheredWood"
+    ],
+    "bytes": 110364,
+    "mode": "sanya6"
+  },
+  {
+    "asset": "SY_V6_PromenadeRopeRail",
+    "group": "SY_V6_PromenadeRopeRail",
+    "file": "SY_V6_PromenadeRopeRail.fbx",
+    "sha256": "a297ea53719f13f5dbc4c668105d6067b0d6e0355501991c9ba543fe7786b268",
+    "triangles": 17248,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -127.917236328125,
+        -86.55541229248047,
+        0.0949859619140625
+      ],
+      [
+        127.91748046875,
+        86.55540466308594,
+        1.1450164318084717
+      ]
+    ],
+    "pivot_game_m": [
+      2208.96240234375,
+      187.93516540527344,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_WeatheredWood"
+    ],
+    "bytes": 454236,
+    "mode": "sanya6"
+  },
+  {
+    "asset": "SY_V6_TropicalGardenBeds",
+    "group": "SY_V6_TropicalGardenBeds",
+    "file": "SY_V6_TropicalGardenBeds.fbx",
+    "sha256": "d0264a00d35144ea70f455674c5c5c3dbe6b88580f24dac632f77b3bfe211ec5",
+    "triangles": 7938,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -158.016357421875,
+        -116.5344009399414,
+        0.004387817345559597
+      ],
+      [
+        158.016357421875,
+        116.53440856933594,
+        0.4150164723396301
+      ]
+    ],
+    "pivot_game_m": [
+      2226.17626953125,
+      197.89186096191406,
+      0.0
+    ],
+    "materials": [
+      "SY_V4_StoneEdge",
+      "SY_V6_Mulch"
+    ],
+    "bytes": 279628,
+    "mode": "sanya6"
+  }
+]

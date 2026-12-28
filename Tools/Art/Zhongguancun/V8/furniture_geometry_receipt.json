@@ -1,0 +1,520 @@
+[
+  {
+    "asset": "RUSH_V8_Bench",
+    "source": "modular_street_seating",
+    "metres_bounds": [
+      [
+        -1.036095380783081,
+        -0.33519697189331055,
+        0.0
+      ],
+      [
+        1.036095380783081,
+        0.33519697189331055,
+        0.8669141530990601
+      ]
+    ],
+    "pivot_original": [
+      -1.1339045763015747,
+      0.0351969450712204,
+      -3.05979308556914e-09
+    ],
+    "source_components": [
+      "crossbar",
+      "legs_double",
+      "legs_single",
+      "suspended_support_01",
+      "back_support_r",
+      "back_support_l",
+      "arm_rest_01",
+      "arm_rest_02",
+      "seat",
+      "seat_back"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_Bench_crossbar",
+        "source_triangles": 48,
+        "triangles": 48,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_armrests"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_legs_double",
+        "source_triangles": 3488,
+        "triangles": 3488,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_supports"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_legs_single",
+        "source_triangles": 2634,
+        "triangles": 2634,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_supports"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_suspended_support_01",
+        "source_triangles": 2756,
+        "triangles": 2756,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_supports"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_back_support_r",
+        "source_triangles": 1128,
+        "triangles": 1128,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_armrests"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_back_support_l",
+        "source_triangles": 1128,
+        "triangles": 1128,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_armrests"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_arm_rest_01",
+        "source_triangles": 376,
+        "triangles": 376,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_armrests"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_arm_rest_02",
+        "source_triangles": 358,
+        "triangles": 358,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_armrests"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_seat",
+        "source_triangles": 408,
+        "triangles": 408,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_timber"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bench_seat_back",
+        "source_triangles": 176,
+        "triangles": 176,
+        "degenerate_removed": 0,
+        "materials": [
+          "modular_street_seating_timber"
+        ]
+      }
+    ],
+    "assembly_repair": [
+      {
+        "part": "legs_double",
+        "translation_m": [
+          -0.1899999976158142,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "part": "legs_single",
+        "translation_m": [
+          0.1899999976158142,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "part": "suspended_support_01",
+        "vertical_extension_to_m": 0.425
+      },
+      {
+        "part": "back_support_r",
+        "translation_m": [
+          0.07500000298023224,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "part": "back_support_l",
+        "translation_m": [
+          -0.07500000298023224,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "part": "arm_rest_01",
+        "translation_m": [
+          0.25,
+          0.0,
+          -0.10999999940395355
+        ]
+      },
+      {
+        "part": "arm_rest_02",
+        "translation_m": [
+          -0.23000000417232513,
+          0.0,
+          -0.10999999940395355
+        ]
+      }
+    ],
+    "contact_receipt": [
+      {
+        "a": "legs_single",
+        "b": "seat",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "legs_double",
+        "b": "seat",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "arm_rest_01",
+        "b": "legs_single",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "arm_rest_02",
+        "b": "legs_double",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "back_support_r",
+        "b": "seat_back",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "back_support_l",
+        "b": "seat_back",
+        "conservative_aabb_gap_m": 0.0
+      },
+      {
+        "a": "suspended_support_01",
+        "b": "seat",
+        "conservative_aabb_gap_m": 2.9802322387695312e-08
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_Bin",
+    "source": "metal_trash_can",
+    "metres_bounds": [
+      [
+        -0.3255246877670288,
+        -0.2761845588684082,
+        0.0
+      ],
+      [
+        0.3255247175693512,
+        0.2761845588684082,
+        0.9061599373817444
+      ]
+    ],
+    "pivot_original": [
+      0.49979713559150696,
+      -1.9863247871398926e-05,
+      7.153064507292584e-05
+    ],
+    "source_components": [
+      "metal_trash_can",
+      "metal_trash_can_handle_left",
+      "metal_trash_can_handle_right"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_Bin_metal_trash_can",
+        "source_triangles": 4048,
+        "triangles": 4048,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bin_metal_trash_can_handle_left",
+        "source_triangles": 416,
+        "triangles": 416,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Bin_metal_trash_can_handle_right",
+        "source_triangles": 416,
+        "triangles": 416,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can"
+        ]
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_BinRusted",
+    "source": "metal_trash_can",
+    "metres_bounds": [
+      [
+        -0.3226786255836487,
+        -0.274303138256073,
+        0.0
+      ],
+      [
+        0.3226786255836487,
+        0.274303138256073,
+        0.906157374382019
+      ]
+    ],
+    "pivot_original": [
+      -0.5021005272865295,
+      -1.0266900062561035e-05,
+      6.173570000100881e-05
+    ],
+    "source_components": [
+      "metal_trash_can_rust",
+      "metal_trash_can_rust_handle_left",
+      "metal_trash_can_rust_handle_right"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_BinRusted_metal_trash_can_rust",
+        "source_triangles": 4928,
+        "triangles": 4928,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can_rust"
+        ]
+      },
+      {
+        "part": "RUSH_V8_BinRusted_metal_trash_can_rust_handle_left",
+        "source_triangles": 448,
+        "triangles": 448,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can_rust"
+        ]
+      },
+      {
+        "part": "RUSH_V8_BinRusted_metal_trash_can_rust_handle_right",
+        "source_triangles": 448,
+        "triangles": 448,
+        "degenerate_removed": 0,
+        "materials": [
+          "metal_trash_can_rust"
+        ]
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_CafeSet",
+    "source": "outdoor_table_chair_set_01",
+    "metres_bounds": [
+      [
+        -0.37083256244659424,
+        -0.8586598634719849,
+        0.0
+      ],
+      [
+        0.37083256244659424,
+        0.8586598634719849,
+        0.8585816025733948
+      ]
+    ],
+    "pivot_original": [
+      -0.05467475950717926,
+      -0.04758837819099426,
+      -0.005937529727816582
+    ],
+    "source_components": [
+      "outdoor_table_chair_set_01_chair_01",
+      "outdoor_table_chair_set_01_chair_02",
+      "outdoor_table_chair_set_01_table"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_CafeSet_outdoor_table_chair_set_01_chair_01",
+        "source_triangles": 3752,
+        "triangles": 3752,
+        "degenerate_removed": 0,
+        "materials": [
+          "outdoor_table_chair_set_01_chair"
+        ]
+      },
+      {
+        "part": "RUSH_V8_CafeSet_outdoor_table_chair_set_01_chair_02",
+        "source_triangles": 3752,
+        "triangles": 3752,
+        "degenerate_removed": 0,
+        "materials": [
+          "outdoor_table_chair_set_01_chair"
+        ]
+      },
+      {
+        "part": "RUSH_V8_CafeSet_outdoor_table_chair_set_01_table",
+        "source_triangles": 2324,
+        "triangles": 2324,
+        "degenerate_removed": 0,
+        "materials": [
+          "outdoor_table_chair_set_01_table"
+        ]
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_CafePlant",
+    "source": "potted_plant_02",
+    "metres_bounds": [
+      [
+        -0.35057851672172546,
+        -0.32869330048561096,
+        0.0
+      ],
+      [
+        0.35057851672172546,
+        0.32869330048561096,
+        0.8411787152290344
+      ]
+    ],
+    "pivot_original": [
+      -0.04608151316642761,
+      0.09161932021379471,
+      5.296462768455967e-05
+    ],
+    "source_components": [
+      "potted_plant_02_pot",
+      "potted_plant_02_leaves",
+      "potted_plant_02_dirt"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_CafePlant_potted_plant_02_pot",
+        "source_triangles": 5184,
+        "triangles": 5184,
+        "degenerate_removed": 0,
+        "materials": [
+          "potted_plant_02_pot"
+        ]
+      },
+      {
+        "part": "RUSH_V8_CafePlant_potted_plant_02_leaves",
+        "source_triangles": 10692,
+        "triangles": 10692,
+        "degenerate_removed": 0,
+        "materials": [
+          "potted_plant_02_leaves"
+        ]
+      },
+      {
+        "part": "RUSH_V8_CafePlant_potted_plant_02_dirt",
+        "source_triangles": 53930,
+        "triangles": 2156,
+        "degenerate_removed": 0,
+        "materials": [
+          "potted_plant_02_pot"
+        ]
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_PlazaLamp",
+    "source": "street_lamp_01",
+    "metres_bounds": [
+      [
+        -0.35216811299324036,
+        -0.19324657320976257,
+        0.0
+      ],
+      [
+        0.35216811299324036,
+        0.19324657320976257,
+        3.8705554008483887
+      ]
+    ],
+    "pivot_original": [
+      0.0,
+      -7.450580596923828e-09,
+      0.0
+    ],
+    "source_components": [
+      "street_lamp_01"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_PlazaLamp_street_lamp_01",
+        "source_triangles": 30610,
+        "triangles": 30610,
+        "degenerate_removed": 0,
+        "materials": [
+          "street_lamp_01",
+          "street_lamp_01_glass",
+          "street_lamp_01_bulb"
+        ]
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V8_Manhole",
+    "source": "water_manhole_cover",
+    "metres_bounds": [
+      [
+        -0.3453802466392517,
+        -0.3453802466392517,
+        -0.06761780381202698
+      ],
+      [
+        0.3453802466392517,
+        0.3453802466392517,
+        0.0
+      ]
+    ],
+    "pivot_original": [
+      0.0,
+      0.0,
+      0.038856424391269684
+    ],
+    "source_components": [
+      "water_manhole_cover_frame",
+      "water_manhole_cover"
+    ],
+    "parts": [
+      {
+        "part": "RUSH_V8_Manhole_water_manhole_cover_frame",
+        "source_triangles": 640,
+        "triangles": 640,
+        "degenerate_removed": 0,
+        "materials": [
+          "water_manhole_cover"
+        ]
+      },
+      {
+        "part": "RUSH_V8_Manhole_water_manhole_cover",
+        "source_triangles": 5661,
+        "triangles": 5661,
+        "degenerate_removed": 0,
+        "materials": [
+          "water_manhole_cover"
+        ]
+      }
+    ]
+  }
+]

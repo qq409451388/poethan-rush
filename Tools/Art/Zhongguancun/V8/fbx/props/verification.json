@@ -1,0 +1,78 @@
+[
+  {
+    "asset": "RUSH_V8_Bench",
+    "triangles": 12500,
+    "objects": 10,
+    "bounds_error_m": 8.940696716308594e-08,
+    "sha256": "d6df777304a16da3f378b72ffbbf8652aa56ac0ea401e1e1f62a4af17a973efa",
+    "materials": [
+      "modular_street_seating_armrests",
+      "modular_street_seating_supports",
+      "modular_street_seating_timber"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V8_Bin",
+    "triangles": 4880,
+    "objects": 3,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "04bead8dc18f838b8d81932582070ca9f66a9036c1440ed7dce053e5ca1d9763",
+    "materials": [
+      "metal_trash_can"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V8_BinRusted",
+    "triangles": 5824,
+    "objects": 3,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "1f87a8999d95e35f1335345265c816945520105a806869c5cc433be5d20af88b",
+    "materials": [
+      "metal_trash_can_rust"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V8_CafePlant",
+    "triangles": 17896,
+    "objects": 3,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "257c2d35503c9e22f63b932a40146475891f6142d44d1b86ed17d51e793619f6",
+    "materials": [
+      "potted_plant_02_leaves",
+      "potted_plant_02_pot"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V8_CafeSet",
+    "triangles": 9828,
+    "objects": 3,
+    "bounds_error_m": 8.940696716308594e-08,
+    "sha256": "fbda177951f279d0a4a76b779d4ab2e54163c26e4276d0d24e47c701d2d096b9",
+    "materials": [
+      "outdoor_table_chair_set_01_chair",
+      "outdoor_table_chair_set_01_table"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V8_Manhole",
+    "triangles": 6301,
+    "objects": 2,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "bee8cceaf13ba3b52f95286779aba22aae5d56c0bfe4ad42f05b8c460050c400",
+    "materials": [
+      "water_manhole_cover"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]
