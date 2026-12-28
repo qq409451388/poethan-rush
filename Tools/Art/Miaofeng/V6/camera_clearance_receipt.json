@@ -1,0 +1,44 @@
+[
+  {
+    "camera": "MF_V6_FoothillDrive",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_0_800_Road_11p6m",
+    "downward_distance": 2.3500004139351987
+  },
+  {
+    "camera": "MF_Drive_CutBank",
+    "upward_hit": null,
+    "downward_hit": "MF_Road_11p6m",
+    "downward_distance": 2.3500004139351987
+  },
+  {
+    "camera": "MF_V6_UpperForest",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_1900_9600_Road_11p6m",
+    "downward_distance": 2.350006095391343
+  },
+  {
+    "camera": "MF_V6_VillageApproach",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_1900_9600_Road_11p6m",
+    "downward_distance": 2.350006095391343
+  },
+  {
+    "camera": "MF_V6_HighRidge",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_1900_9600_Road_11p6m",
+    "downward_distance": 2.350006095391343
+  },
+  {
+    "camera": "MF_V6_SummitVillage",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_1900_9600_Road_11p6m",
+    "downward_distance": 2.34994501901794
+  },
+  {
+    "camera": "MF_V6_FinishDrive",
+    "upward_hit": null,
+    "downward_hit": "MF_V6_Road_1900_9600_Road_11p6m",
+    "downward_distance": 2.3499755574030647
+  }
+]

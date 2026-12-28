@@ -1,0 +1,290 @@
+[
+  {
+    "old_asset": "MF_Terrain_00_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 184.3199920654297
+  },
+  {
+    "old_asset": "MF_Terrain_00_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_01",
+    "changed_vertices": 10201,
+    "max_delta_m": 135.4398193359375
+  },
+  {
+    "old_asset": "MF_Terrain_00_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_02",
+    "changed_vertices": 10201,
+    "max_delta_m": 135.35948181152344
+  },
+  {
+    "old_asset": "MF_Terrain_00_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_03",
+    "changed_vertices": 10201,
+    "max_delta_m": 145.44137573242188
+  },
+  {
+    "old_asset": "MF_Terrain_00_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_04",
+    "changed_vertices": 10201,
+    "max_delta_m": 143.78416442871094
+  },
+  {
+    "old_asset": "MF_Terrain_00_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_00_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 124.35623931884766
+  },
+  {
+    "old_asset": "MF_Terrain_01_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_00",
+    "changed_vertices": 9758,
+    "max_delta_m": 131.2832489013672
+  },
+  {
+    "old_asset": "MF_Terrain_01_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_01",
+    "changed_vertices": 7379,
+    "max_delta_m": 95.39169311523438
+  },
+  {
+    "old_asset": "MF_Terrain_01_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_02",
+    "changed_vertices": 8900,
+    "max_delta_m": 114.09770202636719
+  },
+  {
+    "old_asset": "MF_Terrain_01_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_03",
+    "changed_vertices": 10201,
+    "max_delta_m": 123.1566162109375
+  },
+  {
+    "old_asset": "MF_Terrain_01_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_04",
+    "changed_vertices": 10201,
+    "max_delta_m": 122.07969665527344
+  },
+  {
+    "old_asset": "MF_Terrain_01_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_01_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 127.75611877441406
+  },
+  {
+    "old_asset": "MF_Terrain_02_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 134.77972412109375
+  },
+  {
+    "old_asset": "MF_Terrain_02_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_01",
+    "changed_vertices": 9009,
+    "max_delta_m": 123.12467193603516
+  },
+  {
+    "old_asset": "MF_Terrain_02_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_02",
+    "changed_vertices": 609,
+    "max_delta_m": 16.96310806274414
+  },
+  {
+    "old_asset": "MF_Terrain_02_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_03",
+    "changed_vertices": 3363,
+    "max_delta_m": 81.25808715820312
+  },
+  {
+    "old_asset": "MF_Terrain_02_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_04",
+    "changed_vertices": 9298,
+    "max_delta_m": 80.65235900878906
+  },
+  {
+    "old_asset": "MF_Terrain_02_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_02_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 73.6689224243164
+  },
+  {
+    "old_asset": "MF_Terrain_03_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 151.0023193359375
+  },
+  {
+    "old_asset": "MF_Terrain_03_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_01",
+    "changed_vertices": 10201,
+    "max_delta_m": 129.87998962402344
+  },
+  {
+    "old_asset": "MF_Terrain_03_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_02",
+    "changed_vertices": 8464,
+    "max_delta_m": 59.10773468017578
+  },
+  {
+    "old_asset": "MF_Terrain_03_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_03",
+    "changed_vertices": 2519,
+    "max_delta_m": 41.29545593261719
+  },
+  {
+    "old_asset": "MF_Terrain_03_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_04",
+    "changed_vertices": 6042,
+    "max_delta_m": 118.13459014892578
+  },
+  {
+    "old_asset": "MF_Terrain_03_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_03_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 122.6603775024414
+  },
+  {
+    "old_asset": "MF_Terrain_04_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 167.60443115234375
+  },
+  {
+    "old_asset": "MF_Terrain_04_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_01",
+    "changed_vertices": 5989,
+    "max_delta_m": 114.85763549804688
+  },
+  {
+    "old_asset": "MF_Terrain_04_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_02",
+    "changed_vertices": 1870,
+    "max_delta_m": 61.29450988769531
+  },
+  {
+    "old_asset": "MF_Terrain_04_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_03",
+    "changed_vertices": 4957,
+    "max_delta_m": 209.80047607421875
+  },
+  {
+    "old_asset": "MF_Terrain_04_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_04",
+    "changed_vertices": 9595,
+    "max_delta_m": 215.30752563476562
+  },
+  {
+    "old_asset": "MF_Terrain_04_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_04_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 199.00157165527344
+  },
+  {
+    "old_asset": "MF_Terrain_05_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 230.6053924560547
+  },
+  {
+    "old_asset": "MF_Terrain_05_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_01",
+    "changed_vertices": 6726,
+    "max_delta_m": 182.48780822753906
+  },
+  {
+    "old_asset": "MF_Terrain_05_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_02",
+    "changed_vertices": 1215,
+    "max_delta_m": 46.17228698730469
+  },
+  {
+    "old_asset": "MF_Terrain_05_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_03",
+    "changed_vertices": 6544,
+    "max_delta_m": 219.6715545654297
+  },
+  {
+    "old_asset": "MF_Terrain_05_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_04",
+    "changed_vertices": 10201,
+    "max_delta_m": 221.49392700195312
+  },
+  {
+    "old_asset": "MF_Terrain_05_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_05_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 199.03582763671875
+  },
+  {
+    "old_asset": "MF_Terrain_06_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 232.42782592773438
+  },
+  {
+    "old_asset": "MF_Terrain_06_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_01",
+    "changed_vertices": 10201,
+    "max_delta_m": 210.8583221435547
+  },
+  {
+    "old_asset": "MF_Terrain_06_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_02",
+    "changed_vertices": 8579,
+    "max_delta_m": 206.5680389404297
+  },
+  {
+    "old_asset": "MF_Terrain_06_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_03",
+    "changed_vertices": 4711,
+    "max_delta_m": 133.83984375
+  },
+  {
+    "old_asset": "MF_Terrain_06_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_04",
+    "changed_vertices": 10200,
+    "max_delta_m": 218.6702880859375
+  },
+  {
+    "old_asset": "MF_Terrain_06_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_06_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 215.03201293945312
+  },
+  {
+    "old_asset": "MF_Terrain_07_00",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_00",
+    "changed_vertices": 10201,
+    "max_delta_m": 234.04638671875
+  },
+  {
+    "old_asset": "MF_Terrain_07_01",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_01",
+    "changed_vertices": 10201,
+    "max_delta_m": 235.73207092285156
+  },
+  {
+    "old_asset": "MF_Terrain_07_02",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_02",
+    "changed_vertices": 10201,
+    "max_delta_m": 206.66021728515625
+  },
+  {
+    "old_asset": "MF_Terrain_07_03",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_03",
+    "changed_vertices": 9360,
+    "max_delta_m": 186.50238037109375
+  },
+  {
+    "old_asset": "MF_Terrain_07_04",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_04",
+    "changed_vertices": 10172,
+    "max_delta_m": 233.36181640625
+  },
+  {
+    "old_asset": "MF_Terrain_07_05",
+    "new_asset": "MF_V6_Updated_MF_Terrain_07_05",
+    "changed_vertices": 10201,
+    "max_delta_m": 221.4171142578125
+  }
+]

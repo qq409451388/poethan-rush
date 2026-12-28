@@ -1,0 +1,2907 @@
+[
+  {
+    "asset": "MF_V6_Terrain_00_00",
+    "group": "MF_V6_Terrain_00_00",
+    "file": "MF_V6_Terrain_00_00.fbx",
+    "sha256": "efd4ef3a7b11f3beab98030dc8a7570a826903b765299340177dbdc5993171db",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -65.16284942626953
+      ],
+      [
+        768.0,
+        768.0,
+        69.70035552978516
+      ]
+    ],
+    "pivot_game_m": [
+      -1026.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 881500,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_01_00",
+    "group": "MF_V6_Terrain_01_00",
+    "file": "MF_V6_Terrain_01_00.fbx",
+    "sha256": "05aa30f430f0a5f0cf817e9754fe810dee5c2683760bb10c54f1dab73e248105",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -51.87747573852539
+      ],
+      [
+        768.0,
+        768.0,
+        92.11638641357422
+      ]
+    ],
+    "pivot_game_m": [
+      -258.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 892636,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_02_00",
+    "group": "MF_V6_Terrain_02_00",
+    "file": "MF_V6_Terrain_02_00.fbx",
+    "sha256": "d66523268c6f595db688d927a8c5c670e4230427480fb03aa085398c3bffcce9",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -30.87462615966797
+      ],
+      [
+        768.0,
+        768.0,
+        206.50177001953125
+      ]
+    ],
+    "pivot_game_m": [
+      510.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 876812,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_03_00",
+    "group": "MF_V6_Terrain_03_00",
+    "file": "MF_V6_Terrain_03_00.fbx",
+    "sha256": "0b036934a6834ace1df57cfdbaf3f1b992a957d0f79685c1f361383989dc58d1",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        74.58558654785156
+      ],
+      [
+        768.0,
+        768.0,
+        218.61212158203125
+      ]
+    ],
+    "pivot_game_m": [
+      1278.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 874028,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_04_00",
+    "group": "MF_V6_Terrain_04_00",
+    "file": "MF_V6_Terrain_04_00.fbx",
+    "sha256": "b90d0208754579aecadd87b9bc8c03580d3e583e48cc8bb2627228f747971717",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        131.59510803222656
+      ],
+      [
+        768.0,
+        768.0,
+        263.6650390625
+      ]
+    ],
+    "pivot_game_m": [
+      2046.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 871020,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_05_00",
+    "group": "MF_V6_Terrain_05_00",
+    "file": "MF_V6_Terrain_05_00.fbx",
+    "sha256": "03715a2e962854c7cbdbe217af0b8edce6777a1fa373affb96e5bb8464badd3e",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        170.78375244140625
+      ],
+      [
+        768.0,
+        768.0,
+        340.7293395996094
+      ]
+    ],
+    "pivot_game_m": [
+      2814.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 870236,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_06_00",
+    "group": "MF_V6_Terrain_06_00",
+    "file": "MF_V6_Terrain_06_00.fbx",
+    "sha256": "e781ea650e0e47a3f81c92cd600c7ddd21ce5b6dc5451b8ba59a2b09dd9d9c0f",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        224.4251251220703
+      ],
+      [
+        768.0,
+        768.0,
+        384.420166015625
+      ]
+    ],
+    "pivot_game_m": [
+      3582.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 868172,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_07_00",
+    "group": "MF_V6_Terrain_07_00",
+    "file": "MF_V6_Terrain_07_00.fbx",
+    "sha256": "8c9917f0c6ed9719eb08d5343753d307a105b0db8a5463855d0eb41a417686cd",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        268.1029968261719
+      ],
+      [
+        768.0,
+        768.0,
+        528.59228515625
+      ]
+    ],
+    "pivot_game_m": [
+      4350.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 869932,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_08_00",
+    "group": "MF_V6_Terrain_08_00",
+    "file": "MF_V6_Terrain_08_00.fbx",
+    "sha256": "6b2a27e7000839bfbf9cd9efe535817236cf6aab52df767068094b69d928eb61",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        389.9657897949219
+      ],
+      [
+        768.0,
+        768.0,
+        528.69677734375
+      ]
+    ],
+    "pivot_game_m": [
+      5118.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 867820,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_09_00",
+    "group": "MF_V6_Terrain_09_00",
+    "file": "MF_V6_Terrain_09_00.fbx",
+    "sha256": "28dc46f2593037bfb01ee0d5f0856257ff95ef01637edfdcc314eb2d77bdd525",
+    "triangles": 13824,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        448.5175476074219
+      ],
+      [
+        324.0,
+        768.0,
+        542.0438232421875
+      ]
+    ],
+    "pivot_game_m": [
+      5886.0,
+      -462.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 370156,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_00_01",
+    "group": "MF_V6_Terrain_00_01",
+    "file": "MF_V6_Terrain_00_01.fbx",
+    "sha256": "524093feaf014d099a5f5ac2436c8b390e01ac521eb77ba573b2b767c7915467",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -29.351572036743164
+      ],
+      [
+        768.0,
+        768.0,
+        91.80596923828125
+      ]
+    ],
+    "pivot_game_m": [
+      -1026.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 893932,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_01_01",
+    "group": "MF_V6_Terrain_01_01",
+    "file": "MF_V6_Terrain_01_01.fbx",
+    "sha256": "74cad39a375d2d499e0a7c9cb188163588e6b6c22d00029ba2d11106d4be684e",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -39.28812789916992
+      ],
+      [
+        768.0,
+        768.0,
+        79.4560317993164
+      ]
+    ],
+    "pivot_game_m": [
+      -258.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 902044,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_02_01",
+    "group": "MF_V6_Terrain_02_01",
+    "file": "MF_V6_Terrain_02_01.fbx",
+    "sha256": "6517a12c67052c9bf408e652cd5d325c96bd1e6a8584c7d2cb59123ae8e69667",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -23.726276397705078
+      ],
+      [
+        768.0,
+        768.0,
+        184.56472778320312
+      ]
+    ],
+    "pivot_game_m": [
+      510.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 890956,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_03_01",
+    "group": "MF_V6_Terrain_03_01",
+    "file": "MF_V6_Terrain_03_01.fbx",
+    "sha256": "d06a722113751967a06a3af39623abbdb03ba45d6c0b35fe1fde4c7f22897198",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        71.18938446044922
+      ],
+      [
+        768.0,
+        768.0,
+        260.456298828125
+      ]
+    ],
+    "pivot_game_m": [
+      1278.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 889244,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_04_01",
+    "group": "MF_V6_Terrain_04_01",
+    "file": "MF_V6_Terrain_04_01.fbx",
+    "sha256": "8fa90c2832aa02c4f9151d9e452e543592a561239c35739b8ceb4482d2083cd8",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        136.5575408935547
+      ],
+      [
+        768.0,
+        768.0,
+        269.09344482421875
+      ]
+    ],
+    "pivot_game_m": [
+      2046.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 886540,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_05_01",
+    "group": "MF_V6_Terrain_05_01",
+    "file": "MF_V6_Terrain_05_01.fbx",
+    "sha256": "6026ba9db91a46cdaf91c88c62d21b672591fbff435868d057ab96ed555ac30b",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        170.6744384765625
+      ],
+      [
+        768.0,
+        768.0,
+        343.3136901855469
+      ]
+    ],
+    "pivot_game_m": [
+      2814.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 884812,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_06_01",
+    "group": "MF_V6_Terrain_06_01",
+    "file": "MF_V6_Terrain_06_01.fbx",
+    "sha256": "069f9f660bbac889d8e3e7463ea95391e1a856d522b3df26ed1d9fc3f308d9e8",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        262.1671447753906
+      ],
+      [
+        768.0,
+        768.0,
+        394.637451171875
+      ]
+    ],
+    "pivot_game_m": [
+      3582.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 887772,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_07_01",
+    "group": "MF_V6_Terrain_07_01",
+    "file": "MF_V6_Terrain_07_01.fbx",
+    "sha256": "026c5a2e9faac3035c632e668dcfc98186fa4e863aa12074a0acd5aeb72b00cc",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        284.73895263671875
+      ],
+      [
+        768.0,
+        768.0,
+        505.5442199707031
+      ]
+    ],
+    "pivot_game_m": [
+      4350.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 885804,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_08_01",
+    "group": "MF_V6_Terrain_08_01",
+    "file": "MF_V6_Terrain_08_01.fbx",
+    "sha256": "a32af22faa9e05b3cb9b07b6dc60cf3d5771fdd2c937a883838f6a24d2352783",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        399.3013610839844
+      ],
+      [
+        768.0,
+        768.0,
+        529.7177734375
+      ]
+    ],
+    "pivot_game_m": [
+      5118.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 886764,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_09_01",
+    "group": "MF_V6_Terrain_09_01",
+    "file": "MF_V6_Terrain_09_01.fbx",
+    "sha256": "a33281d6292783886b9f39ee8549eaf119600fbbfa2b8e5195f6b3c0b952e200",
+    "triangles": 13824,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        445.3969421386719
+      ],
+      [
+        324.0,
+        768.0,
+        541.1082763671875
+      ]
+    ],
+    "pivot_game_m": [
+      5886.0,
+      306.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 376924,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_00_02",
+    "group": "MF_V6_Terrain_00_02",
+    "file": "MF_V6_Terrain_00_02.fbx",
+    "sha256": "866bb667f3aff6a8a4500460165087536f25a9ef2214321086a8dc1276f9653a",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -43.45779037475586
+      ],
+      [
+        768.0,
+        768.0,
+        93.11636352539062
+      ]
+    ],
+    "pivot_game_m": [
+      -1026.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 897404,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_01_02",
+    "group": "MF_V6_Terrain_01_02",
+    "file": "MF_V6_Terrain_01_02.fbx",
+    "sha256": "d63688b681b163d815dd13eae778ef6c78be1687f2d1aa58502ef3bf3b5371e0",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -30.60750389099121
+      ],
+      [
+        768.0,
+        768.0,
+        98.08808135986328
+      ]
+    ],
+    "pivot_game_m": [
+      -258.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 898940,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_02_02",
+    "group": "MF_V6_Terrain_02_02",
+    "file": "MF_V6_Terrain_02_02.fbx",
+    "sha256": "44ff9b26522575d29b66d3bfed3e1b5c8190416b20eb81f72614134133b05ef4",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        32.44411087036133
+      ],
+      [
+        768.0,
+        768.0,
+        245.47714233398438
+      ]
+    ],
+    "pivot_game_m": [
+      510.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 891404,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_03_02",
+    "group": "MF_V6_Terrain_03_02",
+    "file": "MF_V6_Terrain_03_02.fbx",
+    "sha256": "e3390827b9e57d38ba809f60eee57ad6175415cef71ee34fcef7e0550142694d",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        136.63987731933594
+      ],
+      [
+        768.0,
+        768.0,
+        267.28472900390625
+      ]
+    ],
+    "pivot_game_m": [
+      1278.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 889068,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_04_02",
+    "group": "MF_V6_Terrain_04_02",
+    "file": "MF_V6_Terrain_04_02.fbx",
+    "sha256": "1a02349357b6f19489102bb9cdb871440a52db4bf9cb39c7929c1a7c4b1b1ef9",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        161.08518981933594
+      ],
+      [
+        768.0,
+        768.0,
+        294.4717102050781
+      ]
+    ],
+    "pivot_game_m": [
+      2046.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 888460,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_05_02",
+    "group": "MF_V6_Terrain_05_02",
+    "file": "MF_V6_Terrain_05_02.fbx",
+    "sha256": "7a19d3976098d53493f4a57eb021e4c4e7cb52e62b7bf2116840008942998939",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        207.46932983398438
+      ],
+      [
+        768.0,
+        768.0,
+        355.15380859375
+      ]
+    ],
+    "pivot_game_m": [
+      2814.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 887212,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_06_02",
+    "group": "MF_V6_Terrain_06_02",
+    "file": "MF_V6_Terrain_06_02.fbx",
+    "sha256": "b49d8645b6485bae5347ce6040d5c5dad9fcc6ab2841e0ff09470df17068bfdd",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        263.9046936035156
+      ],
+      [
+        768.0,
+        768.0,
+        415.9608154296875
+      ]
+    ],
+    "pivot_game_m": [
+      3582.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 884860,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_07_02",
+    "group": "MF_V6_Terrain_07_02",
+    "file": "MF_V6_Terrain_07_02.fbx",
+    "sha256": "60e167c434bd0eae12476b6ad7b7352a5c58c9e3f3421bf9b91ea0c1bbf343fa",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        299.39227294921875
+      ],
+      [
+        768.0,
+        768.0,
+        489.1109619140625
+      ]
+    ],
+    "pivot_game_m": [
+      4350.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 883868,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_08_02",
+    "group": "MF_V6_Terrain_08_02",
+    "file": "MF_V6_Terrain_08_02.fbx",
+    "sha256": "a81db17f73a4a3e45713463541eaccc47428c190f737a124adc7b7acb0b730f7",
+    "triangles": 32768,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        367.4670104980469
+      ],
+      [
+        768.0,
+        768.0,
+        537.00830078125
+      ]
+    ],
+    "pivot_game_m": [
+      5118.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 883500,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_09_02",
+    "group": "MF_V6_Terrain_09_02",
+    "file": "MF_V6_Terrain_09_02.fbx",
+    "sha256": "e1149c934070098705f2fe46b7731664a0980430d0e27723bdfa1ccb4632a027",
+    "triangles": 13824,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        434.70697021484375
+      ],
+      [
+        324.0,
+        768.0,
+        530.4806518554688
+      ]
+    ],
+    "pivot_game_m": [
+      5886.0,
+      1074.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 377148,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_00_03",
+    "group": "MF_V6_Terrain_00_03",
+    "file": "MF_V6_Terrain_00_03.fbx",
+    "sha256": "77ea6c6a0518d32ac19fdfd560c233458626b70330ceacdadcaf5e48848fd18c",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -29.172502517700195
+      ],
+      [
+        768.0,
+        78.0,
+        64.32263946533203
+      ]
+    ],
+    "pivot_game_m": [
+      -1026.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 108748,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_01_03",
+    "group": "MF_V6_Terrain_01_03",
+    "file": "MF_V6_Terrain_01_03.fbx",
+    "sha256": "eb28aa694a2b5d2a07e38e50218c45ec7c1952231e644dfd627fc9cd965f1855",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        -27.618629455566406
+      ],
+      [
+        768.0,
+        78.0,
+        50.37749099731445
+      ]
+    ],
+    "pivot_game_m": [
+      -258.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 109196,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_02_03",
+    "group": "MF_V6_Terrain_02_03",
+    "file": "MF_V6_Terrain_02_03.fbx",
+    "sha256": "f08d447740de4ba2f225cc37d17daa058841cc1916d7159400387c878daba040",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        31.928529739379883
+      ],
+      [
+        768.0,
+        78.0,
+        224.47679138183594
+      ]
+    ],
+    "pivot_game_m": [
+      510.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107820,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_03_03",
+    "group": "MF_V6_Terrain_03_03",
+    "file": "MF_V6_Terrain_03_03.fbx",
+    "sha256": "ea8dd9654014a5efd008c9a366188b1cef7c5badb962db60168529fd66348d1e",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        140.28489685058594
+      ],
+      [
+        768.0,
+        78.0,
+        227.73248291015625
+      ]
+    ],
+    "pivot_game_m": [
+      1278.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107932,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_04_03",
+    "group": "MF_V6_Terrain_04_03",
+    "file": "MF_V6_Terrain_04_03.fbx",
+    "sha256": "b7bbf682b13a129b7739ef9e7ee864a7df94e6ebf6aa91fb6ee3654dae112e1d",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        183.3947296142578
+      ],
+      [
+        768.0,
+        78.0,
+        262.8206481933594
+      ]
+    ],
+    "pivot_game_m": [
+      2046.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107436,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_05_03",
+    "group": "MF_V6_Terrain_05_03",
+    "file": "MF_V6_Terrain_05_03.fbx",
+    "sha256": "564da8acc1316a7ae871c3dcb203761ada6e49d37b0936360838bc2ceb0aa614",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        221.56851196289062
+      ],
+      [
+        768.0,
+        78.0,
+        353.4870910644531
+      ]
+    ],
+    "pivot_game_m": [
+      2814.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107708,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_06_03",
+    "group": "MF_V6_Terrain_06_03",
+    "file": "MF_V6_Terrain_06_03.fbx",
+    "sha256": "e488f36aca359b1f923d29fb96660d787ac7dd9f967f76c9a7507306c11a816b",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        320.38751220703125
+      ],
+      [
+        768.0,
+        78.0,
+        420.24462890625
+      ]
+    ],
+    "pivot_game_m": [
+      3582.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107468,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_07_03",
+    "group": "MF_V6_Terrain_07_03",
+    "file": "MF_V6_Terrain_07_03.fbx",
+    "sha256": "ea4d3f54d7a99215d150f89e5b4680276e7f1bf411b58aca156f89302bf5ec6e",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        376.9415588378906
+      ],
+      [
+        768.0,
+        78.0,
+        450.7445373535156
+      ]
+    ],
+    "pivot_game_m": [
+      4350.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107452,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_08_03",
+    "group": "MF_V6_Terrain_08_03",
+    "file": "MF_V6_Terrain_08_03.fbx",
+    "sha256": "d90399281d6798f35304ea75a2c7a2017cce6709f2393c8f8e64e1c878a919ad",
+    "triangles": 3328,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        374.7665710449219
+      ],
+      [
+        768.0,
+        78.0,
+        491.557373046875
+      ]
+    ],
+    "pivot_game_m": [
+      5118.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 107548,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Terrain_09_03",
+    "group": "MF_V6_Terrain_09_03",
+    "file": "MF_V6_Terrain_09_03.fbx",
+    "sha256": "3ecd67cb951b28b831a9de758ade40570c0bdace0426c108afc70e558469b84c",
+    "triangles": 1404,
+    "objects": 1,
+    "bounds_m": [
+      [
+        0.0,
+        0.0,
+        451.076416015625
+      ],
+      [
+        324.0,
+        78.0,
+        485.82080078125
+      ]
+    ],
+    "pivot_game_m": [
+      5886.0,
+      1842.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 54476,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_00",
+    "group": "MF_V6_Updated_MF_Terrain_00_00",
+    "file": "MF_V6_Updated_MF_Terrain_00_00.fbx",
+    "sha256": "1968d76ee9d8d0e33d2ca2c410dbd28f33ba1f03174549a2021e97fe2c8cff94",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.0,
+        -56.09134292602539
+      ],
+      [
+        75.00001525878906,
+        75.00001525878906,
+        -15.850740432739258
+      ]
+    ],
+    "pivot_game_m": [
+      -224.99998474121094,
+      -225.00003051757812,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 464204,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_01",
+    "group": "MF_V6_Updated_MF_Terrain_00_01",
+    "file": "MF_V6_Updated_MF_Terrain_00_01.fbx",
+    "sha256": "04bebb8c40c7bf9fff5d23a1fec25166a45c81091925ee1bfc6a946a5e89106d",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        -27.907602310180664
+      ],
+      [
+        75.00001525878906,
+        75.00000762939453,
+        2.6784844398498535
+      ]
+    ],
+    "pivot_game_m": [
+      -225.0,
+      -75.0000228881836,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 478812,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_02",
+    "group": "MF_V6_Updated_MF_Terrain_00_02",
+    "file": "MF_V6_Updated_MF_Terrain_00_02.fbx",
+    "sha256": "ceb3410c242acc24c0137ce6ba96bb883a191f9766d4466ec2735477b1458e26",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -18.263334274291992
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        53.4128303527832
+      ]
+    ],
+    "pivot_game_m": [
+      -225.0,
+      74.9999771118164,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 470348,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_03",
+    "group": "MF_V6_Updated_MF_Terrain_00_03",
+    "file": "MF_V6_Updated_MF_Terrain_00_03.fbx",
+    "sha256": "4c699e07ecb19849d9228c7eaa675d0c2877e9eb8fea774ac824063ccfd68904",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00001525878906,
+        -10.81871509552002
+      ],
+      [
+        75.00001525878906,
+        75.00001525878906,
+        52.991973876953125
+      ]
+    ],
+    "pivot_game_m": [
+      -225.00003051757812,
+      224.99998474121094,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 460572,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_04",
+    "group": "MF_V6_Updated_MF_Terrain_00_04",
+    "file": "MF_V6_Updated_MF_Terrain_00_04.fbx",
+    "sha256": "e55c38c0cd4e4a422f35e17488abdb3d67686268cc033e17bcabbe0b39e947a7",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00003051757812,
+        -11.768697738647461
+      ],
+      [
+        75.0,
+        75.0,
+        41.89177322387695
+      ]
+    ],
+    "pivot_game_m": [
+      -225.00003051757812,
+      375.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 469004,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_00_05",
+    "group": "MF_V6_Updated_MF_Terrain_00_05",
+    "file": "MF_V6_Updated_MF_Terrain_00_05.fbx",
+    "sha256": "bfbd70713367f6c8e4e47b4a28156424e10d4b0bf1cec78d86f9ece825ad339b",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00003051757812,
+        -24.21405792236328
+      ],
+      [
+        75.00001525878906,
+        75.0,
+        46.38517379760742
+      ]
+    ],
+    "pivot_game_m": [
+      -225.00006103515625,
+      525.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 463388,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_00",
+    "group": "MF_V6_Updated_MF_Terrain_01_00",
+    "file": "MF_V6_Updated_MF_Terrain_01_00.fbx",
+    "sha256": "7df56928c5580b1a308482ee022af4313f0f4d4e1d935541e33ebfffb080c4f8",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.0,
+        -32.91838455200195
+      ],
+      [
+        75.0,
+        75.0,
+        19.244029998779297
+      ]
+    ],
+    "pivot_game_m": [
+      -74.9999771118164,
+      -225.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 504332,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_01",
+    "group": "MF_V6_Updated_MF_Terrain_01_01",
+    "file": "MF_V6_Updated_MF_Terrain_01_01.fbx",
+    "sha256": "0b246818b3aa7aa18cfece6bbb615c97eef80779a3e6ad04a2b2323e19f938c5",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.00000762939453,
+        -44.31539535522461
+      ],
+      [
+        75.00000762939453,
+        75.00000762939453,
+        4.601583957672119
+      ]
+    ],
+    "pivot_game_m": [
+      -74.99999237060547,
+      -75.00000762939453,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 523100,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_02",
+    "group": "MF_V6_Updated_MF_Terrain_01_02",
+    "file": "MF_V6_Updated_MF_Terrain_01_02.fbx",
+    "sha256": "23a667f2202de129e25a5af203f4c3be2c972ae3299c9f120f545afe445d8028",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.00000762939453,
+        -45.17281723022461
+      ],
+      [
+        75.00000762939453,
+        75.00000762939453,
+        40.376373291015625
+      ]
+    ],
+    "pivot_game_m": [
+      -75.00000762939453,
+      74.99999237060547,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 537468,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_03",
+    "group": "MF_V6_Updated_MF_Terrain_01_03",
+    "file": "MF_V6_Updated_MF_Terrain_01_03.fbx",
+    "sha256": "c56cc61da8cd445207fd7bf52976b327ca22902974601f2965bc249fb07de57d",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.00001525878906,
+        -4.767392158508301
+      ],
+      [
+        75.00000762939453,
+        75.0,
+        40.231746673583984
+      ]
+    ],
+    "pivot_game_m": [
+      -75.0000228881836,
+      225.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 497548,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_04",
+    "group": "MF_V6_Updated_MF_Terrain_01_04",
+    "file": "MF_V6_Updated_MF_Terrain_01_04.fbx",
+    "sha256": "90e935b1478842be4f10a78d33fe69930f437971b85be0e724899debe8ffaaae",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.0,
+        -11.939690589904785
+      ],
+      [
+        75.00001525878906,
+        75.0,
+        29.259916305541992
+      ]
+    ],
+    "pivot_game_m": [
+      -75.00003814697266,
+      375.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 469532,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_01_05",
+    "group": "MF_V6_Updated_MF_Terrain_01_05",
+    "file": "MF_V6_Updated_MF_Terrain_01_05.fbx",
+    "sha256": "ec0dbf031fcad1ad3f485513f489e5ca021dd208167c184eb1f33175a46ecb0a",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -24.34589958190918
+      ],
+      [
+        75.00000762939453,
+        75.0,
+        43.6833610534668
+      ]
+    ],
+    "pivot_game_m": [
+      -75.00004577636719,
+      525.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 466524,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_00",
+    "group": "MF_V6_Updated_MF_Terrain_02_00",
+    "file": "MF_V6_Updated_MF_Terrain_02_00.fbx",
+    "sha256": "1365e895711cf6f77e41d24f9fb29a6d5d64065fa3bad321d7b74272667f0442",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.0,
+        -26.480878829956055
+      ],
+      [
+        75.00000762939453,
+        75.00001525878906,
+        24.238489151000977
+      ]
+    ],
+    "pivot_game_m": [
+      75.0000228881836,
+      -225.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 489084,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_01",
+    "group": "MF_V6_Updated_MF_Terrain_02_01",
+    "file": "MF_V6_Updated_MF_Terrain_02_01.fbx",
+    "sha256": "d5b2fa30b8364c83fca939dca212728642c7247b7ded1628111e949df7df03e1",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.00000762939453,
+        -41.91471862792969
+      ],
+      [
+        75.00000762939453,
+        75.00000762939453,
+        25.056928634643555
+      ]
+    ],
+    "pivot_game_m": [
+      75.00000762939453,
+      -74.99999237060547,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 515564,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_02",
+    "group": "MF_V6_Updated_MF_Terrain_02_02",
+    "file": "MF_V6_Updated_MF_Terrain_02_02.fbx",
+    "sha256": "8eefb01e7f19a782c9a0e9e56ab470d7e8e74d3bcb9fd629ce712d44b5fd82fe",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.00000762939453,
+        -31.90479850769043
+      ],
+      [
+        75.00000762939453,
+        75.00000762939453,
+        39.02254104614258
+      ]
+    ],
+    "pivot_game_m": [
+      74.99999237060547,
+      75.00000762939453,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 504380,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_03",
+    "group": "MF_V6_Updated_MF_Terrain_02_03",
+    "file": "MF_V6_Updated_MF_Terrain_02_03.fbx",
+    "sha256": "6b46a430c94dee2d78fc92b34cb1d7dc179b152da5d40451bdd288e22ef00ba8",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -28.432065963745117
+      ],
+      [
+        75.00000762939453,
+        75.0,
+        42.955345153808594
+      ]
+    ],
+    "pivot_game_m": [
+      74.9999771118164,
+      225.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 564092,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_04",
+    "group": "MF_V6_Updated_MF_Terrain_02_04",
+    "file": "MF_V6_Updated_MF_Terrain_02_04.fbx",
+    "sha256": "7e82ed0a844fc0e69ad2ac701520b9c3fd1726f2b68595def4e693f1b749dba4",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -5.096694469451904
+      ],
+      [
+        75.00000762939453,
+        75.0,
+        42.79655838012695
+      ]
+    ],
+    "pivot_game_m": [
+      74.99996185302734,
+      375.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 505980,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_02_05",
+    "group": "MF_V6_Updated_MF_Terrain_02_05",
+    "file": "MF_V6_Updated_MF_Terrain_02_05.fbx",
+    "sha256": "691309cda0a09d7ca72a3d55de8d5b14c6cdb9d161ac6f237a0dc4c1804e40ed",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00000762939453,
+        -75.0,
+        15.749308586120605
+      ],
+      [
+        75.0,
+        75.0,
+        79.2060317993164
+      ]
+    ],
+    "pivot_game_m": [
+      74.99995422363281,
+      525.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 466524,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_00",
+    "group": "MF_V6_Updated_MF_Terrain_03_00",
+    "file": "MF_V6_Updated_MF_Terrain_03_00.fbx",
+    "sha256": "026b08abd7124e50a348353d4daa65d31c03cc19ec04bdd93d04849f2033d56d",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.00001525878906,
+        -8.832239151000977
+      ],
+      [
+        75.0,
+        75.00001525878906,
+        82.91217041015625
+      ]
+    ],
+    "pivot_game_m": [
+      225.00003051757812,
+      -224.99998474121094,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 457708,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_01",
+    "group": "MF_V6_Updated_MF_Terrain_03_01",
+    "file": "MF_V6_Updated_MF_Terrain_03_01.fbx",
+    "sha256": "dfa6ac095ee05579acf8a0a5e763ea4e5b8aee3e8bb178c73d07fff7f6ad0b9a",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        -5.565230369567871
+      ],
+      [
+        75.0,
+        75.0,
+        91.86638641357422
+      ]
+    ],
+    "pivot_game_m": [
+      225.0,
+      -74.9999771118164,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 499932,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_02",
+    "group": "MF_V6_Updated_MF_Terrain_03_02",
+    "file": "MF_V6_Updated_MF_Terrain_03_02.fbx",
+    "sha256": "cabb4c9ac780afeedb7c2f263cec4ae501328eb579dc9efd834536582ef17b70",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.00000762939453,
+        -29.384862899780273
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        80.40747833251953
+      ]
+    ],
+    "pivot_game_m": [
+      225.0,
+      75.0000228881836,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 549788,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_03",
+    "group": "MF_V6_Updated_MF_Terrain_03_03",
+    "file": "MF_V6_Updated_MF_Terrain_03_03.fbx",
+    "sha256": "4dd43b7d7373bb51c905f4da0890a66a6cee843897f0f9569d4e00621b3e2473",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.00001525878906,
+        -29.583520889282227
+      ],
+      [
+        75.00001525878906,
+        75.0,
+        30.10891342163086
+      ]
+    ],
+    "pivot_game_m": [
+      224.99998474121094,
+      225.00003051757812,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 524524,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_04",
+    "group": "MF_V6_Updated_MF_Terrain_03_04",
+    "file": "MF_V6_Updated_MF_Terrain_03_04.fbx",
+    "sha256": "965541da5c8043fbf63285e58a54de554fe18fdf5435833c8baeae938da6d793",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.0,
+        -5.946880340576172
+      ],
+      [
+        75.0,
+        75.00003051757812,
+        46.56039810180664
+      ]
+    ],
+    "pivot_game_m": [
+      224.99996948242188,
+      375.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 545020,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_03_05",
+    "group": "MF_V6_Updated_MF_Terrain_03_05",
+    "file": "MF_V6_Updated_MF_Terrain_03_05.fbx",
+    "sha256": "fa003f3e19a29ba365206f81e25ca8479cbcc9f6c341df812ac1b45f2ea986c3",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00001525878906,
+        -75.0,
+        -4.499958515167236
+      ],
+      [
+        75.0,
+        75.0,
+        69.15330505371094
+      ]
+    ],
+    "pivot_game_m": [
+      224.99996948242188,
+      525.0,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 463756,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_00",
+    "group": "MF_V6_Updated_MF_Terrain_04_00",
+    "file": "MF_V6_Updated_MF_Terrain_04_00.fbx",
+    "sha256": "6fcde73a75a58a30ee6e4b65a6e3ebd276d2ef125af682e7c539abb0533d9639",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        29.252119064331055
+      ],
+      [
+        75.00003051757812,
+        75.00001525878906,
+        82.96778869628906
+      ]
+    ],
+    "pivot_game_m": [
+      375.0,
+      -224.99996948242188,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 449036,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_01",
+    "group": "MF_V6_Updated_MF_Terrain_04_01",
+    "file": "MF_V6_Updated_MF_Terrain_04_01.fbx",
+    "sha256": "cf4eefffaafeeceef262abf831644d058228dd7d9093d90854f435f3d1006e58",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        -5.305831432342529
+      ],
+      [
+        75.0,
+        75.0,
+        58.179595947265625
+      ]
+    ],
+    "pivot_game_m": [
+      375.0,
+      -74.99996185302734,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 551340,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_02",
+    "group": "MF_V6_Updated_MF_Terrain_04_02",
+    "file": "MF_V6_Updated_MF_Terrain_04_02.fbx",
+    "sha256": "6ffb9f536a8cca3337c3ba1235845ed230126fd1284100b015072dfb70a2f87b",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00001525878906,
+        -6.107486724853516
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        82.54296112060547
+      ]
+    ],
+    "pivot_game_m": [
+      375.0,
+      75.00003814697266,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 537452,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_03",
+    "group": "MF_V6_Updated_MF_Terrain_04_03",
+    "file": "MF_V6_Updated_MF_Terrain_04_03.fbx",
+    "sha256": "cc339a0377ec1bb37fa3b0cdea30679763378f207ee7a1bc8d4f48b04ab97c73",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00003051757812,
+        -75.0,
+        -22.749778747558594
+      ],
+      [
+        75.0,
+        75.0,
+        75.48529815673828
+      ]
+    ],
+    "pivot_game_m": [
+      375.0,
+      225.00003051757812,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 540716,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_04",
+    "group": "MF_V6_Updated_MF_Terrain_04_04",
+    "file": "MF_V6_Updated_MF_Terrain_04_04.fbx",
+    "sha256": "5c70071cb364201ad2156b73de7c17fde0af409dab0e51e16473da5ecd88a748",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -24.207876205444336
+      ],
+      [
+        75.0,
+        75.0,
+        56.04925537109375
+      ]
+    ],
+    "pivot_game_m": [
+      374.9999694824219,
+      375.0000305175781,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 545836,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_04_05",
+    "group": "MF_V6_Updated_MF_Terrain_04_05",
+    "file": "MF_V6_Updated_MF_Terrain_04_05.fbx",
+    "sha256": "50ecf34d39883a2262d23fb94cfddf50a747eed56c4cd8dfaee323551f7e39eb",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00003051757812,
+        -7.20499849319458
+      ],
+      [
+        75.00003051757812,
+        75.0,
+        28.216495513916016
+      ]
+    ],
+    "pivot_game_m": [
+      374.99993896484375,
+      525.0000610351562,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 462012,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_00",
+    "group": "MF_V6_Updated_MF_Terrain_05_00",
+    "file": "MF_V6_Updated_MF_Terrain_05_00.fbx",
+    "sha256": "5998a844201eaa63d8e31bfc5f6b871eab8b1532727acadbf9a8fd0405166332",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -9.893826484680176
+      ],
+      [
+        75.0,
+        75.00001525878906,
+        55.589927673339844
+      ]
+    ],
+    "pivot_game_m": [
+      525.0,
+      -224.99996948242188,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 446956,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_01",
+    "group": "MF_V6_Updated_MF_Terrain_05_01",
+    "file": "MF_V6_Updated_MF_Terrain_05_01.fbx",
+    "sha256": "cd41701c1530db140d70f057dfb458ef9f4458057d83a0c06669d81521386e78",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        4.196125030517578
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        70.94845581054688
+      ]
+    ],
+    "pivot_game_m": [
+      525.0,
+      -74.99995422363281,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 528716,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_02",
+    "group": "MF_V6_Updated_MF_Terrain_05_02",
+    "file": "MF_V6_Updated_MF_Terrain_05_02.fbx",
+    "sha256": "a1527dab898a2a43b574c1f93c99c83f22119f1354ac28d36eaaddb295b5dbd0",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        12.499643325805664
+      ],
+      [
+        75.0,
+        75.0,
+        92.0947265625
+      ]
+    ],
+    "pivot_game_m": [
+      525.0,
+      75.00004577636719,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 523772,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_03",
+    "group": "MF_V6_Updated_MF_Terrain_05_03",
+    "file": "MF_V6_Updated_MF_Terrain_05_03.fbx",
+    "sha256": "8be64e92a7675876c64fcba1efd921997e19a0b8c14d4bdbb91feac65865b42d",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00003051757812,
+        -75.00001525878906,
+        -25.512842178344727
+      ],
+      [
+        75.0,
+        75.0,
+        95.38363647460938
+      ]
+    ],
+    "pivot_game_m": [
+      525.0,
+      225.00006103515625,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 517628,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_04",
+    "group": "MF_V6_Updated_MF_Terrain_05_04",
+    "file": "MF_V6_Updated_MF_Terrain_05_04.fbx",
+    "sha256": "be09839ec9baad0c205804b11340862d29c2b165bd130bf4444dc62109c01d18",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00003051757812,
+        -75.00003051757812,
+        -26.30276870727539
+      ],
+      [
+        75.0,
+        75.0,
+        56.25070571899414
+      ]
+    ],
+    "pivot_game_m": [
+      525.0,
+      375.00006103515625,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 471756,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_05_05",
+    "group": "MF_V6_Updated_MF_Terrain_05_05",
+    "file": "MF_V6_Updated_MF_Terrain_05_05.fbx",
+    "sha256": "a0a35091f2d0b2d745faacc15995f4c070f10c4f8a9d14c29b5e562f80038206",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00003051757812,
+        3.186908483505249
+      ],
+      [
+        75.0,
+        75.0,
+        72.79237365722656
+      ]
+    ],
+    "pivot_game_m": [
+      524.9999389648438,
+      525.0000610351562,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 442300,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_00",
+    "group": "MF_V6_Updated_MF_Terrain_06_00",
+    "file": "MF_V6_Updated_MF_Terrain_06_00.fbx",
+    "sha256": "25943763f439dcd9777b11b5c486ab23e8bfe099550b04f46897fb15bd6f36e6",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        -7.193301677703857
+      ],
+      [
+        75.0,
+        75.0,
+        63.49272537231445
+      ]
+    ],
+    "pivot_game_m": [
+      675.0,
+      -224.99993896484375,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 442780,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_01",
+    "group": "MF_V6_Updated_MF_Terrain_06_01",
+    "file": "MF_V6_Updated_MF_Terrain_06_01.fbx",
+    "sha256": "11cc5dc171e3808cd73eff2276d57f5c05e6d298ef4f4a782425a357d7c36d25",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        29.788047790527344
+      ],
+      [
+        75.0,
+        75.00001525878906,
+        66.01896667480469
+      ]
+    ],
+    "pivot_game_m": [
+      675.0,
+      -74.99994659423828,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 456412,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_02",
+    "group": "MF_V6_Updated_MF_Terrain_06_02",
+    "file": "MF_V6_Updated_MF_Terrain_06_02.fbx",
+    "sha256": "7822fa7a24136244e113100457a27c37b62405788084c156c132731b19aa6a18",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        16.654417037963867
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        98.8956527709961
+      ]
+    ],
+    "pivot_game_m": [
+      675.0,
+      75.00005340576172,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 502748,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_03",
+    "group": "MF_V6_Updated_MF_Terrain_06_03",
+    "file": "MF_V6_Updated_MF_Terrain_06_03.fbx",
+    "sha256": "550d7c40ecc09c43784729d42e2d8dab2c3f7099b3844e19544d7017d4a2ee16",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00001525878906,
+        18.53972053527832
+      ],
+      [
+        75.0,
+        75.0,
+        83.32530212402344
+      ]
+    ],
+    "pivot_game_m": [
+      675.0,
+      225.00006103515625,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 531836,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_04",
+    "group": "MF_V6_Updated_MF_Terrain_06_04",
+    "file": "MF_V6_Updated_MF_Terrain_06_04.fbx",
+    "sha256": "a4dc6a23984503f6e5d9c2bdae8534b45ffe4da7920f39e4885a862a23aca87b",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00006103515625,
+        -75.0,
+        13.892831802368164
+      ],
+      [
+        75.0,
+        75.0,
+        62.59457015991211
+      ]
+    ],
+    "pivot_game_m": [
+      675.0,
+      375.00006103515625,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 485324,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_06_05",
+    "group": "MF_V6_Updated_MF_Terrain_06_05",
+    "file": "MF_V6_Updated_MF_Terrain_06_05.fbx",
+    "sha256": "ee36020bdf6cb209a96c62039f81418a734e31443fa8e47faa0897cb4f2c4a4f",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        27.90439224243164
+      ],
+      [
+        75.0,
+        75.0,
+        83.21035766601562
+      ]
+    ],
+    "pivot_game_m": [
+      674.9999389648438,
+      525.0000610351562,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 439532,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_00",
+    "group": "MF_V6_Updated_MF_Terrain_07_00",
+    "file": "MF_V6_Updated_MF_Terrain_07_00.fbx",
+    "sha256": "e13fa7e5457fde7deea699a46a350860e820a70e2a75786d5cb2d3174c602c1b",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        41.3720817565918
+      ],
+      [
+        75.0,
+        75.00001525878906,
+        145.8139190673828
+      ]
+    ],
+    "pivot_game_m": [
+      825.0,
+      -224.99993896484375,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 442412,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_01",
+    "group": "MF_V6_Updated_MF_Terrain_07_01",
+    "file": "MF_V6_Updated_MF_Terrain_07_01.fbx",
+    "sha256": "1137af08e5039f2127d7f5d2471ee4951a5596d70b7ecfbb7e533a1b582b26bb",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00000762939453,
+        49.69974136352539
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        185.47462463378906
+      ]
+    ],
+    "pivot_game_m": [
+      825.0,
+      -74.99993133544922,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 444332,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_02",
+    "group": "MF_V6_Updated_MF_Terrain_07_02",
+    "file": "MF_V6_Updated_MF_Terrain_07_02.fbx",
+    "sha256": "d025a102e528b7601d50035061e2569362cc8ec5294303a76509997267dcfac3",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        55.70655822753906
+      ],
+      [
+        75.0,
+        75.00000762939453,
+        185.0417938232422
+      ]
+    ],
+    "pivot_game_m": [
+      825.0,
+      75.00006866455078,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 447228,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_03",
+    "group": "MF_V6_Updated_MF_Terrain_07_03",
+    "file": "MF_V6_Updated_MF_Terrain_07_03.fbx",
+    "sha256": "9d9b71dfe8a43345b3f6b8183dcde9a6d15330314117a0a497ed49cef0e171b9",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.00001525878906,
+        23.810853958129883
+      ],
+      [
+        75.0,
+        75.00001525878906,
+        129.51670837402344
+      ]
+    ],
+    "pivot_game_m": [
+      825.0,
+      225.0000762939453,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 470732,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_04",
+    "group": "MF_V6_Updated_MF_Terrain_07_04",
+    "file": "MF_V6_Updated_MF_Terrain_07_04.fbx",
+    "sha256": "14d5712dbd54f8bda23c0799e5d36b2b39269dee71cd11c6dd6018d2facc790a",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.00006103515625,
+        -75.0,
+        29.086870193481445
+      ],
+      [
+        75.0,
+        75.00003051757812,
+        76.9176254272461
+      ]
+    ],
+    "pivot_game_m": [
+      825.0,
+      375.00006103515625,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 455164,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Updated_MF_Terrain_07_05",
+    "group": "MF_V6_Updated_MF_Terrain_07_05",
+    "file": "MF_V6_Updated_MF_Terrain_07_05.fbx",
+    "sha256": "3590ba5ba03d74f44fc5f301f92f2d048253880a29054c149eb07b0866b394c9",
+    "triangles": 20000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -75.0,
+        -75.0,
+        29.190582275390625
+      ],
+      [
+        75.0,
+        75.0,
+        109.74207305908203
+      ]
+    ],
+    "pivot_game_m": [
+      824.9999389648438,
+      525.0000610351562,
+      0.0
+    ],
+    "materials": [
+      "MF_TerrainBlend"
+    ],
+    "bytes": 440572,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_FoothillVillage",
+    "group": "MF_V6_FoothillVillage",
+    "file": "MF_V6_FoothillVillage.fbx",
+    "sha256": "fda2acbbbc7b5225e09ce114ff10ff8db01c150cca0c26f8449cc821a510a458",
+    "triangles": 1080,
+    "objects": 7,
+    "bounds_m": [
+      [
+        -52.39532470703125,
+        -39.252933502197266,
+        -16.609180450439453
+      ],
+      [
+        52.39532470703125,
+        39.2529296875,
+        -6.394589424133301
+      ]
+    ],
+    "pivot_game_m": [
+      -336.0240783691406,
+      39.741798400878906,
+      0.0
+    ],
+    "materials": [
+      "MF_AgedWood",
+      "MF_Cut_Rock_CC0",
+      "MF_Gravel_CC0",
+      "MF_RedDoor",
+      "MF_RoofTile",
+      "MF_WeatheredPlaster",
+      "MF_Window"
+    ],
+    "bytes": 64844,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Guardrail",
+    "group": "MF_V6_Guardrail",
+    "file": "MF_V6_Guardrail.fbx",
+    "sha256": "f35dde21899deb7ff94b835f0cf7915ed575ea3eb5776bc0299e3ab56815fce3",
+    "triangles": 163200,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -3275.655029296875,
+        -853.7546997070312,
+        -41.801513671875
+      ],
+      [
+        3275.6552734375,
+        853.7547607421875,
+        438.9200134277344
+      ]
+    ],
+    "pivot_game_m": [
+      2590.31591796875,
+      728.1468505859375,
+      0.0
+    ],
+    "materials": [
+      "MF_Galvanized",
+      "MF_RedReflector"
+    ],
+    "bytes": 4228540,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_MidMountainVillage",
+    "group": "MF_V6_MidMountainVillage",
+    "file": "MF_V6_MidMountainVillage.fbx",
+    "sha256": "9da7c5b70d69e3087a796599d3c963085be216b3b31b972af1275fbb71cf60bd",
+    "triangles": 1314,
+    "objects": 7,
+    "bounds_m": [
+      [
+        -37.3701171875,
+        -55.502227783203125,
+        189.2591094970703
+      ],
+      [
+        37.3701171875,
+        55.502227783203125,
+        209.48187255859375
+      ]
+    ],
+    "pivot_game_m": [
+      2728.91259765625,
+      403.0733642578125,
+      0.0
+    ],
+    "materials": [
+      "MF_AgedWood",
+      "MF_Cut_Rock_CC0",
+      "MF_Gravel_CC0",
+      "MF_RedDoor",
+      "MF_RoofTile",
+      "MF_WeatheredPlaster",
+      "MF_Window"
+    ],
+    "bytes": 74860,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_RidgeVillage",
+    "group": "MF_V6_RidgeVillage",
+    "file": "MF_V6_RidgeVillage.fbx",
+    "sha256": "c7760820566a40601cb178e100039306bde13b26f4c78a20385750771e48a1d5",
+    "triangles": 1008,
+    "objects": 7,
+    "bounds_m": [
+      [
+        -38.4208984375,
+        -29.8431396484375,
+        375.16754150390625
+      ],
+      [
+        38.42138671875,
+        29.843017578125,
+        388.1560974121094
+      ]
+    ],
+    "pivot_game_m": [
+      4972.087890625,
+      1286.742919921875,
+      0.0
+    ],
+    "materials": [
+      "MF_AgedWood",
+      "MF_Cut_Rock_CC0",
+      "MF_Gravel_CC0",
+      "MF_RedDoor",
+      "MF_RoofTile",
+      "MF_WeatheredPlaster",
+      "MF_Window"
+    ],
+    "bytes": 66412,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Road_0_800",
+    "group": "MF_V6_Road_0_800",
+    "file": "MF_V6_Road_0_800.fbx",
+    "sha256": "978b513f5a64feb263ccd02d166f41ef8d01e865290c4c4596721bc2d7b1c1a6",
+    "triangles": 11200,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -345.2171325683594,
+        -101.59075927734375,
+        -41.98500061035156
+      ],
+      [
+        345.21710205078125,
+        101.59075927734375,
+        0.014999999664723873
+      ]
+    ],
+    "pivot_game_m": [
+      -340.1220397949219,
+      -23.670772552490234,
+      0.0
+    ],
+    "materials": [
+      "MF_Asphalt_CC0",
+      "MF_Gravel_CC0",
+      "MF_WhitePaint",
+      "MF_YellowPaint"
+    ],
+    "bytes": 341132,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_Road_1900_9600",
+    "group": "MF_V6_Road_1900_9600",
+    "file": "MF_V6_Road_1900_9600.fbx",
+    "sha256": "c5cb0a6a8b85ef31f7a60bc9d6db9e613a293ad68d95439495edf4aa5d60f35a",
+    "triangles": 107800,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -2636.064697265625,
+        -704.7001953125,
+        56.833351135253906
+      ],
+      [
+        2636.064697265625,
+        704.7001342773438,
+        438.06500244140625
+      ]
+    ],
+    "pivot_game_m": [
+      3229.894287109375,
+      876.8508911132812,
+      0.0
+    ],
+    "materials": [
+      "MF_Asphalt_CC0",
+      "MF_Gravel_CC0",
+      "MF_WhitePaint",
+      "MF_YellowPaint"
+    ],
+    "bytes": 3021356,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_RoadsideCutAndSupports",
+    "group": "MF_V6_RoadsideCutAndSupports",
+    "file": "MF_V6_RoadsideCutAndSupports.fbx",
+    "sha256": "7ae7cc64f8110cf2a53847b1b1409265919085ae8d1ed96a2d2a0691ea0f6e42",
+    "triangles": 34000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3275.6474609375,
+        -853.3562622070312,
+        -42.859375
+      ],
+      [
+        3275.647705078125,
+        853.3562622070312,
+        437.989990234375
+      ]
+    ],
+    "pivot_game_m": [
+      2590.308349609375,
+      728.1447143554688,
+      0.0
+    ],
+    "materials": [
+      "MF_Cut_Rock_CC0"
+    ],
+    "bytes": 1131868,
+    "mode": "miaofeng6"
+  },
+  {
+    "asset": "MF_V6_VillageFoundations",
+    "group": "MF_V6_VillageFoundations",
+    "file": "MF_V6_VillageFoundations.fbx",
+    "sha256": "167f8cc941744be9753aa8ea6e07c22001ce0f41cabd8bd23eed9c8a21280d27",
+    "triangles": 156,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -2695.454345703125,
+        -654.6964721679688,
+        -20.075658798217773
+      ],
+      [
+        2695.45458984375,
+        654.6964111328125,
+        381.9710998535156
+      ]
+    ],
+    "pivot_game_m": [
+      2310.41845703125,
+      659.3367919921875,
+      0.0
+    ],
+    "materials": [
+      "MF_Cut_Rock_CC0"
+    ],
+    "bytes": 18972,
+    "mode": "miaofeng6"
+  }
+]

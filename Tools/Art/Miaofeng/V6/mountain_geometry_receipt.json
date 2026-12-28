@@ -1,0 +1,252 @@
+{
+  "scope": "full 9.6km original route support plus modeled mountain landscape; non-surveyed; local original V5b sample remains",
+  "route_sha256": "c83a281689815707d27cd0c5e5a69840d0507f3524e5d78c9850ba3e35238535",
+  "original_range": [
+    800,
+    1900
+  ],
+  "extensions": [
+    {
+      "group": "MF_V6_Road_0_800",
+      "start": 0,
+      "end": 800,
+      "rows": 801,
+      "road_faces": 800,
+      "maximum_width_error_m": 2.3453834829822995e-05
+    },
+    {
+      "group": "MF_V6_Road_1900_9600",
+      "start": 1900,
+      "end": 9600,
+      "rows": 7701,
+      "road_faces": 7700,
+      "maximum_width_error_m": 0.00047368036170603034
+    }
+  ],
+  "actual_grid_spacing_m": 6.0,
+  "terrain_vertices": 480386,
+  "terrain_quads": 478782,
+  "actual_ground_rays": 48005,
+  "min_terrain_road_gap_m": 0.17364501953125,
+  "original_peripheral_vertices_lowered": 170336,
+  "maximum_original_peripheral_cut_m": 233.36182013105937,
+  "actual_road_rays": 48005,
+  "maximum_road_height_error_m": 0.00103759765625,
+  "road_boundary_numeric_retries": 5,
+  "scenic_village_lots": [
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station_m": 300,
+      "side_m": 20.765722157085897,
+      "road_clearance_m": 10.283473005534178,
+      "world_bounds": [
+        -388.37912482012206,
+        64.38999480239944,
+        -370.7836559415967,
+        79.74826508529587
+      ],
+      "base_height_m": -15.559179306030273,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station_m": 325,
+      "side_m": 19.52715210385871,
+      "road_clearance_m": 8.66886966511546,
+      "world_bounds": [
+        -363.8223854799547,
+        50.8335477192417,
+        -347.6915305356703,
+        66.66095148730128
+      ],
+      "base_height_m": -15.508275985717773,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station_m": 375,
+      "side_m": 19.642919617701942,
+      "road_clearance_m": 8.830059110984331,
+      "world_bounds": [
+        -319.6148759544362,
+        18.999098805110606,
+        -304.2880781471263,
+        34.30786606915697
+      ],
+      "base_height_m": -14.479589462280273,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station_m": 400,
+      "side_m": 22.50567637230986,
+      "road_clearance_m": 10.437998361010699,
+      "world_bounds": [
+        -299.784400816224,
+        1.375702402484876,
+        -282.7899400040885,
+        18.557960012065905
+      ],
+      "base_height_m": -12.810888290405273,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station_m": 4720,
+      "side_m": -23.943527333376096,
+      "road_clearance_m": 13.636086143147063,
+      "world_bounds": [
+        2691.8884319331482,
+        346.776271099302,
+        2707.9631305668518,
+        361.35757899835426
+      ],
+      "base_height_m": 190.30911254882812,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station_m": 4745,
+      "side_m": -21.26759183207961,
+      "road_clearance_m": 10.185882346817925,
+      "world_bounds": [
+        2714.8126511927085,
+        367.3852557376824,
+        2730.4729933385415,
+        383.0744000240363
+      ],
+      "base_height_m": 198.29031372070312,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station_m": 4770,
+      "side_m": -24.846787381809715,
+      "road_clearance_m": 14.675170017915798,
+      "world_bounds": [
+        2736.5704516656983,
+        390.40160017032355,
+        2751.4866772405517,
+        405.6464344976452
+      ],
+      "base_height_m": 200.71365356445312,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station_m": 4795,
+      "side_m": -23.057618939893334,
+      "road_clearance_m": 15.458218643522425,
+      "world_bounds": [
+        2747.9239051439736,
+        419.51486452797513,
+        2759.6986534497764,
+        434.1703771712436
+      ],
+      "base_height_m": 201.39688110351562,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station_m": 4820,
+      "side_m": -24.307049422198553,
+      "road_clearance_m": 17.358199923066234,
+      "world_bounds": [
+        2755.200998169229,
+        446.673204759925,
+        2766.938161987021,
+        459.06287922445
+      ],
+      "base_height_m": 203.12136840820312,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station_m": 8290,
+      "side_m": 23.787511247303634,
+      "road_clearance_m": 16.848626970547354,
+      "world_bounds": [
+        4932.937155205626,
+        1259.0129155733127,
+        4948.652688544374,
+        1269.9175043485623
+      ],
+      "base_height_m": 376.2175598144531,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station_m": 8315,
+      "side_m": 21.72842619446135,
+      "road_clearance_m": 13.267408551564701,
+      "world_bounds": [
+        4953.273736820994,
+        1261.757242577539,
+        4966.736028804006,
+        1274.213948828711
+      ],
+      "base_height_m": 378.6061096191406,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station_m": 8340,
+      "side_m": 22.874686983727287,
+      "road_clearance_m": 11.56862636452856,
+      "world_bounds": [
+        4968.095969359431,
+        1270.8772722319118,
+        4984.489968140569,
+        1286.7765363618382
+      ],
+      "base_height_m": 379.6036682128906,
+      "non_surveyed": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station_m": 8390,
+      "side_m": 22.170228206160434,
+      "road_clearance_m": 11.277595042203458,
+      "world_bounds": [
+        4993.2973044078035,
+        1299.6679823062896,
+        5008.8228127796965,
+        1317.4028184749604
+      ],
+      "base_height_m": 382.2210998535156,
+      "non_surveyed": true
+    }
+  ],
+  "source_plant_placements": 6688,
+  "plant_prototypes": [
+    "MF_V5_Broadleaf_A_LOD1",
+    "MF_V5_Broadleaf_A_LOD2",
+    "MF_V5_Broadleaf_A_LOD3",
+    "MF_V5_Broadleaf_B_LOD1",
+    "MF_V5_Broadleaf_B_LOD2",
+    "MF_V5_Broadleaf_B_LOD3",
+    "MF_V5_Pine_A_LOD1",
+    "MF_V5_Pine_A_LOD2",
+    "MF_V5_Pine_A_LOD3",
+    "MF_V5_Pine_B_LOD1",
+    "MF_V5_Pine_B_LOD2",
+    "MF_V5_Pine_B_LOD3",
+    "MF_V5_Pine_C_LOD1",
+    "MF_V5_Pine_C_LOD2",
+    "MF_V5_Pine_C_LOD3",
+    "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "RUSH_V7_periwinkle_plant_0_LOD0",
+    "RUSH_V7_shrub_03_0_LOD0",
+    "RUSH_V7_shrub_03_1_LOD0"
+  ],
+  "minimum_plant_aabb_road_clearance_m": 7.167667967711038,
+  "rejected_placements": 56,
+  "status": "real Blender candidate; no Unreal runtime or final art acceptance",
+  "removed_legacy_background_shells": [
+    "MF_FarEast",
+    "MF_FarNorth",
+    "MF_FarSouth",
+    "MF_FarWest"
+  ]
+}

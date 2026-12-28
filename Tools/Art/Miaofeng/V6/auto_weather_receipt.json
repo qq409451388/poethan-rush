@@ -1,0 +1,64 @@
+[
+  {
+    "state": {
+      "hour": 14.25,
+      "sun_direction": [
+        -0.5471298728205033,
+        -0.39331651957947517,
+        0.7388849827228241
+      ],
+      "elevation_rad": 0.8314141117705193,
+      "azimuth_rad": -2.1940763043343803,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.5376999999999998,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "miaofeng_14.25_rain.png",
+    "sha256": "36b95b745bf4b05b450db6e7dfd052f5ffd2412ea72017017b85629797fd5a7e",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "新路线实际雨线与湿面可见，山体裸坡仍明显"
+  },
+  {
+    "state": {
+      "hour": 18.5,
+      "sun_direction": [
+        -0.9763825861650423,
+        0.21564820173032695,
+        0.013149088338735557
+      ],
+      "elevation_rad": 0.013149467277880664,
+      "azimuth_rad": -1.3534216305158737,
+      "daylight": 0.3636648481542208,
+      "cloud": 1.0,
+      "rain": 0.0,
+      "snow": 1.0,
+      "lamps": 0.9671417054392998,
+      "sun_energy": 0.012628738838708551,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.020044557283142042
+    },
+    "image": "miaofeng_18.50_snow.png",
+    "sha256": "cf00ab59eaa694f9598a71ed14bd04b4db4590cc9a89d2730d2d37e4a3870afd",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "新路线雪粒、坡面白雪及夜间照明出现，积雪纹理重复与无自然林冠，未通过美术验收"
+  }
+]

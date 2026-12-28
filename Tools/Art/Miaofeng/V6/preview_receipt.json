@@ -1,0 +1,192 @@
+[
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_Drive_CutBank.png",
+    "sha256": "03a3722d1e4870bdb8ffb5c93b2ab9751d0e57842870a0b443e102185681823d",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_Aerial.png",
+    "sha256": "d614c15323f254330af77c989d100c223f61a81d38883c12fe8c94f2d3b0ddc0",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_FinishDrive.png",
+    "sha256": "04f29b1440f6c96e00e40bacb7f6dd522161b1550e9e8a2a70057ec66681c74e",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_FoothillDrive.png",
+    "sha256": "49420d636dc53047d7724fc24c3c151517d8c6ae51ebb5d6df5352fb00f5f1b0",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_HighRidge.png",
+    "sha256": "950a118d95979dcb9bfab9a33b4d1ae013a067a8950a33f7a9ff927dc3414d78",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_SummitVillage.png",
+    "sha256": "a7efc8b212b0fa7fa899dd330a054948152011a0cf9197c2b47db66ea554d2e8",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_UpperForest.png",
+    "sha256": "f25a99615c3ea7b3dad5548837c68f8be699b8829d26c1961c9f2885a233b301",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6_initial_rejected",
+    "file": "MF_V6_VillageApproach.png",
+    "sha256": "ee8854fa628d334e0d70ebb842fdc68fde68c1e7450b260f8737a660d695556c",
+    "pixels": [
+      1280,
+      720
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_Drive_CutBank.png",
+    "sha256": "d1d76ed53f51be1b2b74b329fcfc052669e0ba5ac7ae8e05dd9a052f418bb628",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_FinishDrive.png",
+    "sha256": "f5a29f6db417de3f9ef0b78e0a8436bb3edcee09b897da2b558f79b362fba2f0",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_FoothillDrive.png",
+    "sha256": "0f7cc2c8870f626ef7043f2371a2bec88dce819c503372e0aa82685445000752",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_HighRidge.png",
+    "sha256": "0f9b4a68bc45f2a356d206c480c33e32830ca1d81126d8ba0d8c6a48ef30204b",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_SummitVillage.png",
+    "sha256": "db26f9f736be52844bb425bb412f00f6c2dc519b73925e4e2f2ace42e46a8d5e",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_UpperForest.png",
+    "sha256": "2d43f1a0b579c5efedc8e0d444d3d7163ab5fd181f502c62a1de029fecf9e1a5",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6b_rejected",
+    "file": "MF_V6_VillageApproach.png",
+    "sha256": "9d20979f018564fca6917bfdf697f159d26120473aa8cb660c79551210ccdff0",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6c_corrected",
+    "file": "MF_Drive_CutBank.png",
+    "sha256": "3b133a760aa596990c03dcc2c128cfcd330a04c61f450190ad58537c26c9e11c",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6c_corrected",
+    "file": "MF_V6_FoothillDrive.png",
+    "sha256": "15cc8c9b23107d2db09d3f0d573de9f374183d17344911d06fe6105f2ff2ec0b",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6c_corrected",
+    "file": "MF_V6_UpperForest.png",
+    "sha256": "51786562af5fc92f4e75ce7aa3a018fa307b1e7ec680043c9f8a4402dc165470",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  },
+  {
+    "stage": "V6c_corrected",
+    "file": "MF_V6_VillageApproach.png",
+    "sha256": "d9cde7d49a6e6864642d2b968fd39e088cfd1efb13f5a3ccfa18422b8e068aa6",
+    "pixels": [
+      960,
+      540
+    ],
+    "actual_offline": true
+  }
+]

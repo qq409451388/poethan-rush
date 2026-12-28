@@ -1,0 +1,117 @@
+{
+  "peripheral_vertices_lowered": 312357,
+  "maximum_additional_cut_m": 235.73206721389943,
+  "actual_route_ground_rays": 48005,
+  "minimum_ground_gap_m": 0.17364630774999057,
+  "previous_vegetation_root_groups_reanchored": 6841,
+  "previous_vegetation_root_groups_removed": 0,
+  "maximum_root_height_change_m": 218.5788171875,
+  "new_plant_instances_reanchored": 181,
+  "added_foundations": [
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station": 300,
+      "base_ground_min": -19.6756591796875,
+      "bottom": -20.0756591796875,
+      "top": -15.809179306030273,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station": 325,
+      "base_ground_min": -19.4765625,
+      "bottom": -19.8765625,
+      "top": -15.758275985717773,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station": 375,
+      "base_ground_min": -18.3275146484375,
+      "bottom": -18.7275146484375,
+      "top": -14.729589462280273,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_FoothillVillage",
+      "station": 400,
+      "base_ground_min": -16.926513671875,
+      "bottom": -17.326513671875,
+      "top": -13.060888290405273,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station": 4720,
+      "base_ground_min": 188.8662109375,
+      "bottom": 188.4662109375,
+      "top": 190.05911254882812,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station": 4745,
+      "base_ground_min": 195.322509765625,
+      "bottom": 194.922509765625,
+      "top": 198.04031372070312,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station": 4770,
+      "base_ground_min": 198.279052734375,
+      "bottom": 197.879052734375,
+      "top": 200.46365356445312,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station": 4795,
+      "base_ground_min": 199.496337890625,
+      "bottom": 199.096337890625,
+      "top": 201.14688110351562,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_MidMountainVillage",
+      "station": 4820,
+      "base_ground_min": 201.3489990234375,
+      "bottom": 200.9489990234375,
+      "top": 202.87136840820312,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station": 8290,
+      "base_ground_min": 373.8221435546875,
+      "bottom": 373.4221435546875,
+      "top": 375.9675598144531,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station": 8315,
+      "base_ground_min": 376.007568359375,
+      "bottom": 375.607568359375,
+      "top": 378.3561096191406,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station": 8340,
+      "base_ground_min": 376.474609375,
+      "bottom": 376.074609375,
+      "top": 379.3536682128906,
+      "real_geometry": true
+    },
+    {
+      "asset": "MF_V6_RidgeVillage",
+      "station": 8390,
+      "base_ground_min": 379.73583984375,
+      "bottom": 379.33583984375,
+      "top": 381.9710998535156,
+      "real_geometry": true
+    }
+  ],
+  "status": "real derived Blender candidate; old local 800\u20131900m near road protected; no UE"
+}
