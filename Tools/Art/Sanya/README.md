@@ -1,0 +1,22 @@
+# 三亚海岸：2500–4280 m 海岸资产样板 V2（未发布）
+ 
+**1.78 km 视觉候选，不是全长 12 km 赛道。** 从原有 RUSH 三亚 ID 1 的 C++ 路径数学复现中心线、高度、曲率，不改驾驶参数、赛事或路线。道路宽 18 m。海岸、酒店、市场、码头、摩天轮为原创布置，不声称是三亚实测复原；仅按原地标站位与滨海空间参考制作。参考 [三亚湾旅游介绍](https://www.visitsanya.com/zh/destination/%E4%B8%89%E4%BA%9A%E6%B9%BE)。
+
+## 重建和验证
+ 
+使用 Blender 4.3.2。材质与天空共 32 个 CC0 图像源，见 textures/texture_lock.json；[Poly Haven 许可](https://polyhaven.com/en/license)。真实的图像纹理和 HDRI，非图片生成的街景。原创几何包括连续海岸线、海水和几何浪带、沙滩、七个酒店及其他建筑、椰树、海滨步道、栏杆、码头/市场/天桥/摩天轮、远景地势。6 种椰树原型含曲度树干和叶片几何，297 个布置项，非297个独立模型。
+
+```sh
+python3 Tools/Art/Sanya/fetch_textures.py Tools/Art/Sanya/textures
+python3 Tools/Art/Miaofeng/export_course_data.py --project . --course sanya --output Tools/Art/Sanya/route/sanya.csv
+blender -b -t 8 -P Tools/Art/Sanya/build_sanya.py -- "$PWD/outputs/sanya-study"
+python3 Tools/Art/Sanya/relocate_fbx_paths.py "$PWD/outputs/sanya-study"
+blender -b -t 2 -P Tools/Art/Sanya/verify_sanya.py -- "$PWD/outputs/sanya-study"
+blender -b "$PWD/outputs/sanya-study/Sanya_2500_4280_Study.blend" -t 5 -P Tools/Art/Sanya/render_sanya.py -- "$PWD/outputs/sanya-study"
+```
+ 
+- 已检查 21 个实际 FBX 分组重新导入，三角面、材质槽、UV、Exposure 顶点颜色和零退化面。路幅最大误差 0.0000691 m；椰树根距中心线最小 17.60 m。参见 geometry_receipt.json / fbx_verification.json。
+- FBX 不包含可直接在 UE 运作的 Blender 节点、真实海面 shader、HDRI 日夜控制和所有程序混合。需后续重新建立 UE 资源引用、画质/碰撞/性能验收。原始建模脚本可重复生成带打包材质的 .blend。
+- 视觉验收：实际白天驾驶视角、码头、市场、摩天轮和鸟瞰已经生成。V2 的椰树、蓝色海水、多种酒店体量、路肩和步道建立了可识别的海滨空间，但从实际渲染看建筑仍偏灰盒，地面与草地大片均匀空白，远山过于光滑，店面、街道细节、真实天空材质过渡和环境光仍不足。**不通过写实美术门槛，不作为量产验收。** 
+- 雨、雪、昼夜为初步 Blender 材质及灯光预览机制；雪景是虚构压力测试，不代表三亚常规天气。不改变驾驶物理。雨夜雪实机效果尚未验证。
+- preview_receipt.json 只记录真正完成的 Blender 离线渲染文件摘要，不是 UE 游戏截图。无 UE 打包、可玩性、帧率和全图完成保证。下一轮优先改善海岸建成环境密度、酒店首层和 PBR，并验证真实引擎导入。

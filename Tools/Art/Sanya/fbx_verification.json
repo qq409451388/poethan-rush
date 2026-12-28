@@ -1,0 +1,191 @@
+[
+  {
+    "file": "fbx/SY_Road.fbx",
+    "objects": 5,
+    "triangles": 27460,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_LandBeach.fbx",
+    "objects": 7,
+    "triangles": 37380,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_WaterSurf.fbx",
+    "objects": 3,
+    "triangles": 28620,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Promenade.fbx",
+    "objects": 12,
+    "triangles": 42095,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_00.fbx",
+    "objects": 8,
+    "triangles": 12348,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_01.fbx",
+    "objects": 8,
+    "triangles": 14604,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_02.fbx",
+    "objects": 8,
+    "triangles": 15840,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_03.fbx",
+    "objects": 8,
+    "triangles": 9552,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_04.fbx",
+    "objects": 8,
+    "triangles": 2204,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_05.fbx",
+    "objects": 8,
+    "triangles": 740,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_06.fbx",
+    "objects": 8,
+    "triangles": 17460,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_ResortHero_07.fbx",
+    "objects": 6,
+    "triangles": 14208,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Landmarks_00.fbx",
+    "objects": 8,
+    "triangles": 9824,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Landmarks_01.fbx",
+    "objects": 6,
+    "triangles": 5824,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_FarEnvironment.fbx",
+    "objects": 16,
+    "triangles": 13876,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_00.fbx",
+    "objects": 7,
+    "triangles": 13688,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_01.fbx",
+    "objects": 7,
+    "triangles": 15880,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_02.fbx",
+    "objects": 7,
+    "triangles": 13140,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_03.fbx",
+    "objects": 7,
+    "triangles": 14182,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_04.fbx",
+    "objects": 7,
+    "triangles": 14182,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/SY_Palm_05.fbx",
+    "objects": 7,
+    "triangles": 15296,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

@@ -23,5 +23,15 @@
     "file": "05_cutbank_rain.png",
     "sha256": "0b67e081ff26d2b2837fe0ebd192777e6991215428037e14317f0f6ab1146388",
     "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "06_cutbank_snow.png",
+    "sha256": "96c113e8f20dfa2a67972b29fdc427be605bd8ab69b9d9fd59aa55a87e388d91",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "07_cutbank_night.png",
+    "sha256": "c99bb80090bea49c3d0df112171b14bae3d213bc5b4364422c03147c0f50f1ea",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
   }
 ]

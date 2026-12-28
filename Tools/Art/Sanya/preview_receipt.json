@@ -1,0 +1,32 @@
+[
+  {
+    "file": "02_beach_day_corrected.png",
+    "sha256": "9e1e8a4c15d46a80d2bb48ceccda66e80b86f83352606b56d788c1faf3457231",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "03_pier_day.png",
+    "sha256": "8eeed7cd132b2f131216c4e2744b803847ea727d8348e84d42ab683e060cff77",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "04_market_day.png",
+    "sha256": "ae972509b959c7fa9fc9fa3a2814c7ee276d7e54d0fb427745dec8018cfaaf3f",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "05_wheel_day.png",
+    "sha256": "19fd4c0350fcb8f844679b6ab7c224ed9875f12d36e12ad4555a72abffb5bcc9",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "06_aerial_day.png",
+    "sha256": "6a3cc3b747edeb7f5ad8b37d17e1e9dc30a53715d2ca56d8b221df2b61ac7157",
+    "capture": "Blender CPU Cycles actual mesh offline render 1280x720; not UE",
+    "reviewed": true
+  }
+]

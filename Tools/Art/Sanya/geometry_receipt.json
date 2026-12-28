@@ -1,0 +1,70 @@
+{
+  "game_stations_m": [
+    2500,
+    4280
+  ],
+  "road_width_m": 18.0,
+  "width_error_m": 6.908827344531687e-05,
+  "palm_prototypes": 6,
+  "palm_placements": 297,
+  "minimum_palm_root_centerline_distance_m": 17.60273551940918,
+  "hotel_lots": [
+    {
+      "name": "SY_WestCoastalTerrace",
+      "station_m": 2705,
+      "side_m": 48,
+      "width_m": 54,
+      "depth_m": 26,
+      "height_m": 26.85
+    },
+    {
+      "name": "SY_CoastalGardenCourt",
+      "station_m": 2795,
+      "side_m": 41,
+      "width_m": 46,
+      "depth_m": 22,
+      "height_m": 18.2
+    },
+    {
+      "name": "SY_BayTowerWest",
+      "station_m": 2920,
+      "side_m": 56,
+      "width_m": 40,
+      "depth_m": 27,
+      "height_m": 38.3
+    },
+    {
+      "name": "SY_TerracedBayHotel",
+      "station_m": 3235,
+      "side_m": 44,
+      "width_m": 58,
+      "depth_m": 27,
+      "height_m": 30.0
+    },
+    {
+      "name": "SY_CurvedResortTower",
+      "station_m": 3485,
+      "side_m": 54,
+      "width_m": 43,
+      "depth_m": 31,
+      "height_m": 48.35
+    },
+    {
+      "name": "SY_LowResortCourt",
+      "station_m": 3748,
+      "side_m": 41,
+      "width_m": 56,
+      "depth_m": 25,
+      "height_m": 21.55
+    },
+    {
+      "name": "SY_InlandHotelEast",
+      "station_m": 4180,
+      "side_m": 60,
+      "width_m": 40,
+      "depth_m": 29,
+      "height_m": 36.3
+    }
+  ],
+  "status": "road and placement geometry check only; UE and visual acceptance pending"
+}

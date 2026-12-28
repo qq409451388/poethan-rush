@@ -27,3 +27,5 @@ blender -b "$PWD/outputs/miaofeng-study/Miaofeng_800_1900_Study.blend" -t 8 -P T
 - 实际 Blender 日间三处视角、鸟瞰与雨景已生成。V3 比 V1 改善重复裂缝、悬空石、村屋遮挡、纹理和植被；仍不达到写实美术验收，山壁露土过多、植被构型重复、远处体量简化、村屋差异和路肩衔接不足。雨粒子为真实预览网格但过于醒目，湿面缺真实环境反射。无 UE 游戏截图、无完整地图、无实时帧率保证。
 - 待实机的独立验证项：原路径站位/切线、UE 坡面材质投影、地形/路面接缝、树实例资源与远端剔除、山体森林覆盖率、真实日夜雨雪与实际驾驶回归。
 - 参考：[北京旅游网妙峰山盘山公路](https://www.visitbeijing.com.cn/article/47QlOAgXRYn)、[门头沟政府骑行路线](https://www.bjmtg.gov.cn/mtg11J205/bmdt52/202409/8bfb3565e5dd4393af8d5b5b132d7f0d.shtml)、[北京日报景区道路照片](https://xinwen.bjd.com.cn/content/s662dbb6ae4b0181b998bcb52.html)。
+
+- 雪景实际渲染覆盖山坡和树冠，路面中心仍可辨认，但近景雪粒过大；夜景实际渲染过暗、头灯照明范围不够，均不通过视觉验收。后续应修正真实渲染而不是仅检查参数开关。
