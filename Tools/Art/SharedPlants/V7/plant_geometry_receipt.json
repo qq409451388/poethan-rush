@@ -1,0 +1,502 @@
+[
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0",
+    "source": "jacaranda_tree",
+    "source_object": "jacaranda_tree_LOD0",
+    "height_m": 19.468875885009766,
+    "source_triangles": 3863832,
+    "triangles": 239530,
+    "parts": [
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD0_branches",
+        "material": "RUSH_V7_jacaranda_tree_branches",
+        "source_triangles": 1231286,
+        "triangles": 96574,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD0_trunk",
+        "material": "RUSH_V7_jacaranda_tree_trunk",
+        "source_triangles": 230112,
+        "triangles": 8000,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD0_leaves",
+        "material": "RUSH_V7_jacaranda_tree_leaves",
+        "source_triangles": 2402434,
+        "triangles": 134956,
+        "zero": 0,
+        "islands": 3355
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1",
+    "source": "jacaranda_tree",
+    "source_object": "jacaranda_tree_LOD0",
+    "height_m": 19.468875885009766,
+    "source_triangles": 3863832,
+    "triangles": 161260,
+    "parts": [
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD1_branches",
+        "material": "RUSH_V7_jacaranda_tree_branches",
+        "source_triangles": 1231286,
+        "triangles": 96574,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD1_trunk",
+        "material": "RUSH_V7_jacaranda_tree_trunk",
+        "source_triangles": 230112,
+        "triangles": 2700,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD1_leaves",
+        "material": "RUSH_V7_jacaranda_tree_leaves",
+        "source_triangles": 2402434,
+        "triangles": 61986,
+        "zero": 0,
+        "islands": 1542
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2",
+    "source": "jacaranda_tree",
+    "source_object": "jacaranda_tree_LOD0",
+    "height_m": 19.468875885009766,
+    "source_triangles": 3863832,
+    "triangles": 121703,
+    "parts": [
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD2_branches",
+        "material": "RUSH_V7_jacaranda_tree_branches",
+        "source_triangles": 1231286,
+        "triangles": 96574,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD2_trunk",
+        "material": "RUSH_V7_jacaranda_tree_trunk",
+        "source_triangles": 230112,
+        "triangles": 1150,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_jacaranda_tree_LOD2_leaves",
+        "material": "RUSH_V7_jacaranda_tree_leaves",
+        "source_triangles": 2402434,
+        "triangles": 23979,
+        "zero": 0,
+        "islands": 600
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0",
+    "source": "island_tree_01",
+    "source_object": "island_tree_01_LOD0",
+    "height_m": 5.027446746826172,
+    "source_triangles": 1599403,
+    "triangles": 157999,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_01_LOD0_trunk",
+        "material": "RUSH_V7_island_tree_01_trunk",
+        "source_triangles": 34787,
+        "triangles": 8000,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD0_leaves",
+        "material": "RUSH_V7_island_tree_01_leaves",
+        "source_triangles": 1060032,
+        "triangles": 135000,
+        "zero": 0,
+        "islands": 5625
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD0_branches",
+        "material": "RUSH_V7_island_tree_01_branches",
+        "source_triangles": 504584,
+        "triangles": 14999,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD1",
+    "source": "island_tree_01",
+    "source_object": "island_tree_01_LOD0",
+    "height_m": 5.027446746826172,
+    "source_triangles": 1599403,
+    "triangles": 68990,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_01_LOD1_trunk",
+        "material": "RUSH_V7_island_tree_01_trunk",
+        "source_triangles": 34787,
+        "triangles": 2699,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD1_leaves",
+        "material": "RUSH_V7_island_tree_01_leaves",
+        "source_triangles": 1060032,
+        "triangles": 61992,
+        "zero": 0,
+        "islands": 2583
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD1_branches",
+        "material": "RUSH_V7_island_tree_01_branches",
+        "source_triangles": 504584,
+        "triangles": 4299,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD2",
+    "source": "island_tree_01",
+    "source_object": "island_tree_01_LOD0",
+    "height_m": 5.027446746826172,
+    "source_triangles": 1599403,
+    "triangles": 27983,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_01_LOD2_trunk",
+        "material": "RUSH_V7_island_tree_01_trunk",
+        "source_triangles": 34787,
+        "triangles": 749,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD2_leaves",
+        "material": "RUSH_V7_island_tree_01_leaves",
+        "source_triangles": 1060032,
+        "triangles": 24000,
+        "zero": 0,
+        "islands": 1000
+      },
+      {
+        "object": "RUSH_V7_island_tree_01_LOD2_branches",
+        "material": "RUSH_V7_island_tree_01_branches",
+        "source_triangles": 504584,
+        "triangles": 3234,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0",
+    "source": "island_tree_02",
+    "source_object": "island_tree_02_LOD0",
+    "height_m": 3.4066057205200195,
+    "source_triangles": 1072213,
+    "triangles": 157999,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_02_LOD0_trunk",
+        "material": "RUSH_V7_island_tree_02_trunk",
+        "source_triangles": 27298,
+        "triangles": 7999,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD0_leaves",
+        "material": "RUSH_V7_island_tree_02_leaves",
+        "source_triangles": 714744,
+        "triangles": 135000,
+        "zero": 0,
+        "islands": 5625
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD0_branches",
+        "material": "RUSH_V7_island_tree_02_branches",
+        "source_triangles": 330171,
+        "triangles": 15000,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD1",
+    "source": "island_tree_02",
+    "source_object": "island_tree_02_LOD0",
+    "height_m": 3.4066057205200195,
+    "source_triangles": 1072213,
+    "triangles": 68991,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_02_LOD1_trunk",
+        "material": "RUSH_V7_island_tree_02_trunk",
+        "source_triangles": 27298,
+        "triangles": 2699,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD1_leaves",
+        "material": "RUSH_V7_island_tree_02_leaves",
+        "source_triangles": 714744,
+        "triangles": 61992,
+        "zero": 0,
+        "islands": 2583
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD1_branches",
+        "material": "RUSH_V7_island_tree_02_branches",
+        "source_triangles": 330171,
+        "triangles": 4300,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD2",
+    "source": "island_tree_02",
+    "source_object": "island_tree_02_LOD0",
+    "height_m": 3.4066057205200195,
+    "source_triangles": 1072213,
+    "triangles": 26918,
+    "parts": [
+      {
+        "object": "RUSH_V7_island_tree_02_LOD2_trunk",
+        "material": "RUSH_V7_island_tree_02_trunk",
+        "source_triangles": 27298,
+        "triangles": 749,
+        "zero": 0,
+        "islands": 0
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD2_leaves",
+        "material": "RUSH_V7_island_tree_02_leaves",
+        "source_triangles": 714744,
+        "triangles": 24000,
+        "zero": 0,
+        "islands": 1000
+      },
+      {
+        "object": "RUSH_V7_island_tree_02_LOD2_branches",
+        "material": "RUSH_V7_island_tree_02_branches",
+        "source_triangles": 330171,
+        "triangles": 2169,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "source": "grass_bermuda_01",
+    "source_object": "grass_bermuda_01_seedling_d",
+    "height_m": 0.15218901634216309,
+    "source_triangles": 268,
+    "triangles": 268,
+    "parts": [
+      {
+        "object": "RUSH_V7_grass_bermuda_01_0_LOD0_whole",
+        "material": "RUSH_V7_grass_bermuda_01_whole",
+        "source_triangles": 268,
+        "triangles": 268,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "source": "grass_bermuda_01",
+    "source_object": "grass_bermuda_01_seedling_a",
+    "height_m": 0.1508864462375641,
+    "source_triangles": 147,
+    "triangles": 147,
+    "parts": [
+      {
+        "object": "RUSH_V7_grass_bermuda_01_1_LOD0_whole",
+        "material": "RUSH_V7_grass_bermuda_01_whole",
+        "source_triangles": 147,
+        "triangles": 147,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_0_LOD0",
+    "source": "shrub_03",
+    "source_object": "shrub_03_a_LOD0",
+    "height_m": 0.4027838110923767,
+    "source_triangles": 2385,
+    "triangles": 2385,
+    "parts": [
+      {
+        "object": "RUSH_V7_shrub_03_0_LOD0_whole",
+        "material": "RUSH_V7_shrub_03_whole",
+        "source_triangles": 2385,
+        "triangles": 2385,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_1_LOD0",
+    "source": "shrub_03",
+    "source_object": "shrub_03_b_LOD0",
+    "height_m": 0.35250383615493774,
+    "source_triangles": 2134,
+    "triangles": 2134,
+    "parts": [
+      {
+        "object": "RUSH_V7_shrub_03_1_LOD0_whole",
+        "material": "RUSH_V7_shrub_03_whole",
+        "source_triangles": 2134,
+        "triangles": 2134,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "source": "calathea_orbifolia_01",
+    "source_object": "calathea_orbifolia_01_a",
+    "height_m": 0.42429426312446594,
+    "source_triangles": 5904,
+    "triangles": 5904,
+    "parts": [
+      {
+        "object": "RUSH_V7_calathea_orbifolia_01_0_LOD0_whole",
+        "material": "RUSH_V7_calathea_orbifolia_01_whole",
+        "source_triangles": 5904,
+        "triangles": 5904,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "source": "calathea_orbifolia_01",
+    "source_object": "calathea_orbifolia_01_c",
+    "height_m": 0.2839772403240204,
+    "source_triangles": 3542,
+    "triangles": 3542,
+    "parts": [
+      {
+        "object": "RUSH_V7_calathea_orbifolia_01_1_LOD0_whole",
+        "material": "RUSH_V7_calathea_orbifolia_01_whole",
+        "source_triangles": 3542,
+        "triangles": 3542,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_0_LOD0",
+    "source": "periwinkle_plant",
+    "source_object": "periwinkle_plant_01_LOD0",
+    "height_m": 0.3972615897655487,
+    "source_triangles": 11252,
+    "triangles": 11252,
+    "parts": [
+      {
+        "object": "RUSH_V7_periwinkle_plant_0_LOD0_whole",
+        "material": "RUSH_V7_periwinkle_plant_whole",
+        "source_triangles": 11252,
+        "triangles": 11252,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_1_LOD0",
+    "source": "periwinkle_plant",
+    "source_object": "periwinkle_plant_02_LOD0",
+    "height_m": 0.41072139143943787,
+    "source_triangles": 9096,
+    "triangles": 9096,
+    "parts": [
+      {
+        "object": "RUSH_V7_periwinkle_plant_1_LOD0_whole",
+        "material": "RUSH_V7_periwinkle_plant_whole",
+        "source_triangles": 9096,
+        "triangles": 9096,
+        "zero": 0,
+        "islands": 0
+      }
+    ]
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "source": "pachira_aquatica_01",
+    "source_object": "pachira_aquatica_01_a stem/leaf pair",
+    "height_m": 1.3015092611312866,
+    "triangles": 23167,
+    "source_triangles": 23167,
+    "parts": [
+      {
+        "object": "RUSH_V7_pachira_aquatica_01_0_LOD0_bark",
+        "material": "RUSH_V7_pachira_aquatica_01_bark",
+        "source_triangles": 13453,
+        "triangles": 13453,
+        "zero": 0
+      },
+      {
+        "object": "RUSH_V7_pachira_aquatica_01_0_LOD0_leaf",
+        "material": "RUSH_V7_pachira_aquatica_01_leaves",
+        "source_triangles": 9714,
+        "triangles": 9714,
+        "zero": 0
+      }
+    ],
+    "repair": "two source objects, original shared pivot; no leaf-only geometry"
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "source": "pachira_aquatica_01",
+    "source_object": "pachira_aquatica_01_d stem/leaf pair",
+    "height_m": 1.9020074605941772,
+    "triangles": 28105,
+    "source_triangles": 28105,
+    "parts": [
+      {
+        "object": "RUSH_V7_pachira_aquatica_01_1_LOD0_bark",
+        "material": "RUSH_V7_pachira_aquatica_01_bark",
+        "source_triangles": 3764,
+        "triangles": 3764,
+        "zero": 0
+      },
+      {
+        "object": "RUSH_V7_pachira_aquatica_01_1_LOD0_leaf",
+        "material": "RUSH_V7_pachira_aquatica_01_leaves",
+        "source_triangles": 24341,
+        "triangles": 24341,
+        "zero": 0
+      }
+    ],
+    "repair": "two source objects, original shared pivot; no leaf-only geometry"
+  }
+]

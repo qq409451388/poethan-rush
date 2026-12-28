@@ -1,0 +1,264 @@
+{
+  "scope": "original exact route-local artistic landscape; 8.6km terrain support; distinct sample sectors; remaining art not final, UE untested",
+  "route_sha256": "b672e40f010ef2752843d9f7be23bd721691c9ac2b4e396abf292d1b5422088d",
+  "actual_terrain_vertices": 440856,
+  "actual_terrain_faces": 439527,
+  "grid_spacing_m": 4,
+  "terrain_rays": 43005,
+  "minimum_terrain_road_gap_m": 0.45676159858703613,
+  "water_faces": 9575,
+  "viaduct_ranges": [
+    [
+      3520,
+      4445
+    ],
+    [
+      5240,
+      5805
+    ]
+  ],
+  "trench_range": [
+    6250,
+    6660
+  ],
+  "scenic_lots": [
+    {
+      "asset": "V7_Academy_Library",
+      "station_m": 1050,
+      "side_m": 70,
+      "world_bounds": [
+        861.3309936523438,
+        290.4592590332031,
+        929.8484497070312,
+        367.7728576660156
+      ],
+      "road_clearance_m": 19.952463774577947,
+      "height_m": 23.4,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Research_Court",
+      "station_m": 1270,
+      "side_m": -60,
+      "world_bounds": [
+        972.2158203125,
+        473.4199523925781,
+        1027.782470703125,
+        543.3358154296875
+      ],
+      "road_clearance_m": 20.013822854402797,
+      "height_m": 30.6,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Archive_Hall",
+      "station_m": 1540,
+      "side_m": 55,
+      "world_bounds": [
+        933.521240234375,
+        704.6102294921875,
+        976.860107421875,
+        769.6298828125
+      ],
+      "road_clearance_m": 26.62562053016862,
+      "height_m": 23.4,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Science_Exchange",
+      "station_m": 1820,
+      "side_m": -50,
+      "world_bounds": [
+        997.089111328125,
+        967.5925903320312,
+        1049.572265625,
+        1033.103759765625
+      ],
+      "road_clearance_m": 15.029482025660295,
+      "height_m": 27.0,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Suburban_Court",
+      "station_m": 7135,
+      "side_m": 60,
+      "world_bounds": [
+        -917.7669677734375,
+        -254.85223388671875,
+        -856.0093994140625,
+        -200.99862670898438
+      ],
+      "road_clearance_m": 20.654967756077387,
+      "height_m": 34.2,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Community_Library",
+      "station_m": 7460,
+      "side_m": -54,
+      "world_bounds": [
+        -617.3934326171875,
+        -372.43212890625,
+        -559.341064453125,
+        -334.933349609375
+      ],
+      "road_clearance_m": 33.71847906061124,
+      "height_m": 19.8,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Outer_OfficeNorth",
+      "station_m": 5210,
+      "side_m": 68,
+      "world_bounds": [
+        -750.0824584960938,
+        420.86279296875,
+        -706.4700317382812,
+        452.85107421875
+      ],
+      "road_clearance_m": 49.89031101261153,
+      "height_m": 43.65,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Outer_ResidenceWest",
+      "station_m": 5430,
+      "side_m": -70,
+      "world_bounds": [
+        -954.4017333984375,
+        577.5264892578125,
+        -915.0382080078125,
+        610.49560546875
+      ],
+      "road_clearance_m": 52.11801599880812,
+      "height_m": 53.1,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Outer_ResidenceEast",
+      "station_m": 5580,
+      "side_m": 72,
+      "world_bounds": [
+        -1075.8516845703125,
+        406.11181640625,
+        -1021.2313842773438,
+        456.74072265625
+      ],
+      "road_clearance_m": 36.39144955909362,
+      "height_m": 62.55,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Outer_OfficeSouth",
+      "station_m": 5750,
+      "side_m": -62,
+      "world_bounds": [
+        -1298.3837890625,
+        391.0076599121094,
+        -1246.716796875,
+        450.1679992675781
+      ],
+      "road_clearance_m": 26.11274731664369,
+      "height_m": 40.5,
+      "scope": "original non-surveyed scenic building"
+    },
+    {
+      "asset": "V7_Outer_Midrise",
+      "station_m": 6080,
+      "side_m": 62,
+      "world_bounds": [
+        -1116.0865478515625,
+        207.7796173095703,
+        -1064.4981689453125,
+        251.1781463623047
+      ],
+      "road_clearance_m": 34.893162351618464,
+      "height_m": 34.2,
+      "scope": "original non-surveyed scenic building"
+    }
+  ],
+  "pavilions": [
+    [
+      -540,
+      1310,
+      -0.26,
+      28.678693619617707
+    ],
+    [
+      -310,
+      1580,
+      -0.3219829014758768,
+      73.55119328233879
+    ],
+    [
+      -170,
+      1172,
+      0.04792189670844613,
+      408.3194982369237
+    ]
+  ],
+  "tree_instances": 1872,
+  "tree_prototypes": [
+    "MF_V5_Broadleaf_A_LOD1",
+    "MF_V5_Broadleaf_A_LOD2",
+    "MF_V5_Broadleaf_B_LOD1",
+    "MF_V5_Broadleaf_B_LOD2",
+    "MF_V5_Pine_A_LOD2",
+    "MF_V5_Pine_B_LOD2",
+    "MF_V5_Pine_C_LOD2"
+  ],
+  "new_lamps": 302,
+  "cameras": [
+    "V7_CampusDrive",
+    "V7_CollegeBends",
+    "V7_GardenDrive",
+    "V7_LakeViaductDrive",
+    "V7_InterchangeDrive",
+    "V7_TrenchDrive",
+    "V7_CommunityDrive",
+    "V7_LakeAerial"
+  ],
+  "groups": [
+    "V7_Academy_Library",
+    "V7_Archive_Hall",
+    "V7_CampusBoundary",
+    "V7_Community_Library",
+    "V7_CutAndRetainingWalls",
+    "V7_ExpandedSidewalks",
+    "V7_GardenPromenade",
+    "V7_GradeAwareTerrain",
+    "V7_InterchangeSurfaceStreet",
+    "V7_Outer_Midrise",
+    "V7_Outer_OfficeNorth",
+    "V7_Outer_OfficeSouth",
+    "V7_Outer_ResidenceEast",
+    "V7_Outer_ResidenceWest",
+    "V7_Research_Court",
+    "V7_RetainingDetail",
+    "V7_RouteFurniture",
+    "V7_Science_Exchange",
+    "V7_Suburban_Court",
+    "V7_Viaducts",
+    "V7_WesternGarden_Lake",
+    "V7_WestGardenPavilions"
+  ],
+  "status": "V7c source-model landscaped route study; no engine/visual release acceptance",
+  "mature_replacements": 665,
+  "new_or_replaced_real_plants": 3721,
+  "rejected_placements": 471,
+  "minimum_new_plant_aabb_clearance_m": 10.835579844803991,
+  "real_plant_prototypes": [
+    "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "RUSH_V7_island_tree_01_LOD1",
+    "RUSH_V7_island_tree_01_LOD2",
+    "RUSH_V7_island_tree_02_LOD1",
+    "RUSH_V7_island_tree_02_LOD2",
+    "RUSH_V7_jacaranda_tree_LOD1",
+    "RUSH_V7_jacaranda_tree_LOD2",
+    "RUSH_V7_periwinkle_plant_0_LOD0",
+    "RUSH_V7_periwinkle_plant_1_LOD0",
+    "RUSH_V7_shrub_03_0_LOD0",
+    "RUSH_V7_shrub_03_1_LOD0"
+  ]
+}

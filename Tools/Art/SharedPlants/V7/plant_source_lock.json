@@ -1,0 +1,560 @@
+[
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/jacaranda_tree_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/jacaranda_tree/jacaranda_tree_1k.fbx",
+    "md5": "e180d9a91ae18bb10dc4c0772a159d65",
+    "bytes": 132435356,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_branches_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_branches_diff_1k.png",
+    "md5": "ad4488598993a114236807d60136fc7b",
+    "bytes": 5223386,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_branches_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_branches_nor_gl_1k.png",
+    "md5": "df3d91a9c29266f44b0b17da135a2899",
+    "bytes": 5400459,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_branches_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_branches_rough_1k.png",
+    "md5": "8bd9e066f93c242ef468c7c6ea6dc382",
+    "bytes": 1625206,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_alpha_1k.png",
+    "md5": "740214de7b900e30737009ff4ee2c01a",
+    "bytes": 506043,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_diff_1k.png",
+    "md5": "879ef43acb3443e247a2d32713fec86c",
+    "bytes": 2364526,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_nor_gl_1k.png",
+    "md5": "c968c79960303470e124875a111bd5a4",
+    "bytes": 4154090,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_leaves_rough_1k.png",
+    "md5": "4cbffd1596f7ad63de8e170ac54fb907",
+    "bytes": 992522,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_trunk_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_trunk_diff_1k.png",
+    "md5": "eb97b09e36a6683ab5c15496d08a65b2",
+    "bytes": 5450061,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_trunk_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_trunk_nor_gl_1k.png",
+    "md5": "98bae75f6c5805b4fd22907d74c7d2c0",
+    "bytes": 5486270,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "jacaranda_tree",
+    "file": "jacaranda_tree/textures/jacaranda_tree_trunk_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/jacaranda_tree/jacaranda_tree_trunk_rough_1k.png",
+    "md5": "d3682e710029d485344b9c2c5f819e37",
+    "bytes": 1747236,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/jacaranda_tree"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/island_tree_01_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/island_tree_01/island_tree_01_1k.fbx",
+    "md5": "d9591ae784acefb961959c11803ebca1",
+    "bytes": 48053548,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_branches_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_branches_diff_1k.png",
+    "md5": "06881375b8ce350a45746e30b68a5d4c",
+    "bytes": 5300342,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_branches_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_branches_nor_gl_1k.png",
+    "md5": "df3d91a9c29266f44b0b17da135a2899",
+    "bytes": 5400459,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_branches_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_branches_rough_1k.png",
+    "md5": "8bd9e066f93c242ef468c7c6ea6dc382",
+    "bytes": 1625206,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_01/island_tree_01_diff_1k.jpg",
+    "md5": "8a67489846657df6b859d97e0b80fcf4",
+    "bytes": 791327,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_alpha_1k.png",
+    "md5": "5ad9fb9a06e70c069bd3d3ba23577375",
+    "bytes": 57438,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_diff_1k.png",
+    "md5": "f5dcd85f170c154cba9cb8367af5dbdd",
+    "bytes": 1638916,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_nor_gl_1k.png",
+    "md5": "13a7610b0459f3175ca049b70eadbfea",
+    "bytes": 2886859,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_rough_1k.png",
+    "md5": "6195150c02ed2522f8ab60c2ec02f1b9",
+    "bytes": 879599,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/island_tree_01/island_tree_01_nor_gl_1k.exr",
+    "md5": "2967bc2e9d8b2256165537c395181aa7",
+    "bytes": 2415664,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_01",
+    "file": "island_tree_01/textures/island_tree_01_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/island_tree_01/island_tree_01_rough_1k.exr",
+    "md5": "58ebd5b8589f82ee2bc0d23b5332c02d",
+    "bytes": 875265,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_01"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/island_tree_02_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/island_tree_02/island_tree_02_1k.fbx",
+    "md5": "ae66d2976684cf630d8acd4aa6923c4c",
+    "bytes": 32256636,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_branches_diff_1k.png",
+    "md5": "06881375b8ce350a45746e30b68a5d4c",
+    "bytes": 5300342,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_branches_nor_gl_1k.png",
+    "md5": "df3d91a9c29266f44b0b17da135a2899",
+    "bytes": 5400459,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_branches_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_branches_rough_1k.png",
+    "md5": "8bd9e066f93c242ef468c7c6ea6dc382",
+    "bytes": 1625206,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/island_tree_02/island_tree_02_diff_1k.jpg",
+    "md5": "b7435527d9628527ce47d89fc1468e9a",
+    "bytes": 738738,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_alpha_1k.png",
+    "md5": "5ad9fb9a06e70c069bd3d3ba23577375",
+    "bytes": 57438,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_diff_1k.png",
+    "md5": "f5dcd85f170c154cba9cb8367af5dbdd",
+    "bytes": 1638916,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_nor_gl_1k.png",
+    "md5": "13a7610b0459f3175ca049b70eadbfea",
+    "bytes": 2886859,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_02/island_tree_02_leaves_rough_1k.png",
+    "md5": "6195150c02ed2522f8ab60c2ec02f1b9",
+    "bytes": 879599,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/island_tree_02/island_tree_02_nor_gl_1k.exr",
+    "md5": "0dcb044743f8fd590115311417084a4b",
+    "bytes": 2353279,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "island_tree_02",
+    "file": "island_tree_02/textures/island_tree_02_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/island_tree_02/island_tree_02_rough_1k.exr",
+    "md5": "058be0ebbb1777e70f8df6d9d2337361",
+    "bytes": 892307,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/island_tree_02"
+  },
+  {
+    "asset": "calathea_orbifolia_01",
+    "file": "calathea_orbifolia_01/calathea_orbifolia_01_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/calathea_orbifolia_01/calathea_orbifolia_01_1k.fbx",
+    "md5": "2e0c113d390d2e46a236946d84b2b989",
+    "bytes": 481804,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "asset": "calathea_orbifolia_01",
+    "file": "calathea_orbifolia_01/textures/calathea_orbifolia_01_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/calathea_orbifolia_01/calathea_orbifolia_01_alpha_1k.png",
+    "md5": "42012873854ca2c4d5908e8d359d10c7",
+    "bytes": 57282,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "asset": "calathea_orbifolia_01",
+    "file": "calathea_orbifolia_01/textures/calathea_orbifolia_01_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/calathea_orbifolia_01/calathea_orbifolia_01_rough_1k.exr",
+    "md5": "74ad262acede827cfdc3ad33b5a069ba",
+    "bytes": 805891,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "asset": "calathea_orbifolia_01",
+    "file": "calathea_orbifolia_01/textures/calathea_orbifolia_01_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/calathea_orbifolia_01/calathea_orbifolia_01_diff_1k.jpg",
+    "md5": "a84ed342fdc66b44ddebdb1fd9bee1d5",
+    "bytes": 455819,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "asset": "calathea_orbifolia_01",
+    "file": "calathea_orbifolia_01/textures/calathea_orbifolia_01_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/calathea_orbifolia_01/calathea_orbifolia_01_nor_gl_1k.exr",
+    "md5": "2f1518ceabca766432f65d3a57573dad",
+    "bytes": 1321076,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  {
+    "asset": "shrub_03",
+    "file": "shrub_03/shrub_03_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/shrub_03/shrub_03_1k.fbx",
+    "md5": "321b133f596ba7fa7f78c8ab8b914c90",
+    "bytes": 290956,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "asset": "shrub_03",
+    "file": "shrub_03/textures/shrub_03_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/shrub_03/shrub_03_nor_gl_1k.exr",
+    "md5": "5f670c51dbc6bc9d88818e8f369cdcca",
+    "bytes": 1020480,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "asset": "shrub_03",
+    "file": "shrub_03/textures/shrub_03_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/shrub_03/shrub_03_alpha_1k.png",
+    "md5": "57a2d0fd7ea02ebeb8de321652f9f58a",
+    "bytes": 79069,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "asset": "shrub_03",
+    "file": "shrub_03/textures/shrub_03_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/shrub_03/shrub_03_diff_1k.jpg",
+    "md5": "5da9190b7c2837a9e209a3fe774dba3c",
+    "bytes": 481841,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "asset": "shrub_03",
+    "file": "shrub_03/textures/shrub_03_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/shrub_03/shrub_03_rough_1k.exr",
+    "md5": "f932ec6521fd162582670587dc2f1b8a",
+    "bytes": 314173,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/shrub_03"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "grass_bermuda_01/grass_bermuda_01_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/grass_bermuda_01/grass_bermuda_01_1k.fbx",
+    "md5": "f34f63d67f77d6a20e4a8cfde5b6350d",
+    "bytes": 106508,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "grass_bermuda_01/textures/grass_bermuda_01_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/grass_bermuda_01/grass_bermuda_01_diff_1k.jpg",
+    "md5": "234be9f52cfcd3380c7f782baaa841c3",
+    "bytes": 175425,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "grass_bermuda_01/textures/grass_bermuda_01_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/grass_bermuda_01/grass_bermuda_01_nor_gl_1k.exr",
+    "md5": "4b81e770a8d6a27af63f28bc27c58b68",
+    "bytes": 1558026,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+    "asset": "grass_bermuda_01",
+    "file": "grass_bermuda_01/textures/grass_bermuda_01_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/grass_bermuda_01/grass_bermuda_01_rough_1k.exr",
+    "md5": "52c9560c10329520735fa6ed242d4ed3",
+    "bytes": 704249,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/grass_bermuda_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/pachira_aquatica_01_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/pachira_aquatica_01/pachira_aquatica_01_1k.fbx",
+    "md5": "ab20d2326cc2e3e19a920be9e77015f4",
+    "bytes": 2481564,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_leaves_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_leaves_rough_1k.png",
+    "md5": "1f570ca04797a0cfa514b08c116842c7",
+    "bytes": 635400,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_bark_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_bark_diff_1k.png",
+    "md5": "742563c952dfc9516ea0948ebaa05ad8",
+    "bytes": 3685483,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_bark_rough_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_bark_rough_1k.png",
+    "md5": "138a9ee54206fd509f2c8d25c526942d",
+    "bytes": 1198995,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_leaves_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_leaves_nor_gl_1k.png",
+    "md5": "9ac24718d0b014cff0ef5d0cd0279dd7",
+    "bytes": 3250605,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_bark_nor_gl_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_bark_nor_gl_1k.png",
+    "md5": "349c1f3140ba4722a84366e04eba4eb6",
+    "bytes": 3764086,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_leaves_diff_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_leaves_diff_1k.png",
+    "md5": "678cd21e86eb2c3f3f13a8eb37144419",
+    "bytes": 2501917,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "pachira_aquatica_01",
+    "file": "pachira_aquatica_01/textures/pachira_aquatica_01_leaves_alpha_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/pachira_aquatica_01/pachira_aquatica_01_leaves_alpha_1k.png",
+    "md5": "58b89500f300f56d5e68a63babbd15f7",
+    "bytes": 68381,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/periwinkle_plant_1k.fbx",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/1k/periwinkle_plant/periwinkle_plant_1k.fbx",
+    "md5": "3ea6423424413a270f57bd0fc3321a29",
+    "bytes": 1170860,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_diff_1k.jpg",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/periwinkle_plant/periwinkle_plant_diff_1k.jpg",
+    "md5": "32b2cba340cf12c976f0fb4c26cc5721",
+    "bytes": 349879,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_disp_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/periwinkle_plant/periwinkle_plant_disp_1k.png",
+    "md5": "e9ef80367e859afb039f5b4e75126a12",
+    "bytes": 1468054,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_nor_gl_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/periwinkle_plant/periwinkle_plant_nor_gl_1k.exr",
+    "md5": "cd0b5ca28048313378a396adcf379198",
+    "bytes": 948959,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_opacity_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/periwinkle_plant/periwinkle_plant_opacity_1k.png",
+    "md5": "4386b4cf7a9cc7d79ad1db812b1d8e50",
+    "bytes": 86094,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_rough_1k.exr",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/periwinkle_plant/periwinkle_plant_rough_1k.exr",
+    "md5": "ae2d0e3aafe77bbf19bc5d52e10f90c3",
+    "bytes": 188102,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  {
+    "asset": "periwinkle_plant",
+    "file": "periwinkle_plant/textures/periwinkle_plant_translucency_1k.png",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/periwinkle_plant/periwinkle_plant_translucency_1k.png",
+    "md5": "699e7a9dc78f89dba26046a6bb79a6f8",
+    "bytes": 5292609,
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/periwinkle_plant"
+  }
+]

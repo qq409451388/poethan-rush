@@ -1,0 +1,360 @@
+[
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "triangles": 5904,
+    "objects": 1,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "53774b6e51ddefe29c13108e20dfcc2b50e066bd02cd4d07db1031ca5f76677f",
+    "materials": [
+      "RUSH_V7_calathea_orbifolia_01_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "triangles": 3542,
+    "objects": 1,
+    "bounds_error_m": 1.4901161193847656e-08,
+    "sha256": "473a2adfbb6b7712d453502db3ee3f49feed794c35938bb92bf33baec9ea8a16",
+    "materials": [
+      "RUSH_V7_calathea_orbifolia_01_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "triangles": 268,
+    "objects": 1,
+    "bounds_error_m": 5.587935447692871e-09,
+    "sha256": "9405180df7559a10e27c02abc5135420fc14166dcc076657d3ce90c9b8178b9e",
+    "materials": [
+      "RUSH_V7_grass_bermuda_01_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "triangles": 147,
+    "objects": 1,
+    "bounds_error_m": 3.725290298461914e-09,
+    "sha256": "17390ca4f323f5babc72569b8d399a5abfbfdba27206280ba308ec86a43b9a8a",
+    "materials": [
+      "RUSH_V7_grass_bermuda_01_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part00",
+    "triangles": 8000,
+    "objects": 1,
+    "bounds_error_m": 1.1920928955078125e-07,
+    "sha256": "2c45134713f5317b198522dc404377d937acf7bdd30980ac57234e6c209cb2b1",
+    "materials": [
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part01",
+    "triangles": 135000,
+    "objects": 1,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "1dbf27477a72134897131a42b75112df7d215adfb3e6f0c3b15fa84c54f069be",
+    "materials": [
+      "RUSH_V7_island_tree_01_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part02",
+    "triangles": 14999,
+    "objects": 1,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "463d088c5d4487bf5b35e3cff2c0901333a94ca0c56ab63352225d091b15a861",
+    "materials": [
+      "RUSH_V7_island_tree_01_branches"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD1",
+    "triangles": 68990,
+    "objects": 3,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "6f30567e49f8c988aa0f39644879400f442239d6f4f7a204b9a365bff54fe374",
+    "materials": [
+      "RUSH_V7_island_tree_01_branches",
+      "RUSH_V7_island_tree_01_leaves",
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD2",
+    "triangles": 27983,
+    "objects": 3,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "3ea4ac4716fe060435831fce83a010d1dde2e2b526cc1319383a64565a67a2d0",
+    "materials": [
+      "RUSH_V7_island_tree_01_branches",
+      "RUSH_V7_island_tree_01_leaves",
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part00",
+    "triangles": 7999,
+    "objects": 1,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "08432a43c3211ece4b0a40f0aa7aabf4bc7c942f5bca8bd355c7b18fa8bd0760",
+    "materials": [
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part01",
+    "triangles": 135000,
+    "objects": 1,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "6288f27afdfebbdd2c64af57c193d6e3b80c3de0017387e9e4b9537654ac6c14",
+    "materials": [
+      "RUSH_V7_island_tree_02_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part02",
+    "triangles": 15000,
+    "objects": 1,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "3158d85999782237028ef0fd36e553077268cf701c12e46cfb90424dbf9c4db9",
+    "materials": [
+      "RUSH_V7_island_tree_02_branches"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD1",
+    "triangles": 68991,
+    "objects": 3,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "b2d8f9c8a3fcb79342e21255a533b54bc36370d87e5e29400f213455f84a2217",
+    "materials": [
+      "RUSH_V7_island_tree_02_branches",
+      "RUSH_V7_island_tree_02_leaves",
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD2",
+    "triangles": 26918,
+    "objects": 3,
+    "bounds_error_m": 2.384185791015625e-07,
+    "sha256": "1a0441f3ec5049808b0d2b713d590d70ff907df3815badf236758bfc0b69873a",
+    "materials": [
+      "RUSH_V7_island_tree_02_branches",
+      "RUSH_V7_island_tree_02_leaves",
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part00",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "56bea85ad6bad73fdf4d7621b577e53facd6a2d739a97dd3040f7886d9999ba0",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part01",
+    "triangles": 8000,
+    "objects": 1,
+    "bounds_error_m": 4.76837158203125e-07,
+    "sha256": "a71cb179b9b13533f693c5c4c60e0051d657dd4910091151215fa8bbe690eb3e",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part02",
+    "triangles": 134956,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "4542a32383b4a0956bfb5322bbbc70c9d51183427fc9a01976fa5dccbac4526a",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part00",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "9f5135269f77be9f7dc00cebb1beff249ac95f7118c22dacd94ea03c7b100d3d",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part01",
+    "triangles": 2700,
+    "objects": 1,
+    "bounds_error_m": 4.76837158203125e-07,
+    "sha256": "1f1b663e9da8f03058f1cca6e43fa163266e3cdb7d4ad4f8f629fd52c89e4f63",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part02",
+    "triangles": 61986,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "4b11a6cd194251f30cda75056f89a221a23ff73fb40d9a6915d957141e17315b",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part00",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "0bed6fb1f37bede0d2ccfe5598edc7af75d6e8bdba6ab9ed8edd01d4211bf34c",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part01",
+    "triangles": 1150,
+    "objects": 1,
+    "bounds_error_m": 4.76837158203125e-07,
+    "sha256": "e5fd0a8d90415925d75e181b8467317def95d7112874135b166cd7eeef185b6f",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part02",
+    "triangles": 23979,
+    "objects": 1,
+    "bounds_error_m": 9.5367431640625e-07,
+    "sha256": "cad8affcce8bd854e90d466095fc7c612202973cdd6431411e31e3b834c8d67b",
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "triangles": 23167,
+    "objects": 2,
+    "bounds_error_m": 2.9802322387695312e-08,
+    "sha256": "e6eb9ace415d3c6b9e5f5a0af63f0861c72c13091ee14afaaa6959a67b182e1c",
+    "materials": [
+      "RUSH_V7_pachira_aquatica_01_bark",
+      "RUSH_V7_pachira_aquatica_01_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "triangles": 28105,
+    "objects": 2,
+    "bounds_error_m": 5.960464477539063e-08,
+    "sha256": "235b9ca9646e6307a43618f7704bcb8f4164e66c884ea49521f96f2e39d59977",
+    "materials": [
+      "RUSH_V7_pachira_aquatica_01_bark",
+      "RUSH_V7_pachira_aquatica_01_leaves"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_0_LOD0",
+    "triangles": 11252,
+    "objects": 1,
+    "bounds_error_m": 1.4901161193847656e-08,
+    "sha256": "8c6a0edc238a97e2dff0c188bf489a4f8580a1ceab4d0a360e91212afcf39f4e",
+    "materials": [
+      "RUSH_V7_periwinkle_plant_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_1_LOD0",
+    "triangles": 9096,
+    "objects": 1,
+    "bounds_error_m": 7.450580596923828e-09,
+    "sha256": "20efc455a6a70d7ff334ad8486262150b7e37e9a7d867ca4cf02fb22f8be0471",
+    "materials": [
+      "RUSH_V7_periwinkle_plant_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_0_LOD0",
+    "triangles": 2385,
+    "objects": 1,
+    "bounds_error_m": 7.450580596923828e-09,
+    "sha256": "edf03b0bffc0444360f6b56e8805439fb5239e52a688c1a17f45452fb0e1490f",
+    "materials": [
+      "RUSH_V7_shrub_03_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_1_LOD0",
+    "triangles": 2134,
+    "objects": 1,
+    "bounds_error_m": 7.450580596923828e-09,
+    "sha256": "7e61720db408cd29cd747ee95832f82cf598497dffc4947eead629723791de41",
+    "materials": [
+      "RUSH_V7_shrub_03_whole"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

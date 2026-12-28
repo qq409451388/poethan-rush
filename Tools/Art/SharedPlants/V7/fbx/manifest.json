@@ -1,0 +1,882 @@
+[
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "group": "RUSH_V7_calathea_orbifolia_01_0_LOD0",
+    "file": "RUSH_V7_calathea_orbifolia_01_0_LOD0.fbx",
+    "sha256": "53774b6e51ddefe29c13108e20dfcc2b50e066bd02cd4d07db1031ca5f76677f",
+    "triangles": 5904,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.2967655658721924,
+        -0.20844580233097076,
+        0.0
+      ],
+      [
+        0.30383437871932983,
+        0.31718188524246216,
+        0.42429426312446594
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_calathea_orbifolia_01_whole"
+    ],
+    "bytes": 193356,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "group": "RUSH_V7_calathea_orbifolia_01_1_LOD0",
+    "file": "RUSH_V7_calathea_orbifolia_01_1_LOD0.fbx",
+    "sha256": "473a2adfbb6b7712d453502db3ee3f49feed794c35938bb92bf33baec9ea8a16",
+    "triangles": 3542,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.17828571796417236,
+        -0.1553545892238617,
+        0.0
+      ],
+      [
+        0.19693255424499512,
+        0.22848506271839142,
+        0.2839772403240204
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_calathea_orbifolia_01_whole"
+    ],
+    "bytes": 123948,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "group": "RUSH_V7_grass_bermuda_01_0_LOD0",
+    "file": "RUSH_V7_grass_bermuda_01_0_LOD0.fbx",
+    "sha256": "9405180df7559a10e27c02abc5135420fc14166dcc076657d3ce90c9b8178b9e",
+    "triangles": 268,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.04104238748550415,
+        -0.06937579065561295,
+        0.0
+      ],
+      [
+        0.02860468626022339,
+        0.01375800371170044,
+        0.15218901634216309
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_grass_bermuda_01_whole"
+    ],
+    "bytes": 29356,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "group": "RUSH_V7_grass_bermuda_01_1_LOD0",
+    "file": "RUSH_V7_grass_bermuda_01_1_LOD0.fbx",
+    "sha256": "17390ca4f323f5babc72569b8d399a5abfbfdba27206280ba308ec86a43b9a8a",
+    "triangles": 147,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.04876795411109924,
+        -0.03400922939181328,
+        0.0
+      ],
+      [
+        0.019067078828811646,
+        0.01157196145504713,
+        0.1508864462375641
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_grass_bermuda_01_whole"
+    ],
+    "bytes": 24796,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part00",
+    "group": "RUSH_V7_island_tree_01_LOD0",
+    "file": "RUSH_V7_island_tree_01_LOD0_Part00.fbx",
+    "sha256": "2c45134713f5317b198522dc404377d937acf7bdd30980ac57234e6c209cb2b1",
+    "triangles": 8000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -1.46173894405365,
+        -1.215208649635315,
+        0.0002653487026691437
+      ],
+      [
+        1.6892424821853638,
+        1.7729079723358154,
+        3.5795419216156006
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "bytes": 307292,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part01",
+    "group": "RUSH_V7_island_tree_01_LOD0",
+    "file": "RUSH_V7_island_tree_01_LOD0_Part01.fbx",
+    "sha256": "1dbf27477a72134897131a42b75112df7d215adfb3e6f0c3b15fa84c54f069be",
+    "triangles": 135000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -2.413482427597046,
+        -2.2053301334381104,
+        0.6419984698295593
+      ],
+      [
+        2.36842942237854,
+        2.6524288654327393,
+        5.08594274520874
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_01_leaves"
+    ],
+    "bytes": 4839164,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD0_Part02",
+    "group": "RUSH_V7_island_tree_01_LOD0",
+    "file": "RUSH_V7_island_tree_01_LOD0_Part02.fbx",
+    "sha256": "463d088c5d4487bf5b35e3cff2c0901333a94ca0c56ab63352225d091b15a861",
+    "triangles": 14999,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -2.282292604446411,
+        -2.1518917083740234,
+        0.7141090035438538
+      ],
+      [
+        2.2817325592041016,
+        2.525866746902466,
+        4.947490215301514
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_01_branches"
+    ],
+    "bytes": 1075996,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD1",
+    "group": "RUSH_V7_island_tree_01_LOD1",
+    "file": "RUSH_V7_island_tree_01_LOD1.fbx",
+    "sha256": "6f30567e49f8c988aa0f39644879400f442239d6f4f7a204b9a365bff54fe374",
+    "triangles": 68990,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -2.395596504211426,
+        -2.1876327991485596,
+        -0.002366240369156003
+      ],
+      [
+        2.436671018600464,
+        2.613452911376953,
+        5.037445545196533
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_01_branches",
+      "RUSH_V7_island_tree_01_leaves",
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "bytes": 2972844,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_01_LOD2",
+    "group": "RUSH_V7_island_tree_01_LOD2",
+    "file": "RUSH_V7_island_tree_01_LOD2.fbx",
+    "sha256": "3ea4ac4716fe060435831fce83a010d1dde2e2b526cc1319383a64565a67a2d0",
+    "triangles": 27983,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -2.3889431953430176,
+        -2.25997257232666,
+        -0.0027646669186651707
+      ],
+      [
+        2.3425703048706055,
+        2.6356711387634277,
+        5.134689807891846
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_01_branches",
+      "RUSH_V7_island_tree_01_leaves",
+      "RUSH_V7_island_tree_01_trunk"
+    ],
+    "bytes": 1498860,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part00",
+    "group": "RUSH_V7_island_tree_02_LOD0",
+    "file": "RUSH_V7_island_tree_02_LOD0_Part00.fbx",
+    "sha256": "08432a43c3211ece4b0a40f0aa7aabf4bc7c942f5bca8bd355c7b18fa8bd0760",
+    "triangles": 7999,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -1.0652633905410767,
+        -2.237950563430786,
+        0.0
+      ],
+      [
+        1.2921353578567505,
+        0.4825691878795624,
+        2.6161537170410156
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "bytes": 303292,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part01",
+    "group": "RUSH_V7_island_tree_02_LOD0",
+    "file": "RUSH_V7_island_tree_02_LOD0_Part01.fbx",
+    "sha256": "6288f27afdfebbdd2c64af57c193d6e3b80c3de0017387e9e4b9537654ac6c14",
+    "triangles": 135000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -1.8303687572479248,
+        -2.984891176223755,
+        1.2382086515426636
+      ],
+      [
+        2.091541290283203,
+        1.1307803392410278,
+        3.426955461502075
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_02_leaves"
+    ],
+    "bytes": 4834812,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD0_Part02",
+    "group": "RUSH_V7_island_tree_02_LOD0",
+    "file": "RUSH_V7_island_tree_02_LOD0_Part02.fbx",
+    "sha256": "3158d85999782237028ef0fd36e553077268cf701c12e46cfb90424dbf9c4db9",
+    "triangles": 15000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -1.9156726598739624,
+        -2.8624653816223145,
+        1.27327561378479
+      ],
+      [
+        2.075517416000366,
+        1.0773922204971313,
+        3.353161573410034
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_02_branches"
+    ],
+    "bytes": 909468,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD1",
+    "group": "RUSH_V7_island_tree_02_LOD1",
+    "file": "RUSH_V7_island_tree_02_LOD1.fbx",
+    "sha256": "b2d8f9c8a3fcb79342e21255a533b54bc36370d87e5e29400f213455f84a2217",
+    "triangles": 68991,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -1.8876851797103882,
+        -2.9850032329559326,
+        0.0005014523630961776
+      ],
+      [
+        2.036762237548828,
+        1.2093470096588135,
+        3.452495813369751
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_02_branches",
+      "RUSH_V7_island_tree_02_leaves",
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "bytes": 2811676,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_island_tree_02_LOD2",
+    "group": "RUSH_V7_island_tree_02_LOD2",
+    "file": "RUSH_V7_island_tree_02_LOD2.fbx",
+    "sha256": "1a0441f3ec5049808b0d2b713d590d70ff907df3815badf236758bfc0b69873a",
+    "triangles": 26918,
+    "objects": 3,
+    "bounds_m": [
+      [
+        -1.8512228727340698,
+        -3.0040769577026367,
+        0.004131799563765526
+      ],
+      [
+        2.0536108016967773,
+        1.0986460447311401,
+        3.4552226066589355
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_island_tree_02_branches",
+      "RUSH_V7_island_tree_02_leaves",
+      "RUSH_V7_island_tree_02_trunk"
+    ],
+    "bytes": 1299164,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part00",
+    "group": "RUSH_V7_jacaranda_tree_LOD0",
+    "file": "RUSH_V7_jacaranda_tree_LOD0_Part00.fbx",
+    "sha256": "56bea85ad6bad73fdf4d7621b577e53facd6a2d739a97dd3040f7886d9999ba0",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -12.800703048706055,
+        -9.41474723815918,
+        2.4749834537506104
+      ],
+      [
+        11.36899471282959,
+        9.151726722717285,
+        19.414247512817383
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "bytes": 4995004,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part01",
+    "group": "RUSH_V7_jacaranda_tree_LOD0",
+    "file": "RUSH_V7_jacaranda_tree_LOD0_Part01.fbx",
+    "sha256": "a71cb179b9b13533f693c5c4c60e0051d657dd4910091151215fa8bbe690eb3e",
+    "triangles": 8000,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3.4066591262817383,
+        -3.010745048522949,
+        -0.008157271891832352
+      ],
+      [
+        5.449535369873047,
+        3.4824836254119873,
+        10.349130630493164
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "bytes": 290316,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD0_Part02",
+    "group": "RUSH_V7_jacaranda_tree_LOD0",
+    "file": "RUSH_V7_jacaranda_tree_LOD0_Part02.fbx",
+    "sha256": "4542a32383b4a0956bfb5322bbbc70c9d51183427fc9a01976fa5dccbac4526a",
+    "triangles": 134956,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -12.831315994262695,
+        -9.8888578414917,
+        1.9833812713623047
+      ],
+      [
+        11.819376945495605,
+        9.485630989074707,
+        19.558713912963867
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "bytes": 5402156,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part00",
+    "group": "RUSH_V7_jacaranda_tree_LOD1",
+    "file": "RUSH_V7_jacaranda_tree_LOD1_Part00.fbx",
+    "sha256": "9f5135269f77be9f7dc00cebb1beff249ac95f7118c22dacd94ea03c7b100d3d",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -12.800703048706055,
+        -9.41474723815918,
+        2.4749834537506104
+      ],
+      [
+        11.36899471282959,
+        9.151726722717285,
+        19.414247512817383
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "bytes": 4995004,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part01",
+    "group": "RUSH_V7_jacaranda_tree_LOD1",
+    "file": "RUSH_V7_jacaranda_tree_LOD1_Part01.fbx",
+    "sha256": "1f1b663e9da8f03058f1cca6e43fa163266e3cdb7d4ad4f8f629fd52c89e4f63",
+    "triangles": 2700,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3.408970594406128,
+        -3.013387441635132,
+        0.003843937534838915
+      ],
+      [
+        5.471394062042236,
+        3.4543304443359375,
+        10.357011795043945
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "bytes": 94220,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD1_Part02",
+    "group": "RUSH_V7_jacaranda_tree_LOD1",
+    "file": "RUSH_V7_jacaranda_tree_LOD1_Part02.fbx",
+    "sha256": "4b11a6cd194251f30cda75056f89a221a23ff73fb40d9a6915d957141e17315b",
+    "triangles": 61986,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -12.86734390258789,
+        -9.891716957092285,
+        1.85369873046875
+      ],
+      [
+        11.940635681152344,
+        9.886143684387207,
+        19.385316848754883
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "bytes": 2493036,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part00",
+    "group": "RUSH_V7_jacaranda_tree_LOD2",
+    "file": "RUSH_V7_jacaranda_tree_LOD2_Part00.fbx",
+    "sha256": "0bed6fb1f37bede0d2ccfe5598edc7af75d6e8bdba6ab9ed8edd01d4211bf34c",
+    "triangles": 96574,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -12.800703048706055,
+        -9.41474723815918,
+        2.4749834537506104
+      ],
+      [
+        11.36899471282959,
+        9.151726722717285,
+        19.414247512817383
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_branches"
+    ],
+    "bytes": 4995004,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part01",
+    "group": "RUSH_V7_jacaranda_tree_LOD2",
+    "file": "RUSH_V7_jacaranda_tree_LOD2_Part01.fbx",
+    "sha256": "e5fd0a8d90415925d75e181b8467317def95d7112874135b166cd7eeef185b6f",
+    "triangles": 1150,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3.384593963623047,
+        -3.0075697898864746,
+        0.003843937534838915
+      ],
+      [
+        5.441154956817627,
+        3.465360403060913,
+        10.357011795043945
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_trunk"
+    ],
+    "bytes": 52124,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_jacaranda_tree_LOD2_Part02",
+    "group": "RUSH_V7_jacaranda_tree_LOD2",
+    "file": "RUSH_V7_jacaranda_tree_LOD2_Part02.fbx",
+    "sha256": "cad8affcce8bd854e90d466095fc7c612202973cdd6431411e31e3b834c8d67b",
+    "triangles": 23979,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -13.153997421264648,
+        -9.339338302612305,
+        1.9493716955184937
+      ],
+      [
+        11.792129516601562,
+        9.426451683044434,
+        19.427745819091797
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_jacaranda_tree_leaves"
+    ],
+    "bytes": 975756,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "group": "RUSH_V7_pachira_aquatica_01_0_LOD0",
+    "file": "RUSH_V7_pachira_aquatica_01_0_LOD0.fbx",
+    "sha256": "e6eb9ace415d3c6b9e5f5a0af63f0861c72c13091ee14afaaa6959a67b182e1c",
+    "triangles": 23167,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -0.3475407361984253,
+        -0.3965166509151459,
+        0.0
+      ],
+      [
+        0.3963674008846283,
+        0.2500021457672119,
+        1.3015092611312866
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_pachira_aquatica_01_bark",
+      "RUSH_V7_pachira_aquatica_01_leaves"
+    ],
+    "bytes": 743660,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "group": "RUSH_V7_pachira_aquatica_01_1_LOD0",
+    "file": "RUSH_V7_pachira_aquatica_01_1_LOD0.fbx",
+    "sha256": "235b9ca9646e6307a43618f7704bcb8f4164e66c884ea49521f96f2e39d59977",
+    "triangles": 28105,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -0.49034303426742554,
+        -0.40546172857284546,
+        0.0
+      ],
+      [
+        0.5641170740127563,
+        0.5915802717208862,
+        1.9020074605941772
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_pachira_aquatica_01_bark",
+      "RUSH_V7_pachira_aquatica_01_leaves"
+    ],
+    "bytes": 917212,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_0_LOD0",
+    "group": "RUSH_V7_periwinkle_plant_0_LOD0",
+    "file": "RUSH_V7_periwinkle_plant_0_LOD0.fbx",
+    "sha256": "8c6a0edc238a97e2dff0c188bf489a4f8580a1ceab4d0a360e91212afcf39f4e",
+    "triangles": 11252,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.1356050968170166,
+        -0.13048546016216278,
+        7.923650264274329e-05
+      ],
+      [
+        0.1251479983329773,
+        0.19025999307632446,
+        0.3972615897655487
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_periwinkle_plant_whole"
+    ],
+    "bytes": 356764,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_periwinkle_plant_1_LOD0",
+    "group": "RUSH_V7_periwinkle_plant_1_LOD0",
+    "file": "RUSH_V7_periwinkle_plant_1_LOD0.fbx",
+    "sha256": "20efc455a6a70d7ff334ad8486262150b7e37e9a7d867ca4cf02fb22f8be0471",
+    "triangles": 9096,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.10792264342308044,
+        -0.1113462969660759,
+        0.0
+      ],
+      [
+        0.12321388721466064,
+        0.11342686414718628,
+        0.41072139143943787
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_periwinkle_plant_whole"
+    ],
+    "bytes": 293500,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_0_LOD0",
+    "group": "RUSH_V7_shrub_03_0_LOD0",
+    "file": "RUSH_V7_shrub_03_0_LOD0.fbx",
+    "sha256": "edf03b0bffc0444360f6b56e8805439fb5239e52a688c1a17f45452fb0e1490f",
+    "triangles": 2385,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.07359695434570312,
+        -0.07854190468788147,
+        0.0
+      ],
+      [
+        0.12702688574790955,
+        0.07266111671924591,
+        0.4027838110923767
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_shrub_03_whole"
+    ],
+    "bytes": 98604,
+    "mode": "plants"
+  },
+  {
+    "asset": "RUSH_V7_shrub_03_1_LOD0",
+    "group": "RUSH_V7_shrub_03_1_LOD0",
+    "file": "RUSH_V7_shrub_03_1_LOD0.fbx",
+    "sha256": "7e61720db408cd29cd747ee95832f82cf598497dffc4947eead629723791de41",
+    "triangles": 2134,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -0.09264698624610901,
+        -0.061164118349552155,
+        0.0
+      ],
+      [
+        0.09165611863136292,
+        0.0613960437476635,
+        0.35250383615493774
+      ]
+    ],
+    "pivot_game_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "RUSH_V7_shrub_03_whole"
+    ],
+    "bytes": 90540,
+    "mode": "plants"
+  }
+]

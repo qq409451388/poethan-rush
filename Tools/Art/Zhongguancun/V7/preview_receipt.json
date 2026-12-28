@@ -1,0 +1,74 @@
+[
+  {
+    "file": "V7_CollegeBends.png",
+    "sha256": "a9b05a3484ae52019a87d9f1e461c09893b5300525d5699a8c2cdf50ca899f9c",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_CommunityDrive.png",
+    "sha256": "a63b5f5d63d06e05caa7b138ba2d4b20d3a462562094c92c3e1ec3645ccc2fc5",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_GardenDrive.png",
+    "sha256": "68454d6a08526b04334a4f95272f1bb9d44647e09905d90e57173d674f907253",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_CampusDrive.png",
+    "sha256": "ab4436a870d65ef98137f43850fb1a5d00df8f849abbdd92e378884f7c8dd875",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_InterchangeDrive.png",
+    "sha256": "1f505788454aa027bd1e27fe5e4ff7df14d388e8b962effec23df08f1cb9e4ea",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_LakeAerial.png",
+    "sha256": "1473439d8f0f32cf754dedb3fa86661f6129c80408e4018e6ff7d825c8d38fc3",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_LakeViaductDrive.png",
+    "sha256": "18a655b54452b78b267d43d88cdca50d1213394454fd7bd8241cddf7c0ba4e4b",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "V7_TrenchDrive.png",
+    "sha256": "1ef1015eb322169ce73e9b0143ec36b3d4bee4e75ab12feacb54d303f31d6bc5",
+    "pixels": [
+      1280,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  }
+]

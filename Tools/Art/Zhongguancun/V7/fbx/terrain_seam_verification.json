@@ -1,0 +1,7 @@
+{
+  "tiles": 30,
+  "actual_unique_grid_vertices": 440856,
+  "actual_shared_boundary_vertices": 5928,
+  "maximum_reimported_vertical_seam_m": 0.0,
+  "status": "actual reimported terrain geometry seam check; not UE runtime"
+}

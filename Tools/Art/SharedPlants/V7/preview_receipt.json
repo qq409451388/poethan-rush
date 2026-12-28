@@ -1,0 +1,92 @@
+[
+  {
+    "file": "RUSH_V7_island_tree_02_LOD0.png",
+    "sha256": "a502147ba8e18ebe26e88e28f07ba411c0067ce555af901d0f6499369e6d68fc",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_jacaranda_tree_LOD0.png",
+    "sha256": "f5f53688a07e1caa0ea2832973b9c08f86d43770cc29b80cdfb51333459f8d6a",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_shrub_03_0_LOD0.png",
+    "sha256": "7a7f315c8cd4c11e03c079af2b05a1cface265509b16ce8826afb947852ae773",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_pachira_aquatica_01_0_LOD0_fixed.png",
+    "sha256": "5835ad2a2f469a7bf385a051de32b927ef5725ca00cfb90a152d18b95eedfd00",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_periwinkle_plant_0_LOD0.png",
+    "sha256": "88208974430efd082eaf79af42792aede2c8f2019fc51944992812d6cb329f1b",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_calathea_orbifolia_01_0_LOD0.png",
+    "sha256": "7786cdf837cc37af938f3c28636f63cca1d32695d72bc5e29fdadd5da880a0a3",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_island_tree_01_LOD0.png",
+    "sha256": "f53fb21e3f648561891b24ea1e678e95ccb47d81869d837b5ee8f2a5fd80471f",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_jacaranda_tree_LOD1.png",
+    "sha256": "88275b072af00475ff918d8e610ba2ad7bd5da30ae063553937b4ecae8941150",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_grass_bermuda_01_0_LOD0.png",
+    "sha256": "89b3a4ab61704d29d3511477a28ad0330111ff02f501eabcea53feddebf336c0",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  },
+  {
+    "file": "RUSH_V7_pachira_aquatica_01_1_LOD0_fixed.png",
+    "sha256": "038513b6d759b131889c8474cfdd55b4b3a04f7088e1a1f17c2b27be86de570d",
+    "pixels": [
+      960,
+      720
+    ],
+    "status": "actual Blender offline; visual quality still pending"
+  }
+]

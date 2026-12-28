@@ -1,0 +1,68 @@
+[
+  {
+    "asset": "rocky_terrain",
+    "slot": "Diffuse",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain/rocky_terrain_diff_1k.jpg",
+    "md5": "306ae62c38ab1942a63e831a534875ab",
+    "bytes": 905179,
+    "file": "rocky_terrain_diff_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rocky_terrain"
+  },
+  {
+    "asset": "rocky_terrain",
+    "slot": "nor_gl",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain/rocky_terrain_nor_gl_1k.jpg",
+    "md5": "4d42a558317f1d52c9080c73372d125a",
+    "bytes": 1059194,
+    "file": "rocky_terrain_nor_gl_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rocky_terrain"
+  },
+  {
+    "asset": "rocky_terrain",
+    "slot": "arm",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain/rocky_terrain_arm_1k.jpg",
+    "md5": "71489b39bfbcf2cad431ce563a2f4e71",
+    "bytes": 612370,
+    "file": "rocky_terrain_arm_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/rocky_terrain"
+  },
+  {
+    "asset": "leafy_grass",
+    "slot": "Diffuse",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+    "md5": "0dbc071e91d6905edfcfbe8eb785a1ab",
+    "bytes": 1195394,
+    "file": "leafy_grass_diff_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/leafy_grass"
+  },
+  {
+    "asset": "leafy_grass",
+    "slot": "nor_gl",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg",
+    "md5": "8279e096e204ea326d57a318869f99df",
+    "bytes": 1466049,
+    "file": "leafy_grass_nor_gl_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/leafy_grass"
+  },
+  {
+    "asset": "leafy_grass",
+    "slot": "arm",
+    "resolution": "1k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_arm_1k.jpg",
+    "md5": "44fb4e40ef0f3425a7d1a14bc328e4d8",
+    "bytes": 1010081,
+    "file": "leafy_grass_arm_1k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/leafy_grass"
+  }
+]
