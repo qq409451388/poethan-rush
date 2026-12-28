@@ -1,0 +1,50 @@
+[
+  {
+    "file": "01_era_day.png",
+    "sha256": "cbefec42b00e5d8a89413c3c7c1caf9efbe0fed28ad60548257d1608f25d1cf3",
+    "bytes": 1839845,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "02_microsoft_day.png",
+    "sha256": "e871f9c6c5c7997473d84a85ba1730f8380ac980f0736abf7d110ef9e810c995",
+    "bytes": 2002457,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "03_danling_day.png",
+    "sha256": "2d5b50ecb1f5bc35b5772c8308096e4fdc9135574e9194d7808702c58f00cc02",
+    "bytes": 1970927,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "04_haidian_day.png",
+    "sha256": "b11c85bd25b7fa0a61c2f71563deccb8bfe3693d29fa298bf8d303ba67b9b0c9",
+    "bytes": 1874622,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "05_era_dusk.png",
+    "sha256": "81f39744cb4afd6da02a978255a26e2b281cdd9d51ba3819632ff4a5cf97a347",
+    "bytes": 1737372,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "06_danling_dusk.png",
+    "sha256": "64e4dc96c2ef7bbb373936cefd046141ee04dc3b76abf37fc0944fcd3bc7cd93",
+    "bytes": 1798194,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "07_era_snow.png",
+    "sha256": "b470460a3461ba4ad9d3323ebe1b41e9c380e871cf575d327731802128444707",
+    "bytes": 1781334,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  },
+  {
+    "file": "07_era_wet.png",
+    "sha256": "008f28d3114ad61974996890fba25ae2b7d6701afd752bad491989b5efc6efb0",
+    "bytes": 1847424,
+    "capture": "Blender Cycles CPU offline 1280x720; not UE gameplay"
+  }
+]
