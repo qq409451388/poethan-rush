@@ -1,0 +1,17 @@
+[
+  {
+    "file": "cec_day.png",
+    "sha256": "0be17ec89fb962ae2b220b1af4adbefc70cdeceef01f79938fdad905679f9eca",
+    "capture": "Blender Cycles CPU 1280x720 64samples; not UE gameplay"
+  },
+  {
+    "file": "cec_oblique_day.png",
+    "sha256": "368a4d532621419fdb243e7cf413bc1297f334a282aa03b3ee08522151d9dd80",
+    "capture": "Blender Cycles CPU 1280x720 64samples; not UE gameplay"
+  },
+  {
+    "file": "cec_oblique_dusk.png",
+    "sha256": "ad0a7dd6e6e2ab3591f99ba3cc4ef645f8cc3365c5b01716708c3fb169a6ab0a",
+    "capture": "Blender Cycles CPU 1280x720 64samples; not UE gameplay"
+  }
+]

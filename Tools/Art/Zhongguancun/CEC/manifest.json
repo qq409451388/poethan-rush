@@ -1,0 +1,13 @@
+{
+  "asset_id": "ZGC_DANLING_CEC_HERO",
+  "reference": [
+    "https://www.dianzidasha.cn/",
+    "https://www.jinglou8.com/bjxzl/?610.html",
+    "https://m.caixin.com/m/2025-07-11/102340041.html"
+  ],
+  "status": "non-surveyed Blender study; not UE",
+  "objects": 23,
+  "triangles": 61734,
+  "units": "metres",
+  "notes": "Original independent hero including curved east, tall west and transparent atrium, approximate geometry; no reference photos/actual logos embedded."
+}
