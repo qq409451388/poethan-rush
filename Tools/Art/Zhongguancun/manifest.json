@@ -1,0 +1,241 @@
+{
+  "status": "art_study_not_release",
+  "base": "0.1.14+D08.P08.G06.A05",
+  "units": "metres",
+  "layout": "two separate non-surveyed visual study blocks; game route alignment not established",
+  "plots": [
+    {
+      "asset_id": "ZGC_DANLING_MS_WEST",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Microsoft twin architecture study",
+      "approx_size_m": [
+        49,
+        25,
+        66
+      ],
+      "x": -27,
+      "y": 37
+    },
+    {
+      "asset_id": "ZGC_DANLING_MS_EAST",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Microsoft twin architecture study",
+      "approx_size_m": [
+        43,
+        28,
+        72
+      ],
+      "x": 33,
+      "y": 40
+    },
+    {
+      "asset_id": "ZGC_DANLING_SOHO_STUDY",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Danling SOHO inspired terraced massing",
+      "approx_size_m": [
+        40,
+        25,
+        51
+      ],
+      "x": 71,
+      "y": -39
+    },
+    {
+      "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Local finance office massing study, facade not surveyed",
+      "approx_size_m": [
+        64,
+        29,
+        55
+      ],
+      "x": -24,
+      "y": -43
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+      "block": "HaidianSouth",
+      "role": "hero",
+      "reference": "Era Network Building white-tile office study",
+      "approx_size_m": [
+        96,
+        42,
+        40
+      ],
+      "x": 330,
+      "y": 38
+    },
+    {
+      "asset_id": "ZGC_DANLING_CONTEXT_W",
+      "block": "Danling",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        38,
+        25,
+        28
+      ],
+      "x": -92,
+      "y": 40
+    },
+    {
+      "asset_id": "ZGC_DANLING_CONTEXT_E",
+      "block": "Danling",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        44,
+        32,
+        42
+      ],
+      "x": 97,
+      "y": 43
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_W",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        43,
+        28,
+        34
+      ],
+      "x": 280,
+      "y": -40
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_E",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        48,
+        28,
+        28
+      ],
+      "x": 344,
+      "y": -39
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_E",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        39,
+        25,
+        38
+      ],
+      "x": 405,
+      "y": 37
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_FAR",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        43,
+        29,
+        48
+      ],
+      "x": 405,
+      "y": -46
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_REAR",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        34,
+        24,
+        57
+      ],
+      "x": 365,
+      "y": 79
+    }
+  ],
+  "materials": [
+    "Granite_Warm",
+    "Stone_Gray",
+    "Concrete",
+    "Sandstone",
+    "Brick_Russet",
+    "Metal_Charcoal",
+    "Aluminum",
+    "Bronze",
+    "Glass_Spacer",
+    "Glass_Tint_0",
+    "Glass_Tint_1",
+    "Glass_Tint_2",
+    "Glass_Tint_3",
+    "Glass_Tint_4",
+    "Glass_Tint_5",
+    "Window_Interior_0",
+    "Window_Interior_1",
+    "Window_Interior_2",
+    "Asphalt",
+    "Asphalt_Repair",
+    "Paving",
+    "Marking_White",
+    "Marking_Yellow",
+    "Soil",
+    "Bark",
+    "Leaf_0",
+    "Leaf_1",
+    "Leaf_2",
+    "Leaf_3",
+    "Leaf_4",
+    "Lamp_Diffuser",
+    "Sign_Blue",
+    "Sign_White",
+    "Rubber",
+    "Wood",
+    "Bus_Glass",
+    "Fabric",
+    "Tile_Ivory",
+    "Tile_Gray",
+    "Stone_Light",
+    "Steel_Satin",
+    "Glass_Blue",
+    "Glass_Cyan",
+    "Glass_Grey",
+    "Curtain_Dark",
+    "Interior_Dark",
+    "Office_Lit",
+    "Red_Awning",
+    "Green_Awning",
+    "Ochre_Awning",
+    "Porcelain_Joint",
+    "Lobby_Stone",
+    "Planter_Concrete",
+    "Warm_Interior",
+    "Pale_Blind",
+    "Shop_Glass",
+    "Glass_Door",
+    "Dark_Wood",
+    "Ceramic_Shop",
+    "Sign_Gold",
+    "White_Plastic",
+    "AC_Fin"
+  ],
+  "mesh_objects": 146,
+  "vertices": 631956,
+  "polygons": 318957,
+  "triangles": 638996,
+  "preview_road_excluded": true,
+  "weather": "Exposure corner RGB preliminary; Blender procedural material nodes require baking or UE recreation; UE weather adaptation unverified",
+  "references": [
+    "https://news.microsoft.com/zh-cn/home/%E5%BE%AE%E8%BD%AF%E4%B8%AD%E5%9B%BD%E4%BB%8B%E7%BB%8D/",
+    "https://www.jinglou8.com/bjxzl/?74.html",
+    "https://www.bjdlsoho.cn/",
+    "https://news.ifeng.com/c/7zvPf8pHO9k"
+  ],
+  "asset_provenance": "Original geometry and procedural colors; visual references only, no downloaded photos, brands, map or meshes embedded."
+}
