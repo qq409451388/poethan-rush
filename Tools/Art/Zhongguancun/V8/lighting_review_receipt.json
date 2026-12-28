@@ -1,0 +1,38 @@
+[
+  {
+    "camera": "V6_CompanyDrive",
+    "actual_blender_offline": true,
+    "sky": "hilly_terrain_01_puresky_2k.exr",
+    "lighting": "independent lighting review; not exact time or UE",
+    "samples": 64,
+    "pixels": [
+      1440,
+      810
+    ],
+    "direction": [
+      0.22,
+      -0.79,
+      0.58
+    ],
+    "sha256": "5beb822c29a7ba2d0d05b7af6488b41a1543562104119f7f667e66c6629cc522",
+    "file": "V6_CompanyDrive_lighting_review.png"
+  },
+  {
+    "camera": "V8_HaixingStreetDetail",
+    "actual_blender_offline": true,
+    "sky": "hilly_terrain_01_puresky_2k.exr",
+    "lighting": "independent lighting review; not exact time or UE",
+    "samples": 64,
+    "pixels": [
+      1440,
+      810
+    ],
+    "direction": [
+      -0.32,
+      0.67,
+      0.66
+    ],
+    "sha256": "b6ea6cd71895df0f02da0d83c9b24ed8ce53fe865d1a37bce2e2a2df9d303b7c",
+    "file": "V8_HaixingStreetDetail_lighting_review.png"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "image": "MF_V6_UpperForest.png",
+    "stage": "V6c baseline",
+    "pixels": [
+      960,
+      540
+    ],
+    "sha256": "51786562af5fc92f4e75ce7aa3a018fa307b1e7ec680043c9f8a4402dc165470",
+    "status": "actual Blender offline; no UE",
+    "visual_review": "original forest sample"
+  },
+  {
+    "image": "MF_V6_UpperForest.png",
+    "stage": "V7 before ridge repair",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "bca88b46a5a0b417b94528f2e02adeaea1b582c4f2519e08eb8d10561053758c",
+    "status": "actual Blender offline; no UE",
+    "visual_review": "denser forest; far ridge sawtooth silhouette"
+  },
+  {
+    "image": "MF_V7_ForestDrive.png",
+    "stage": "V7 before ridge repair",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "4b66fa8cbb6b3e49033ca453393fb8071389fc348b235e658349c0b1855b9b8f",
+    "status": "actual Blender offline; no UE",
+    "visual_review": "far ridge jagged outline"
+  },
+  {
+    "image": "MF_V6_UpperForest_V7b.png",
+    "stage": "V7b final",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "7b1c2f10ba5380c404067b314288cbd4e5fc7669c522ad32b2adcf8b738a90d0",
+    "status": "actual Blender offline; no UE",
+    "visual_review": "denser canopy; distant ridge smoother; terrain and road still visibly simple"
+  },
+  {
+    "image": "MF_V7_ForestDrive_V7b.png",
+    "stage": "V7b final",
+    "pixels": [
+      1280,
+      720
+    ],
+    "sha256": "4425c3dfb33e19667e498b10643d145d179d1d113c9f761e02128686491b49ee",
+    "status": "actual Blender offline; no UE",
+    "visual_review": "far ridge jagged outline substantially reduced; slope vegetation still sparse"
+  }
+]

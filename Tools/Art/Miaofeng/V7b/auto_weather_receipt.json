@@ -1,0 +1,64 @@
+[
+  {
+    "state": {
+      "hour": 14.25,
+      "sun_direction": [
+        -0.5471298728205033,
+        -0.39331651957947517,
+        0.7388849827228241
+      ],
+      "elevation_rad": 0.8314141117705193,
+      "azimuth_rad": -2.1940763043343803,
+      "daylight": 1.0,
+      "cloud": 1.0,
+      "rain": 1.0,
+      "snow": 0.0,
+      "lamps": 0.4817109444146196,
+      "sun_energy": 0.5376999999999998,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.0
+    },
+    "image": "miaofeng_14.25_rain.png",
+    "sha256": "124aed6c1871e465d08900cea0a54fc336a737fb7c8862d386f6c9803712ee47",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "wet-looking darker road and rain streaks; image grain and weak reflections remain"
+  },
+  {
+    "state": {
+      "hour": 18.5,
+      "sun_direction": [
+        -0.9763825861650423,
+        0.21564820173032695,
+        0.013149088338735557
+      ],
+      "elevation_rad": 0.013149467277880664,
+      "azimuth_rad": -1.3534216305158737,
+      "daylight": 0.3636648481542208,
+      "cloud": 1.0,
+      "rain": 0.0,
+      "snow": 1.0,
+      "lamps": 0.9671417054392998,
+      "sun_energy": 0.012628738838708551,
+      "ambient_gain": 0.62,
+      "moon_energy": 0.020044557283142042
+    },
+    "image": "miaofeng_18.50_snow.png",
+    "sha256": "ac96b41a255b502c6cdd8b837655b81e1dcc933cd153673e71c95729c28361d0",
+    "pixels": [
+      960,
+      540
+    ],
+    "samples": 20,
+    "storm_hdri": false,
+    "plowed_snow": false,
+    "status": "actual Blender offline; no UE",
+    "visual_review": "visible hillside snow layer and falling flakes, visually simple; does not change vehicle physics"
+  }
+]

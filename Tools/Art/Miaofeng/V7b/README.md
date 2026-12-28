@@ -11,3 +11,5 @@ V7 新上部森林局部样板第二机位真实离屏看见远山锯齿。以�
     blender -b -P Tools/Art/verify_candidate_groups.py -- <out/fbx>
     blender -b <out/Miaofeng_V7b_UpperForest_Refined.blend> -P "$P/Source/verify_ridge_replacement_tiles.py" -- Tools/Art/Miaofeng/V6/fbx <out/fbx>
     blender -b <out/Miaofeng_V7b_UpperForest_Refined.blend> -P "$P/Source/render_ridge_final.py" -- <out>
+
+实际 V7b 两固定机位及 14:15 雨、18:30 雪已离屏渲染复核。远坡锯齿减弱；近远植被密度不均匀，坡面和路面仍偏简单，雨雪有颗粒与反射不足；不视为最终美术验收。雨雪纯视觉，不包含驾驶物理。实际截图 SHA 见 preview_receipt.json 和 auto_weather_receipt.json。

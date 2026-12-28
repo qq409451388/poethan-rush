@@ -1,0 +1,10 @@
+# RUSH 2026-12-29 overnight art candidates (not a release)
+
+The three full-length Blender technical scenes have been produced in sequence:
+- Zhongguancun 8.6 km, a fictional driving layout inspired by the office corridor, not a surveyed reproduction; nine named building candidates. V8b refines two adjacent hero buildings, their ground floors and upper windows plus sidewalk/vegetation/detail meshes. Real Blender export/re-import verification: 14 FBX, 41 material slots and 44 locked texture maps. The isolated UE editor importer has **not** executed in UE. The optional V6 runtime loader only covers the nine building candidates (check actual log `RUSH Zhongguancun V6 PBR candidate meshes 9/9`); the V7/V8 full scene is not automatically placed.
+- Miaofeng 9.6 km: V7/V7b upper forest sample, re-anchored vegetation, localized corrected ridge and 5 terrain replacement tiles. The road is unchanged by the local terrain revision; the replacement tiles were re-imported and their shared boundaries verified. Actual before/after, rain and snow renders are recorded in V7b receipts.
+- Sanya 12 km: V6b localized coastal garden, pergolas, boardwalk, planted beds and repaired bench back supports; 4 replacement groups independently re-imported. Day/rain and fictional snow are visual demonstrations only.
+
+Long'an Street and Shenyang Zhongjie are excluded from ordinary route selection, with historical identifiers preserved. Zhongguancun is preview-only, no scored records/ghost. No formal version bump. The road lengths describe technical scene coverage, not finished scenery.
+
+All actual render evidence here is Blender offline, not UE gameplay. UE5.9/Cook/Windows/gameplay/performance and final art acceptance remain unverified. In particular city silhouette/glass, distant vegetation and terrain, and coastal hotel facades still lack the intended realistic quality. No weather vehicle-physics changes. A production release or final art acceptance must not be inferred from model count, hash checks or preview renders. Do not merge before runtime inspection and visual comparison.
