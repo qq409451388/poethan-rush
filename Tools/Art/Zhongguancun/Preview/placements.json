@@ -1,0 +1,210 @@
+[
+  {
+    "asset": "ZGC_DANLING_MS_WEST_S75",
+    "source_asset": "ZGC_DANLING_MS_WEST",
+    "station_m": 75,
+    "lateral_m": 43,
+    "offset_m": [
+      75.0,
+      43.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_MS_EAST_S134",
+    "source_asset": "ZGC_DANLING_MS_EAST",
+    "station_m": 134,
+    "lateral_m": 45,
+    "offset_m": [
+      134.0,
+      45.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_FINANCE_STUDY_S95",
+    "source_asset": "ZGC_DANLING_FINANCE_STUDY",
+    "station_m": 95,
+    "lateral_m": -46,
+    "offset_m": [
+      95.0,
+      -46.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_SOHO_STUDY_S172",
+    "source_asset": "ZGC_DANLING_SOHO_STUDY",
+    "station_m": 172,
+    "lateral_m": -46,
+    "offset_m": [
+      172.0,
+      -46.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_CEC_HERO_S260",
+    "source_asset": "ZGC_DANLING_CEC_HERO",
+    "station_m": 260,
+    "lateral_m": 54,
+    "offset_m": [
+      260.0,
+      54.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_ERA_NETWORK_STUDY_S8095",
+    "source_asset": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "station_m": 8095,
+    "lateral_m": 47,
+    "offset_m": [
+      42.31331253051758,
+      -256.2633361816406,
+      0.0
+    ],
+    "heading_rad": -0.07936574,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_CONTEXT_W_S10",
+    "source_asset": "ZGC_DANLING_CONTEXT_W",
+    "station_m": 10,
+    "lateral_m": 43,
+    "offset_m": [
+      10.0,
+      43.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_DANLING_CONTEXT_E_S345",
+    "source_asset": "ZGC_DANLING_CONTEXT_E",
+    "station_m": 345,
+    "lateral_m": 47,
+    "offset_m": [
+      345.0,
+      47.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_W_S240",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_W",
+    "station_m": 240,
+    "lateral_m": -42,
+    "offset_m": [
+      240.0,
+      -42.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_E_S305",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_E",
+    "station_m": 305,
+    "lateral_m": -44,
+    "offset_m": [
+      305.0,
+      -44.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR_S367",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR",
+    "station_m": 367,
+    "lateral_m": -47,
+    "offset_m": [
+      367.0,
+      -47.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_W_S8030",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_W",
+    "station_m": 8030,
+    "lateral_m": -45,
+    "offset_m": [
+      -31.85489273071289,
+      -340.8516845703125,
+      0.0
+    ],
+    "heading_rad": -0.12957621,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_E_S8094",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_E",
+    "station_m": 8094,
+    "lateral_m": -43,
+    "offset_m": [
+      34.14415740966797,
+      -345.8973388671875,
+      0.0
+    ],
+    "heading_rad": -0.08022706,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR_S8160",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR",
+    "station_m": 8160,
+    "lateral_m": -47,
+    "offset_m": [
+      103.56597137451172,
+      -352.88336181640625,
+      0.0
+    ],
+    "heading_rad": 0.00117642,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_E_S8170",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_E",
+    "station_m": 8170,
+    "lateral_m": 47,
+    "offset_m": [
+      112.94403076171875,
+      -258.80181884765625,
+      0.0
+    ],
+    "heading_rad": 0.01204761,
+    "location_kind": "game layout, not survey"
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_REAR_S8090",
+    "source_asset": "ZGC_HAIDIAN_CONTEXT_REAR",
+    "station_m": 8090,
+    "lateral_m": 91,
+    "offset_m": [
+      41.23043441772461,
+      -212.02783203125,
+      0.0
+    ],
+    "heading_rad": -0.08390876,
+    "location_kind": "game layout, not survey"
+  }
+]

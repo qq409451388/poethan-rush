@@ -1,0 +1,306 @@
+[
+  {
+    "asset": "ZGC_DANLING_MS_WEST_S75",
+    "aabb_m": [
+      [
+        50.5,
+        26.5,
+        0.0
+      ],
+      [
+        99.5,
+        55.959999084472656,
+        69.125
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 26.5,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_MS_EAST_S134",
+    "aabb_m": [
+      [
+        112.5,
+        27.0,
+        0.0
+      ],
+      [
+        155.5,
+        59.459999084472656,
+        75.125
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 27.0,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_FINANCE_STUDY_S95",
+    "aabb_m": [
+      [
+        63.0,
+        -60.5,
+        0.0
+      ],
+      [
+        127.0,
+        -29.5,
+        57.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 29.5,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_SOHO_STUDY_S172",
+    "aabb_m": [
+      [
+        142.77499389648438,
+        -58.724998474121094,
+        0.0
+      ],
+      [
+        190.72500610351562,
+        -33.275001525878906,
+        53.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 33.275001525878906,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_CEC_HERO_S260",
+    "aabb_m": [
+      [
+        194.51998901367188,
+        35.0,
+        -0.20000000298023224
+      ],
+      [
+        308.4800109863281,
+        79.5,
+        97.4000015258789
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 35.0,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_ERA_NETWORK_STUDY_S8095",
+    "aabb_m": [
+      [
+        -5.585278511047363,
+        -274.2323913574219,
+        0.0
+      ],
+      [
+        95.94937133789062,
+        -220.19418334960938,
+        40.040000915527344
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 24.35666965191946,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_CONTEXT_W_S10",
+    "aabb_m": [
+      [
+        -9.224998474121094,
+        30.274999618530273,
+        0.0
+      ],
+      [
+        29.224998474121094,
+        55.724998474121094,
+        30.575000762939453
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 30.274999618530273,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_DANLING_CONTEXT_E_S345",
+    "aabb_m": [
+      [
+        322.7749938964844,
+        30.774999618530273,
+        0.0
+      ],
+      [
+        367.2250061035156,
+        63.224998474121094,
+        44.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 30.774999618530273,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_W_S240",
+    "aabb_m": [
+      [
+        218.27499389648438,
+        -56.224998474121094,
+        0.0
+      ],
+      [
+        261.7250061035156,
+        -27.774999618530273,
+        36.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 27.774999618530273,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_E_S305",
+    "aabb_m": [
+      [
+        280.7749938964844,
+        -58.224998474121094,
+        0.0
+      ],
+      [
+        329.2250061035156,
+        -29.774999618530273,
+        30.575000762939453
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 24.959176525193858,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR_S367",
+    "aabb_m": [
+      [
+        345.2749938964844,
+        -61.724998474121094,
+        0.0
+      ],
+      [
+        388.7250061035156,
+        -32.275001525878906,
+        50.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 13.017070525878907,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_W_S8030",
+    "aabb_m": [
+      [
+        -55.23583984375,
+        -357.76458740234375,
+        0.0
+      ],
+      [
+        -8.47395133972168,
+        -323.9387512207031,
+        36.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 25.351647813478372,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_E_S8094",
+    "aabb_m": [
+      [
+        8.857048988342285,
+        -362.01800537109375,
+        0.0
+      ],
+      [
+        59.43122100830078,
+        -329.77667236328125,
+        30.575000762939453
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 25.185100383635213,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_OPP_FAR_S8160",
+    "aabb_m": [
+      [
+        81.82362365722656,
+        -367.6339111328125,
+        0.0
+      ],
+      [
+        125.3082504272461,
+        -338.1328125,
+        50.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 32.24904249999997,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_E_S8170",
+    "aabb_m": [
+      [
+        93.0671157836914,
+        -271.7635192871094,
+        0.0
+      ],
+      [
+        132.82086181640625,
+        -245.84010314941406,
+        40.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 33.80093611608354,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  },
+  {
+    "asset": "ZGC_HAIDIAN_CONTEXT_REAR_S8090",
+    "aabb_m": [
+      [
+        23.041444778442383,
+        -225.6534423828125,
+        0.0
+      ],
+      [
+        59.419403076171875,
+        -198.40219116210938,
+        59.57500076293945
+      ]
+    ],
+    "min_sampled_centerline_to_aabb_m": 75.7614417363513,
+    "road_half_width_m": 9,
+    "shoulder_outer_m": 11.15,
+    "conservative_clearance_pass": true
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "file": "01_danling_route_preview.png",
+    "sha256": "968bf8df6707907ff6a1ce59af5fa5c0c79da33003872f9546241126bb00f397",
+    "capture": "Blender Cycles CPU 1280x720 64 samples; actual placed mesh, not UE gameplay"
+  },
+  {
+    "file": "02_haidian_route_preview.png",
+    "sha256": "00a41d7d8e40007402c384f8ba3202fd7eb34b6612a649ced7a7e5e832f01cfb",
+    "capture": "Blender Cycles CPU 1280x720 64 samples; actual placed mesh, not UE gameplay"
+  }
+]
