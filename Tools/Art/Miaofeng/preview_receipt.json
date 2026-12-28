@@ -1,0 +1,27 @@
+[
+  {
+    "file": "01_cutbank_day.png",
+    "sha256": "1dfed13a4c2794be54edf66f0f6493f0484313d5cbbd117a3fb31e6b05393e78",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "02_village_day.png",
+    "sha256": "f8781d48e6bbb036f4dddb80da3fd4e3e4508361cb2273520e56720486724ea1",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "03_valley_day.png",
+    "sha256": "bf1e1894725add3feb3a786cb386c476167c536c84fa7bd1222fc6e83de45516",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "04_aerial_day.png",
+    "sha256": "c16f2f025e863b545fe4940f5eb6605bb8bdbd214e58aa50c87659fb07d38fe3",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  },
+  {
+    "file": "05_cutbank_rain.png",
+    "sha256": "0b67e081ff26d2b2837fe0ebd192777e6991215428037e14317f0f6ab1146388",
+    "capture": "Blender CPU Cycles 1280x720 real mesh offline render; no UE"
+  }
+]

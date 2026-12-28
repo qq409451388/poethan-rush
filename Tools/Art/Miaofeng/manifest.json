@@ -1,0 +1,36 @@
+{
+  "scope": "800-1900m existing Miaofeng fictional game-course visual upgrade pilot",
+  "base": "0.1.14+D08.P08.G06.A05",
+  "origin_world_m": [
+    685.3391723632812,
+    -71.3699951171875,
+    41.95000076293945
+  ],
+  "layout": "Original plausible mountain terrain and village, not surveyed",
+  "reference": [
+    "https://www.visitbeijing.com.cn/article/47QlOAgXRYn",
+    "https://www.visitbeijing.com.cn/article/4ACSrKgFWzP",
+    "https://www.bjmtg.gov.cn/mtg11J205/bmdt52/202409/8bfb3565e5dd4393af8d5b5b132d7f0d.shtml"
+  ],
+  "texture_license": "CC0 Poly Haven; fetch locked original texture sources via texture_lock.json",
+  "weather": "Blender material wetness and directional snow response; no physics; UE import not validated",
+  "terrain_receipt": {
+    "road_game_stations_m": [
+      800,
+      1900
+    ],
+    "road_width_m": 11.6,
+    "road_corridor_samples": 1105,
+    "minimum_road_above_terrain_m": 0.17358779907226562,
+    "protrusions": [],
+    "asset_roots_min_nearest_center_m": 9.727277755737305,
+    "woodland_instances": 10450,
+    "tree_prototypes": 12,
+    "terrain_tiles": 52,
+    "worst_rock_minimum_terrain_penetration_m": -0.6289582868083912,
+    "status": "geometry check; not Unreal game validation"
+  },
+  "prototype_count": 12,
+  "instance_count": 10450,
+  "export_count": 41
+}

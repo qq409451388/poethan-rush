@@ -1,0 +1,371 @@
+[
+  {
+    "file": "fbx/MF_Terrain_Part_00.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_01.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_02.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_03.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_04.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_05.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_06.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_07.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_08.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_09.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_10.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_11.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_12.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_13.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_14.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_15.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_16.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_17.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_18.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_19.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_20.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_21.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_22.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_23.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_FarRelief.fbx",
+    "objects": 4,
+    "triangles": 68600,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Road.fbx",
+    "objects": 6,
+    "triangles": 15592,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_SafetyEdge.fbx",
+    "objects": 9,
+    "triangles": 40588,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Village.fbx",
+    "objects": 7,
+    "triangles": 8076,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Rocks.fbx",
+    "objects": 1,
+    "triangles": 15960,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_0_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_0_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_0_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_1_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_1_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_1_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_2_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_2_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_2_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_3_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_3_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "file": "fbx/MF_Tree_3_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "uv": true,
+    "exposure": true,
+    "degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

@@ -1,0 +1,289 @@
+[
+  {
+    "file": "fbx/MF_Terrain_Part_00.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1381516,
+    "sha256": "6b6e6a2fd8272fcb2c517eba0b8a7ed84829d2faedc66433715be4184a7134e7"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_01.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1370060,
+    "sha256": "f26a078dda0d093928d3da09afba721960c5dbb2899af1543909c2e1a640f537"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_02.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1369596,
+    "sha256": "a9a4531e768c1abce614cfdc6b58453a3e493e054b92db930ca71d5d9285b55b"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_03.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1308572,
+    "sha256": "7d0aab1b73c1e38be5587fe5634da3c154db916367f50d0398975ddc3c61fb13"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_04.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1414316,
+    "sha256": "74b07d25eb4ce4c6d3a85a6bff8d660878f18dc634fae4a6da982956d6a969e6"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_05.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1376524,
+    "sha256": "4aad908c2db0481f69e4fd0f7dd8c94ba5043686206f25ed30c63488f3cdbeeb"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_06.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1310716,
+    "sha256": "351008b56e020795c31d827ed0004663b17104783166b94d3236de41c12fa935"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_07.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1265740,
+    "sha256": "3d272a015a4b10b23d17eca97b1e892e08db696835cc60ee9ed1d58ac63d57d1"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_08.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1400972,
+    "sha256": "5d0eba096486105c28a2be2be8975e33cbc59fcad7770b66d1a3f236f5ebbdc6"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_09.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1321708,
+    "sha256": "ee69ee26716cde10b6dbb9789a05282bdf462b308c3a057a528dd533def66f87"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_10.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1206636,
+    "sha256": "82b0c3d01971a176839d689d97843d6e11da3dee192812875b53073e94b347d4"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_11.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1406940,
+    "sha256": "d1a46b7898f2104e7ead41c3ac2afb47e986aeb9217f32d5dd687b30a9348cf9"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_12.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1224572,
+    "sha256": "d78423f406458b48c7c20fbd6a9ce94b543ea5757a4cd8f1cf9137328afb8cea"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_13.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1382092,
+    "sha256": "91f698e94f9b2649387bef0072551a44cbc974f3e12de77d80595775eab14bb0"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_14.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1167820,
+    "sha256": "f6c44ffef6ae68551a8fc095b16718e0c65f9092a3d1d48a52d49f93f9a3cad6"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_15.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1131020,
+    "sha256": "b3fa4f536bd33663bc884b9da1f8271de5785ee3976f810046f96d953c7db7f6"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_16.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1371276,
+    "sha256": "319f0fd80763963104de4cf5cd2289d5eb8de314e42da8be433d17ebb5951308"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_17.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 973308,
+    "sha256": "51352b7386d87ff88e3e4f4740733c25a267815256e5d541e045fec9569a7053"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_18.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 952300,
+    "sha256": "9f66a240db4a004acea3aee7b31d1ec85a922e1f11b5538036e7d9d06aedfe8d"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_19.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1290028,
+    "sha256": "ec2f8684b647eb6aca0ed1792e14b4f45424453567e7ce307d50def81d777b27"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_20.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 1067820,
+    "sha256": "295295cbfe8763fedd1f9c91f6ffa4d2a14a9b3f45f96f8fd31bb9c8f3ebefa1"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_21.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 937132,
+    "sha256": "2011516955c704bb52d044f628420394412f8d2b3e6d7c8243d8e526c2ced175"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_22.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 995228,
+    "sha256": "949a3c15dac56a03ac21716a97fdc410c53cfdf1632afc72d17ede00d62b3d85"
+  },
+  {
+    "file": "fbx/MF_Terrain_Part_23.fbx",
+    "objects": 2,
+    "triangles": 40000,
+    "bytes": 949676,
+    "sha256": "a633049bc4962caaf4f11fcb897e100bc06194f1a5731e7383f306607f08facf"
+  },
+  {
+    "file": "fbx/MF_FarRelief.fbx",
+    "objects": 4,
+    "triangles": 68600,
+    "bytes": 2100572,
+    "sha256": "940703423873915d18e2503292896b5460902a726ca77e2dfa718b4eec6d352f"
+  },
+  {
+    "file": "fbx/MF_Road.fbx",
+    "objects": 6,
+    "triangles": 15592,
+    "bytes": 568188,
+    "sha256": "4f89d46969d9834c408d2cff3b6ebdaecf973059f3caa303a23d5e6653f7001c"
+  },
+  {
+    "file": "fbx/MF_SafetyEdge.fbx",
+    "objects": 9,
+    "triangles": 40588,
+    "bytes": 1112700,
+    "sha256": "ce9f36ddce303c2f74453332a698460c9cfa8f6a63cab500761c4e40fe61cf68"
+  },
+  {
+    "file": "fbx/MF_Village.fbx",
+    "objects": 7,
+    "triangles": 8076,
+    "bytes": 209660,
+    "sha256": "a7d65b4bd7ff602b8d296ef32aa603cd9931ebcade59a8adfa1a4644b25a534b"
+  },
+  {
+    "file": "fbx/MF_Rocks.fbx",
+    "objects": 1,
+    "triangles": 15960,
+    "bytes": 899852,
+    "sha256": "dc74e6a48e6e3d534e6109b13b4d956c17ffd3fd8f867a0cc71dad8534b18fb5"
+  },
+  {
+    "file": "fbx/MF_Tree_0_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 362860,
+    "sha256": "543cc8eff61a163ba49ddf32e9b1b463111111796b9e44a7248f95c597a52598"
+  },
+  {
+    "file": "fbx/MF_Tree_0_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 364540,
+    "sha256": "2da6089d8b02f7bf398691642a39ce57de096f55813d5f7cb93a624ef82f3662"
+  },
+  {
+    "file": "fbx/MF_Tree_0_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "bytes": 116700,
+    "sha256": "1049c3c41e96e394fd1a9ce7b3d225b1bd187991ea5bec6595e98c9e98d438e1"
+  },
+  {
+    "file": "fbx/MF_Tree_1_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 363916,
+    "sha256": "0c4878b535d7b506b5a9fb4906d69953501a811bf90550907f932e48455ad533"
+  },
+  {
+    "file": "fbx/MF_Tree_1_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 363228,
+    "sha256": "e48d3c92cd909ebbc240162d7b30b39e98a3fe007983dd9a2a2d3b2a9513e0f6"
+  },
+  {
+    "file": "fbx/MF_Tree_1_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "bytes": 116604,
+    "sha256": "98d1910b54cf9385b2909284f3d565a141552db5b17fafae876c380f209397de"
+  },
+  {
+    "file": "fbx/MF_Tree_2_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 364124,
+    "sha256": "824ead32e56d419b4990403f64cb44ecc6577b7995619fdfaebec624d665adaf"
+  },
+  {
+    "file": "fbx/MF_Tree_2_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 363756,
+    "sha256": "a3188db4008d82d8cd1c018832a86f36573884391a59983ba1ab26b3d0ae339e"
+  },
+  {
+    "file": "fbx/MF_Tree_2_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "bytes": 117068,
+    "sha256": "97236530a1adef5486a0209bd55d9a00879e7ddf29d3eeae443779a62d6232d7"
+  },
+  {
+    "file": "fbx/MF_Tree_3_0.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 363868,
+    "sha256": "3adc1b1be910bd772e31ffc52660149fcc8b193732a1c63901c0517ad055b660"
+  },
+  {
+    "file": "fbx/MF_Tree_3_1.fbx",
+    "objects": 2,
+    "triangles": 5894,
+    "bytes": 363356,
+    "sha256": "ec65760b8c8e920744b8618bdf98ea7cdb55007b8314651c26590e0ebda8cd3e"
+  },
+  {
+    "file": "fbx/MF_Tree_3_0_mid.fbx",
+    "objects": 2,
+    "triangles": 1550,
+    "bytes": 116700,
+    "sha256": "015f7f7e9e9714e77650faacedbebae808fc6e20b23a3ec74325e89135a66f53"
+  }
+]
