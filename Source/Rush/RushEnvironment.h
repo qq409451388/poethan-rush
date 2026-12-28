@@ -32,6 +32,7 @@ struct FRushEnvironment
     UProceduralMeshComponent* Drops[3]={};
     double Hour=0.,Rate=0.,Pending=0.;
     float Rain=0,Snow=0,Lamps=1,Daylight=0;
+    bool bEnhancedLook=false;
     int32 Sector=MIN_int32;
 
     void Setup(AActor* Owner,UCameraComponent* View,UDirectionalLightComponent* Primary,

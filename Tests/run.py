@@ -11,7 +11,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROUTES = ("Beijing", "Coast", "Pass", "Shenyang")
-TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check", "session09check", "drive11check")
+TESTS = ("m4test", "nitrocheck", "reapplycheck", "course05check", "training07check", "session09check", "drive11check", "lookcheck")
 
 
 def extract_track(source, build):

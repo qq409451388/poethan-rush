@@ -25,10 +25,12 @@ static bool ReviewEnvironment(ARushMode& Mode,int Frame)
         const FString File=FPaths::ConvertRelativePathToFull(Dir/(Id+TEXT(".png")));
         if(IFileManager::Get().FileExists(*File)){FPlatformMisc::RequestExit(false);return;}
         const auto& PP=Env.Camera->PostProcessSettings;
-        UE_LOG(LogTemp,Display,TEXT("RUSH_SHOT %s frame=%d hour=%.5f rain=%.3f snow=%.3f station=%.3f speed=%.3f eye=%s rotation=%s fov=%.3f minEV=%.4f maxEV=%.4f bias=%.4f sun=%.3f moon=%.3f lamps=%.4f"),
+        UE_LOG(LogTemp,Display,TEXT("RUSH_SHOT %s frame=%d hour=%.5f rain=%.3f snow=%.3f station=%.3f speed=%.3f eye=%s rotation=%s fov=%.3f minEV=%.4f maxEV=%.4f bias=%.4f sun=%.3f moon=%.3f lamps=%.4f look=%s bloom=%.4f vignette=%.4f saturation=%.4f contrast=%.4f reflection=%.4f"),
                *Id,Frame,Env.Hour,Env.Rain,Env.Snow,Mode.S,Mode.Car.speed,*Mode.View->GetActorLocation().ToString(),
                *Mode.View->GetActorRotation().ToString(),Env.Camera->FieldOfView,PP.AutoExposureMinBrightness,
-               PP.AutoExposureMaxBrightness,PP.AutoExposureBias,Env.Sun->Intensity,Env.Moon->Intensity,Env.Lamps);
+               PP.AutoExposureMaxBrightness,PP.AutoExposureBias,Env.Sun->Intensity,Env.Moon->Intensity,Env.Lamps,
+               Env.bEnhancedLook?TEXT("enhanced"):TEXT("baseline"),PP.BloomIntensity,PP.VignetteIntensity,
+               PP.ColorSaturation.W,PP.ColorContrast.W,PP.LumenReflectionQuality);
         FScreenshotRequest::RequestScreenshot(File,false,false);
     };
     if(Frame<=EnvironmentFreeze()){

@@ -1,4 +1,5 @@
 #include "RushEnvironment.h"
+#include "RushLook.h"
 #include "RushTrack.h"
 #include "RenderUtils.h"
 #include "DynamicRHI.h"
@@ -108,6 +109,15 @@ void FRushEnvironment::Setup(AActor* Owner,UCameraComponent* View,UDirectionalLi
     FParse::Value(Args,TEXT("RushRate="),Speed);
     FParse::Value(Args,TEXT("RushWeather="),Weather);
     FParse::Value(Args,TEXT("RushIntensity="),Intensity);
+    FString Look;
+    FParse::Value(Args,TEXT("RushLook="),Look);
+    bEnhancedLook=Look.Equals(TEXT("enhanced"),ESearchCase::IgnoreCase);
+    if(!Look.IsEmpty()&&!bEnhancedLook&&!Look.Equals(TEXT("baseline"),ESearchCase::IgnoreCase))
+        UE_LOG(LogTemp,Warning,TEXT("Unknown RushLook; using baseline"));
+    if(bEnhancedLook)
+        Camera->PostProcessSettings.LumenReflectionQuality=RushLook::EnhancedReflectionQuality;
+    UE_LOG(LogTemp,Display,TEXT("RUSH_LOOK profile=%s"),bEnhancedLook?TEXT("enhanced"):TEXT("baseline"));
+
     Rate=FMath::IsFinite(Speed)?Speed:0.;
     // At accelerated solar rates the irradiance cache must track the sun,
     // especially at twilight. Keep normal play and locked shots at defaults.
@@ -157,7 +167,7 @@ void FRushEnvironment::Set(double Hours,float Wet,float Frozen)
     const auto* Defaults=GetDefault<USkyAtmosphereComponent>();
     Air->SetMieScatteringScale(Defaults->MieScatteringScale+.038f*Cloud);
     Air->SetRayleighScatteringScale(Defaults->RayleighScatteringScale*(1.f-.41f*Cloud));
-    Fog->SetFogDensity(.014f-.006f*Daylight+.012f*Cloud);
+    if(!bEnhancedLook)Fog->SetFogDensity(.014f-.006f*Daylight+.012f*Cloud);
     Sky->SetCubemapBlend(Midnight.Get(),Noon.Get(),Daylight);
     const float Fill=Daylight*Daylight*(.032f+.968f*Direct);
     Sky->SetIntensity((1.32f+9719.f*Fill)*(1.f-.36f*Cloud));
@@ -167,6 +177,18 @@ void FRushEnvironment::Set(double Hours,float Wet,float Frozen)
     PP.AutoExposureMinBrightness=-.65f+9.65f*EV;
     PP.AutoExposureMaxBrightness=4.f+11.f*EV;
     PP.AutoExposureBias=-.18f*Cloud;
+    if(bEnhancedLook){
+        const auto Look=RushLook::Evaluate(Daylight,Twilight,Rain,Snow);
+        Fog->SetFogDensity(Look.FogDensity);
+        Fog->SetStartDistance(Look.FogStartCm);
+        Fog->SetVolumetricFogExtinctionScale(Look.Extinction);
+        Fog->SetVolumetricFogScatteringDistribution(Look.Scattering);
+        PP.BloomIntensity=Look.Bloom;
+        PP.VignetteIntensity=Look.Vignette;
+        PP.ColorSaturation=FVector4(1,1,1,Look.Saturation);
+        PP.ColorContrast=FVector4(1,1,1,Look.Contrast);
+    }
+
     Lamps=1.f-FMath::SmoothStep(.09f,.92f,Daylight*(1.f-.46f*Cloud));
     if(LastFill!=Fill||LastPower!=Lamps){
         for(auto& F:Fixtures){

@@ -78,7 +78,8 @@ def run(args,hour,weather):
               '-NoScreenMessages','-NoP4','-NoCrashDialog','-windowed','-ResX=1600','-ResY=900','-ForceRes',
               '-CustomConfig=Extreme','-ZJClean','-RushCheck=5','-RushAssetCheck','-stdout','-FullStdOutLogOutput',
               f'-RushHour={hour}','-RushWeather='+weather,'-RushRate=0',f'-RushIntensity={args.intensity}']
-    report=dict(configContent=identity(project),version=version,baseline='a5c53144a4c7277cbd5b31ce672693ed3cb30d1d',
+    if args.look:command.append('-RushLook='+args.look)
+    report=dict(look=args.look or 'baseline',configContent=identity(project),version=version,baseline='a5c53144a4c7277cbd5b31ce672693ed3cb30d1d',
                 checkout=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip(),
                 source=identity(project,('Source',)) if (project/'Source').is_dir() else None,
                 binary=digest(game),command=command,platform='Metal offscreen',resolution=[1600,900],
@@ -98,6 +99,8 @@ def run(args,hour,weather):
                      'r.ScreenPercentage:120','r.DynamicGlobalIlluminationMethod:1','r.ReflectionMethod:1','r.Shadow.Virtual.Enable:1','r.Lumen.HardwareRayTracing:1',
                      f'RUSH_ENV hour={hour:.4f} rate=0.000 rain={args.intensity if weather=="rain" else 0:.3f} snow={args.intensity if weather=="snow" else 0:.3f}']:
         if expected not in log:raise ValueError((job,expected))
+    if args.look and ('RUSH_LOOK profile='+args.look) not in log:
+        raise ValueError((job,'missing matching RUSH_LOOK'))
     bad=re.findall(r'.*(?:Error:|Failed to compile Material|Missing /Game/Zhongjie).*',log)
     if bad:raise ValueError(bad[:5])
     meshes=re.findall(r'RUSH_ASSET (\w+) uv=(\d+) exposure=(\d+) collision=(\d+)',log)
@@ -117,6 +120,8 @@ def run(args,hour,weather):
         shots=re.findall(r'RUSH_SHOT (\S+) (.+)',log)
         assert len(shots)==(241 if args.cycle else 10),len(shots)
         report['shots']={}
+        if args.look and any(f' look={args.look} ' not in info for _,info in shots):
+            raise ValueError((job,'shot look mismatch'))
         for name,info in shots:
             png=frames/(name+'.png')
             with png.open('rb') as f:
@@ -141,6 +146,7 @@ if __name__=='__main__':
     parser.add_argument('--hours',type=int,nargs='+',choices=range(24))
     parser.add_argument('--weather',nargs='+',choices=['clear','rain','snow'])
     parser.add_argument('--intensity',type=float,default=1.)
+    parser.add_argument('--look',choices=['baseline','enhanced'],help='Explicit look for matched candidate comparisons')
     args=parser.parse_args()
     if args.cycle and args.hours:parser.error('Cycle starts at midnight')
     assert re.fullmatch('[a-zA-Z0-9_-]+',args.run) and 0<=args.intensity<=1
