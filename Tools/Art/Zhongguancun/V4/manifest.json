@@ -1,0 +1,265 @@
+{
+  "status": "v5_art_candidate_visual_gate_pending",
+  "base": "0.1.14+D08.P08.G06.A05",
+  "units": "metres",
+  "layout": "two separate non-surveyed visual study blocks; game route alignment not established",
+  "plots": [
+    {
+      "asset_id": "ZGC_DANLING_MS_WEST",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Microsoft twin architecture study",
+      "approx_size_m": [
+        49,
+        25,
+        66
+      ],
+      "x": -27,
+      "y": 37
+    },
+    {
+      "asset_id": "ZGC_DANLING_MS_EAST",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Microsoft twin architecture study",
+      "approx_size_m": [
+        43,
+        28,
+        72
+      ],
+      "x": 33,
+      "y": 40
+    },
+    {
+      "asset_id": "ZGC_DANLING_SOHO_STUDY",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Danling SOHO inspired terraced massing",
+      "approx_size_m": [
+        40,
+        25,
+        51
+      ],
+      "x": 71,
+      "y": -39
+    },
+    {
+      "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+      "block": "Danling",
+      "role": "hero",
+      "reference": "Local finance office massing study, facade not surveyed",
+      "approx_size_m": [
+        64,
+        29,
+        55
+      ],
+      "x": -24,
+      "y": -43
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+      "block": "HaidianSouth",
+      "role": "hero",
+      "reference": "Era Network Building white-tile office study",
+      "approx_size_m": [
+        96,
+        42,
+        40
+      ],
+      "x": 330,
+      "y": 38
+    },
+    {
+      "asset_id": "ZGC_DANLING_CONTEXT_W",
+      "block": "Danling",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        38,
+        25,
+        28
+      ],
+      "x": -92,
+      "y": 40
+    },
+    {
+      "asset_id": "ZGC_DANLING_CONTEXT_E",
+      "block": "Danling",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        44,
+        32,
+        42
+      ],
+      "x": 97,
+      "y": 43
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_W",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        43,
+        28,
+        34
+      ],
+      "x": 280,
+      "y": -40
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_E",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        48,
+        28,
+        28
+      ],
+      "x": 344,
+      "y": -39
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_E",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        39,
+        25,
+        38
+      ],
+      "x": 405,
+      "y": 37
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_OPP_FAR",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        43,
+        29,
+        48
+      ],
+      "x": 405,
+      "y": -46
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_CONTEXT_REAR",
+      "block": "HaidianSouth",
+      "role": "context",
+      "reference": "Original neighborhood filler; not identified building",
+      "approx_size_m": [
+        34,
+        24,
+        57
+      ],
+      "x": 365,
+      "y": 79
+    },
+    {
+      "asset_id": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY",
+      "block": "HaidianSouth",
+      "role": "hero",
+      "reference": "Public Yuanzhong Yuelai photo inspired, original approximation; not survey",
+      "approx_size_m": [
+        34,
+        29,
+        84
+      ],
+      "x": 419,
+      "y": 84
+    }
+  ],
+  "materials": [
+    "AC_Fin",
+    "Aluminum",
+    "Asphalt",
+    "Asphalt_Repair",
+    "Bark",
+    "Brick_Russet",
+    "Bronze",
+    "Ceramic_Shop",
+    "Curtain_Dark",
+    "Dark_Wood",
+    "Glass_Blue",
+    "Glass_Cyan",
+    "Glass_Door",
+    "Glass_Grey",
+    "Green_Awning",
+    "Interior_Dark",
+    "Lamp_Diffuser",
+    "Leaf_0",
+    "Leaf_1",
+    "Leaf_2",
+    "Leaf_3",
+    "Leaf_4",
+    "Lobby_Stone",
+    "Marking_White",
+    "Marking_Yellow",
+    "Metal_Charcoal",
+    "Ochre_Awning",
+    "Office_Lit",
+    "Pale_Blind",
+    "Paving",
+    "Planter_Concrete",
+    "Porcelain_Joint",
+    "Red_Awning",
+    "Sandstone",
+    "Shop_Glass",
+    "Sign_Blue",
+    "Sign_White",
+    "Soil",
+    "Steel_Satin",
+    "Stone_Gray",
+    "Stone_Light",
+    "Tile_Gray",
+    "Tile_Ivory",
+    "V4_Drain_Iron",
+    "V4_Fence_Powdercoat",
+    "V4_ResidentialStone",
+    "V4_RoofSign_Red",
+    "V4_TrafficAmber",
+    "V4_TrafficGreen",
+    "V4_TrafficRed",
+    "V5_CarBlue",
+    "V5_CarGlass",
+    "V5_CarIvory",
+    "V5_CarLamp",
+    "V5_CarSilver",
+    "V5_CarSlate",
+    "V5_CarTail",
+    "V5_CarTire",
+    "V5_CarWine",
+    "V5_Era_Glass_0",
+    "V5_Era_Glass_1",
+    "V5_Era_Glass_2",
+    "V5_Era_Glass_3",
+    "V5_Era_Sill",
+    "V5_LeafAtlas",
+    "V5_Recess_Frame",
+    "Warm_Interior",
+    "White_Plastic",
+    "Wood"
+  ],
+  "mesh_objects": 170,
+  "vertices": 711104,
+  "polygons": 385155,
+  "triangles": 760477,
+  "preview_road_excluded": true,
+  "weather": "V4/V5 Blender node controls only, no UE implementation",
+  "references": [
+    "https://news.microsoft.com/zh-cn/home/%E5%BE%AE%E8%BD%AF%E4%B8%AD%E5%9B%BD%E4%BB%8B%E7%BB%8D/",
+    "https://www.jinglou8.com/bjxzl/?74.html",
+    "https://www.bjdlsoho.cn/",
+    "https://news.ifeng.com/c/7zvPf8pHO9k",
+    "https://www.xzlsd.com/office_detail/471.html",
+    "https://www.jinglou8.com/bjxzl/?74.html",
+    "https://gaoli.ruc.edu.cn/glxw/index.htm",
+    "https://polyhaven.com/en/license"
+  ],
+  "asset_provenance": "Original geometry; original text public building name, no tenant logos; CC0 texture lock; preview context and fence not for course collision.; urban_street_01 CC0 HDRI for glossy reflection only, not street backplate; original generic parked vehicles and bikes preview only."
+}

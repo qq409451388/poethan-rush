@@ -1,0 +1,43 @@
+{
+  "asset_id": "ZGC_DANLING_CEC_HERO",
+  "file": "../CEC/ZGC_DANLING_CEC_HERO.fbx",
+  "sha256": "215c93bbd1bb9ba86420d652e87e872d4f74c45fb4a3766455d846629bfe11f1",
+  "bounds_m": [
+    [
+      -65.4800033569336,
+      -19.0000057220459,
+      -0.20000000298023224
+    ],
+    [
+      48.47999954223633,
+      25.500003814697266,
+      97.4000015258789
+    ]
+  ],
+  "triangle_count": 61734,
+  "slots": [
+    "CEC_Blinds",
+    "CEC_Glass_A",
+    "CEC_Glass_B",
+    "CEC_Glass_C",
+    "CEC_Limestone",
+    "CEC_Office_Lit",
+    "CEC_Satin",
+    "CEC_Spandrel",
+    "Glass_Cyan",
+    "Lamp_Diffuser",
+    "Leaf_0",
+    "Leaf_1",
+    "Leaf_2",
+    "Leaf_3",
+    "Leaf_4",
+    "Lobby_Stone",
+    "Paving",
+    "Planter_Concrete",
+    "Shop_Glass",
+    "Soil",
+    "Stone_Gray",
+    "Warm_Interior",
+    "Wood"
+  ]
+}

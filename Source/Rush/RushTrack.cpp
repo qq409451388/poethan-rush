@@ -2,6 +2,8 @@
 #include "RushZgcRouteData.h"
 #include "Materials/MaterialParameterCollection.h"
 #include "RushPaint.h"
+#include "Misc/CommandLine.h"
+#include "Misc/Parse.h"
 #include "Zhongjie.h"
 #include "Components/SpotLightComponent.h"
 #include "TrainingGround.h"

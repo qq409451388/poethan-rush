@@ -1,0 +1,142 @@
+[
+  {
+    "stage": "base",
+    "file": "base_Era_Facade.png",
+    "sha256": "7f25b7ce2189f143b53d07b1e6a57866ec335dc671489bb03ff36780d12bb619",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "base",
+    "file": "base_Haidian_Street.png",
+    "sha256": "6c452477032f7041aa15fce071b93eabb5123ee574b9d541d841cd8109e55635",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "base",
+    "file": "base_Microsoft_Facade.png",
+    "sha256": "3d02a898592728e6ce477dfe6ad619c6b6e4ee63595940cb4a178b2246a45991",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v4",
+    "file": "v4_Era_Facade.png",
+    "sha256": "9dd6d9fb58e8326e25f214efa6332f240bf1adbf2e4c593a6e872bdfd37a2110",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v4",
+    "file": "v4_Haidian_Street.png",
+    "sha256": "9afeaf56795f46745ce5fcf502d5cdb0d9aa7e531c4796817789c6813b79880f",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v4",
+    "file": "v4_Microsoft_Facade.png",
+    "sha256": "c83930cf9a2fef88f1fc5a311df4e8604c43e91e798143c9732755c82b356582",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v4",
+    "file": "v4_V4_Era_Storefront.png",
+    "sha256": "957ded2f6e7c26ed9caed62261190c891b3b1018fd8f26e15545addcfe109f66",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v4",
+    "file": "v4_V4_Haidian_Drive.png",
+    "sha256": "2e6a679b6da1f909385a760a4ef1fd9929ad3e7cb96d5d69a41347194c9ef418",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_Era_Facade.png",
+    "sha256": "c365360f18e79a4bbd8468e95324b472b4be759bb73ccc172ecf3d8edbbf5507",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_Haidian_Street.png",
+    "sha256": "4ee871f76c3d8a6665d1f42d2a45953e95bc16dc13f6b87a6bcd37c6b3e8228d",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_Microsoft_Facade.png",
+    "sha256": "0cd04a75259ae6208c585f455be943a904fe79c591194f98b002fca291744dc0",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_V4_Era_Storefront.png",
+    "sha256": "189d1e6e1a652c32e78a32fb242938e3b264aca541c911028664faf611277421",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_V4_Haidian_Drive.png",
+    "sha256": "077b6be975e936d90fd0b3b2cd54a12e89c67f32a86604897250bd5f29a7d322",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5",
+    "file": "v5_V5_Yuanzhong_Study.png",
+    "sha256": "b05af06868e746baeb3629003ce7cac90a8598985b66b25f268e1087d58c2641",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_Era_Facade.png",
+    "sha256": "1c34e5115e3c45fce5616925e4f3ca4a0278311a9d8a6d2caf4eda98032c6267",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_Haidian_Street.png",
+    "sha256": "835bbcb44291df8536b6d6da099f6c3de4c54deaeab07195b9ffc17fca0f81e2",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_Microsoft_Facade.png",
+    "sha256": "80c1b0acca5202590b1c4d5d5bec6847eac3852c212ad7b7b4bc83a3c0657a20",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_V4_Era_Storefront.png",
+    "sha256": "1c94008c8cd13997b7a4e349436b140900121783cf3a9d1ef4a2e898f918cf5a",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_V4_Haidian_Drive.png",
+    "sha256": "269dd949e1787ef535a3caa698b47e1372bb94dce5f4dd448661eecb55d438d7",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  },
+  {
+    "stage": "v5b",
+    "file": "v5b_V5_Yuanzhong_Study.png",
+    "sha256": "5e77e46c7c7e2563f5ca3b21bb0ca249e49216c9f8a91a0a0b8c3b5705d1f72e",
+    "capture": "1280x720 Blender CPU Cycles actual mesh; offline; not UE",
+    "samples": 40
+  }
+]

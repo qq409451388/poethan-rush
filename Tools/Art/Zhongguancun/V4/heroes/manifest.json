@@ -1,0 +1,187 @@
+[
+  {
+    "asset_id": "ZGC_DANLING_MS_WEST",
+    "file": "ZGC_DANLING_MS_WEST.fbx",
+    "sha256": "10d0ef38f0d5dcb742944610f279d18b784d8d595a889a317d8aec6f60016f52",
+    "size_bytes": 1011740,
+    "preview_placement_m": [
+      -27,
+      37,
+      0
+    ],
+    "objects": 9,
+    "triangles": 78288,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset_id": "ZGC_DANLING_MS_EAST",
+    "file": "ZGC_DANLING_MS_EAST.fbx",
+    "sha256": "c7634542be492ca95a2f7991e65f5a440ccbf76d7ebe4c420602881b29e62d9a",
+    "size_bytes": 1034908,
+    "preview_placement_m": [
+      33,
+      40,
+      0
+    ],
+    "objects": 9,
+    "triangles": 80544,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset_id": "ZGC_DANLING_SOHO_STUDY",
+    "file": "ZGC_DANLING_SOHO_STUDY.fbx",
+    "sha256": "b875aab18e19356475208b7238181e13c5e69da8670e97ab53915fe6934db5cf",
+    "size_bytes": 677548,
+    "preview_placement_m": [
+      71,
+      -39,
+      0
+    ],
+    "objects": 14,
+    "triangles": 48516,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Leaf_0",
+      "Leaf_1",
+      "Leaf_2",
+      "Leaf_3",
+      "Leaf_4",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Planter_Concrete",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+    "file": "ZGC_DANLING_FINANCE_STUDY.fbx",
+    "sha256": "2c5d791aa4531fa47b0cfe412f06e752e8c9907d75c7f0c3c5d8733ec58154a8",
+    "size_bytes": 412524,
+    "preview_placement_m": [
+      -24,
+      -43,
+      0
+    ],
+    "objects": 10,
+    "triangles": 29844,
+    "material_slot_names": [
+      "Bronze",
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Office_Lit",
+      "Steel_Satin",
+      "Stone_Light"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "file": "ZGC_HAIDIAN_ERA_NETWORK_STUDY.fbx",
+    "sha256": "181f1347064aba30f3cbbab637aedf8117b6a76c33be5b44e77baf631e78ee6d",
+    "size_bytes": 2783900,
+    "preview_placement_m": [
+      330,
+      38,
+      0
+    ],
+    "objects": 41,
+    "triangles": 169137,
+    "material_slot_names": [
+      "AC_Fin",
+      "Aluminum",
+      "Ceramic_Shop",
+      "Dark_Wood",
+      "Glass_Door",
+      "Green_Awning",
+      "Interior_Dark",
+      "Lamp_Diffuser",
+      "Lobby_Stone",
+      "Metal_Charcoal",
+      "Ochre_Awning",
+      "Pale_Blind",
+      "Porcelain_Joint",
+      "Red_Awning",
+      "Shop_Glass",
+      "Sign_White",
+      "Steel_Satin",
+      "Stone_Gray",
+      "Stone_Light",
+      "Tile_Gray",
+      "Tile_Ivory",
+      "V4_RoofSign_Red",
+      "V5_Era_Glass_0",
+      "V5_Era_Glass_1",
+      "V5_Era_Glass_2",
+      "V5_Era_Glass_3",
+      "V5_Era_Sill",
+      "V5_Recess_Frame",
+      "Warm_Interior",
+      "White_Plastic",
+      "Wood"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY",
+    "file": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY.fbx",
+    "sha256": "0ff74fbd7744671db6bc732f2b20e6a94b606d9c7ba9b155fefb94e2af55e776",
+    "size_bytes": 434796,
+    "preview_placement_m": [
+      419,
+      84,
+      0
+    ],
+    "objects": 10,
+    "triangles": 29808,
+    "material_slot_names": [
+      "Curtain_Dark",
+      "Glass_Blue",
+      "Glass_Cyan",
+      "Glass_Grey",
+      "Metal_Charcoal",
+      "Pale_Blind",
+      "Steel_Satin",
+      "Stone_Gray",
+      "Tile_Gray",
+      "V4_ResidentialStone"
+    ],
+    "pivot": "lot center ground; metres",
+    "zero_degenerate_faces": 0
+  }
+]

@@ -1,0 +1,744 @@
+{
+  "AC_Fin": {
+    "base_color_linear": [
+      0.1599999964237213,
+      0.18000000715255737,
+      0.18000000715255737
+    ],
+    "metallic": 0.5,
+    "mode": "opaque",
+    "roughness": 0.5,
+    "wet_snow": true
+  },
+  "Aluminum": {
+    "base_color_linear": [
+      0.33000001311302185,
+      0.3700000047683716,
+      0.38999998569488525
+    ],
+    "metallic": 0.7799999713897705,
+    "mode": "opaque",
+    "roughness": 0.28999999165534973,
+    "wet_snow": true
+  },
+  "Bronze": {
+    "base_color_linear": [
+      0.2199999988079071,
+      0.15000000596046448,
+      0.08500000089406967
+    ],
+    "metallic": 0.5899999737739563,
+    "mode": "opaque",
+    "roughness": 0.41999998688697815,
+    "wet_snow": true
+  },
+  "CEC_Blinds": {
+    "base_color_linear": [
+      0.29,
+      0.3,
+      0.28
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.7,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Glass_A": {
+    "base_color_linear": [
+      0.09,
+      0.17,
+      0.24
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.64,
+    "mode": "coated_opaque",
+    "roughness": 0.125,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Glass_B": {
+    "base_color_linear": [
+      0.105,
+      0.185,
+      0.245
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.65,
+    "mode": "coated_opaque",
+    "roughness": 0.155,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Glass_C": {
+    "base_color_linear": [
+      0.12,
+      0.19,
+      0.23
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.61,
+    "mode": "coated_opaque",
+    "roughness": 0.17,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Limestone": {
+    "base_color_linear": [
+      0.46,
+      0.46,
+      0.41
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.75,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Office_Lit": {
+    "base_color_linear": [
+      0.22,
+      0.22,
+      0.18
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.4,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Satin": {
+    "base_color_linear": [
+      0.32,
+      0.36,
+      0.38
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.72,
+    "mode": "opaque",
+    "roughness": 0.28,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "CEC_Spandrel": {
+    "base_color_linear": [
+      0.12,
+      0.14,
+      0.15
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.55,
+    "mode": "opaque",
+    "roughness": 0.34,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "Ceramic_Shop": {
+    "base_color_linear": [
+      0.5,
+      0.44999998807907104,
+      0.36000001430511475
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.3199999928474426,
+    "wet_snow": true
+  },
+  "Curtain_Dark": {
+    "base_color_linear": [
+      0.03799999877810478,
+      0.04699999839067459,
+      0.052000001072883606
+    ],
+    "metallic": 0.30000001192092896,
+    "mode": "opaque",
+    "roughness": 0.4300000071525574,
+    "wet_snow": true
+  },
+  "Dark_Wood": {
+    "base_color_linear": [
+      0.11999999731779099,
+      0.0689999982714653,
+      0.03799999877810478
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6899999976158142,
+    "wet_snow": true
+  },
+  "Glass_Blue": {
+    "base_color_linear": [
+      0.06499999761581421,
+      0.12319999933242798,
+      0.19139999151229858
+    ],
+    "metallic": 0.2199999988079071,
+    "mode": "coated_opaque",
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "Glass_Cyan": {
+    "base_color_linear": [
+      0.05999999865889549,
+      0.12319999933242798,
+      0.16500000655651093
+    ],
+    "metallic": 0.2199999988079071,
+    "mode": "coated_opaque",
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "Glass_Door": {
+    "base_color_linear": [
+      0.10000000149011612,
+      0.1599999964237213,
+      0.1899999976158142
+    ],
+    "metallic": 0.15000000596046448,
+    "mode": "coated_opaque",
+    "roughness": 0.12999999523162842,
+    "wet_snow": false
+  },
+  "Glass_Grey": {
+    "base_color_linear": [
+      0.05999999865889549,
+      0.10639999806880951,
+      0.1518000066280365
+    ],
+    "metallic": 0.2199999988079071,
+    "mode": "coated_opaque",
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "Green_Awning": {
+    "base_color_linear": [
+      0.035999998450279236,
+      0.18000000715255737,
+      0.13500000536441803
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.7400000095367432,
+    "wet_snow": true
+  },
+  "Interior_Dark": {
+    "base_color_linear": [
+      0.12999999523162842,
+      0.11500000208616257,
+      0.0949999988079071
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.75,
+    "wet_snow": false
+  },
+  "Lamp_Diffuser": {
+    "base_color_linear": [
+      0.8999999761581421,
+      0.699999988079071,
+      0.38999998569488525
+    ],
+    "emission_strength": 0.20000000298023224,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.33000001311302185,
+    "wet_snow": false
+  },
+  "Leaf_0": {
+    "base_color_linear": [
+      0.06800000369548798,
+      0.10499999672174454,
+      0.03500000014901161
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6100000143051147,
+    "wet_snow": true
+  },
+  "Leaf_1": {
+    "base_color_linear": [
+      0.09300000220537186,
+      0.1509999930858612,
+      0.04600000008940697
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6100000143051147,
+    "wet_snow": true
+  },
+  "Leaf_2": {
+    "base_color_linear": [
+      0.125,
+      0.17000000178813934,
+      0.04699999839067459
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6100000143051147,
+    "wet_snow": true
+  },
+  "Leaf_3": {
+    "base_color_linear": [
+      0.041999999433755875,
+      0.07699999958276749,
+      0.02500000037252903
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6100000143051147,
+    "wet_snow": true
+  },
+  "Leaf_4": {
+    "base_color_linear": [
+      0.16599999368190765,
+      0.19200000166893005,
+      0.05900000035762787
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6100000143051147,
+    "wet_snow": true
+  },
+  "Lobby_Stone": {
+    "base_color_linear": [
+      0.18000000715255737,
+      0.20000000298023224,
+      0.20499999821186066
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.57,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.36,
+    "tint_range": [
+      [
+        0.075,
+        0.08,
+        0.08
+      ],
+      [
+        0.28,
+        0.3,
+        0.31
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Metal_Charcoal": {
+    "base_color_linear": [
+      0.04500000178813934,
+      0.052000001072883606,
+      0.05999999865889549
+    ],
+    "metallic": 0.699999988079071,
+    "mode": "opaque",
+    "roughness": 0.38999998569488525,
+    "wet_snow": true
+  },
+  "Ochre_Awning": {
+    "base_color_linear": [
+      0.44999998807907104,
+      0.25,
+      0.04600000008940697
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.7400000095367432,
+    "wet_snow": true
+  },
+  "Office_Lit": {
+    "base_color_linear": [
+      0.15000000596046448,
+      0.17000000178813934,
+      0.1599999964237213
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.30000001192092896,
+    "wet_snow": false
+  },
+  "Pale_Blind": {
+    "base_color_linear": [
+      0.41999998688697815,
+      0.4300000071525574,
+      0.4000000059604645
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.800000011920929,
+    "wet_snow": false
+  },
+  "Paving": {
+    "base_color_linear": [
+      0.29,
+      0.29,
+      0.26
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.86,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "Planter_Concrete": {
+    "base_color_linear": [
+      0.3499999940395355,
+      0.3700000047683716,
+      0.3499999940395355
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.86,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.7,
+    "tint_range": null,
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Porcelain_Joint": {
+    "base_color_linear": [
+      0.23000000417232513,
+      0.25,
+      0.23999999463558197
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.8299999833106995,
+    "wet_snow": true
+  },
+  "Red_Awning": {
+    "base_color_linear": [
+      0.38999998569488525,
+      0.04699999839067459,
+      0.027000000700354576
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6399999856948853,
+    "wet_snow": true
+  },
+  "Shop_Glass": {
+    "base_color_linear": [
+      0.14000000059604645,
+      0.20999999344348907,
+      0.20000000298023224
+    ],
+    "metallic": 0.05999999865889549,
+    "mode": "translucent",
+    "opacity": 0.24,
+    "roughness": 0.10999999940395355,
+    "wet_snow": false
+  },
+  "Sign_White": {
+    "base_color_linear": [
+      0.8500000238418579,
+      0.8500000238418579,
+      0.7900000214576721
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.5799999833106995,
+    "wet_snow": false
+  },
+  "Soil": {
+    "base_color_linear": [
+      0.115,
+      0.082,
+      0.052
+    ],
+    "emission_strength": 0.0,
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.95,
+    "source_note": "unchanged CEC swatch; no scanned PBR.",
+    "wet_snow": false
+  },
+  "Steel_Satin": {
+    "base_color_linear": [
+      0.38999998569488525,
+      0.4300000071525574,
+      0.44999998807907104
+    ],
+    "metallic": 0.5799999833106995,
+    "mode": "opaque",
+    "roughness": 0.30000001192092896,
+    "wet_snow": true
+  },
+  "Stone_Gray": {
+    "base_color_linear": [
+      0.27000001072883606,
+      0.2800000011920929,
+      0.27000001072883606
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.75,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.64,
+    "tint_range": [
+      [
+        0.1,
+        0.12,
+        0.13
+      ],
+      [
+        0.36,
+        0.37,
+        0.36
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Stone_Light": {
+    "base_color_linear": [
+      0.4300000071525574,
+      0.46000000834465027,
+      0.46000000834465027
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.76,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.55,
+    "tint_range": null,
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "Tile_Gray": {
+    "base_color_linear": [
+      0.33000001311302185,
+      0.3700000047683716,
+      0.3700000047683716
+    ],
+    "maps": {
+      "Diffuse": "square_tiled_wall_diff_2k.jpg",
+      "arm": "square_tiled_wall_arm_2k.jpg",
+      "nor_gl": "square_tiled_wall_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.6,
+    "roughness": 0.72,
+    "source": "square_tiled_wall",
+    "texture_weight": 0.58,
+    "tint_range": [
+      [
+        0.12,
+        0.14,
+        0.15
+      ],
+      [
+        0.43,
+        0.48,
+        0.48
+      ]
+    ],
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "Tile_Ivory": {
+    "base_color_linear": [
+      0.5699999928474426,
+      0.5799999833106995,
+      0.5299999713897705
+    ],
+    "maps": {
+      "Diffuse": "square_tiled_wall_diff_2k.jpg",
+      "arm": "square_tiled_wall_arm_2k.jpg",
+      "nor_gl": "square_tiled_wall_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.6,
+    "roughness": 0.74,
+    "source": "square_tiled_wall",
+    "texture_weight": 0.55,
+    "tint_range": [
+      [
+        0.26,
+        0.28,
+        0.27
+      ],
+      [
+        0.75,
+        0.76,
+        0.71
+      ]
+    ],
+    "uv_scale": 1.0,
+    "wet_snow": true
+  },
+  "V4_ResidentialStone": {
+    "base_color_linear": [
+      0.3799999952316284,
+      0.33000001311302185,
+      0.25
+    ],
+    "maps": {
+      "Diffuse": "concrete_wall_008_diff_2k.jpg",
+      "arm": "concrete_wall_008_arm_2k.jpg",
+      "nor_gl": "concrete_wall_008_nor_gl_2k.jpg"
+    },
+    "metallic": 0.0,
+    "mode": "opaque",
+    "normal_strength": 0.8,
+    "roughness": 0.78,
+    "source": "concrete_wall_008",
+    "texture_weight": 0.6,
+    "tint_range": [
+      [
+        0.19,
+        0.15,
+        0.11
+      ],
+      [
+        0.55,
+        0.45,
+        0.32
+      ]
+    ],
+    "uv_scale": 0.7380073800738007,
+    "wet_snow": true
+  },
+  "V4_RoofSign_Red": {
+    "base_color_linear": [
+      0.41999998688697815,
+      0.017999999225139618,
+      0.012000000104308128
+    ],
+    "metallic": 0.25999999046325684,
+    "mode": "opaque",
+    "roughness": 0.4699999988079071,
+    "wet_snow": false
+  },
+  "V5_Era_Glass_0": {
+    "base_color_linear": [
+      0.0430000014603138,
+      0.07199999690055847,
+      0.08100000023841858
+    ],
+    "metallic": 0.1599999964237213,
+    "mode": "coated_opaque",
+    "roughness": 0.1599999964237213,
+    "wet_snow": false
+  },
+  "V5_Era_Glass_1": {
+    "base_color_linear": [
+      0.054999999701976776,
+      0.07699999958276749,
+      0.07699999958276749
+    ],
+    "metallic": 0.1599999964237213,
+    "mode": "coated_opaque",
+    "roughness": 0.18000000715255737,
+    "wet_snow": false
+  },
+  "V5_Era_Glass_2": {
+    "base_color_linear": [
+      0.07500000298023224,
+      0.09300000220537186,
+      0.09200000017881393
+    ],
+    "metallic": 0.1599999964237213,
+    "mode": "coated_opaque",
+    "roughness": 0.2199999988079071,
+    "wet_snow": false
+  },
+  "V5_Era_Glass_3": {
+    "base_color_linear": [
+      0.03200000151991844,
+      0.04699999839067459,
+      0.057999998331069946
+    ],
+    "metallic": 0.1599999964237213,
+    "mode": "coated_opaque",
+    "roughness": 0.15000000596046448,
+    "wet_snow": false
+  },
+  "V5_Era_Sill": {
+    "base_color_linear": [
+      0.3799999952316284,
+      0.4000000059604645,
+      0.3799999952316284
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.7799999713897705,
+    "wet_snow": true
+  },
+  "V5_Recess_Frame": {
+    "base_color_linear": [
+      0.2199999988079071,
+      0.23000000417232513,
+      0.2199999988079071
+    ],
+    "metallic": 0.15000000596046448,
+    "mode": "opaque",
+    "roughness": 0.6299999952316284,
+    "wet_snow": true
+  },
+  "Warm_Interior": {
+    "base_color_linear": [
+      0.33000001311302185,
+      0.25,
+      0.1599999964237213
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.6899999976158142,
+    "wet_snow": false
+  },
+  "White_Plastic": {
+    "base_color_linear": [
+      0.6499999761581421,
+      0.6600000262260437,
+      0.6200000047683716
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.47999998927116394,
+    "wet_snow": true
+  },
+  "Wood": {
+    "base_color_linear": [
+      0.25,
+      0.12999999523162842,
+      0.05700000002980232
+    ],
+    "metallic": 0.0,
+    "mode": "opaque",
+    "roughness": 0.7799999713897705,
+    "wet_snow": true
+  }
+}

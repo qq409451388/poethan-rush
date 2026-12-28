@@ -1,0 +1,116 @@
+[
+  {
+    "asset_id": "ZGC_DANLING_MS_WEST",
+    "bounds_m": [
+      [
+        -24.500001907348633,
+        -16.500001907348633,
+        0.0
+      ],
+      [
+        24.500001907348633,
+        12.960000991821289,
+        69.125
+      ]
+    ],
+    "triangle_count": 78288,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  },
+  {
+    "asset_id": "ZGC_DANLING_MS_EAST",
+    "bounds_m": [
+      [
+        -21.500001907348633,
+        -18.000001907348633,
+        0.0
+      ],
+      [
+        21.500001907348633,
+        14.460000991821289,
+        75.125
+      ]
+    ],
+    "triangle_count": 80544,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  },
+  {
+    "asset_id": "ZGC_DANLING_SOHO_STUDY",
+    "bounds_m": [
+      [
+        -29.225000381469727,
+        -12.725001335144043,
+        0.0
+      ],
+      [
+        18.725000381469727,
+        12.72500228881836,
+        53.57500076293945
+      ]
+    ],
+    "triangle_count": 48516,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  },
+  {
+    "asset_id": "ZGC_DANLING_FINANCE_STUDY",
+    "bounds_m": [
+      [
+        -32.0,
+        -14.50000286102295,
+        0.0
+      ],
+      [
+        32.0,
+        16.500001907348633,
+        57.57500076293945
+      ]
+    ],
+    "triangle_count": 29844,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_ERA_NETWORK_STUDY",
+    "bounds_m": [
+      [
+        -48.125,
+        -14.950004577636719,
+        0.0
+      ],
+      [
+        51.274993896484375,
+        32.44499969482422,
+        40.040000915527344
+      ]
+    ],
+    "triangle_count": 169137,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  },
+  {
+    "asset_id": "ZGC_HAIDIAN_YUANZHONG_YUELAI_STUDY",
+    "bounds_m": [
+      [
+        -17.500001907348633,
+        -14.500001907348633,
+        0.0
+      ],
+      [
+        17.000001907348633,
+        14.500001907348633,
+        83.94999694824219
+      ]
+    ],
+    "triangle_count": 29808,
+    "uv": true,
+    "exposure": true,
+    "pass_roundtrip": true
+  }
+]
