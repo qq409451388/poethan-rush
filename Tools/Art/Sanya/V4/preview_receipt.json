@@ -1,0 +1,20 @@
+[
+  {
+    "name": "v4_beach_day.png",
+    "sha256": "caf4c27c5197f491885c168395053c8039f7c29776d985e7cc09a773dc79e54c",
+    "resolution": [
+      1280,
+      720
+    ],
+    "status": "actual fixed Blender offline frame; visual gate pending"
+  },
+  {
+    "name": "v4_tower_day.png",
+    "sha256": "be7446923c7ab2b9e1a11a75ad6f5dee9732d2d0ed0a29e8a502246d9c55a7d4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "status": "actual fixed Blender offline frame; visual gate pending"
+  }
+]

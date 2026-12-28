@@ -1,0 +1,35 @@
+{
+  "scope": "2700\u20133000m bay skyline and foreground localized art sample",
+  "lots": [
+    {
+      "station_m": 2856,
+      "side_m": 47,
+      "radii_m": [
+        17,
+        12.5
+      ],
+      "floors": 16,
+      "height_m": 64.25
+    },
+    {
+      "station_m": 2975,
+      "side_m": 48,
+      "radii_m": [
+        12.9,
+        15.2
+      ],
+      "floors": 13,
+      "height_m": 54.2
+    }
+  ],
+  "groups": [
+    "SY_V4_SeabreezeTower_2856",
+    "SY_V4_SeabreezeTower_2975",
+    "SY_V4_CoastalPublicLandscape"
+  ],
+  "meshes": 20,
+  "triangles": 122324,
+  "minimum_vertex_centerline_clearance_m": 18.118541717529297,
+  "degenerate_faces": 0,
+  "status": "offline Blender design V4 only; original route and vehicle untouched"
+}

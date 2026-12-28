@@ -1,0 +1,52 @@
+[
+  {
+    "asset": "SY_V4_CoastalPublicLandscape",
+    "file": "SY_V4_CoastalPublicLandscape.fbx",
+    "sha256": "37a652f636845e2d6cd7c4bf1efe51de899f1bc609b5f249ae0c426d0bf5f957",
+    "objects": 8,
+    "triangles": 33160,
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_CoralFlowers",
+      "SY_V4_Shell",
+      "SY_V4_StoneEdge",
+      "SY_V4_TurfDark",
+      "SY_V4_TurfLight",
+      "SY_WeatheredWood"
+    ],
+    "source_mode": "sanya-v4"
+  },
+  {
+    "asset": "SY_V4_SeabreezeTower_2856",
+    "file": "SY_V4_SeabreezeTower_2856.fbx",
+    "sha256": "3c6f99480768f71750c2987a2456bf048abbf9e939e07e6054fbc9698b37cddf",
+    "objects": 6,
+    "triangles": 51004,
+    "materials": [
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_LobbyAmber",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "source_mode": "sanya-v4"
+  },
+  {
+    "asset": "SY_V4_SeabreezeTower_2975",
+    "file": "SY_V4_SeabreezeTower_2975.fbx",
+    "sha256": "04f20135fa0f0d24a84d0ef2421136ad9caafbadda1daf8569864f8a81bd3461",
+    "objects": 6,
+    "triangles": 38160,
+    "materials": [
+      "SY_V4_ChampagneAluminium",
+      "SY_V4_GlassShadow",
+      "SY_V4_LobbyAmber",
+      "SY_V4_PorcelainCladding",
+      "SY_V4_StoneEdge",
+      "SY_V4_TealGlazing"
+    ],
+    "source_mode": "sanya-v4"
+  }
+]
