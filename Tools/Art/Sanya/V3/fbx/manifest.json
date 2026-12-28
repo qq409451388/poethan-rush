@@ -1,0 +1,62 @@
+[
+  {
+    "asset": "SY_V3_BeachLeisure",
+    "file": "SY_V3_BeachLeisure.fbx",
+    "sha256": "6d0a30dc13ac9736211248441cfd2a7f66c5e765847cd83562789fb9f8db8f3b",
+    "objects": 4,
+    "triangles": 4740,
+    "materials": [
+      "SY_BlueFabric",
+      "SY_CabinWhite",
+      "SY_RedFabric",
+      "SY_WeatheredWood"
+    ],
+    "source_mode": "sanya"
+  },
+  {
+    "asset": "SY_V3_Resort_2705",
+    "file": "SY_V3_Resort_2705.fbx",
+    "sha256": "d173c51f536ba1747919d0e48a43f9669c8f73dc53721a64370b45cf848a65cb",
+    "objects": 13,
+    "triangles": 16406,
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_Bougainvillea",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_Frond_Green",
+      "SY_Frond_Sunlit",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_ReflectiveGlass",
+      "SY_WeatheredWood",
+      "SY_WindowVoid"
+    ],
+    "source_mode": "sanya"
+  },
+  {
+    "asset": "SY_V3_Resort_2795",
+    "file": "SY_V3_Resort_2795.fbx",
+    "sha256": "22d75ee4f8ee1021d99e0e187414c920fc2cff0db5b468d257d5481fa691b9c7",
+    "objects": 13,
+    "triangles": 9120,
+    "materials": [
+      "SY_BlueGreenGlaze",
+      "SY_Bougainvillea",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_Frond_Green",
+      "SY_Frond_Sunlit",
+      "SY_HotelLimestone",
+      "SY_PaleConcrete",
+      "SY_PromenadePavers",
+      "SY_ReflectiveGlass",
+      "SY_WeatheredWood",
+      "SY_WindowVoid"
+    ],
+    "source_mode": "sanya"
+  }
+]

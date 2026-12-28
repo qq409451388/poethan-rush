@@ -1,0 +1,112 @@
+[
+  {
+    "asset": "concrete_wall_008",
+    "slot": "Diffuse",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_diff_2k.jpg",
+    "md5": "9e834dad5c07a3ba452a2ad0f1454c9f",
+    "bytes": 2666189,
+    "file": "concrete_wall_008_diff_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_wall_008"
+  },
+  {
+    "asset": "concrete_wall_008",
+    "slot": "nor_gl",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_nor_gl_2k.jpg",
+    "md5": "deca87f9fa074c7f041d23178f74ec95",
+    "bytes": 2342650,
+    "file": "concrete_wall_008_nor_gl_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_wall_008"
+  },
+  {
+    "asset": "concrete_wall_008",
+    "slot": "arm",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_008/concrete_wall_008_arm_2k.jpg",
+    "md5": "b2f992f83c82627c5e4a05ac0caff50d",
+    "bytes": 2585631,
+    "file": "concrete_wall_008_arm_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_wall_008"
+  },
+  {
+    "asset": "concrete_pavement_02",
+    "slot": "Diffuse",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_diff_2k.jpg",
+    "md5": "d0aa888aa34ab72209591e0190d23b67",
+    "bytes": 4215026,
+    "file": "concrete_pavement_02_diff_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_pavement_02"
+  },
+  {
+    "asset": "concrete_pavement_02",
+    "slot": "nor_gl",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_nor_gl_2k.jpg",
+    "md5": "6d631458c9c41566ece8ffd479cdf41f",
+    "bytes": 5429141,
+    "file": "concrete_pavement_02_nor_gl_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_pavement_02"
+  },
+  {
+    "asset": "concrete_pavement_02",
+    "slot": "arm",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement_02/concrete_pavement_02_arm_2k.jpg",
+    "md5": "57d3d0757ba5e46fe1cf198337c2ffd3",
+    "bytes": 2717807,
+    "file": "concrete_pavement_02_arm_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/concrete_pavement_02"
+  },
+  {
+    "asset": "precast_stone_paving",
+    "slot": "Diffuse",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_stone_paving/precast_stone_paving_diff_2k.jpg",
+    "md5": "6eaa701fcb48a3672ec1cf5b94922a02",
+    "bytes": 2730938,
+    "file": "precast_stone_paving_diff_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/precast_stone_paving"
+  },
+  {
+    "asset": "precast_stone_paving",
+    "slot": "nor_gl",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_stone_paving/precast_stone_paving_nor_gl_2k.jpg",
+    "md5": "6e9e2145ee6aa4004d04a1f9dd89adb8",
+    "bytes": 3001000,
+    "file": "precast_stone_paving_nor_gl_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/precast_stone_paving"
+  },
+  {
+    "asset": "precast_stone_paving",
+    "slot": "arm",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_stone_paving/precast_stone_paving_arm_2k.jpg",
+    "md5": "6cc623bf67bf61e9ceee362cc4aa1fc1",
+    "bytes": 2495130,
+    "file": "precast_stone_paving_arm_2k.jpg",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/precast_stone_paving"
+  },
+  {
+    "asset": "urban_street_01",
+    "slot": "hdri",
+    "resolution": "2k",
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/2k/urban_street_01_2k.exr",
+    "md5": "9c5657bd61992642bc4b8c90d27d1412",
+    "bytes": 7498227,
+    "file": "urban_street_01_2k.exr",
+    "license": "CC0",
+    "source": "https://polyhaven.com/a/urban_street_01"
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "asset": "fern_02_a",
+    "triangle_count": 784,
+    "bounds_m": [
+      [
+        -0.27597030997276306,
+        -0.30671054124832153,
+        0.0
+      ],
+      [
+        0.27597030997276306,
+        0.30671054124832153,
+        0.28680354356765747
+      ]
+    ],
+    "sha256": "f279b20dcb7d287b0bd10e70fca239359618a798296848523469e835a71f704f",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "fern_02_b",
+    "triangle_count": 2384,
+    "bounds_m": [
+      [
+        -0.49487370252609253,
+        -0.44684484601020813,
+        0.0
+      ],
+      [
+        0.49487367272377014,
+        0.4468449056148529,
+        0.427694708108902
+      ]
+    ],
+    "sha256": "2180f05c6b50fd8ffe50a1013a6262c9c6a985ff1af5ca140a35d8151bb38def",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "fern_02_c",
+    "triangle_count": 2248,
+    "bounds_m": [
+      [
+        -0.43716293573379517,
+        -0.38261282444000244,
+        0.0
+      ],
+      [
+        0.437162846326828,
+        0.38261282444000244,
+        0.3490203619003296
+      ]
+    ],
+    "sha256": "597504b73954aa5601ae2055060804acc97a7237f67adb008987c32965fbb5ac",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "fern_02_d",
+    "triangle_count": 816,
+    "bounds_m": [
+      [
+        -0.28639107942581177,
+        -0.2966391444206238,
+        0.0
+      ],
+      [
+        0.28639110922813416,
+        0.2966391146183014,
+        0.21308757364749908
+      ]
+    ],
+    "sha256": "ecf014253e824a8ce2fbc72afd526d69098d91e246239a93d291b3510edbdd84",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_large_a_LOD0",
+    "triangle_count": 6422,
+    "bounds_m": [
+      [
+        -0.15850448608398438,
+        -0.16327941417694092,
+        0.0
+      ],
+      [
+        0.15850448608398438,
+        0.16327941417694092,
+        0.146688774228096
+      ]
+    ],
+    "sha256": "a6caee20c410ff6a2207766a110effc28d6182863073fb31d7ddf6b922177ae1",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_large_b_LOD0",
+    "triangle_count": 4626,
+    "bounds_m": [
+      [
+        -0.14204883575439453,
+        -0.1378699392080307,
+        0.0
+      ],
+      [
+        0.14204859733581543,
+        0.1378699392080307,
+        0.16926263272762299
+      ]
+    ],
+    "sha256": "c0cd51b437d79479901215c218476aef9a0a0e2470d5e5127e929686ed965179",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_large_c_LOD0",
+    "triangle_count": 5945,
+    "bounds_m": [
+      [
+        -0.1393955945968628,
+        -0.12753494083881378,
+        0.0
+      ],
+      [
+        0.13939547538757324,
+        0.12753494083881378,
+        0.14234742522239685
+      ]
+    ],
+    "sha256": "9069b8bc28354b87565eb47a3e5ec99b3ba1d3bce5ec4f692415517c11744cf6",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_mid_a_LOD0",
+    "triangle_count": 2287,
+    "bounds_m": [
+      [
+        -0.10780764371156693,
+        -0.1106889396905899,
+        0.0
+      ],
+      [
+        0.10780764371156693,
+        0.1106889396905899,
+        0.21774430572986603
+      ]
+    ],
+    "sha256": "7fa368eddac72a2814c0ed59cfb0585183532b4d83bfcad7a1911d87871edbed",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_mid_b_LOD0",
+    "triangle_count": 1257,
+    "bounds_m": [
+      [
+        -0.09389442950487137,
+        -0.10051430016756058,
+        0.0
+      ],
+      [
+        0.09389442205429077,
+        0.10051429271697998,
+        0.17772157490253448
+      ]
+    ],
+    "sha256": "8fffd049ef2bf9be356c8c04df510a7a2454e4ab2cd76962c8bebe761dd4bbb1",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_mid_c_LOD0",
+    "triangle_count": 1466,
+    "bounds_m": [
+      [
+        -0.0961652398109436,
+        -0.10142773389816284,
+        0.0
+      ],
+      [
+        0.0961652398109436,
+        0.10142773389816284,
+        0.1446356475353241
+      ]
+    ],
+    "sha256": "c99e418dbd7db75b560a736e69a776eea926477097e274032499221dd7b6dd2c",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_small_a_LOD0",
+    "triangle_count": 833,
+    "bounds_m": [
+      [
+        -0.0924200490117073,
+        -0.08115652203559875,
+        0.0
+      ],
+      [
+        0.0924200564622879,
+        0.08115652203559875,
+        0.1404266655445099
+      ]
+    ],
+    "sha256": "cb124a429eacfffe38e5c2439f315446bbbb03b655bd08f505b75e026bd3a3f0",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_small_b_LOD0",
+    "triangle_count": 653,
+    "bounds_m": [
+      [
+        -0.08297833800315857,
+        -0.09494604915380478,
+        0.0
+      ],
+      [
+        0.08297833800315857,
+        0.09494605660438538,
+        0.09989526867866516
+      ]
+    ],
+    "sha256": "1cee122bf72ff852098b427976eb42df68c65f13d3716a2e67b6e3302269b499",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_tall_a_LOD0",
+    "triangle_count": 290,
+    "bounds_m": [
+      [
+        -0.08047819137573242,
+        -0.07926574349403381,
+        0.0
+      ],
+      [
+        0.08047819137573242,
+        0.07926575094461441,
+        0.3225463926792145
+      ]
+    ],
+    "sha256": "084942af87b414fef2b93074cbd4730572a9a3b6984e538e53c4fa71b0b097ff",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_tall_b_LOD0",
+    "triangle_count": 310,
+    "bounds_m": [
+      [
+        -0.0749741792678833,
+        -0.06739485263824463,
+        0.0
+      ],
+      [
+        0.07497429847717285,
+        0.06739486008882523,
+        0.28566300868988037
+      ]
+    ],
+    "sha256": "6de4d6736df219c0ac8fae448a78d77285170b296b121028467d5cf9588e6d03",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "grass_medium_01_tall_c_LOD0",
+    "triangle_count": 340,
+    "bounds_m": [
+      [
+        -0.07651543617248535,
+        -0.0640784427523613,
+        0.0
+      ],
+      [
+        0.07651543617248535,
+        0.0640784427523613,
+        0.2362561821937561
+      ]
+    ],
+    "sha256": "56934c12bff5eaa58b2a029e1fb9f8c4769bda8056213791ca3fb339ce99daf8",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_face_01",
+    "triangle_count": 20174,
+    "bounds_m": [
+      [
+        -3.4531807899475098,
+        -0.8962745666503906,
+        -0.05868561193346977
+      ],
+      [
+        3.6550512313842773,
+        4.728030204772949,
+        4.921751499176025
+      ]
+    ],
+    "sha256": "ad837be9bb2816af187761f68ed45b2ed6d44340aca16ef61cd6c7aafec5241b",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock01",
+    "triangle_count": 11000,
+    "bounds_m": [
+      [
+        -1.1188161373138428,
+        -1.6844019889831543,
+        0.0
+      ],
+      [
+        1.1188162565231323,
+        1.6844022274017334,
+        1.4726982116699219
+      ]
+    ],
+    "sha256": "8d769e8d3a960fcedb6941ce6da51c293c014124dfcdd85b8d2de3d2ddfff449",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock02",
+    "triangle_count": 10996,
+    "bounds_m": [
+      [
+        -1.3276903629302979,
+        -1.6318601369857788,
+        0.0
+      ],
+      [
+        1.3276904821395874,
+        1.6318601369857788,
+        1.2619911432266235
+      ]
+    ],
+    "sha256": "75c10f176a59b964e982a98ea63196b6ac7d377294b55503c569f1ce4c4eb6b8",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock03",
+    "triangle_count": 5000,
+    "bounds_m": [
+      [
+        -1.0542911291122437,
+        -1.0397928953170776,
+        0.0
+      ],
+      [
+        1.0542912483215332,
+        1.039792776107788,
+        1.0996943712234497
+      ]
+    ],
+    "sha256": "d491194141043fc675c79b208b9eeee1b1c5d84dedaee9e50b3327e4a465adac",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock04",
+    "triangle_count": 10589,
+    "bounds_m": [
+      [
+        -1.063814640045166,
+        -0.9823706150054932,
+        0.0
+      ],
+      [
+        1.063814640045166,
+        0.9823706150054932,
+        1.768319845199585
+      ]
+    ],
+    "sha256": "4b4d723cd254e696ea7d262717fbc5b93b4ab57636fc0ab6a8c2377181bf8703",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock05",
+    "triangle_count": 16548,
+    "bounds_m": [
+      [
+        -0.908661425113678,
+        -1.4993319511413574,
+        0.0
+      ],
+      [
+        0.9086612462997437,
+        1.4993319511413574,
+        1.2054506540298462
+      ]
+    ],
+    "sha256": "e591580118385a0b7d5890c001bc76f786143530ce88b817ff607005fd05fe75",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  },
+  {
+    "asset": "rock_moss_set_01_rock06",
+    "triangle_count": 8994,
+    "bounds_m": [
+      [
+        -1.0629910230636597,
+        -1.3786516189575195,
+        0.0
+      ],
+      [
+        1.0629911422729492,
+        1.37865149974823,
+        1.261852502822876
+      ]
+    ],
+    "sha256": "d44e29ad051e7286ba24463a7bdc571be8a4b79a7d0c48cb3806bad33c91b3c2",
+    "pass_roundtrip": true,
+    "zero_degenerate_faces": 0
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "scope": "two resorts 2705/2795 m and adjacent coastal leisure; existing 1.78 km sample",
+  "added_meshes": 30,
+  "triangles": 30266,
+  "min_vertex_road_centerline_clearance_m": 16.2622013092041,
+  "status": "V3 art sample, not engine-tested"
+}

@@ -1,0 +1,47 @@
+{
+  "scope_m": [
+    1000,
+    1280
+  ],
+  "source": "exact committed 41 FBX/10450 locked original scene",
+  "new_cc0_assets": {
+    "rock_face_01": 1,
+    "rock_moss_set_01": 6,
+    "fern_02": 4,
+    "grass_medium_01": 17
+  },
+  "placements": 482,
+  "reject_road_clearance": 0,
+  "min_conservative_road_center_clearance_m": 9.942222024951974,
+  "prototype_triangles": {
+    "rock_face_01": 20174,
+    "rock_moss_set_01_rock01": 11000,
+    "rock_moss_set_01_rock02": 10996,
+    "rock_moss_set_01_rock03": 5000,
+    "rock_moss_set_01_rock04": 10589,
+    "rock_moss_set_01_rock05": 16548,
+    "rock_moss_set_01_rock06": 8994,
+    "fern_02_a": 784,
+    "fern_02_b": 2384,
+    "fern_02_c": 2248,
+    "fern_02_d": 816,
+    "grass_medium_01_large_a_LOD0": 6422,
+    "grass_medium_01_large_b_LOD0": 4626,
+    "grass_medium_01_large_c_LOD0": 5945,
+    "grass_medium_01_mid_a_LOD0": 2287,
+    "grass_medium_01_mid_b_LOD0": 1257,
+    "grass_medium_01_mid_c_LOD0": 1466,
+    "grass_medium_01_small_a_LOD0": 833,
+    "grass_medium_01_small_b_LOD0": 653,
+    "grass_medium_01_tall_a_LOD0": 290,
+    "grass_medium_01_tall_b_LOD0": 310,
+    "grass_medium_01_tall_c_LOD0": 340,
+    "grass_medium_01_tiny_a_LOD0": 79,
+    "grass_medium_01_tiny_b_LOD0": 28,
+    "grass_medium_01_tiny_c_LOD0": 40,
+    "grass_medium_01_tiny_d_LOD0": 32,
+    "grass_medium_01_tiny_e_LOD0": 62,
+    "grass_medium_01_tiny_f_LOD0": 60
+  },
+  "status": "scan-assisted art candidate; UE and visual quality pending"
+}

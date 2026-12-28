@@ -32,3 +32,5 @@ blender -b "$PWD/outputs/sanya-study/Sanya_2500_4280_Study.blend" -t 5 -P Tools/
     blender -b <本地重生成的Sanya_2500_4280_Study.blend> -P Tools/Art/Miaofeng/reassemble_locked.py -- <仓库Tools/Art/Sanya绝对路径> <新的本地输出目录>
  
 天空、真实纹理以及原始灯光/相机由生成器场景提供；FBX与布置CSV是几何权威。仍然未达到全图和 UE 视觉验收。
+
+02:59 已对锁定重装场景实际渲染并逐一查看 9 张图（五个白天视角、雨、虚构雪、暮、带路灯和头灯的夜）；与原 V2 构型对齐，实际截图摘要见 locked_preview_receipt.json。高层酒店侧立面仍偏空白灰盒，临海人行道和度假空间空旷，夜间照明薄弱；不能量产或声称 UE 画质验收。

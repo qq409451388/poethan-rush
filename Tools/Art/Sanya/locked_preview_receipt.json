@@ -1,0 +1,56 @@
+[
+  {
+    "file": "02_beach_day_corrected.png",
+    "sha256": "619616b50d39552cc062847e806ba7ee75284f2fb278284536674f8514d475af",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "03_pier_day.png",
+    "sha256": "504ea8e113bf0a73edd30ce84c291194175db6a5d00f81d53638a05259b89244",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "04_market_day.png",
+    "sha256": "e96ab9d92614bb4bffca32c1c708c0f7e671cb92aea315bccb9c55cc7b3505e7",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "05_wheel_day.png",
+    "sha256": "7dab4e4b152cd8e563bce24189f88539ba5e0bf4e90054a97a9824ad03aace24",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "06_aerial_day.png",
+    "sha256": "d10e2f598ef040cea3a861467cbf4d2af82304e3696c0a1ff443b2a7d7f86da0",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "07_beach_rain.png",
+    "sha256": "2ce9f91d961f510b2426c5fdd3321e4486935a60a628486d7191ad2784328835",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "08_beach_fictional_snow.png",
+    "sha256": "33aa069a61d4581a0a7b7bb41118357fac6b117c67a730a3d0d64a32253273af",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "09_beach_dusk.png",
+    "sha256": "0c2157164bc297a106123be1013d02ce2be12bba8e9c8428fb8f469b970966bb",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  },
+  {
+    "file": "11_beach_night_lampproof.png",
+    "sha256": "c1625b783c58dca94e197eb4229add29a30b5e711bf61649a158fc136247a955",
+    "render": "Actual Blender CPU Cycles reassembled exact committed FBX/CSV; not UE",
+    "reviewed": true
+  }
+]

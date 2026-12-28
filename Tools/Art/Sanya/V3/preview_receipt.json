@@ -1,0 +1,16 @@
+[
+  {
+    "stage": "sanya-locked",
+    "file": "02_beach_day_corrected.png",
+    "sha256": "619616b50d39552cc062847e806ba7ee75284f2fb278284536674f8514d475af",
+    "capture": "Actual Blender offline 1280x720 matched camera; not UE",
+    "reviewed": true
+  },
+  {
+    "stage": "sanya-v3",
+    "file": "v3_beach_day.png",
+    "sha256": "3d8d9c43982258e7c5d5869878a5563e4e06bf7438759586f61ab4813f5eefd9",
+    "capture": "Actual Blender offline 1280x720 matched camera; not UE",
+    "reviewed": true
+  }
+]

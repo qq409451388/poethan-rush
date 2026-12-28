@@ -1,0 +1,11 @@
+{
+  "scope_m": [
+    1000,
+    1280
+  ],
+  "new_understory": 390,
+  "new_exposed_cliff": 4,
+  "min_new_understory_root_road_clearance_m": 13.052149772644043,
+  "cliff_clearance_m": 9.383970924030544,
+  "status": "new art candidate; actual visual review pending"
+}

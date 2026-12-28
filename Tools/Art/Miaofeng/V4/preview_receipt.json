@@ -1,0 +1,30 @@
+[
+  {
+    "stage": "miaofeng-locked",
+    "file": "01_cutbank_day.png",
+    "sha256": "76334384076391210ca97dcc93592d47768edb0b1bf5ddfb3b76885416bdd578",
+    "capture": "Actual Blender offline same source camera, 1280x720; visual gate failed",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v4",
+    "file": "v4_cutbank_day.png",
+    "sha256": "bde28e5787864d2b4214a7a5ed06c90f9b3cc457257ed5c19bcd453395a49b0c",
+    "capture": "Actual Blender offline same source camera, 1280x720; visual gate failed",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v4b",
+    "file": "v4b_cutbank_day.png",
+    "sha256": "e9d9be2e9dabef1c3bb02b46497c6dc7eb89379b32c050c6d0adb4c1fd97e704",
+    "capture": "Actual Blender offline same source camera, 1280x720; visual gate failed",
+    "reviewed": true
+  },
+  {
+    "stage": "miaofeng-v4c",
+    "file": "v4c_cutbank_day.png",
+    "sha256": "0288e2a20df6564b6ae17d6addb0509a8aafc7e08e407eee769476684ecfd287",
+    "capture": "Actual Blender offline same source camera, 1280x720; visual gate failed",
+    "reviewed": true
+  }
+]
