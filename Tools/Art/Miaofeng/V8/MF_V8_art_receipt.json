@@ -1,0 +1,454 @@
+{
+  "scope": "localized 2.7\u20133.29km roadway details and ridge clusters. Actual Cycles offline candidate only; not UE.",
+  "source_road_sha256": {
+    "MF_Road_11p6m": "c375eec4943ccf2272ed026aaccfb18b7b2e0db7ddbf1d6c2a60af69c01a7f2d",
+    "MF_V6_Road_0_800_Road_11p6m": "8d8091cf9caf273d9094c6682a2eb6c13c018a8e605cf832af05d7fee6e23723",
+    "MF_V6_Road_1900_9600_Road_11p6m": "f8536d5ba4a04ea8a3d8b913d6d67e71b49131533b84c604886587a7df5148ae"
+  },
+  "terrain_unchanged_sha256": "9d1bf85a99a3c6df04303146d497029886ae2639ade2757cd04dac8c4af0233e",
+  "new_mesh_minimum_centerline_distance_m": 5.885192599149402,
+  "guardrail_concrete_bases": 296,
+  "bolt_heads": 592,
+  "gravel_pebbles": 2910,
+  "leaf_litter_count": 1746,
+  "GN_forest_instances": 813,
+  "GN_groups": [
+    {
+      "object": "MF_V8_GN_MF_V5_Broadleaf_A_LOD3",
+      "source": "MF_V5_Broadleaf_A_LOD3",
+      "instances": 105
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Broadleaf_B_LOD3",
+      "source": "MF_V5_Broadleaf_B_LOD3",
+      "instances": 82
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Pine_A_LOD3",
+      "source": "MF_V5_Pine_A_LOD3",
+      "instances": 83
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Pine_B_LOD3",
+      "source": "MF_V5_Pine_B_LOD3",
+      "instances": 69
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Pine_C_LOD3",
+      "source": "MF_V5_Pine_C_LOD3",
+      "instances": 63
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Broadleaf_A_LOD2",
+      "source": "MF_V5_Broadleaf_A_LOD2",
+      "instances": 11
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Pine_A_LOD2",
+      "source": "MF_V5_Pine_A_LOD2",
+      "instances": 7
+    },
+    {
+      "object": "MF_V8_GN_MF_V5_Pine_B_LOD2",
+      "source": "MF_V5_Pine_B_LOD2",
+      "instances": 6
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_A_LOD2",
+      "source": "MF_V5_Broadleaf_A_LOD2",
+      "instances": 132
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_B_LOD2",
+      "source": "MF_V5_Broadleaf_B_LOD2",
+      "instances": 93
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_A_LOD2",
+      "source": "MF_V5_Pine_A_LOD2",
+      "instances": 65
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_B_LOD2",
+      "source": "MF_V5_Pine_B_LOD2",
+      "instances": 57
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_C_LOD2",
+      "source": "MF_V5_Pine_C_LOD2",
+      "instances": 40
+    }
+  ],
+  "maximum_new_tree_ground_error_m": 3.4139358007223564e-15,
+  "actual_displacement_outcrops": [
+    {
+      "object": "MF_V8_RockOutcrop_00",
+      "center": [
+        1620.6116943359375,
+        259.6007995605469
+      ],
+      "distance_from_track": 30.445989600183545,
+      "subdivision_level": 4,
+      "musgrave_strength_m": 8
+    }
+  ],
+  "material_graph_records": [
+    {
+      "material": "MF_AgedWood",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Asphalt_CC0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Bark",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Broadleaf_Autumn",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Broadleaf_Green",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Broadleaf_Olive",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Cut_Rock_CC0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_DarkSeam",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Galvanized",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Gravel_CC0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Pine_Needles",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_RedDoor",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_RedReflector",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_RoofTile",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_TerrainBlend",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Broadleaf_A_LOD3_View0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Broadleaf_A_LOD3_View90",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Broadleaf_B_LOD3_View0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Broadleaf_B_LOD3_View90",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_A_LOD3_View0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_A_LOD3_View90",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_B_LOD3_View0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_B_LOD3_View90",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_C_LOD3_View0",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_Pine_C_LOD3_View90",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_pine_sapling_small_bark",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_pine_sapling_small_twig",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_tree_small_02_branches",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_tree_small_02_leaves",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_V5_tree_small_02_trunk",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_WeatheredPlaster",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_WhitePaint",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_Window",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "MF_YellowPaint",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_grass_bermuda_01_whole",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_jacaranda_tree_branches",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_jacaranda_tree_leaves",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_jacaranda_tree_trunk",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": null,
+      "ao": true,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_periwinkle_plant_whole",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    },
+    {
+      "material": "RUSH_V7_shrub_03_whole",
+      "noise_roughness": true,
+      "bump": true,
+      "leaf_mix": 0.3,
+      "ao": false,
+      "weather_preserved": true
+    }
+  ],
+  "weather_legacy_nodes_preserved": "dry review setup; no new physics, old material wetness/snow links remain upstream",
+  "FBX_note": "actual roadside and evaluated rock geometry only; GN and Cycles nodes stay editable in .blend, UE shading/import not tested",
+  "FBX_sha256": "b8b546acbb943140716094f4d54483cdddb039aad9137608f5316a66dccf94dd",
+  "visible_ridge_fill": {
+    "scope": "actual camera-ray visible bare ridge only",
+    "terrain_ray_hits": 599,
+    "num_new_3d_tree_points": 387,
+    "groups": [
+      {
+        "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_A_LOD2",
+        "source": "MF_V5_Broadleaf_A_LOD2",
+        "instances": 132
+      },
+      {
+        "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_B_LOD2",
+        "source": "MF_V5_Broadleaf_B_LOD2",
+        "instances": 93
+      },
+      {
+        "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_A_LOD2",
+        "source": "MF_V5_Pine_A_LOD2",
+        "instances": 65
+      },
+      {
+        "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_B_LOD2",
+        "source": "MF_V5_Pine_B_LOD2",
+        "instances": 57
+      },
+      {
+        "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_C_LOD2",
+        "source": "MF_V5_Pine_C_LOD2",
+        "instances": 40
+      }
+    ],
+    "min_route_centerline_root_m": 22.031044694782096,
+    "max_root_ground_error_m": 3.4139358007223564e-15
+  }
+}

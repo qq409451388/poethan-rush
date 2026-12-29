@@ -1,0 +1,35 @@
+{
+  "renderer": "official Blender 4.3.2 Cycles CPU with OIDN, actual offscreen",
+  "pixels": [
+    960,
+    540
+  ],
+  "samples": 12,
+  "camera_lens_mm": 40,
+  "camera_height_m": 1.2,
+  "route_station_m": 2921,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.25,
+  "sun_elevation_deg": 15,
+  "actual_directional_sun_energy": 0.8,
+  "far_volume_core_density": 0.005,
+  "mist_start_m": 100,
+  "mist_depth_m": 1250,
+  "mist_mix": 0.8,
+  "volume_step_rate": 3,
+  "before": {
+    "source": "V7b original geometry/materials; identical V8 render envelope",
+    "blend_sha256": "41f7857667997ac398a2556443dec85b2569bcdb686dda51cd25afba2867634f",
+    "image": "MF_V8_Matched_before.png",
+    "sha256": "7adbdc5e3e7038e26c85494f03ee9765ab0a9f016741f66241eedaf32ebdb643"
+  },
+  "after": {
+    "source": "V8 final corrected canopy and material candidate, identical V8 render envelope",
+    "blend_sha256": "ce7c370bb6fa890e9ecd2be5e728a26cbb8d59210ace97316ed85c909b4f62c9",
+    "image": "MF_V8_Matched_after.png",
+    "sha256": "1fc35b588497faf78810c7732aa8167c00ff3d8ff6414de4c85d906ceb9f6e19"
+  },
+  "rejected_first_after_preview_sha256": "99f88e66351961fd58fa56d16be33c648249769b1ac5837089006108010d1633",
+  "visual_review": "Near-road visibility restored by moving dense .005 fog to distant ridge; clear roadway and denser camera-ray selected canopy. More convincing connected hillside but standardized trunks, terrain and asphalt material still visibly simplified; not AAA or UE verified."
+}

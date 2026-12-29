@@ -1,0 +1,34 @@
+{
+  "scope": "actual camera-ray visible bare ridge only",
+  "terrain_ray_hits": 599,
+  "num_new_3d_tree_points": 387,
+  "groups": [
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_A_LOD2",
+      "source": "MF_V5_Broadleaf_A_LOD2",
+      "instances": 132
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Broadleaf_B_LOD2",
+      "source": "MF_V5_Broadleaf_B_LOD2",
+      "instances": 93
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_A_LOD2",
+      "source": "MF_V5_Pine_A_LOD2",
+      "instances": 65
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_B_LOD2",
+      "source": "MF_V5_Pine_B_LOD2",
+      "instances": 57
+    },
+    {
+      "object": "MF_V8_GN_RidgeFill_MF_V5_Pine_C_LOD2",
+      "source": "MF_V5_Pine_C_LOD2",
+      "instances": 40
+    }
+  ],
+  "min_route_centerline_root_m": 22.031044694782096,
+  "max_root_ground_error_m": 3.4139358007223564e-15
+}
