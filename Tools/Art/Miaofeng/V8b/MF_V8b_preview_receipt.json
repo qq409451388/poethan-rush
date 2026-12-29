@@ -1,0 +1,35 @@
+{
+  "renderer": "official Blender 4.3.2 Cycles CPU with OIDN, actual offscreen",
+  "pixels": [
+    960,
+    540
+  ],
+  "samples": 12,
+  "camera_lens_mm": 40,
+  "camera_height_m": 1.2,
+  "route_station_m": 2921,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.25,
+  "sun_elevation_deg": 15,
+  "actual_directional_sun_energy": 0.8,
+  "far_volume_core_density": 0.005,
+  "mist_start_m": 100,
+  "mist_depth_m": 1250,
+  "mist_mix": 0.8,
+  "volume_step_rate": 3,
+  "before": {
+    "source": "V8 final corrected canopy and material candidate, identical V8 render envelope",
+    "blend_sha256": "ce7c370bb6fa890e9ecd2be5e728a26cbb8d59210ace97316ed85c909b4f62c9",
+    "image": "MF_V8_Matched_after.png",
+    "sha256": "1fc35b588497faf78810c7732aa8167c00ff3d8ff6414de4c85d906ceb9f6e19"
+  },
+  "after": {
+    "source": "V8b roadway material revision",
+    "blend_sha256": "2e4caa39cc2fca9c2d07f384387f3ec6b3b59d1e4f9fd2c8187a6bdd640ad7a6",
+    "image": "MF_V8_Matched_v8b.png",
+    "sha256": "93e87f66a1dc63898bce694e6e6cff740c99b07dc44c5313d365991b72530bfd"
+  },
+  "rejected_first_after_preview_sha256": "99f88e66351961fd58fa56d16be33c648249769b1ac5837089006108010d1633",
+  "visual_review": "实际同机位人工复核：较V8平滑路面，V8b明显出现细长弯曲裂缝、两侧车辙/修补暗纹与标线颗粒磨损，原林层与道路线形一致；低阳光下整体仍偏冷蓝灰，磨损略宽且重复，写实程度仍不达标。不是实测裂缝/油污位置或UE游戏画面。"
+}

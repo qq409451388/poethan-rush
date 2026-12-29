@@ -1,0 +1,62 @@
+{
+  "scope": "Miaofeng V8b bounded road materials only, original V8 final forest/terrain unchanged",
+  "road_vertices_sha256_before_after": {
+    "MF_Road_11p6m": "c375eec4943ccf2272ed026aaccfb18b7b2e0db7ddbf1d6c2a60af69c01a7f2d",
+    "MF_WhiteEdge": "2ecf62f8b9fc75462032c7c2216bdd4ed0e89a1975ab53bccefe35ba212468a1",
+    "MF_YellowDouble": "046ef0834671ce11d9735c027f42bd8ab7848bdae244e32a8e286f6104079720",
+    "MF_V6_Road_0_800_Road_11p6m": "8d8091cf9caf273d9094c6682a2eb6c13c018a8e605cf832af05d7fee6e23723",
+    "MF_V6_Road_0_800_Center": "404d0772bf0c85d2877a63c133a5a851e1dce675dfdd03270b8252d3f7a733ea",
+    "MF_V6_Road_0_800_Edges": "1a9da93c18196d29da308ca121703fcb128263bb233055eb469b5048cfc3daa1",
+    "MF_V6_Road_1900_9600_Road_11p6m": "f8536d5ba4a04ea8a3d8b913d6d67e71b49131533b84c604886587a7df5148ae",
+    "MF_V6_Road_1900_9600_Center": "fe7c550d00cb783139b8e48cf0103658dc330491f2812e6d0241480c49e9d34a",
+    "MF_V6_Road_1900_9600_Edges": "2a010e532ecee1bd6b9d296ee622a453851220669b193be23fff3a24028f9691"
+  },
+  "material_records": [
+    {
+      "material": "MF_Asphalt_CC0",
+      "new_nodes": 32,
+      "new_connected_base": "MF_V8b_PreserveExistingSnowResponse",
+      "bump": "MF_V8b_FineAggregateHeight",
+      "existing_weather_values": [
+        "Wetness",
+        "SnowAmount"
+      ]
+    },
+    {
+      "material": "MF_YellowPaint",
+      "new_nodes": 14,
+      "new_connected_base": "MF_V8b_PreserveExistingSnowResponse",
+      "bump": "MF_V8b_FineAggregateHeight",
+      "existing_weather_values": [
+        "Wetness",
+        "SnowAmount"
+      ]
+    },
+    {
+      "material": "MF_WhitePaint",
+      "new_nodes": 14,
+      "new_connected_base": "MF_V8b_PreserveExistingSnowResponse",
+      "bump": "MF_V8b_FineAggregateHeight",
+      "existing_weather_values": [
+        "Wetness",
+        "SnowAmount"
+      ]
+    }
+  ],
+  "rut_positions_m": [
+    -4,
+    -1.8,
+    1.8,
+    4
+  ],
+  "crack_width_m_approx": [
+    0.01,
+    0.04
+  ],
+  "patch_texture_m": [
+    0.055,
+    0.33,
+    2.38
+  ],
+  "limitations": "dry fixed camera review only; new material contrast tuned visually; weather controls retained, rain/snow and UE still unverified"
+}
