@@ -1,0 +1,49 @@
+{
+  "route_length_m": 12000,
+  "source_route_sha256": "73375170908780079d30b049ad3c621f81a0e76401ee823f30e48ea07c7f0501",
+  "span": [
+    {
+      "source": "SY_V5_Road_0_2500_Road18m",
+      "station_m": [
+        0,
+        2500
+      ],
+      "samples": 2501,
+      "centerline_max_error_m": 0.0002073544838853165,
+      "width_max_error_m": 0.0001137293707778042,
+      "source_coords_sha256": "3510c478f8d53ecc53a14806342cab3bc3dbb6ecbfa101feef210f9882a20d23",
+      "quads": 2500
+    },
+    {
+      "source": "SY_Road18m",
+      "station_m": [
+        2500,
+        4280
+      ],
+      "samples": 1781,
+      "centerline_max_error_m": 0.000245775837925085,
+      "width_max_error_m": 0.00021169148727295806,
+      "source_coords_sha256": "b918b7f3ea6fd82decc57a81f11a70e021134085e5e70fe202fb279f271cf82a",
+      "quads": 1780
+    },
+    {
+      "source": "SY_V5_Road_4280_12000_Road18m",
+      "station_m": [
+        4280,
+        12000
+      ],
+      "samples": 7721,
+      "centerline_max_error_m": 0.0007943576766695321,
+      "width_max_error_m": 0.0009761754368646791,
+      "source_coords_sha256": "97161e414866e22b029b4eb4a85b6461ec365f30b5d318d9782ced1b06f4c2d8",
+      "quads": 7720
+    }
+  ],
+  "source_origin_game_m": [
+    2391.892578125,
+    -1.7560700178146362,
+    0.0
+  ],
+  "coverage_samples": 12001,
+  "collision_policy": "Visual replacement only; retain exact existing analytic route collision."
+}

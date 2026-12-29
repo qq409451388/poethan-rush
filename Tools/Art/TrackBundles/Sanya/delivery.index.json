@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "course_id": 1,
+  "coverage_m": [
+    0,
+    12000
+  ],
+  "filename": "RUSH_Sanya_V7_FullTrack_UE_SourceBundle.zip",
+  "zip_sha256": "8be6d4ff2ff69e3dddc3bfbafd4fcdc1173464699437250eb2d851b84e52afea",
+  "zip_size_bytes": 172600641,
+  "manifest_sha256": "0dd3f207ddd19b66be730b6fc4c68861ad8969a25f274c0aba491377e6a12c3a",
+  "source_scene_sha256": "b708d1d1e2e24d617db8d5944c499af6aac8d783b223eca6c3b2fb63ec5a2673",
+  "source_route_sha256": "73375170908780079d30b049ad3c621f81a0e76401ee823f30e48ea07c7f0501",
+  "verification_sha256": "6340ea94bdd23362029b75e607dafbe450a95079b826f68ef2176bc2a1d117f9",
+  "counts": {
+    "visible_mesh_objects": 2377,
+    "collection_instances": 6045,
+    "static_assets": 81,
+    "prototype_assets": 63,
+    "instances": 8124,
+    "materials": 57,
+    "ue_recipe_textures": 64,
+    "source_graph_textures": 66,
+    "asset_triangles": 2012055,
+    "removed_degenerate_triangles": 0,
+    "authored_fixture_spotlights": 444
+  },
+  "zip_entry_count": 228,
+  "crc_test": "PASS",
+  "verification": "Blender actual FBX / source preflight PASS; UE import runtime not verified."
+}

@@ -1,4 +1,5 @@
 #include "RushDrive.h"
+#include "RushTrackBundle.h"
 #include "RushEnvironment.h"
 #include "RushVersion.h"
 #include "Zhongjie.h"
@@ -15,6 +16,8 @@
 #include "Kismet/KismetSystemLibrary.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "Misc/CommandLine.h"
+#include "HAL/PlatformMisc.h"
+#include "HAL/FileManager.h"
 #include "Misc/Paths.h"
 #include "ProceduralMeshComponent.h"
 #include "UnrealClient.h"
@@ -39,7 +42,15 @@ void ARushMode::StartPlay(){
     if(TestMode==5||TestMode==6)Track.Select(3);
     Menu.Load();
     if(!TestMode)Menu.LoadTuning(Car,ShowGhost);
-    BuildScene();
+    int32 BundleCourse=Track.Id;
+    if(RushTrackBundle::Requested()){
+        if(TestMode||!FParse::Value(FCommandLine::Get(),TEXT("RushBundleCourse="),BundleCourse)||!RushTrackBundle::Supported(BundleCourse)){
+            UE_LOG(LogTemp,Error,TEXT("RushBundleCourse must be 1 (Sanya) or 2 (Miaofeng)"));
+            FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundle"));return;
+        }
+        Track.Select(BundleCourse);
+    }
+    if(!BuildScene()){FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundle"));return;}
     BuildCar();
     if(auto* Material=LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/RushArt/SpeedEdges.SpeedEdges"))){
         Edges=UMaterialInstanceDynamic::Create(Material,this);
@@ -59,11 +70,15 @@ void ARushMode::StartPlay(){
 }
 void ARushMode::ChangeCourse(int Next,int32 StartStation){
     if(!TestMode&&!RushCourses::IsSelectable(Next))return;
+    if(RushTrackBundle::Requested()&&!RushTrackBundle::HasRegistry(Next)){
+        UE_LOG(LogTemp,Warning,TEXT("Course %d unavailable in bundle mode: no candidate registry; retained current candidate"),Next);
+        return;
+    }
     if(Next!=Track.Id){
         AmbientNodes.Reset();StreetLights.Reset();LitBlock=-100;
         Scenery->Destroy();
         Track.Select(Next);
-        BuildScene();
+        if(!BuildScene()){FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundle"));return;}
     }
     ResetCar(0,StartStation);
     Animate(1.f/60);
@@ -74,7 +89,7 @@ void ARushMode::ResetCar(double Distance,int32 StartStation){
     Car=FM4Dynamics{};
     static_cast<FVehicleConfig&>(Car)=Config;
     Race={};
-    Race.Practice=Track.IsPreview()||(!Track.IsTraining()&&Distance>0);
+    Race.Practice=RushTrackBundle::Requested()||Track.IsPreview()||(!Track.IsTraining()&&Distance>0);
     if(auto* Controller=Cast<ARushController>(GetWorld()->GetFirstPlayerController()))Controller->Driving.Sync();
     S=Distance;Side=-2.12;MaxKmh=Hit=BoostMix=CamOffset=0;
     Station=FMath::Clamp(StartStation,0,RushGround::StationCount-1);
@@ -97,12 +112,52 @@ void ARushMode::ResetCar(double Distance,int32 StartStation){
     Clouds.Reset();MistTime=Heat=0;
     Trails.Reset();WasSliding=false;TrailTime=0;
 }
+// Explicit offscreen asset-load and three-station rendered smoke check.
+// This is NOT a full-route timed drive or performance/art acceptance.
+bool ARushMode::ReviewTrackBundle(float Dt){
+    if(!RushTrackBundle::Requested()||!FParse::Param(FCommandLine::Get(),TEXT("RushVerifyBundle")))return false;
+    FString Job;
+    if(!FParse::Value(FCommandLine::Get(),TEXT("RushBundleReview="),Job)||Job.IsEmpty()||
+       Job!=FPaths::GetCleanFilename(Job)||Job.Contains(TEXT(".."))){
+        UE_LOG(LogTemp,Error,TEXT("Invalid RushBundleReview capture job"));
+        FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundleReview"));return true;
+    }
+    const FString Dir=FPaths::ProjectSavedDir()/TEXT("TrackBundleReports")/Job;
+    IFileManager::Get().MakeDirectory(*Dir,true);
+    if(BundleReviewIndex>=3){
+        UE_LOG(LogTemp,Display,TEXT("RUSH_BUNDLE_RUNTIME_SMOKE course=%d captures=3"),Track.Id);
+        FPlatformMisc::RequestExitWithStatus(false,0,TEXT("RUSH TrackBundleReview"));return true;
+    }
+    const double Sites[]={20.,Track.Length()*.5,Track.Length()-20.};
+    const FString File=FPaths::ConvertRelativePathToFull(Dir/FString::Printf(TEXT("station-%d.png"),BundleReviewIndex));
+    if(BundleReviewFrames==0){
+        if(IFileManager::Get().FileExists(*File)){
+            UE_LOG(LogTemp,Error,TEXT("Bundle review capture already exists"));
+            FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundleReview"));return true;
+        }
+        ResetCar(Sites[BundleReviewIndex]);Car.speed=0.;Ready=false;
+    }
+    // Hold the existing chase camera at each real game-coordinate position.
+    Animate(FMath::Clamp(Dt,.001f,.033f));
+    if(++BundleReviewFrames==50){
+        UE_LOG(LogTemp,Display,TEXT("RUSH_BUNDLE_CAPTURE course=%d station=%.2f path=%s"),Track.Id,S,*File);
+        FScreenshotRequest::RequestScreenshot(File,false,false);
+    }
+    if(BundleReviewFrames>=60&&IFileManager::Get().FileExists(*File)){
+        ++BundleReviewIndex;BundleReviewFrames=0;
+    }else if(BundleReviewFrames>=300){
+        UE_LOG(LogTemp,Error,TEXT("Bundle screenshot did not arrive: %s"),*File);
+        FPlatformMisc::RequestExitWithStatus(false,1,TEXT("RUSH TrackBundleReview"));
+    }
+    return true;
+}
 void ARushMode::Tick(float Dt){
     Super::Tick(Dt);
     auto* PC=Cast<ARushController>(GetWorld()->GetFirstPlayerController());
-    if(!PC||!View||!Body)return;
+    if(!PC||!View||!Body||!Scenery)return;
     if(PC->GetViewTarget()!=View)PC->SetViewTarget(View);
     UiTime+=Dt;
+    if(ReviewTrackBundle(Dt))return;
     if(Environment)Environment->Advance(Dt);
     if(TestMode==3||TestMode==4){
         ++TestFrame;

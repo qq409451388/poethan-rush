@@ -1,5 +1,6 @@
 #include "RushEnvironment.h"
 #include "RushDrive.h"
+#include "RushTrackBundle.h"
 #include "RushPaint.h"
 #include "Zhongjie.h"
 #include "Components/SkyAtmosphereComponent.h"
@@ -55,13 +56,22 @@ UProceduralMeshComponent* Mesh(AActor* A,const TCHAR* Path){
 }
 #include "Ambient05.inl"
 #include "ZhongjieLight.inl"
-void ARushMode::BuildScene(){
+bool ARushMode::BuildScene(){
     LastLampPower=-1.f;
     if(Environment)Environment->ClearWorldParameters();
     Environment.Reset();
     Scenery=Empty(GetWorld());
     const double Begin=FPlatformTime::Seconds();
-    bZhongjieReady=Track.Build(Scenery);
+    const bool Bundle=RushTrackBundle::Requested();
+    if(Bundle){
+        FString Error;
+        if(!RushTrackBundle::LoadComplete(Scenery,Track,Error)){
+            UE_LOG(LogTemp,Error,TEXT("Requested track bundle failed; refusing legacy fallback: %s"),*Error);
+            Scenery->Destroy();Scenery=nullptr;
+            return false;
+        }
+        bZhongjieReady=false;
+    }else bZhongjieReady=Track.Build(Scenery);
     ScanSurfaces.Reset();
     if(bZhongjieReady){
         TInlineComponentArray<UStaticMeshComponent*> Parts(Scenery);
@@ -73,9 +83,9 @@ void ARushMode::BuildScene(){
     NextPrestream=0.;
     if(Track.Id==3&&Zhongjie::Profile())
         UE_LOG(LogTemp,Display,TEXT("ZJ scene ready=%d legacy lamps=%d"),int(bZhongjieReady),int(!bZhongjieReady));
-    if(!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,true);
+    if(!RushTrackBundle::Requested()&&!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,true);
     const bool North=Track.Id==3, Night=Track.Id==0||North, Autumn=Track.Id==2;
-    const bool Extreme=bZhongjieReady;
+    const bool Extreme=bZhongjieReady||Bundle;
     if(!View)View=GetWorld()->SpawnActor<ACameraActor>();
     auto* C=View->GetCameraComponent();
     C->bConstrainAspectRatio=false;
@@ -148,8 +158,8 @@ void ARushMode::BuildScene(){
     if(Extreme){
         NorthLight(Scenery,PP,Sun,Fog,Sky);
         Environment=MakeShared<FRushEnvironment>();
-        Environment->Setup(Scenery,C,Sun,Sky,Fog,Zhongjie::Day(),TestMode!=0);
-        UE_LOG(LogTemp,Display,TEXT("RUSH Extreme | Zhongjie %s | Ray tracing %d | RHI %s"),
+        Environment->Setup(Scenery,C,Sun,Sky,Fog,Bundle||Zhongjie::Day(),TestMode!=0);
+        UE_LOG(LogTemp,Display,TEXT("RUSH Extreme | active environment %s | Ray tracing %d | RHI %s"),
                Environment->Daylight>.5f?TEXT("day"):TEXT("night"),int(IsRayTracingEnabled()),GDynamicRHI->GetName());
     }
     Sky->RegisterComponent();Sky->RecaptureSky();
@@ -189,9 +199,10 @@ void ARushMode::BuildScene(){
         SmokeMat->SetScalarParameterValue(TEXT("Alpha"),.74f);
     }
     Mist->SetTranslucentSortPriority(1);
+    return true;
 }
 void ARushMode::Illuminate(){
-    if(!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,false);
+    if(!RushTrackBundle::Requested()&&!Track.IsTraining()&&!Track.IsPreview())Ambient05(*this,false);
     if(Environment)Environment->Position(Track,S);
     const float Light=Environment?Environment->Lamps:(Track.Id==0||Track.Id==3?1.f:0.f);
     const bool Night=Light>0.f;

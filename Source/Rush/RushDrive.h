@@ -75,7 +75,7 @@ public:
     TArray<FCloud> Clouds;
     FRushMenu Menu;
     void MenuInput(APlayerController* PC);
-    void BuildScene();
+    bool BuildScene();
     void ChangeCourse(int Next,int32 StartStation=-1);
     void Illuminate();
     void BuildCar();
@@ -86,6 +86,8 @@ public:
     void MarkTyres();
     void WheelMist(float Dt);
     void CaptureTest();
+    bool ReviewTrackBundle(float Dt);
+    int32 BundleReviewIndex=0,BundleReviewFrames=0;
 };
 
 UCLASS()

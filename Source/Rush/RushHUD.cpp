@@ -1,5 +1,6 @@
 #include "RushVersion.h"
 #include "RushDrive.h"
+#include "RushTrackBundle.h"
 #include "TrainingGround.h"
 #include "CanvasItem.h"
 #include "Engine/Canvas.h"
@@ -157,7 +158,7 @@ struct FOverlay
         Panel(0,H-770,780,770,Fade(Navy,.28f),Clear,Clear,Fade(Navy,.67f));
         Panel(0,H-380,W,380,Clear,Clear,Fade(Navy,.30f),Fade(Navy,.74f));
         const float L=95, Y=H-813;
-        Label(TEXT("单人计时    /    自由练车"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
+        Label(RushTrackBundle::Requested()?TEXT("场景候选预览 / 不计成绩"):TEXT("单人计时    /    自由练车"),L+6,Y,21,Lime,false,TEXT("Bold"),92);
         Mark(L,Y+95,105,true);
         Label(TEXT("M4 COMPETITION"),L+5,Y+194,41,White,false,TEXT("BlackItalic"),-10);
         Label(TEXT("选择赛道"),L+6,Y+275,24,White);
@@ -166,8 +167,9 @@ struct FOverlay
         {
             const int32 Id=RushCourses::IdAtRow(J);
             const bool Active=Mode.Track.Id==Id;
+            const bool Available=!RushTrackBundle::Requested()||RushTrackBundle::HasRegistry(Id);
             const float Row=Y+334+J*68.f;
-            const Ink Main=Active ? Navy : White;
+            const Ink Main=Active ? Navy : Available?White:Fade(White,.42f);
             const Ink Sub=Active ? Navy : Blue;
             Bar(L,Row-31,503,62,Active ? Lime : Mode.Menu.Hover==J?Fade(Cyan,.39f):Fade(Navy,.66f),12);
             Bar(L+58,Row-15,2,30,Fade(Main,.24f),6);
@@ -175,7 +177,7 @@ struct FOverlay
             Label(Courses[Id].Name,L+81,Row,26,Main);
             for(int32 K=0;K<3;++K)
                 Bar(L+297+K*8.f,Row+9-(K+1)*6,5,(K+1)*6,K<Courses[Id].Difficulty?Main:Fade(Main,.22f),2);
-            Label(Courses[Id].Grade,L+330,Row,21,Sub);
+            Label(Available?Courses[Id].Grade:TEXT("未接入"),L+330,Row,21,Sub);
             Label(Courses[Id].Distance,L+443,Row,23,Main,true,TEXT("BlackItalic"));
         }
         MenuButton(Mode,FRushMenu::Start,TEXT("开始驾驶"),true);
@@ -660,7 +662,8 @@ struct FOverlay
         Label(Route.Grade,284,70,19,Lime,true);
         Label(Route.City,377,71,17,Blue,true,TEXT("Bold"),70);
         Label(Timer(Mode.Race.Elapsed),55,125,49,Mode.Race.Truncated?Amber:White,false,TEXT("BlackItalic"));
-        if(!Mode.Race.Eligible())Label(Mode.Race.Truncated?TEXT("计时异常 · 成绩无效"):TEXT("练习路段"),55,264,22,Amber);
+        if(RushTrackBundle::Requested())Label(TEXT("场景候选预览 / 不计成绩"),55,264,22,Amber);
+        else if(!Mode.Race.Eligible())Label(Mode.Race.Truncated?TEXT("计时异常 · 成绩无效"):TEXT("练习路段"),55,264,22,Amber);
         else if(Mode.Trial.Best()>0)Label(FString(Mode.ShowGhost?TEXT("幽灵  /  "):TEXT("最佳  /  "))+Timer(Mode.Trial.Best()),55,264,22,Cyan);
         Bar(58,169,335,6,Fade(White,.29f));
         Bar(58,169,335*Progress,6,Lime);

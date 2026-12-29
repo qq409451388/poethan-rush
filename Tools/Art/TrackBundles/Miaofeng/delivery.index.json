@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "course_id": 2,
+  "course_name": "Miaofeng",
+  "purpose": "full_route_visual_candidate_archive_descriptor",
+  "route_length_m": 9600,
+  "coverage_m": [
+    0,
+    9600
+  ],
+  "archive_name": "RUSH_Miaofeng_Full_Track_Bundle_V8b.zip",
+  "archive_size_bytes": 262080660,
+  "archive_sha256": "049e468fead62071d17d81897d869a40d38ea9a511f7e8b30b1bde450e4fa431",
+  "manifest_archive_path": "Tools/Art/TrackBundles/Miaofeng/manifest.json",
+  "manifest_sha256": "6d285d2637967038aa1c0b3984c7979fd2fc810af54fb684f2550ecbd6527a7d",
+  "source_route_sha256": "c83a281689815707d27cd0c5e5a69840d0507f3524e5d78c9850ba3e35238535",
+  "source_blend_sha256": "2e4caa39cc2fca9c2d07f384387f3ec6b3b59d1e4f9fd2c8187a6bdd640ad7a6",
+  "asset_count": 156,
+  "static_asset_count": 76,
+  "prototype_asset_count": 80,
+  "instance_count": 33391,
+  "runtime_texture_count": 71,
+  "supplemental_source_texture_count": 3,
+  "unique_geometry_triangles": 4826937,
+  "actual_reimported_fbx_assets": 156,
+  "actual_road_ray_count": 28803,
+  "verified_archive_entries": 243,
+  "delivery_policy": "Archive required; public Git descriptor/source and receipts are not the full visual asset set. Extract archive privately, pass manifest path to TrackBundles/stage.py. Source-only validation passed; no UE5.9 actual import/runtime/cook/performance verification."
+}

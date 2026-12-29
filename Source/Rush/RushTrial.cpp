@@ -1,4 +1,5 @@
 #include "RushDrive.h"
+#include "RushTrackBundle.h"
 #include "RushVersion.h"
 #include "RushMotion.h"
 #include "HAL/FileManager.h"
@@ -35,7 +36,7 @@ void ARushMode::StartTrial()
 {
     Trial.Start();
     for(auto* M:Ghost)if(M)M->SetVisibility(false);
-    if(Track.IsPreview()||Track.IsTraining()||!Race.Eligible()||TestMode)return;
+    if(RushTrackBundle::Requested()||Track.IsPreview()||Track.IsTraining()||!Race.Eligible()||TestMode)return;
     const FString Folder=FPaths::ProjectSavedDir()/TEXT("Trials")/RushVersion::Full();
     TrialPath=Folder/FString::Printf(TEXT("M4-%d-%d.rush"),Track.Id,Car.Key());
     LoadTrial(Trial,TrialPath,Track.Length());
@@ -44,7 +45,7 @@ void ARushMode::StartTrial()
 
 void ARushMode::UpdateTrial()
 {
-    if(TestMode||Track.IsPreview()||Track.IsTraining()||!Race.Eligible())return;
+    if(RushTrackBundle::Requested()||TestMode||Track.IsPreview()||Track.IsTraining()||!Race.Eligible())return;
     Trial.Record(Race.Elapsed,S,Side,Car,Done);
     if(!Trial.Candidate(Race,Done,false,Track.Length()))return;
     if(!SaveTrial(Trial,TrialPath)){Trial.writeError=true;return;}

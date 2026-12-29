@@ -1,0 +1,4362 @@
+{
+  "source_route_sha256": "c83a281689815707d27cd0c5e5a69840d0507f3524e5d78c9850ba3e35238535",
+  "coverage_m": [
+    0,
+    9600
+  ],
+  "full_road_rays": 28803,
+  "minimum_road_to_terrain_gap_m": 0.17236328125,
+  "export_receipt_sha256": "e821e7c022497bdbd360843156cf3b717c751ceae3e173abff08c75bdab9b215",
+  "axis_calibration_actual_blender_reimport": {
+    "asset_id": "axis_calibration",
+    "actual_triangle_count": 12,
+    "actual_bounds_m": [
+      [
+        0.19999980926513672,
+        0.40000003576278687,
+        0.6000000238418579
+      ],
+      [
+        1.100000023841858,
+        2.299999952316284,
+        3.700000047683716
+      ]
+    ],
+    "max_bound_error_m": 1.9371509552001953e-07,
+    "actual_slots": [
+      "MF_Asphalt_CC0"
+    ],
+    "uv_layers": [
+      "UV0"
+    ],
+    "color_attributes": []
+  },
+  "actual_reimported_assets": 156,
+  "expected_assets": 156,
+  "actual_total_triangles": 4826937,
+  "verified_instance_rows": 33391,
+  "verified_texture_files": 64,
+  "errors": [],
+  "assets": [
+    {
+      "asset_id": "MF_Track_Terrain_00_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -65.16284942626953
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          69.70035552978516
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -51.87747573852539
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          92.11638641357422
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -30.87462615966797
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          206.50177001953125
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          74.58558654785156
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          218.61212158203125
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          131.59510803222656
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          263.6650390625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          170.78375244140625
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          340.7293395996094
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          224.4251251220703
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          384.420166015625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          268.1029968261719
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          528.59228515625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_00",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          389.9657897949219
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          528.69677734375
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_00",
+      "actual_triangle_count": 13824,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          448.5175476074219
+        ],
+        [
+          324.0,
+          768.0,
+          542.0438232421875
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -29.351572036743164
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          91.80596923828125
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -39.28812789916992
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          79.4560317993164
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -23.726276397705078
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          184.56472778320312
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          71.18938446044922
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          259.65625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          136.5575408935547
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          269.09344482421875
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          170.6744384765625
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          343.3136901855469
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          262.1671447753906
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          394.637451171875
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          284.73895263671875
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          505.5442199707031
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_01",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          399.3013610839844
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          529.7177734375
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_01",
+      "actual_triangle_count": 13824,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          445.3969421386719
+        ],
+        [
+          324.0,
+          768.0,
+          541.1082763671875
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -43.45779037475586
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          93.11636352539062
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          -30.60750389099121
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          98.08808135986328
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          32.44411087036133
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          245.47714233398438
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          136.63987731933594
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          267.28472900390625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          161.08518981933594
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          294.4717102050781
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          207.46932983398438
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          355.15380859375
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          263.9046936035156
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          415.9608154296875
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          299.39227294921875
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          489.1109619140625
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_02",
+      "actual_triangle_count": 32768,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          367.4670104980469
+        ],
+        [
+          768.0,
+          768.0000610351562,
+          537.00830078125
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_02",
+      "actual_triangle_count": 13824,
+      "actual_bounds_m": [
+        [
+          -6.714068877045065e-05,
+          0.0,
+          434.70697021484375
+        ],
+        [
+          324.0,
+          768.0,
+          530.4806518554688
+        ]
+      ],
+      "max_bound_error_m": 6.714068877045065e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          -29.172502517700195
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          64.32263946533203
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          -27.618629455566406
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          50.37749099731445
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          31.928529739379883
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          224.47679138183594
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          140.28489685058594
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          227.73248291015625
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          183.3947296142578
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          262.8206481933594
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          221.56851196289062
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          353.4870910644531
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          320.38751220703125
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          420.24462890625
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          376.9415588378906
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          450.7445373535156
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_03",
+      "actual_triangle_count": 3328,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          374.7665710449219
+        ],
+        [
+          768.0,
+          78.00006866455078,
+          491.557373046875
+        ]
+      ],
+      "max_bound_error_m": 6.866455078125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_03",
+      "actual_triangle_count": 1404,
+      "actual_bounds_m": [
+        [
+          -6.8189765443094075e-06,
+          0.0,
+          451.076416015625
+        ],
+        [
+          324.0,
+          78.00003051757812,
+          485.82080078125
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "MF_V7_ForestShade"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_00_00",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.6679314139854693e-12,
+          -56.09134292602539
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          19.244029998779297
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_00_01",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.6679314139854693e-12,
+          -45.17281723022461
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          53.4128303527832
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_00_02",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226834961562417e-05,
+          2.6679314139854693e-12,
+          -24.34589958190918
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          46.38517379760742
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_01_00",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.2928226157958864e-12,
+          -41.91471862792969
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          91.86638641357422
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_01_01",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.2928226157958864e-12,
+          -31.90479850769043
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          80.40747833251953
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_01_02",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.2928226157958864e-12,
+          -5.946880340576172
+        ],
+        [
+          300.0000305175781,
+          300.0000305175781,
+          79.2060317993164
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_02_00",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.6679314139854693e-12,
+          -9.893826484680176
+        ],
+        [
+          300.0,
+          300.00006103515625,
+          82.96778869628906
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_02_01",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          2.6679314139854693e-12,
+          -25.512842178344727
+        ],
+        [
+          300.0000305175781,
+          300.00006103515625,
+          95.38363647460938
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_02_02",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226829504594207e-05,
+          2.6679314139854693e-12,
+          -26.30276870727539
+        ],
+        [
+          300.00006103515625,
+          300.00006103515625,
+          72.79237365722656
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_03_00",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          0.0,
+          -7.193301677703857
+        ],
+        [
+          300.0,
+          300.00006103515625,
+          185.47462463378906
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_03_01",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          0.0,
+          16.654417037963867
+        ],
+        [
+          300.0,
+          300.00006103515625,
+          185.0417938232422
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_DetailTerrain_03_02",
+      "actual_triangle_count": 80000,
+      "actual_bounds_m": [
+        [
+          -2.6226833142573014e-05,
+          5.3358628279709386e-12,
+          13.892831802368164
+        ],
+        [
+          300.00006103515625,
+          300.0000305175781,
+          109.74207305908203
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_TerrainBlend"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Color",
+        "ForestCover",
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_00",
+      "actual_triangle_count": 11192,
+      "actual_bounds_m": [
+        [
+          -377.67852783203125,
+          -119.78764343261719,
+          -25.025606155395508
+        ],
+        [
+          312.7557067871094,
+          83.39385223388672,
+          16.959394454956055
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_00",
+      "actual_triangle_count": 19686,
+      "actual_bounds_m": [
+        [
+          -377.67852783203125,
+          -120.13395690917969,
+          -25.899980545043945
+        ],
+        [
+          312.93463134765625,
+          84.46859741210938,
+          17.829395294189453
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_WeatheredPlaster",
+        "MF_RedDoor",
+        "MF_Window",
+        "MF_AgedWood",
+        "MF_RoofTile",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_01",
+      "actual_triangle_count": 11244,
+      "actual_bounds_m": [
+        [
+          -233.6890106201172,
+          -307.7202453613281,
+          -9.333529472351074
+        ],
+        [
+          201.8502197265625,
+          7.235716819763184,
+          32.058937072753906
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_DarkSeam",
+        "MF_Asphalt_CC0",
+        "MF_Gravel_CC0",
+        "MF_WhitePaint",
+        "MF_YellowPaint"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure",
+        "Exposure.001",
+        "Exposure.002"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_01",
+      "actual_triangle_count": 47354,
+      "actual_bounds_m": [
+        [
+          -228.27708435058594,
+          -314.636962890625,
+          -29.00257682800293
+        ],
+        [
+          200.79574584960938,
+          33.366790771484375,
+          50.09001159667969
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Gravel_CC0",
+        "MF_DarkSeam",
+        "MF_Galvanized",
+        "MF_YellowPaint",
+        "MF_RedReflector",
+        "MF_Cut_Rock_CC0",
+        "MF_RedDoor",
+        "MF_Window",
+        "MF_WeatheredPlaster",
+        "MF_RoofTile",
+        "MF_AgedWood"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure",
+        "Exposure.001",
+        "Exposure.002",
+        "Exposure.003",
+        "Exposure.004",
+        "Exposure.005",
+        "Exposure.006",
+        "Exposure.007",
+        "Exposure.008",
+        "Exposure.009",
+        "Exposure.010",
+        "Exposure.011",
+        "Exposure.012",
+        "Exposure.013",
+        "Exposure.014",
+        "Exposure.015",
+        "Exposure.016",
+        "Exposure.017",
+        "Exposure.018"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_02",
+      "actual_triangle_count": 11230,
+      "actual_bounds_m": [
+        [
+          -250.9508056640625,
+          -283.7188720703125,
+          -18.980667114257812
+        ],
+        [
+          363.79888916015625,
+          57.81236267089844,
+          21.682106018066406
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_DarkSeam",
+        "MF_Asphalt_CC0",
+        "MF_Gravel_CC0",
+        "MF_WhitePaint",
+        "MF_YellowPaint"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure",
+        "Exposure.001",
+        "Exposure.002",
+        "Exposure.003",
+        "Exposure.004"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_02",
+      "actual_triangle_count": 29112,
+      "actual_bounds_m": [
+        [
+          -250.93536376953125,
+          -294.06378173828125,
+          -41.41291427612305
+        ],
+        [
+          363.96148681640625,
+          58.15592956542969,
+          22.537109375
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_DarkSeam",
+        "MF_Galvanized",
+        "MF_YellowPaint",
+        "MF_RedReflector",
+        "MF_Cut_Rock_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure",
+        "Exposure.001",
+        "Exposure.002",
+        "Exposure.003"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_03",
+      "actual_triangle_count": 29324,
+      "actual_bounds_m": [
+        [
+          -370.6285400390625,
+          -72.48750305175781,
+          -6.367889404296875
+        ],
+        [
+          277.0318603515625,
+          109.89989471435547,
+          33.158607482910156
+        ]
+      ],
+      "max_bound_error_m": 2.288818359375e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0",
+        "MF_V8_DryLeafLitter"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_03",
+      "actual_triangle_count": 41588,
+      "actual_bounds_m": [
+        [
+          -371.2508544921875,
+          -72.90788269042969,
+          -7.339530944824219
+        ],
+        [
+          277.249755859375,
+          110.9551010131836,
+          37.05633544921875
+        ]
+      ],
+      "max_bound_error_m": 2.288818359375e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_V8_WeatheredConcrete",
+        "MF_V8_GalvanizedBolts"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_04",
+      "actual_triangle_count": 14604,
+      "actual_bounds_m": [
+        [
+          -288.9124755859375,
+          -12.61987018585205,
+          -19.956878662109375
+        ],
+        [
+          184.89889526367188,
+          298.268798828125,
+          18.739974975585938
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0",
+        "MF_V8_DryLeafLitter"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_04",
+      "actual_triangle_count": 20952,
+      "actual_bounds_m": [
+        [
+          -288.864990234375,
+          -12.966580390930176,
+          -20.894454956054688
+        ],
+        [
+          185.49655151367188,
+          298.36346435546875,
+          19.594970703125
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_V8_WeatheredConcrete",
+        "MF_V8_GalvanizedBolts"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_05",
+      "actual_triangle_count": 11198,
+      "actual_bounds_m": [
+        [
+          -355.951904296875,
+          -209.74745178222656,
+          -11.61053466796875
+        ],
+        [
+          251.23268127441406,
+          58.99181365966797,
+          26.984024047851562
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_05",
+      "actual_triangle_count": 19675,
+      "actual_bounds_m": [
+        [
+          -356.334716796875,
+          -217.41322326660156,
+          -12.561599731445312
+        ],
+        [
+          271.1904296875,
+          59.34160614013672,
+          38.44126892089844
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_WeatheredPlaster",
+        "MF_RedDoor",
+        "MF_Window",
+        "MF_AgedWood",
+        "MF_RoofTile",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_06",
+      "actual_triangle_count": 11200,
+      "actual_bounds_m": [
+        [
+          -238.15890502929688,
+          -269.4626159667969,
+          -27.084762573242188
+        ],
+        [
+          241.77902221679688,
+          302.3206481933594,
+          11.590545654296875
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_06",
+      "actual_triangle_count": 18819,
+      "actual_bounds_m": [
+        [
+          -238.38180541992188,
+          -273.752197265625,
+          -28.01519775390625
+        ],
+        [
+          242.63327026367188,
+          302.4955749511719,
+          12.445480346679688
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_WeatheredPlaster",
+        "MF_RedDoor",
+        "MF_Window",
+        "MF_AgedWood",
+        "MF_RoofTile",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_07",
+      "actual_triangle_count": 11206,
+      "actual_bounds_m": [
+        [
+          -264.2617492675781,
+          -9.855100631713867,
+          -18.759979248046875
+        ],
+        [
+          181.93038940429688,
+          310.6615905761719,
+          19.879776000976562
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_07",
+      "actual_triangle_count": 18562,
+      "actual_bounds_m": [
+        [
+          -264.7219543457031,
+          -10.192686080932617,
+          -19.759750366210938
+        ],
+        [
+          182.51144409179688,
+          310.84674072265625,
+          20.734786987304688
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_08",
+      "actual_triangle_count": 11198,
+      "actual_bounds_m": [
+        [
+          -301.4892272949219,
+          -228.16262817382812,
+          -33.2364501953125
+        ],
+        [
+          241.257080078125,
+          110.98999786376953,
+          6.347900390625
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_08",
+      "actual_triangle_count": 18560,
+      "actual_bounds_m": [
+        [
+          -301.6257019042969,
+          -228.12258911132812,
+          -34.272308349609375
+        ],
+        [
+          241.817138671875,
+          111.34522247314453,
+          7.202880859375
+        ]
+      ],
+      "max_bound_error_m": 3.0517578125e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_09",
+      "actual_triangle_count": 11198,
+      "actual_bounds_m": [
+        [
+          -225.30516052246094,
+          -223.86195373535156,
+          -21.7283935546875
+        ],
+        [
+          353.45263671875,
+          99.1072006225586,
+          18.870391845703125
+        ]
+      ],
+      "max_bound_error_m": 2.288818359375e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_09",
+      "actual_triangle_count": 18558,
+      "actual_bounds_m": [
+        [
+          -225.25828552246094,
+          -224.19776916503906,
+          -22.658905029296875
+        ],
+        [
+          354.28076171875,
+          99.45448303222656,
+          19.72540283203125
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_10",
+      "actual_triangle_count": 11198,
+      "actual_bounds_m": [
+        [
+          -287.74755859375,
+          -75.41040802001953,
+          -32.26025390625
+        ],
+        [
+          186.12303161621094,
+          273.0821533203125,
+          9.257293701171875
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_10",
+      "actual_triangle_count": 19618,
+      "actual_bounds_m": [
+        [
+          -287.7119140625,
+          -75.76160430908203,
+          -33.232269287109375
+        ],
+        [
+          186.29148864746094,
+          273.4327392578125,
+          10.16229248046875
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector",
+        "MF_WeatheredPlaster",
+        "MF_RedDoor",
+        "MF_Window",
+        "MF_AgedWood",
+        "MF_RoofTile",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_road_visual_11",
+      "actual_triangle_count": 11212,
+      "actual_bounds_m": [
+        [
+          -296.4140625,
+          -88.96912384033203,
+          -17.04949951171875
+        ],
+        [
+          368.72998046875,
+          94.10304260253906,
+          25.005615234375
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Asphalt_CC0",
+        "MF_YellowPaint",
+        "MF_WhitePaint",
+        "MF_Gravel_CC0"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Track_roadside_visual_11",
+      "actual_triangle_count": 18562,
+      "actual_bounds_m": [
+        [
+          -296.3779296875,
+          -89.30908966064453,
+          -17.98541259765625
+        ],
+        [
+          368.7421875,
+          94.45802307128906,
+          25.860626220703125
+        ]
+      ],
+      "max_bound_error_m": 1.52587890625e-05,
+      "actual_slots": [
+        "MF_Cut_Rock_CC0",
+        "MF_Galvanized",
+        "MF_RedReflector"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_0_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -5.889711380004883,
+          -4.1405158042907715,
+          2.6555936336517334
+        ],
+        [
+          5.1675825119018555,
+          4.225591659545898,
+          8.238570213317871
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Green"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_0_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -5.113509654998779,
+          -3.9659430980682373,
+          -0.002688691020011902
+        ],
+        [
+          4.746368885040283,
+          3.767284870147705,
+          7.682220458984375
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_0_mid_Leaves_001",
+      "actual_triangle_count": 1350,
+      "actual_bounds_m": [
+        [
+          -4.315689563751221,
+          -4.08547830581665,
+          2.4171855449676514
+        ],
+        [
+          5.603341102600098,
+          4.919296741485596,
+          7.6784138679504395
+        ]
+      ],
+      "max_bound_error_m": 4.76837158203125e-07,
+      "actual_slots": [
+        "MF_Broadleaf_Green"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_0_mid_Trunk_001",
+      "actual_triangle_count": 200,
+      "actual_bounds_m": [
+        [
+          -4.0647196769714355,
+          -3.4315004348754883,
+          -0.0015460036229342222
+        ],
+        [
+          4.951009750366211,
+          4.715328693389893,
+          6.826354503631592
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_1_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -3.9566807746887207,
+          -3.991678237915039,
+          2.124434232711792
+        ],
+        [
+          3.832183361053467,
+          3.960191011428833,
+          7.169666290283203
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Green"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_0_1_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -3.3680107593536377,
+          -3.4559168815612793,
+          -0.0022522311192005873
+        ],
+        [
+          3.3629298210144043,
+          3.4908769130706787,
+          6.436704158782959
+        ]
+      ],
+      "max_bound_error_m": 2.384185791015625e-07,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_0_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -4.902218818664551,
+          -4.576064109802246,
+          2.15509033203125
+        ],
+        [
+          4.273737907409668,
+          4.798525333404541,
+          6.856286525726318
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Olive"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_0_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -4.677933692932129,
+          -4.405394077301025,
+          -0.002872306853532791
+        ],
+        [
+          3.8601572513580322,
+          4.297689914703369,
+          6.148782730102539
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_0_mid_Leaves_001",
+      "actual_triangle_count": 1350,
+      "actual_bounds_m": [
+        [
+          -4.722968101501465,
+          -4.35984468460083,
+          2.4625651836395264
+        ],
+        [
+          4.94057559967041,
+          4.359033584594727,
+          7.823041915893555
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Olive"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_0_mid_Trunk_001",
+      "actual_triangle_count": 200,
+      "actual_bounds_m": [
+        [
+          -4.16896915435791,
+          -3.7905611991882324,
+          -0.0026392252184450626
+        ],
+        [
+          4.343061447143555,
+          3.6893227100372314,
+          7.163408279418945
+        ]
+      ],
+      "max_bound_error_m": 2.384185791015625e-07,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_1_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -4.366425514221191,
+          -4.449807167053223,
+          2.2006237506866455
+        ],
+        [
+          4.522879123687744,
+          4.606331825256348,
+          7.1317830085754395
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Olive"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_1_1_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -3.700104236602783,
+          -3.7411398887634277,
+          -0.0034700226970016956
+        ],
+        [
+          4.0352373123168945,
+          4.053067684173584,
+          6.636236190795898
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_0_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -4.507675647735596,
+          -4.552375793457031,
+          2.128161668777466
+        ],
+        [
+          4.328431129455566,
+          4.664747714996338,
+          6.965848445892334
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Autumn"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_0_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -4.083831310272217,
+          -4.019222736358643,
+          -0.0030235734302550554
+        ],
+        [
+          3.8300936222076416,
+          4.113605976104736,
+          6.405127048492432
+        ]
+      ],
+      "max_bound_error_m": 2.384185791015625e-07,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_0_mid_Leaves_001",
+      "actual_triangle_count": 1350,
+      "actual_bounds_m": [
+        [
+          -3.4600815773010254,
+          -3.727958917617798,
+          2.099888563156128
+        ],
+        [
+          3.429922342300415,
+          3.44057035446167,
+          7.159653186798096
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Autumn"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_0_mid_Trunk_001",
+      "actual_triangle_count": 200,
+      "actual_bounds_m": [
+        [
+          -2.634352207183838,
+          -3.1645798683166504,
+          -0.0034087735693901777
+        ],
+        [
+          2.6963398456573486,
+          2.719648599624634,
+          6.358642578125
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_1_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -3.8722198009490967,
+          -4.0293073654174805,
+          2.8057355880737305
+        ],
+        [
+          4.146857738494873,
+          4.747470855712891,
+          8.96599006652832
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Broadleaf_Autumn"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_2_1_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -3.5033257007598877,
+          -3.3866994380950928,
+          -0.002486063865944743
+        ],
+        [
+          3.7492101192474365,
+          4.307330131530762,
+          8.300787925720215
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_0_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -3.752631425857544,
+          -3.194753885269165,
+          2.5028719902038574
+        ],
+        [
+          3.5032527446746826,
+          3.281282901763916,
+          8.135079383850098
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Pine_Needles"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_0_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -3.0471436977386475,
+          -2.5894079208374023,
+          -0.0032113208435475826
+        ],
+        [
+          2.7588586807250977,
+          2.6835787296295166,
+          7.5621747970581055
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_0_mid_Leaves_001",
+      "actual_triangle_count": 1350,
+      "actual_bounds_m": [
+        [
+          -3.365302801132202,
+          -3.206846237182617,
+          3.0898282527923584
+        ],
+        [
+          3.394986391067505,
+          3.2477657794952393,
+          9.310546875
+        ]
+      ],
+      "max_bound_error_m": 2.384185791015625e-07,
+      "actual_slots": [
+        "MF_Pine_Needles"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_0_mid_Trunk_001",
+      "actual_triangle_count": 200,
+      "actual_bounds_m": [
+        [
+          -2.9058969020843506,
+          -2.442046880722046,
+          -0.0023971926420927048
+        ],
+        [
+          2.487220048904419,
+          2.1045894622802734,
+          8.683520317077637
+        ]
+      ],
+      "max_bound_error_m": 2.384185791015625e-07,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_1_Leaves_001",
+      "actual_triangle_count": 4256,
+      "actual_bounds_m": [
+        [
+          -3.4822652339935303,
+          -3.4828646183013916,
+          3.9791202545166016
+        ],
+        [
+          3.313044786453247,
+          4.03295373916626,
+          11.639627456665039
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Pine_Needles"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_Tree_3_1_Trunk_001",
+      "actual_triangle_count": 1638,
+      "actual_bounds_m": [
+        [
+          -2.8647000789642334,
+          -2.8517775535583496,
+          -0.0010901170317083597
+        ],
+        [
+          2.865549325942993,
+          3.4332573413848877,
+          11.282271385192871
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_Bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD0_branches",
+      "actual_triangle_count": 18000,
+      "actual_bounds_m": [
+        [
+          -1.0973396301269531,
+          -2.798661470413208,
+          1.6491438150405884
+        ],
+        [
+          1.4161854982376099,
+          1.2571125030517578,
+          4.416608810424805
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD0_leaves",
+      "actual_triangle_count": 399917,
+      "actual_bounds_m": [
+        [
+          -1.34642493724823,
+          -2.950758934020996,
+          1.4166122674942017
+        ],
+        [
+          1.6944434642791748,
+          1.4273591041564941,
+          4.606146812438965
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD0_trunk",
+      "actual_triangle_count": 8500,
+      "actual_bounds_m": [
+        [
+          -0.7661243081092834,
+          -1.9286812543869019,
+          -0.00029733445262536407
+        ],
+        [
+          0.927859365940094,
+          0.3868805170059204,
+          3.6910135746002197
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD1_branches",
+      "actual_triangle_count": 5500,
+      "actual_bounds_m": [
+        [
+          -1.0973396301269531,
+          -2.798661470413208,
+          1.6491438150405884
+        ],
+        [
+          1.4161070585250854,
+          1.2571125030517578,
+          4.416594982147217
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD1_leaves",
+      "actual_triangle_count": 144967,
+      "actual_bounds_m": [
+        [
+          -1.3785688877105713,
+          -2.959723472595215,
+          1.3864977359771729
+        ],
+        [
+          1.650773286819458,
+          1.376145601272583,
+          4.6480231285095215
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD1_trunk",
+      "actual_triangle_count": 3200,
+      "actual_bounds_m": [
+        [
+          -0.7665544152259827,
+          -1.9211137294769287,
+          -0.00026297805015929043
+        ],
+        [
+          0.926206111907959,
+          0.3891613781452179,
+          3.6865174770355225
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD2_branches",
+      "actual_triangle_count": 1598,
+      "actual_bounds_m": [
+        [
+          -1.0973396301269531,
+          -2.798661470413208,
+          1.6491438150405884
+        ],
+        [
+          1.4161070585250854,
+          1.2571125030517578,
+          4.416594982147217
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD2_leaves",
+      "actual_triangle_count": 51958,
+      "actual_bounds_m": [
+        [
+          -1.381960391998291,
+          -2.9235963821411133,
+          1.410971999168396
+        ],
+        [
+          1.6807184219360352,
+          1.4002553224563599,
+          4.656426429748535
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_A_LOD2_trunk",
+      "actual_triangle_count": 899,
+      "actual_bounds_m": [
+        [
+          -0.7279611229896545,
+          -1.9293299913406372,
+          -0.0021630097180604935
+        ],
+        [
+          0.92594313621521,
+          0.3798079788684845,
+          3.6655869483947754
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD0_branches",
+      "actual_triangle_count": 18000,
+      "actual_bounds_m": [
+        [
+          -0.8182048201560974,
+          -3.2618982791900635,
+          1.7645583152770996
+        ],
+        [
+          1.504334807395935,
+          1.32672917842865,
+          4.7257080078125
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD0_leaves",
+      "actual_triangle_count": 399885,
+      "actual_bounds_m": [
+        [
+          -1.0856804847717285,
+          -3.3963663578033447,
+          1.5446901321411133
+        ],
+        [
+          1.7595679759979248,
+          1.482973575592041,
+          4.930008888244629
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD0_trunk",
+      "actual_triangle_count": 8500,
+      "actual_bounds_m": [
+        [
+          -0.43801772594451904,
+          -2.3061230182647705,
+          -0.0002881009131669998
+        ],
+        [
+          0.9675704836845398,
+          0.33001574873924255,
+          3.949096918106079
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD1_branches",
+      "actual_triangle_count": 5500,
+      "actual_bounds_m": [
+        [
+          -0.8181749582290649,
+          -3.2618982791900635,
+          1.7645583152770996
+        ],
+        [
+          1.504334807395935,
+          1.32672917842865,
+          4.725658416748047
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD1_leaves",
+      "actual_triangle_count": 144995,
+      "actual_bounds_m": [
+        [
+          -1.0253242254257202,
+          -3.4526660442352295,
+          1.5272563695907593
+        ],
+        [
+          1.7065666913986206,
+          1.5051904916763306,
+          4.9672112464904785
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD1_trunk",
+      "actual_triangle_count": 3200,
+      "actual_bounds_m": [
+        [
+          -0.4385823607444763,
+          -2.2980308532714844,
+          -0.0002387018466833979
+        ],
+        [
+          0.9659572243690491,
+          0.32964634895324707,
+          3.9443140029907227
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD2_branches",
+      "actual_triangle_count": 1598,
+      "actual_bounds_m": [
+        [
+          -0.8181749582290649,
+          -3.2618982791900635,
+          1.7645583152770996
+        ],
+        [
+          1.504334807395935,
+          1.32672917842865,
+          4.725658416748047
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD2_leaves",
+      "actual_triangle_count": 51991,
+      "actual_bounds_m": [
+        [
+          -1.0975899696350098,
+          -3.4126029014587402,
+          1.4499341249465942
+        ],
+        [
+          1.8187898397445679,
+          1.516456127166748,
+          5.010727405548096
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Broadleaf_B_LOD2_trunk",
+      "actual_triangle_count": 899,
+      "actual_bounds_m": [
+        [
+          -0.4114072620868683,
+          -2.306041717529297,
+          -0.0025878348387777805
+        ],
+        [
+          0.9653666019439697,
+          0.3353501558303833,
+          3.9324958324432373
+        ]
+      ],
+      "max_bound_error_m": 5.960464477539063e-08,
+      "actual_slots": [
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_A_LOD1_bark",
+      "actual_triangle_count": 540,
+      "actual_bounds_m": [
+        [
+          -0.25928324460983276,
+          -0.23017394542694092,
+          0.0
+        ],
+        [
+          0.29230785369873047,
+          0.3060184121131897,
+          1.1651763916015625
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_A_LOD1_twig",
+      "actual_triangle_count": 31986,
+      "actual_bounds_m": [
+        [
+          -0.3778916895389557,
+          -0.3676513135433197,
+          0.2349049150943756
+        ],
+        [
+          0.4330199062824249,
+          0.3932839334011078,
+          1.312709093093872
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_A_LOD2_bark",
+      "actual_triangle_count": 450,
+      "actual_bounds_m": [
+        [
+          -0.25928324460983276,
+          -0.23017394542694092,
+          0.0
+        ],
+        [
+          0.29230785369873047,
+          0.3060184121131897,
+          1.1651763916015625
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_A_LOD2_twig",
+      "actual_triangle_count": 10994,
+      "actual_bounds_m": [
+        [
+          -0.368282675743103,
+          -0.35281720757484436,
+          0.21988029778003693
+        ],
+        [
+          0.4331558048725128,
+          0.3920343518257141,
+          1.3202309608459473
+        ]
+      ],
+      "max_bound_error_m": 2.9802322387695312e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD0_bark",
+      "actual_triangle_count": 486,
+      "actual_bounds_m": [
+        [
+          -0.0815282016992569,
+          -0.2711377739906311,
+          0.0
+        ],
+        [
+          0.19220806658267975,
+          0.27767813205718994,
+          0.9620072245597839
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD0_twig",
+      "actual_triangle_count": 79999,
+      "actual_bounds_m": [
+        [
+          -0.27501577138900757,
+          -0.4024278521537781,
+          0.18817788362503052
+        ],
+        [
+          0.2691158950328827,
+          0.33564162254333496,
+          1.0507164001464844
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD1_bark",
+      "actual_triangle_count": 486,
+      "actual_bounds_m": [
+        [
+          -0.0815282016992569,
+          -0.2711377739906311,
+          0.0
+        ],
+        [
+          0.19220806658267975,
+          0.27767813205718994,
+          0.9620072245597839
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD1_twig",
+      "actual_triangle_count": 31990,
+      "actual_bounds_m": [
+        [
+          -0.2896950840950012,
+          -0.40998825430870056,
+          0.17882955074310303
+        ],
+        [
+          0.26194626092910767,
+          0.34627804160118103,
+          1.0548115968704224
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD2_bark",
+      "actual_triangle_count": 450,
+      "actual_bounds_m": [
+        [
+          -0.0815282016992569,
+          -0.2711377739906311,
+          0.0
+        ],
+        [
+          0.19220806658267975,
+          0.27767813205718994,
+          0.9620072245597839
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_B_LOD2_twig",
+      "actual_triangle_count": 10999,
+      "actual_bounds_m": [
+        [
+          -0.259398490190506,
+          -0.41136425733566284,
+          0.18493957817554474
+        ],
+        [
+          0.2731630206108093,
+          0.3430519104003906,
+          1.0290625095367432
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD0_bark",
+      "actual_triangle_count": 528,
+      "actual_bounds_m": [
+        [
+          -0.08386732637882233,
+          -0.1472211480140686,
+          0.0
+        ],
+        [
+          0.1616652011871338,
+          0.27767524123191833,
+          0.8713484406471252
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD0_twig",
+      "actual_triangle_count": 79997,
+      "actual_bounds_m": [
+        [
+          -0.2361392080783844,
+          -0.26421138644218445,
+          0.12446315586566925
+        ],
+        [
+          0.2870151102542877,
+          0.3252778649330139,
+          0.9658975005149841
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD1_bark",
+      "actual_triangle_count": 528,
+      "actual_bounds_m": [
+        [
+          -0.08386732637882233,
+          -0.1472211480140686,
+          0.0
+        ],
+        [
+          0.1616652011871338,
+          0.27767524123191833,
+          0.8713484406471252
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD1_twig",
+      "actual_triangle_count": 31817,
+      "actual_bounds_m": [
+        [
+          -0.23955300450325012,
+          -0.2709827423095703,
+          0.12690487504005432
+        ],
+        [
+          0.2908667325973511,
+          0.3296917974948883,
+          0.9679508209228516
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD2_bark",
+      "actual_triangle_count": 450,
+      "actual_bounds_m": [
+        [
+          -0.08386732637882233,
+          -0.1472211480140686,
+          0.0
+        ],
+        [
+          0.1616652011871338,
+          0.27767524123191833,
+          0.8695047497749329
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Proto_MF_V5_Pine_C_LOD2_twig",
+      "actual_triangle_count": 11000,
+      "actual_bounds_m": [
+        [
+          -0.24245022237300873,
+          -0.27829280495643616,
+          0.12238344550132751
+        ],
+        [
+          0.28760749101638794,
+          0.34744542837142944,
+          0.9603780508041382
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_A_LOD1",
+      "actual_triangle_count": 153667,
+      "actual_bounds_m": [
+        [
+          -1.3785688877105713,
+          -2.959723472595215,
+          -0.00026297805015929043
+        ],
+        [
+          1.650773286819458,
+          1.376145601272583,
+          4.6480231285095215
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_A_LOD2",
+      "actual_triangle_count": 54455,
+      "actual_bounds_m": [
+        [
+          -1.381960391998291,
+          -2.9235963821411133,
+          -0.0021630097180604935
+        ],
+        [
+          1.6807184219360352,
+          1.4002553224563599,
+          4.656426429748535
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_A_LOD3",
+      "actual_triangle_count": 4,
+      "actual_bounds_m": [
+        [
+          -2.4516637325286865,
+          -3.3873729705810547,
+          -0.32274842262268066
+        ],
+        [
+          2.799682378768921,
+          1.8639731407165527,
+          4.928597450256348
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_Broadleaf_A_LOD3_View0",
+        "MF_V5_Broadleaf_A_LOD3_View90"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_B_LOD1",
+      "actual_triangle_count": 153695,
+      "actual_bounds_m": [
+        [
+          -1.0253242254257202,
+          -3.4526660442352295,
+          -0.0002387018466833979
+        ],
+        [
+          1.7065666913986206,
+          1.5051904916763306,
+          4.9672112464904785
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_B_LOD2",
+      "actual_triangle_count": 54488,
+      "actual_bounds_m": [
+        [
+          -1.0975899696350098,
+          -3.4126029014587402,
+          -0.0025878348387777805
+        ],
+        [
+          1.8187898397445679,
+          1.516456127166748,
+          5.010727405548096
+        ]
+      ],
+      "max_bound_error_m": 1.1920928955078125e-07,
+      "actual_slots": [
+        "MF_V5_tree_small_02_branches",
+        "MF_V5_tree_small_02_leaves",
+        "MF_V5_tree_small_02_trunk"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Broadleaf_B_LOD3",
+      "actual_triangle_count": 4,
+      "actual_bounds_m": [
+        [
+          -2.473325490951538,
+          -3.766965866088867,
+          -0.34540891647338867
+        ],
+        [
+          3.1472132205963135,
+          1.853572964668274,
+          5.275129795074463
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_Broadleaf_B_LOD3_View0",
+        "MF_V5_Broadleaf_B_LOD3_View90"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_A_LOD1",
+      "actual_triangle_count": 32526,
+      "actual_bounds_m": [
+        [
+          -0.3778916895389557,
+          -0.3676513135433197,
+          0.0
+        ],
+        [
+          0.4330199062824249,
+          0.3932839334011078,
+          1.312709093093872
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_A_LOD2",
+      "actual_triangle_count": 11444,
+      "actual_bounds_m": [
+        [
+          -0.368282675743103,
+          -0.35281720757484436,
+          0.0
+        ],
+        [
+          0.4331558048725128,
+          0.3920343518257141,
+          1.3202309608459473
+        ]
+      ],
+      "max_bound_error_m": 2.9802322387695312e-08,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_A_LOD3",
+      "actual_triangle_count": 4,
+      "actual_bounds_m": [
+        [
+          -0.7145180702209473,
+          -0.7344083189964294,
+          -0.09129554033279419
+        ],
+        [
+          0.7722951173782349,
+          0.7524048686027527,
+          1.3955175876617432
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_Pine_A_LOD3_View0",
+        "MF_V5_Pine_A_LOD3_View90"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_B_LOD1",
+      "actual_triangle_count": 32476,
+      "actual_bounds_m": [
+        [
+          -0.2896950840950012,
+          -0.40998825430870056,
+          0.0
+        ],
+        [
+          0.26194626092910767,
+          0.34627804160118103,
+          1.0548115968704224
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_B_LOD2",
+      "actual_triangle_count": 11449,
+      "actual_bounds_m": [
+        [
+          -0.259398490190506,
+          -0.41136425733566284,
+          0.0
+        ],
+        [
+          0.2731630206108093,
+          0.3430519104003906,
+          1.0290625095367432
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_B_LOD3",
+      "actual_triangle_count": 4,
+      "actual_bounds_m": [
+        [
+          -0.6018583178520203,
+          -0.6323014497756958,
+          -0.07355016469955444
+        ],
+        [
+          0.595958411693573,
+          0.5655152797698975,
+          1.1242666244506836
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_Pine_B_LOD3_View0",
+        "MF_V5_Pine_B_LOD3_View90"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_C_LOD1",
+      "actual_triangle_count": 32345,
+      "actual_bounds_m": [
+        [
+          -0.23955300450325012,
+          -0.2709827423095703,
+          0.0
+        ],
+        [
+          0.2908667325973511,
+          0.3296917974948883,
+          0.9679508209228516
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_C_LOD2",
+      "actual_triangle_count": 11450,
+      "actual_bounds_m": [
+        [
+          -0.24245022237300873,
+          -0.27829280495643616,
+          0.0
+        ],
+        [
+          0.28760749101638794,
+          0.34744542837142944,
+          0.9603780508041382
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_pine_sapling_small_bark",
+        "MF_V5_pine_sapling_small_twig"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_MF_V5_Pine_C_LOD3",
+      "actual_triangle_count": 4,
+      "actual_bounds_m": [
+        [
+          -0.5251235961914062,
+          -0.520028293132782,
+          -0.06761279702186584
+        ],
+        [
+          0.5759994983673096,
+          0.5810948014259338,
+          1.0335103273391724
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "MF_V5_Pine_C_LOD3_View0",
+        "MF_V5_Pine_C_LOD3_View90"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_grass_bermuda_01_0_LOD0",
+      "actual_triangle_count": 268,
+      "actual_bounds_m": [
+        [
+          -0.04104238748550415,
+          -0.06937579065561295,
+          0.0
+        ],
+        [
+          0.028604688122868538,
+          0.01375800371170044,
+          0.15218901634216309
+        ]
+      ],
+      "max_bound_error_m": 1.862645149230957e-09,
+      "actual_slots": [
+        "RUSH_V7_grass_bermuda_01_whole"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_grass_bermuda_01_1_LOD0",
+      "actual_triangle_count": 147,
+      "actual_bounds_m": [
+        [
+          -0.04876795411109924,
+          -0.03400923311710358,
+          0.0
+        ],
+        [
+          0.019067078828811646,
+          0.011571962386369705,
+          0.1508864462375641
+        ]
+      ],
+      "max_bound_error_m": 3.725290298461914e-09,
+      "actual_slots": [
+        "RUSH_V7_grass_bermuda_01_whole"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_jacaranda_tree_LOD1",
+      "actual_triangle_count": 161260,
+      "actual_bounds_m": [
+        [
+          -12.86734390258789,
+          -9.891716957092285,
+          0.003843937534838915
+        ],
+        [
+          11.940635681152344,
+          9.886143684387207,
+          19.414247512817383
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "RUSH_V7_jacaranda_tree_branches",
+        "RUSH_V7_jacaranda_tree_trunk",
+        "RUSH_V7_jacaranda_tree_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_jacaranda_tree_LOD2",
+      "actual_triangle_count": 121703,
+      "actual_bounds_m": [
+        [
+          -13.153997421264648,
+          -9.41474723815918,
+          0.003843937534838915
+        ],
+        [
+          11.792129516601562,
+          9.426451683044434,
+          19.427745819091797
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "RUSH_V7_jacaranda_tree_branches",
+        "RUSH_V7_jacaranda_tree_trunk",
+        "RUSH_V7_jacaranda_tree_leaves"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_periwinkle_plant_0_LOD0",
+      "actual_triangle_count": 11252,
+      "actual_bounds_m": [
+        [
+          -0.1356050819158554,
+          -0.13048547506332397,
+          7.923650264274329e-05
+        ],
+        [
+          0.1251479983329773,
+          0.19025999307632446,
+          0.3972615897655487
+        ]
+      ],
+      "max_bound_error_m": 1.4901161193847656e-08,
+      "actual_slots": [
+        "RUSH_V7_periwinkle_plant_whole"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_shrub_03_0_LOD0",
+      "actual_triangle_count": 2385,
+      "actual_bounds_m": [
+        [
+          -0.07359695434570312,
+          -0.07854190468788147,
+          0.0
+        ],
+        [
+          0.12702688574790955,
+          0.07266111671924591,
+          0.4027838110923767
+        ]
+      ],
+      "max_bound_error_m": 0.0,
+      "actual_slots": [
+        "RUSH_V7_shrub_03_whole"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    },
+    {
+      "asset_id": "MF_Collection_RUSH_V7_shrub_03_1_LOD0",
+      "actual_triangle_count": 2134,
+      "actual_bounds_m": [
+        [
+          -0.09264698624610901,
+          -0.061164114624261856,
+          0.0
+        ],
+        [
+          0.09165611863136292,
+          0.0613960437476635,
+          0.35250383615493774
+        ]
+      ],
+      "max_bound_error_m": 3.725290298461914e-09,
+      "actual_slots": [
+        "RUSH_V7_shrub_03_whole"
+      ],
+      "uv_layers": [
+        "UV0"
+      ],
+      "color_attributes": [
+        "Exposure"
+      ]
+    }
+  ],
+  "status": "Blender independent FBX reimport; Unreal Engine import/runtime/gameplay not executed",
+  "material_compatibility": {
+    "file": "material_compatibility_receipt.json",
+    "sha256": "3f17564dd4f9bad6e5a0457bd73ebec0dcd960b7c186732de091dccca6de7f55",
+    "verified_runtime_texture_files": 71,
+    "verified_supplemental_source_texture_files": 3,
+    "derived_exact_alpha_maps": 10
+  }
+}

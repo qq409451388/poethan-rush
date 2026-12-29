@@ -49,3 +49,8 @@ History/Web/Rebuilt/
 
 # Local per-version builds, checks and screenshots
 /outputs/
+
+# External source bundles and generated local editor staging, never partial import.
+/TrackBundleSources/
+/Content/TrackBundles/
+/Content/TrackBundleRegistry/

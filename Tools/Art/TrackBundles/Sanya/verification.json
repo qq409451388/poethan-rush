@@ -1,0 +1,2202 @@
+{
+  "FBX_reimport": [
+    {
+      "asset_id": "SY_P_SY_Palm_00_Bark_001",
+      "sha256": "3e7e8fb5943116cea0e28b0b18b521c2c6d52a3a4ba93f14abadf33239a75cf7",
+      "triangles": 2048,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Crown_001",
+      "sha256": "9d6d5a2d75a5474ca9927d6ea89b577a1087d99121df19cffbc3318d658bb4c7",
+      "triangles": 4308,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Frond_0_001",
+      "sha256": "3102482ffcb67022fb5de79c117dd58a3ce751d1fdcf1a5d39be93ed5530c782",
+      "triangles": 4832,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Frond_1_001",
+      "sha256": "f4ac43b2f5196ee613fd0930121184b1544ed4bfaaf2d3529ea94c8f091de4c8",
+      "triangles": 1664,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Frond_2_001",
+      "sha256": "195bd9a774632fb69348183ecc66fadf30948592d02e40aef0e06e9e29b2b5b2",
+      "triangles": 408,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Frond_3_001",
+      "sha256": "f4c808cb71326ff697709c493cf566e3687cdf80d00c35f2df6fa51c084ab6ef",
+      "triangles": 320,
+      "bounds_error_m": 3.5762786865234375e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_00_Fruit_001",
+      "sha256": "85997105061119bf23a7a1e5904212f496180ff4be8b7cb61607f10fe013b2e4",
+      "triangles": 108,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Bark_001",
+      "sha256": "44ee3709061f5e4c8220fb635f57504d33de8a026787e2395cfcdb1d335f822a",
+      "triangles": 2048,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Crown_001",
+      "sha256": "69182e9182c5726b3810595e1cbefeef4d189cc8a509486bb9ca62d336cc4099",
+      "triangles": 5124,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Frond_0_001",
+      "sha256": "7d4143c0f028411bce2974ca37bcd2b5cf6f5ecfa2c26472bf236ac79219c688",
+      "triangles": 5812,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Frond_1_001",
+      "sha256": "e9e9d1d504b546081bf0765fe16b582b47966e5d4a7f79ab7291c73b0e2dae09",
+      "triangles": 1960,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Frond_2_001",
+      "sha256": "d211babee4c2f6a7bcaacedc1f745f777ef6c336deddbca98a1cfea889404332",
+      "triangles": 508,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Frond_3_001",
+      "sha256": "fbce666a5ed5821391740fcfa94d926f9177406ee5142fc149c288856fe98f88",
+      "triangles": 320,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_01_Fruit_001",
+      "sha256": "dd3219951dae121c87ac90431239b91ae2326498ea4c77c4779da75d7d5719c6",
+      "triangles": 108,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Bark_001",
+      "sha256": "e3b1cb6375ce3d1581235b22ad75ac760153429e63716afccc8422dace8b0274",
+      "triangles": 2048,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Crown_001",
+      "sha256": "2906f2c8dab8982a9301a96f63641002f443913b681b77e4ce03d0fba2e12465",
+      "triangles": 4104,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Frond_0_001",
+      "sha256": "db8092f34c8eaeaf8d7d2e293ad472a822677aad47bbfb64ecd442c0b0b40546",
+      "triangles": 4688,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Frond_1_001",
+      "sha256": "cec7524fa92c2582681853526e9be6b3fe397a273fb5e69ef70274acbc49a545",
+      "triangles": 1480,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Frond_2_001",
+      "sha256": "730bdb5ce7cf3ec6a0550a57383915599682f6e4f4d81104864568932b3ea39b",
+      "triangles": 392,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Frond_3_001",
+      "sha256": "5d29af0a216c44905d27f3adbd06ad1ed16ebbe752b69fd0c0fcfffe6c3b10d2",
+      "triangles": 320,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_02_Fruit_001",
+      "sha256": "82dbf01f35e8497fd595886d4b7a4db7ad86594bc411433697f8a1d6219420b6",
+      "triangles": 108,
+      "bounds_error_m": 1.4901161193847656e-07,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Bark_001",
+      "sha256": "5f865d66a0f9cd354719a15dd509bb99cef23d4df71562c5d71468a0e3abbc14",
+      "triangles": 2048,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Crown_001",
+      "sha256": "992f01bf12fcfc09dda05199c1e75e15738710fbe4538ce4719d95e121bc54f2",
+      "triangles": 4512,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Frond_0_001",
+      "sha256": "56023a71bc6f1ba758b53ec879f137976dcf0f7e843961c2f080dabb1b2c4c78",
+      "triangles": 5140,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Frond_1_001",
+      "sha256": "4eb4351e0af6771637ecf4c4cfa4cb64776fbb14c685bc52664d77a626064b52",
+      "triangles": 1664,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Frond_2_001",
+      "sha256": "73bc39b3fce3a518d2afd5c45bbcb635acd83a199e059eae976d0192a8ba5219",
+      "triangles": 444,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Frond_3_001",
+      "sha256": "4dea78844977f7385456645af63a8aed09cdb2f62df640b646fd58750497ffbd",
+      "triangles": 320,
+      "bounds_error_m": 5.960464477539062e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_03_Fruit_001",
+      "sha256": "32055ce0a318fc69cd58f7fe98b657c1c892be0bd3fa91d8b92c8d6885ac1d42",
+      "triangles": 54,
+      "bounds_error_m": 1.1920928955078125e-07,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Bark_001",
+      "sha256": "a19e81028ac12f28de3193f3d2968fcc40636a4edcee4b9d935af53e6574073e",
+      "triangles": 2048,
+      "bounds_error_m": 5.960464477539063e-08,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Crown_001",
+      "sha256": "23a5b5fa389502bb7764ff5fe7127b58b8c5bc36e0af3b5768daa56c2fd8c9e1",
+      "triangles": 4512,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Frond_0_001",
+      "sha256": "6f8b204685fbf92d9f4dcf7d94002800ccae3cf407ad86e7ae3bedb487b2cae4",
+      "triangles": 5084,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Frond_1_001",
+      "sha256": "7c3d1abf14df42456a0a8f2c66fb926d8c9ec77d700dd29aa203aa752fa59b17",
+      "triangles": 1664,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Frond_2_001",
+      "sha256": "3f41bc284ba03e99e87b9d9544c0bf2784138519e816e6840e5f6d57c26b4f74",
+      "triangles": 500,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Frond_3_001",
+      "sha256": "5d400f8a92291420f1fcbc8d386ff89f9b1a2935e94059e737345a5b40368a8f",
+      "triangles": 320,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_04_Fruit_001",
+      "sha256": "be003c94b379df5fde1eb1c2f4af462e0d88e0a53423d87ce304dd5c631a13d7",
+      "triangles": 54,
+      "bounds_error_m": 5.960464477539063e-08,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Bark_001",
+      "sha256": "e1ec6428ab99ffe6f3fabf7cda24cfb7494e6e665c1f08408efdb0234b56020c",
+      "triangles": 2048,
+      "bounds_error_m": 2.9802322387695312e-08,
+      "slots": [
+        "SY_PalmBark_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Crown_001",
+      "sha256": "3921ca2df74596f51089220b62ef9c24855ca1c68c6b20e49cf004a64a1d40bc",
+      "triangles": 4920,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_CrownStem"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Frond_0_001",
+      "sha256": "e5c87b2e526a229dcdc7f37a8864d962bf6f957b720694704db05ad7b780a0d1",
+      "triangles": 5692,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Frond_1_001",
+      "sha256": "e8adedceb9929491630b8f18137b700014aa3d21638333e1cd321164673076c2",
+      "triangles": 1776,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Sunlit"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Frond_2_001",
+      "sha256": "076fd61ffeb3b948ea2f38063c1c5f6ee7c75702c764ea4b4b17bee6bda1ef5c",
+      "triangles": 468,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Olive"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Frond_3_001",
+      "sha256": "6edb1a3ee20eece5abb104d8ec5556e4199cc4f982c004fe6b0b8b79d07766d5",
+      "triangles": 320,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_Frond_Dry"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_P_SY_Palm_05_Fruit_001",
+      "sha256": "ed50a5fb0c2d266c5c8cb4c2f0730986b8a91e5f7c38d6b2afdf257c23910ed3",
+      "triangles": 72,
+      "bounds_error_m": 5.960464477539063e-08,
+      "slots": [
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_calathea_orbifolia_01_0_LOD0",
+      "sha256": "7b0d5e2277a11e28ea3412d6ff1dd57196cdfabc4f9c93c2ed90d147e864805a",
+      "triangles": 5904,
+      "bounds_error_m": 2.9802322387695312e-08,
+      "slots": [
+        "RUSH_V7_calathea_orbifolia_01_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_calathea_orbifolia_01_1_LOD0",
+      "sha256": "0ef3e8c091cb5d1c908f4302b61930e17e30b957ae5d111216cd0987e0f4254c",
+      "triangles": 3542,
+      "bounds_error_m": 1.4901161193847656e-08,
+      "slots": [
+        "RUSH_V7_calathea_orbifolia_01_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_grass_bermuda_01_0_LOD0",
+      "sha256": "005780452c257fb397d2ce8fcbde67662dec8f2da5c819033f94e07893ae947f",
+      "triangles": 268,
+      "bounds_error_m": 5.587935447692871e-09,
+      "slots": [
+        "RUSH_V7_grass_bermuda_01_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_grass_bermuda_01_1_LOD0",
+      "sha256": "a299db3365774bd776d9a68453260f188bd6d13aa08a0e9c41bfb006432bc54a",
+      "triangles": 147,
+      "bounds_error_m": 3.725290298461914e-09,
+      "slots": [
+        "RUSH_V7_grass_bermuda_01_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_island_tree_01_LOD1",
+      "sha256": "479b9fea1913bb01078d57c2edf9b4df0962f7d490e6c2f8ba635f3408f93e85",
+      "triangles": 68990,
+      "bounds_error_m": 2.384185791015625e-07,
+      "slots": [
+        "RUSH_V7_island_tree_01_trunk",
+        "RUSH_V7_island_tree_01_leaves",
+        "RUSH_V7_island_tree_01_branches"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_island_tree_01_LOD2",
+      "sha256": "828d789f052b2b98b846fef45038a4c1dea6529ad16d1d745c4a4f96cf70eb50",
+      "triangles": 27983,
+      "bounds_error_m": 2.384185791015625e-07,
+      "slots": [
+        "RUSH_V7_island_tree_01_trunk",
+        "RUSH_V7_island_tree_01_leaves",
+        "RUSH_V7_island_tree_01_branches"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_island_tree_02_LOD1",
+      "sha256": "418225d4d6305721e70f3ca0043535ac1d9330ffe2fe05541af9c07dd15ca385",
+      "triangles": 68991,
+      "bounds_error_m": 2.384185791015625e-07,
+      "slots": [
+        "RUSH_V7_island_tree_02_trunk",
+        "RUSH_V7_island_tree_02_leaves",
+        "RUSH_V7_island_tree_02_branches"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_island_tree_02_LOD2",
+      "sha256": "8dcd54846de3b871d08d8de3054f08780de03df6faa559fec594b90b41f82ddf",
+      "triangles": 26918,
+      "bounds_error_m": 2.384185791015625e-07,
+      "slots": [
+        "RUSH_V7_island_tree_02_trunk",
+        "RUSH_V7_island_tree_02_leaves",
+        "RUSH_V7_island_tree_02_branches"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_pachira_aquatica_01_0_LOD0",
+      "sha256": "85cda9876e99ba71a3f8a6d48e19caf96b265e805790d7812ef2122a4dd0de7f",
+      "triangles": 23167,
+      "bounds_error_m": 2.9802322387695312e-08,
+      "slots": [
+        "RUSH_V7_pachira_aquatica_01_bark",
+        "RUSH_V7_pachira_aquatica_01_leaves"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_pachira_aquatica_01_1_LOD0",
+      "sha256": "a5cf394773d0428fd9c8c8aa30102c1368a97d18438a847c9315094cf275f8d7",
+      "triangles": 28105,
+      "bounds_error_m": 5.960464477539063e-08,
+      "slots": [
+        "RUSH_V7_pachira_aquatica_01_bark",
+        "RUSH_V7_pachira_aquatica_01_leaves"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_periwinkle_plant_0_LOD0",
+      "sha256": "4b3f2066b2e0884ec20b5b1d3e453376406d109f60398542f76c36d0da6c873f",
+      "triangles": 11252,
+      "bounds_error_m": 1.4901161193847656e-08,
+      "slots": [
+        "RUSH_V7_periwinkle_plant_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_periwinkle_plant_1_LOD0",
+      "sha256": "b9e21f54b1c30050c074db0e801c18d448e00dab2468618b26e56789ae9bd91b",
+      "triangles": 9096,
+      "bounds_error_m": 7.450580596923828e-09,
+      "slots": [
+        "RUSH_V7_periwinkle_plant_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_shrub_03_0_LOD0",
+      "sha256": "afc383a1282802554b98dd03896cc0d9bd6651da22bc78726f725fd88377ae37",
+      "triangles": 2385,
+      "bounds_error_m": 7.450580596923828e-09,
+      "slots": [
+        "RUSH_V7_shrub_03_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V7_shrub_03_1_LOD0",
+      "sha256": "7bd091725a50c2b64a33d7ccd7c658dd8e6324fddb956c5dea483c1c26b9152e",
+      "triangles": 2134,
+      "bounds_error_m": 7.450580596923828e-09,
+      "slots": [
+        "RUSH_V7_shrub_03_whole"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_RUSH_V8_CafeSet",
+      "sha256": "018ac4ec2b597241038ea8d9d9867da94dc100d27797695cd6f1e50b51598e4d",
+      "triangles": 9828,
+      "bounds_error_m": 8.940696716308594e-08,
+      "slots": [
+        "outdoor_table_chair_set_01_chair",
+        "outdoor_table_chair_set_01_table"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_0",
+      "sha256": "21e6e372a26dae80c49da2ffe6c4cf17c801d1139c5d2f670628159701fa4823",
+      "triangles": 13688,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_1",
+      "sha256": "ecfcc47f43cf9b10197f859a776cc0afc41be672f6ba9737afea10797f1bf078",
+      "triangles": 15880,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_2",
+      "sha256": "d6cdfe4ea6270d312396177dc1225ae2a829e6bc7fbe74e87b0ea9ac7c7187f7",
+      "triangles": 13140,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_3",
+      "sha256": "b5671aa4022d1ab3a85e2e985d321736c7d3d46691e1c9cf0499d0dc294600e6",
+      "triangles": 14182,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_4",
+      "sha256": "82ba93799fa336a9abc51cb82a34220241a26be5cfbd2c99e47d77ecb98afbf6",
+      "triangles": 14182,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_C_SY_V5_PalmPrototype_5",
+      "sha256": "c550c70f986b0220bdcce501583e9f93594d432b4d4c005b94ef7b1ed398a249",
+      "triangles": 15296,
+      "bounds_error_m": 4.76837158203125e-07,
+      "slots": [
+        "SY_PalmBark_CC0",
+        "SY_CrownStem",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_Frond_Olive",
+        "SY_Frond_Dry",
+        "SY_Coconut"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_SurfaceNearSea_00",
+      "sha256": "d7d9ff01c2168d407f478a451354d4c6bbaec9cc68b744a8ea0ce3c798ca6322",
+      "triangles": 24920,
+      "bounds_error_m": 9.1552734375e-05,
+      "slots": [
+        "SY_Sea"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_V5_Coast_0_2500_SurfFoam_00",
+      "sha256": "1bf75dc5eed844207a835153c58d4e258c3f6d3fdea06d6b2af3ab1b02c0a829",
+      "triangles": 5200,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_Foam"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_V5_Coast_0_2500_SurfaceNearSea_00",
+      "sha256": "6b0fb5ae90836b8ae0b39d0103c259dd274fc0c592b23312bb5409dc6374d50c",
+      "triangles": 32500,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_Sea"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_V5_Coast_4280_12000_SurfFoam_00",
+      "sha256": "bb0f1cb1d7598e922f27e35e1c17dd4bec2dcad3232559c76d6a0c369e9d5212",
+      "triangles": 16016,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_Foam"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_V5_Coast_4280_12000_SurfaceNearSea_00",
+      "sha256": "9e42b0a8678cf1cbab94c60170061b83545ca239e1c65f5894fde85b0daaea71",
+      "triangles": 100360,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_Sea"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_V7_DistantSeaUnderlay_00",
+      "sha256": "3f20ca32a64a092672d158e9061a6cb4f0e1b8eda673ca9ec5ba8a9766d0b929",
+      "triangles": 210520,
+      "bounds_error_m": 0.0009765625,
+      "slots": [
+        "SY_Sea"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_ocean_surface_long_SY_WhiteSurfCrests_00",
+      "sha256": "b76dd13a1b3ee6690b08e75517b3cd64740de6a6463467a4ec279d8f17a0cfe2",
+      "triangles": 3698,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_Foam"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_long_SY_Road18m_00",
+      "sha256": "431348ac8838b67af414594465bdcfbe8598f99ee93c10ac8b907925b18676f3",
+      "triangles": 3560,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_Asphalt_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_long_SY_V5_Road_0_2500_Road18m_00",
+      "sha256": "5b1eb48adb725cbd2ac769d473e9ed3d6ec3b041e0a5cbd7601ac3877fbeef65",
+      "triangles": 5000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_Asphalt_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_long_SY_V5_Road_4280_12000_Road18m_00",
+      "sha256": "3b3359065ac958eb34c779be1862d7a75a3f4ef773d7cf493628d0ce8acaca93",
+      "triangles": 15440,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_Asphalt_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_CenterLines_00",
+      "sha256": "1038338d4d1a16a6da7e1226c567e6ff2163d30b9ab34c8400c4f5cd83f50d95",
+      "triangles": 7120,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_YellowPaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_EdgeMarkings_00",
+      "sha256": "9db2db7541b694fab2e6e68522fa3f1710fb3c5ff9be53ef4c00f2718a1dccfe",
+      "triangles": 7120,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_LaneDashes_00",
+      "sha256": "42568727d086dd2e3fa04030b049bf37a885be1fd76ba684257ed18102b8260a",
+      "triangles": 2540,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_0_2500_CenterLines_00",
+      "sha256": "78da5b8d0c4ea54ae5162ad3811258f6426f042c0dabd633db2788f2a906204d",
+      "triangles": 10000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_YellowPaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_0_2500_EdgeMarkings_00",
+      "sha256": "345d3d6f5a3ae92eb5ed8a6e142eff62e24a7bff82b3897b7c4953f12a4cbf85",
+      "triangles": 10000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_0_2500_LaneDashes_00",
+      "sha256": "9170cfad8667a78a0c393bd5d213dabb35b8594f1f25e3c07119fc72b4b09da5",
+      "triangles": 3580,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_4280_12000_CenterLines_00",
+      "sha256": "dca6ff87ee5791c1bc24403b617e6717f9c439970d4f6859051ab244474797d9",
+      "triangles": 30880,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_YellowPaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_4280_12000_EdgeMarkings_00",
+      "sha256": "1efc2594135d239c42e70369f37adccf61c9ee81390099022186094bb634fa9f",
+      "triangles": 30880,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_road_marking_long_SY_V5_Road_4280_12000_LaneDashes_00",
+      "sha256": "3ef9160a744690d4b52b52f73164dbbdd5e69db4078247ae052a6e6439cc0b28",
+      "triangles": 11020,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_WhitePaint"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_CurbTop_00",
+      "sha256": "e4502b2a69f94276e2b7afa59c8ac86166268f6a1ec159c6464f6dcababdaca3",
+      "triangles": 7120,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_CurbVertical_00",
+      "sha256": "b1cd316ed8c52b67eb75c87bd13ca110d8cce93e48b05d7387132f7d160bf9d5",
+      "triangles": 7120,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_LandSidewalk_00",
+      "sha256": "3ae5d096a1c113f8c106d6d71ca293743616a11bccf3eb05c9bfc139b5a3797d",
+      "triangles": 3560,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_Promenade_00",
+      "sha256": "36a4f175579f0ff12b5a9c4326d3fc6a73b6e3b134271beec529832b897d014c",
+      "triangles": 3560,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_0_2500_CurbTop_00",
+      "sha256": "030a279c5c2e3edd84011f832491eab29e542805827efcd4c97dcc76e37a4774",
+      "triangles": 10000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_0_2500_CurbVertical_00",
+      "sha256": "6c37ab6e140e059ccb283be45689d67d26479b8b8aa8c23d1591afb01f6bf638",
+      "triangles": 10000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_0_2500_LandSidewalk_00",
+      "sha256": "c0d43d07e13c2ca8d29426206fe952245252a9ed840812566c53119bccfea762",
+      "triangles": 5000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_0_2500_Promenade_00",
+      "sha256": "8ba04e536d9a5709e3b2452c7af4f4eb22613aca1082053dbc7e4f5d6acedb33",
+      "triangles": 5000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_4280_12000_CurbTop_00",
+      "sha256": "8b05353d964c475e2b74fba370be12789b3e4b0e26ddbed82faf9bad1a05c7c1",
+      "triangles": 30880,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_4280_12000_CurbVertical_00",
+      "sha256": "3e8bfa32ca8c1a7f160ddad83d6b8d44c14ca98999c18cbaf294cf7bce57ff97",
+      "triangles": 30880,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_GraniteCurb"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_4280_12000_LandSidewalk_00",
+      "sha256": "6b5f7fe7a533683c9d4ddd4e8e7f13e238f1a92b399e323aba6af67315db1bdd",
+      "triangles": 15440,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_roadside_ground_long_SY_V5_Road_4280_12000_Promenade_00",
+      "sha256": "20c84fc824270bbe3cff1950c78b9058dbd55c33a8e961866c5590911de9f7fe",
+      "triangles": 15440,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_PromenadePavers"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_BeachUmbrellas_00",
+      "sha256": "9a3a5cd97b1cf0d086c29050d80869762c773467823c525720c3bfb8a9cdfa07",
+      "triangles": 168,
+      "bounds_error_m": 5.340576171875e-05,
+      "slots": [
+        "SY_RedFabric"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_BeachUmbrellasAlt_00",
+      "sha256": "1196ef518aae2d65cb1eba5d7a2a2da6a1f076e5e4fa7409ec645f084d8b9975",
+      "triangles": 168,
+      "bounds_error_m": 5.340576171875e-05,
+      "slots": [
+        "SY_BlueFabric"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_Benches_00",
+      "sha256": "f8ec63e9b7f2933c6fb0f80a18ed488148238999a34f7a21f19afdb9f15084b9",
+      "triangles": 624,
+      "bounds_error_m": 6.866455078125e-05,
+      "slots": [
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_FlowerBeds_00",
+      "sha256": "139a7a74ebd37c7a71fb2f6d073bf3cbbbda9379f22e305005a69026f4b5dd53",
+      "triangles": 1885,
+      "bounds_error_m": 6.866455078125e-05,
+      "slots": [
+        "SY_Bougainvillea"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_HedgeLeaves_00",
+      "sha256": "36220d3b14f3677420498ea833ce44fb016cf8e78fa12e1fc52fbedf148f9c69",
+      "triangles": 14750,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_Frond_Green"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_LampHeads_00",
+      "sha256": "eb9e7627c0884107dcf0ced218706ef23ae527de1c53407e50f827533465ac76",
+      "triangles": 936,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_DarkMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_Loungers_00",
+      "sha256": "acbb766e8ea90583a7ab0e7574484c57eac49db9c23e27c4cbe31423801f94ff",
+      "triangles": 2016,
+      "bounds_error_m": 5.340576171875e-05,
+      "slots": [
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_Planters_00",
+      "sha256": "0f69e889aad0c4856094bd67239a008c85a0d40dc4f7302fb5a7a3af316a3a13",
+      "triangles": 156,
+      "bounds_error_m": 6.866455078125e-05,
+      "slots": [
+        "SY_PaleConcrete"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_PromenadeLamps_00",
+      "sha256": "d6db47b93e24e14cf59e42a24c46834c5ae6e6351d06dc3ea6ebdaca3a9e2611",
+      "triangles": 3276,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_PromenadePosts_00",
+      "sha256": "eb94660b55df70b9becef57a41011a20cabec2c7461dc1eaf3eff9948bccf305",
+      "triangles": 4788,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_DarkMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_PromenadeRail_00",
+      "sha256": "7c07092f1a9b89b1c33844291adcea00306f14b8bc15249b76719126407a053c",
+      "triangles": 12768,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_UmbrellaPoles_00",
+      "sha256": "10c5e6711855443cdaf7409de2226a3dfb77b05b7394cce4048206bb2a5ddf2e",
+      "triangles": 560,
+      "bounds_error_m": 5.340576171875e-05,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalFurniture_SY_BrushedMetal_00",
+      "sha256": "d84fd7d70438d912cc46589ef4c2d0719c7e1372d3ec5afdfd99979b093d1736",
+      "triangles": 3552,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalFurniture_SY_CabinWhite_00",
+      "sha256": "24741d68e1b119c5258d3fc25e775838e1a37a6e4c1f6268dd39c0444ed1136a",
+      "triangles": 5328,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_CabinWhite"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalFurniture_SY_DarkMetal_00",
+      "sha256": "01a676452fba216861f80f17566d617065764e27412a8d3bb6cba0f8e6eb9594",
+      "triangles": 30192,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_DarkMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalFurniture_SY_WeatheredWood_00",
+      "sha256": "8b1111f27ef77d88edfbb6177f4f5a7e914f1dd4420d338a2f94985fe5f6ff82",
+      "triangles": 1776,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalShelters_SY_BrushedMetal_00",
+      "sha256": "c004a1be7abf4ef82445a8e3e7c4b0b0cc0c20a0756d9bb202390b325f221f6f",
+      "triangles": 648,
+      "bounds_error_m": 0.000457763671875,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalShelters_SY_V4_ChampagneAluminium_00",
+      "sha256": "f3ad2379187ea3f10e90bdb6a4ce54525de96b4181bdfea1f34ea3ece5b058ee",
+      "triangles": 1944,
+      "bounds_error_m": 0.000457763671875,
+      "slots": [
+        "SY_V4_ChampagneAluminium"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalShelters_SY_V4_Shell_00",
+      "sha256": "1af0debecdb3a0a433ce41c143f95f3966f1e8fc2b2b9b5f20746c5c559ad021",
+      "triangles": 3960,
+      "bounds_error_m": 0.000457763671875,
+      "slots": [
+        "SY_V4_Shell"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_CoastalShelters_SY_WeatheredWood_00",
+      "sha256": "b0a150d0fd765a23e03851734eeb9fd4f5801f6ee483c824f0ec7e6a2a1dbda2",
+      "triangles": 2376,
+      "bounds_error_m": 0.000457763671875,
+      "slots": [
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V5_LocalPlanterEdges_SY_V4_StoneEdge_00",
+      "sha256": "2b66530466ecbde5c56291d8944d171693e9f0815bdfa5a9fec5212508813417",
+      "triangles": 456,
+      "bounds_error_m": 6.866455078125e-05,
+      "slots": [
+        "SY_V4_StoneEdge"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V7_LampAndRailFootings_SY_BrushedMetal_00",
+      "sha256": "0f5f49e9722b0552eb03b738a2528cd2626125daeee51548186807446e68bd7f",
+      "triangles": 22968,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_BrushedMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V7_LampAndRailFootings_SY_DarkMetal_00",
+      "sha256": "7013f8bd11fbd3eabf8aa80fa56702f169056f919c24e7e8b66c437ce4c8bb62",
+      "triangles": 41760,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_DarkMetal"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_long_SY_V7_LampAndRailFootings_SY_PaleConcrete_00",
+      "sha256": "5ec013878b3546a2f2271a5dd89be13522cf8a7aed8cade128d9454d49db63f2",
+      "triangles": 22968,
+      "bounds_error_m": 0.00048828125,
+      "slots": [
+        "SY_PaleConcrete"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_002_000_00",
+      "sha256": "7897d2c08f4302edaf6e4812892f7c34063ed9f1af8fc1548c7af272cf45b7a8",
+      "triangles": 16188,
+      "bounds_error_m": 1.9073486328125e-06,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_HotelLimestone",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_003_000_00",
+      "sha256": "a541f1984c570393e91e4e90feee661e49d7ace6236ecaa157f0fb53ab3726d5",
+      "triangles": 25788,
+      "bounds_error_m": 1.9073486328125e-06,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_005_N01_00",
+      "sha256": "57ccfd9e0aae9846638c66f4408057bdfe443fd96d24fa9f70379efcad7cefb0",
+      "triangles": 193038,
+      "bounds_error_m": 1.52587890625e-05,
+      "slots": [
+        "SY_ReflectiveGlass",
+        "SY_WarmStucco",
+        "SY_HotelLimestone",
+        "SY_BrushedMetal",
+        "SY_PaleConcrete",
+        "SY_WindowVoid",
+        "SY_BronzeGlass",
+        "SY_WeatheredWood",
+        "SY_BlueGreenGlaze",
+        "SY_BlueFabric",
+        "SY_RedFabric",
+        "SY_CabinWhite",
+        "SY_Bougainvillea",
+        "SY_DarkMetal",
+        "SY_Frond_Green",
+        "SY_Frond_Sunlit",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_CoralFlowers",
+        "SY_V4_Shell",
+        "SY_V4_StoneEdge",
+        "SY_V4_TurfDark",
+        "SY_V4_TurfLight",
+        "SY_V4_GlassShadow",
+        "SY_V4_LobbyAmber",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_TealGlazing",
+        "SY_LushGround_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_006_000_00",
+      "sha256": "1aef65f00e697d0ee5579c5f3e8177435da39b842b5946a4f6c86f00c25d4f4a",
+      "triangles": 15708,
+      "bounds_error_m": 1.52587890625e-05,
+      "slots": [
+        "SY_ReflectiveGlass",
+        "SY_WarmStucco",
+        "SY_HotelLimestone",
+        "SY_BrushedMetal",
+        "SY_PaleConcrete",
+        "SY_WindowVoid",
+        "SY_BronzeGlass",
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_006_N01_00",
+      "sha256": "4b6c3a8b321271be96c85ac5f7d1ac289481821e11bb94f1256d15625fdcea8b",
+      "triangles": 22528,
+      "bounds_error_m": 1.9073486328125e-05,
+      "slots": [
+        "SY_BlueFabric",
+        "SY_PaleConcrete",
+        "SY_BrushedMetal",
+        "SY_WindowVoid",
+        "SY_HotelLimestone",
+        "SY_ReflectiveGlass",
+        "SY_WeatheredWood"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_007_000_00",
+      "sha256": "34d7522fca2ac5480ea7a26db465d79b9e8f8259304653756fd55b8b5e2e5112",
+      "triangles": 23988,
+      "bounds_error_m": 2.288818359375e-05,
+      "slots": [
+        "SY_ReflectiveGlass",
+        "SY_HotelLimestone",
+        "SY_WarmStucco",
+        "SY_BrushedMetal",
+        "SY_PaleConcrete",
+        "SY_WindowVoid",
+        "SY_WeatheredWood",
+        "SY_BlueGreenGlaze"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_007_N01_00",
+      "sha256": "ee2180ec967dbb57937c7775548bd46a49dd3712c34ca6746a0d39f07648ca72",
+      "triangles": 6136,
+      "bounds_error_m": 1.9073486328125e-06,
+      "slots": [
+        "SY_WeatheredWood",
+        "SY_BrushedMetal",
+        "SY_PaleConcrete",
+        "SY_BlueFabric",
+        "SY_ReflectiveGlass",
+        "SY_CabinWhite"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_009_000_00",
+      "sha256": "5be39e49ab7eef86847a82933db12347fe94ccd26c2f51a0ca7e2bd78c467ef3",
+      "triangles": 90666,
+      "bounds_error_m": 1.52587890625e-05,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_HotelLimestone",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing",
+        "SY_BrushedMetal",
+        "SY_WeatheredWood",
+        "SY_V6_Mulch",
+        "SY_BlueFabric",
+        "SY_CabinWhite",
+        "SY_Frond_Dry",
+        "SY_RedFabric",
+        "SY_V4_Shell"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_012_000_00",
+      "sha256": "9cbe1a278b38fba03edaaa1ba33a9df0a5abc4feb96d29e597bff9f24b86ced1",
+      "triangles": 21132,
+      "bounds_error_m": 1.9073486328125e-06,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_HotelLimestone",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_014_000_00",
+      "sha256": "261baeef2f6c8626355136fa966791634cb55f1c1da398ff7a5ce21385266fd1",
+      "triangles": 24216,
+      "bounds_error_m": 1.9073486328125e-06,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_scenery_tile_020_001_00",
+      "sha256": "05256476eae223c6eabf13626b9f6ebe429d25cc7f2ceae77beaef59c2894fd4",
+      "triangles": 20460,
+      "bounds_error_m": 3.814697265625e-06,
+      "slots": [
+        "SY_BlueGreenGlaze",
+        "SY_DarkMetal",
+        "SY_HotelLimestone",
+        "SY_PaleConcrete",
+        "SY_PromenadePavers",
+        "SY_V4_ChampagneAluminium",
+        "SY_V4_GlassShadow",
+        "SY_V4_PorcelainCladding",
+        "SY_V4_StoneEdge",
+        "SY_V4_TealGlazing"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_DrySand_00",
+      "sha256": "5a12932dd590cfb10fff13c0da54c76d23b231fa634f501bc356e233986c015a",
+      "triangles": 5340,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_InlandGround_00",
+      "sha256": "a7d3da2d7450761d43dcbd7662c6345feac9d1e3737e73edd9cd0f43a0ac9a7f",
+      "triangles": 8900,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_LushGround_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_ShallowSeabed_00",
+      "sha256": "c3b6d8993dc3f0a39de369255db8dc4cfd821d39c2b3ca8eca769efbb6d0b357",
+      "triangles": 5340,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_0_2500_DrySand_00",
+      "sha256": "6dc254391f82db2e7acd3b1cf702c2930f9fb4470f248d3143d68da3265fd30f",
+      "triangles": 7500,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_0_2500_InlandRelief_00",
+      "sha256": "6fc1abd96789d2918ef857aa30deec0c3e9756292c772b28ce13bc67620f1fa3",
+      "triangles": 12500,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_LushGround_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_0_2500_ShallowSeabed_00",
+      "sha256": "215d13435a634ff0a3485a6552483757d87aff6294f5ac36c54e66f4980bbbc5",
+      "triangles": 7500,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_0_2500_WetSand_00",
+      "sha256": "199d84694872f5b5296c915df006c40101d95056af21886dd20b91170a55eb58",
+      "triangles": 5000,
+      "bounds_error_m": 0.0001068115234375,
+      "slots": [
+        "SY_WetSand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_4280_12000_DrySand_00",
+      "sha256": "c04a9a9d41de7090c7e7c2bca64cc70fb1ffbcb4b64d1c344070f7b7e3743b9d",
+      "triangles": 23160,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_4280_12000_InlandRelief_00",
+      "sha256": "ca6f399c8d8b38cfda20bf8f4e2d8289c1cdda74374c0d5900420a88877502cc",
+      "triangles": 38600,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_LushGround_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_4280_12000_ShallowSeabed_00",
+      "sha256": "b69ca3a79688ebed5cc984d028c19d9f1ead586a7ac3d59f285a02e2e40aeb33",
+      "triangles": 23160,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_DrySand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_Coast_4280_12000_WetSand_00",
+      "sha256": "922dd700d9b9c9218ec881d7d86eaa45c14083ea7b7ed98fb7e27fe7c55e08bb",
+      "triangles": 15440,
+      "bounds_error_m": 0.00030517578125,
+      "slots": [
+        "SY_WetSand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_V5_OffshoreRidge_Study_SY_LushGround_CC0_00",
+      "sha256": "1eb93f8395f678fdb786923f2024044c1aa3a2a7b9faa4337379de9275262b2c",
+      "triangles": 40960,
+      "bounds_error_m": 0.000396728515625,
+      "slots": [
+        "SY_V5b_RidgeRockGrass"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_long_SY_WetSand_00",
+      "sha256": "1ab587c9be8a44a083b4535f33694d4bbe61887c96740fc1680ae0a16f2b2648",
+      "triangles": 3560,
+      "bounds_error_m": 7.62939453125e-05,
+      "slots": [
+        "SY_WetSand_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_tile_005_N03_00",
+      "sha256": "f8a3ad921cb67c88638b6a265df94b42fb67ee7443338d2a7d7d1f8717e528fd",
+      "triangles": 19712,
+      "bounds_error_m": 2.288818359375e-05,
+      "slots": [
+        "SY_V5b_RidgeRockGrass"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_S_terrain_coast_tile_007_N03_00",
+      "sha256": "0b16b528330e0638b08940338e1458474d162f1b4e6c08b190ebb640f0e139e8",
+      "triangles": 19712,
+      "bounds_error_m": 3.0517578125e-05,
+      "slots": [
+        "SY_V5b_RidgeRockGrass"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    },
+    {
+      "asset_id": "SY_AxisCalibration",
+      "sha256": "05b9800760169844860ac5a506d67a1a584d08f598a6be73552faad379f03200",
+      "triangles": 4,
+      "bounds_error_m": 1.9371509552001953e-07,
+      "slots": [
+        "SY_Asphalt_CC0"
+      ],
+      "uv_layers": [
+        "UVMap"
+      ],
+      "zero_degenerate_faces": 0,
+      "passed": true
+    }
+  ],
+  "actual_road_ray_hits": 60005,
+  "road_misses": 0,
+  "road_max_height_err_m": 2.86102294921875e-06,
+  "road_endpoint_retries": 8,
+  "road_stations": 12001,
+  "source_route_sha256": "73375170908780079d30b049ad3c621f81a0e76401ee823f30e48ea07c7f0501",
+  "instance_records": 8124,
+  "source_texture_hashes": 66,
+  "verification_status": "PASS actual Blender FBX reimport / road continuity, NOT UE runtime."
+}

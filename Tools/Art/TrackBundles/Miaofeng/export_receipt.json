@@ -1,0 +1,777 @@
+{
+  "source_blend_sha256": "2e4caa39cc2fca9c2d07f384387f3ec6b3b59d1e4f9fd2c8187a6bdd640ad7a6",
+  "source_route_sha256": "c83a281689815707d27cd0c5e5a69840d0507f3524e5d78c9850ba3e35238535",
+  "authored_scene_origin_game_m": [
+    685.3391723632812,
+    -71.3699951171875,
+    41.95000076293945
+  ],
+  "route_length_m": 9600,
+  "full_road_rays": 28803,
+  "road_visual_coverage_m": [
+    0,
+    9600
+  ],
+  "minimum_road_to_terrain_gap_m": 0.17236328125,
+  "maximum_road_grade_error_m": 0.00042783524999379097,
+  "road_seam_overlap_rays": [
+    [
+      800,
+      0,
+      [
+        "MF_Road_11p6m",
+        "MF_V6_Road_0_800_Road_11p6m"
+      ],
+      0.0
+    ],
+    [
+      800,
+      5.65,
+      [
+        "MF_Road_11p6m",
+        "MF_V6_Road_0_800_Road_11p6m"
+      ],
+      0.0001220703125
+    ]
+  ],
+  "road_source_mesh_sha256": {
+    "MF_Road_11p6m": "c375eec4943ccf2272ed026aaccfb18b7b2e0db7ddbf1d6c2a60af69c01a7f2d",
+    "MF_V6_Road_0_800_Road_11p6m": "8d8091cf9caf273d9094c6682a2eb6c13c018a8e605cf832af05d7fee6e23723",
+    "MF_V6_Road_1900_9600_Road_11p6m": "f8536d5ba4a04ea8a3d8b913d6d67e71b49131533b84c604886587a7df5148ae"
+  },
+  "grid_nx": 1207,
+  "grid_ny": 398,
+  "grid_quads_exact": 478782,
+  "terrain_tiles": [
+    {
+      "asset_id": "MF_Track_Terrain_00_00",
+      "grid_bounds": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_00",
+      "grid_bounds": [
+        128,
+        0,
+        256,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_00",
+      "grid_bounds": [
+        256,
+        0,
+        384,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_00",
+      "grid_bounds": [
+        384,
+        0,
+        512,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_00",
+      "grid_bounds": [
+        512,
+        0,
+        640,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_00",
+      "grid_bounds": [
+        640,
+        0,
+        768,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_00",
+      "grid_bounds": [
+        768,
+        0,
+        896,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_00",
+      "grid_bounds": [
+        896,
+        0,
+        1024,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_00",
+      "grid_bounds": [
+        1024,
+        0,
+        1152,
+        128
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_00",
+      "grid_bounds": [
+        1152,
+        0,
+        1206,
+        128
+      ],
+      "quads": 6912
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_01",
+      "grid_bounds": [
+        0,
+        128,
+        128,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_01",
+      "grid_bounds": [
+        128,
+        128,
+        256,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_01",
+      "grid_bounds": [
+        256,
+        128,
+        384,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_01",
+      "grid_bounds": [
+        384,
+        128,
+        512,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_01",
+      "grid_bounds": [
+        512,
+        128,
+        640,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_01",
+      "grid_bounds": [
+        640,
+        128,
+        768,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_01",
+      "grid_bounds": [
+        768,
+        128,
+        896,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_01",
+      "grid_bounds": [
+        896,
+        128,
+        1024,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_01",
+      "grid_bounds": [
+        1024,
+        128,
+        1152,
+        256
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_01",
+      "grid_bounds": [
+        1152,
+        128,
+        1206,
+        256
+      ],
+      "quads": 6912
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_02",
+      "grid_bounds": [
+        0,
+        256,
+        128,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_02",
+      "grid_bounds": [
+        128,
+        256,
+        256,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_02",
+      "grid_bounds": [
+        256,
+        256,
+        384,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_02",
+      "grid_bounds": [
+        384,
+        256,
+        512,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_02",
+      "grid_bounds": [
+        512,
+        256,
+        640,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_02",
+      "grid_bounds": [
+        640,
+        256,
+        768,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_02",
+      "grid_bounds": [
+        768,
+        256,
+        896,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_02",
+      "grid_bounds": [
+        896,
+        256,
+        1024,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_02",
+      "grid_bounds": [
+        1024,
+        256,
+        1152,
+        384
+      ],
+      "quads": 16384
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_02",
+      "grid_bounds": [
+        1152,
+        256,
+        1206,
+        384
+      ],
+      "quads": 6912
+    },
+    {
+      "asset_id": "MF_Track_Terrain_00_03",
+      "grid_bounds": [
+        0,
+        384,
+        128,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_01_03",
+      "grid_bounds": [
+        128,
+        384,
+        256,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_02_03",
+      "grid_bounds": [
+        256,
+        384,
+        384,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_03_03",
+      "grid_bounds": [
+        384,
+        384,
+        512,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_04_03",
+      "grid_bounds": [
+        512,
+        384,
+        640,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_05_03",
+      "grid_bounds": [
+        640,
+        384,
+        768,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_06_03",
+      "grid_bounds": [
+        768,
+        384,
+        896,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_07_03",
+      "grid_bounds": [
+        896,
+        384,
+        1024,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_08_03",
+      "grid_bounds": [
+        1024,
+        384,
+        1152,
+        397
+      ],
+      "quads": 1664
+    },
+    {
+      "asset_id": "MF_Track_Terrain_09_03",
+      "grid_bounds": [
+        1152,
+        384,
+        1206,
+        397
+      ],
+      "quads": 702
+    }
+  ],
+  "original_local_terrain_tiles": 48,
+  "static_face_partition": {
+    "MF_V5_VillagePulloutSeam": {
+      "faces_source": 61,
+      "faces_assigned": 61,
+      "role": "roadside_visual"
+    },
+    "MF_RepairSeams": {
+      "faces_source": 35,
+      "faces_assigned": 35,
+      "role": "road_visual"
+    },
+    "MF_Road_11p6m": {
+      "faces_source": 1100,
+      "faces_assigned": 1100,
+      "role": "road_visual"
+    },
+    "MF_Shoulder": {
+      "faces_source": 2200,
+      "faces_assigned": 2200,
+      "role": "road_visual"
+    },
+    "MF_VillagePullout": {
+      "faces_source": 61,
+      "faces_assigned": 61,
+      "role": "roadside_visual"
+    },
+    "MF_WhiteEdge": {
+      "faces_source": 2200,
+      "faces_assigned": 2200,
+      "role": "road_visual"
+    },
+    "MF_YellowDouble": {
+      "faces_source": 2200,
+      "faces_assigned": 2200,
+      "role": "road_visual"
+    },
+    "MF_ChevronBoards": {
+      "faces_source": 108,
+      "faces_assigned": 108,
+      "role": "roadside_visual"
+    },
+    "MF_ChevronPosts": {
+      "faces_source": 108,
+      "faces_assigned": 108,
+      "role": "roadside_visual"
+    },
+    "MF_ChevronYellow": {
+      "faces_source": 144,
+      "faces_assigned": 144,
+      "role": "roadside_visual"
+    },
+    "MF_DrainOpenings": {
+      "faces_source": 132,
+      "faces_assigned": 132,
+      "role": "roadside_visual"
+    },
+    "MF_Guardrail_Posts": {
+      "faces_source": 6180,
+      "faces_assigned": 6180,
+      "role": "roadside_visual"
+    },
+    "MF_Guardrail_WBeam": {
+      "faces_source": 12320,
+      "faces_assigned": 12320,
+      "role": "roadside_visual"
+    },
+    "MF_Reflectors": {
+      "faces_source": 774,
+      "faces_assigned": 774,
+      "role": "roadside_visual"
+    },
+    "MF_RetainingCoping": {
+      "faces_source": 264,
+      "faces_assigned": 264,
+      "role": "roadside_visual"
+    },
+    "MF_RetainingWall": {
+      "faces_source": 264,
+      "faces_assigned": 264,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Door": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Glass": {
+      "faces_source": 48,
+      "faces_assigned": 48,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Plaster": {
+      "faces_source": 32,
+      "faces_assigned": 32,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Stone": {
+      "faces_source": 192,
+      "faces_assigned": 192,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Tile": {
+      "faces_source": 2602,
+      "faces_assigned": 2602,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Trim": {
+      "faces_source": 28,
+      "faces_assigned": 28,
+      "role": "roadside_visual"
+    },
+    "MF_Village_Wood": {
+      "faces_source": 1116,
+      "faces_assigned": 1116,
+      "role": "roadside_visual"
+    },
+    "MF_LooseCutRock": {
+      "faces_source": 15960,
+      "faces_assigned": 15960,
+      "role": "roadside_visual"
+    },
+    "MF_V6_Road_0_800_Road_11p6m": {
+      "faces_source": 800,
+      "faces_assigned": 800,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_0_800_Center": {
+      "faces_source": 1600,
+      "faces_assigned": 1600,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_0_800_Edges": {
+      "faces_source": 1600,
+      "faces_assigned": 1600,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_0_800_Shoulder": {
+      "faces_source": 1600,
+      "faces_assigned": 1600,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_1900_9600_Road_11p6m": {
+      "faces_source": 7700,
+      "faces_assigned": 7700,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_1900_9600_Center": {
+      "faces_source": 15400,
+      "faces_assigned": 15400,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_1900_9600_Edges": {
+      "faces_source": 15400,
+      "faces_assigned": 15400,
+      "role": "road_visual"
+    },
+    "MF_V6_Road_1900_9600_Shoulder": {
+      "faces_source": 15400,
+      "faces_assigned": 15400,
+      "role": "road_visual"
+    },
+    "MF_V6_RoadsideCutAndSupports_MF_Cut_Rock_CC0": {
+      "faces_source": 17000,
+      "faces_assigned": 17000,
+      "role": "roadside_visual"
+    },
+    "MF_V6_Guardrail_MF_Galvanized": {
+      "faces_source": 76500,
+      "faces_assigned": 76500,
+      "role": "roadside_visual"
+    },
+    "MF_V6_Guardrail_MF_RedReflector": {
+      "faces_source": 5100,
+      "faces_assigned": 5100,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_Cut_Rock_CC0": {
+      "faces_source": 144,
+      "faces_assigned": 144,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_WeatheredPlaster": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_RedDoor": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_Window": {
+      "faces_source": 72,
+      "faces_assigned": 72,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_AgedWood": {
+      "faces_source": 216,
+      "faces_assigned": 216,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_RoofTile": {
+      "faces_source": 16,
+      "faces_assigned": 16,
+      "role": "roadside_visual"
+    },
+    "MF_V6_FoothillVillage_MF_Gravel_CC0": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_Cut_Rock_CC0": {
+      "faces_source": 180,
+      "faces_assigned": 180,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_WeatheredPlaster": {
+      "faces_source": 30,
+      "faces_assigned": 30,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_RedDoor": {
+      "faces_source": 30,
+      "faces_assigned": 30,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_Window": {
+      "faces_source": 84,
+      "faces_assigned": 84,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_AgedWood": {
+      "faces_source": 258,
+      "faces_assigned": 258,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_RoofTile": {
+      "faces_source": 20,
+      "faces_assigned": 20,
+      "role": "roadside_visual"
+    },
+    "MF_V6_MidMountainVillage_MF_Gravel_CC0": {
+      "faces_source": 30,
+      "faces_assigned": 30,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_Cut_Rock_CC0": {
+      "faces_source": 144,
+      "faces_assigned": 144,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_WeatheredPlaster": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_RedDoor": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_Window": {
+      "faces_source": 60,
+      "faces_assigned": 60,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_AgedWood": {
+      "faces_source": 192,
+      "faces_assigned": 192,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_RoofTile": {
+      "faces_source": 16,
+      "faces_assigned": 16,
+      "role": "roadside_visual"
+    },
+    "MF_V6_RidgeVillage_MF_Gravel_CC0": {
+      "faces_source": 24,
+      "faces_assigned": 24,
+      "role": "roadside_visual"
+    },
+    "MF_V6_VillageFoundations_MF_Cut_Rock_CC0": {
+      "faces_source": 78,
+      "faces_assigned": 78,
+      "role": "roadside_visual"
+    },
+    "MF_V8_ActualPostConcreteBases": {
+      "faces_source": 1776,
+      "faces_assigned": 1776,
+      "role": "roadside_visual"
+    },
+    "MF_V8_HexBoltHeads": {
+      "faces_source": 4736,
+      "faces_assigned": 4736,
+      "role": "roadside_visual"
+    },
+    "MF_V8_RoadShoulderPebbles": {
+      "faces_source": 14550,
+      "faces_assigned": 14550,
+      "role": "road_visual"
+    },
+    "MF_V8_RoadShoulderDryLeaves": {
+      "faces_source": 6984,
+      "faces_assigned": 6984,
+      "role": "road_visual"
+    },
+    "MF_V8_StoneDrainageChannel": {
+      "faces_source": 918,
+      "faces_assigned": 918,
+      "role": "roadside_visual"
+    },
+    "MF_V8_RockOutcrop_00": {
+      "faces_source": 4096,
+      "faces_assigned": 4096,
+      "role": "roadside_visual"
+    }
+  },
+  "source_direct_mesh_objects": 21249,
+  "source_repeated_mesh_groups": 58,
+  "collection_instance_roots_actual": 12254,
+  "collection_child_mesh_count_actual": 24737,
+  "collection_root_expected": 12254,
+  "actual_instance_rows": 33391,
+  "maximum_source_transform_decompose_error": 2.384185791015625e-06,
+  "source_static_objects": 112,
+  "source_empty_instances": 11441,
+  "source_gn_point_instances": 813,
+  "excluded": "source lights, cameras, volume box; no collision mesh or gameplay changes",
+  "status": "actual geometry/transform export; independent FBX reimport pending; UE not tested"
+}

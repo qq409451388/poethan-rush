@@ -1,0 +1,133 @@
+{
+  "derived_exact_alpha_maps": [
+    {
+      "slot": "MF_V5_Broadleaf_A_LOD3_View0",
+      "source_diffuse": "Textures/MF_V5_Broadleaf_A_view0_albedo_5d2e96f991.png",
+      "source_sha256": "5d2e96f99158c7df7a7073c41cb7857b4e220633f25e93860a52a74df70aaa9b",
+      "output_alpha": "Textures/MF_V5_Broadleaf_A_view0_albedo_5d2e96f991_alpha_9ba350990b.png",
+      "output_sha256": "9ba350990b69dd60e24bdf1c76c3413df7d1f52c9ac721bc3807253e377b3471",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Broadleaf_A_LOD3_View90",
+      "source_diffuse": "Textures/MF_V5_Broadleaf_A_view90_albedo_3bd1363ae3.png",
+      "source_sha256": "3bd1363ae327e640230077cc8cb2291c8683b3ca3a1f838cecffddaa760feff1",
+      "output_alpha": "Textures/MF_V5_Broadleaf_A_view90_albedo_3bd1363ae3_alpha_eb1164cc6b.png",
+      "output_sha256": "eb1164cc6b4c629ed0ccc72220aec40d68e130cee40286a83f94c886272bfa5f",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Broadleaf_B_LOD3_View0",
+      "source_diffuse": "Textures/MF_V5_Broadleaf_B_view0_albedo_f706da743e.png",
+      "source_sha256": "f706da743e7830924685320b39e90efe310cdfb82ff961d26f8508a66b2ee821",
+      "output_alpha": "Textures/MF_V5_Broadleaf_B_view0_albedo_f706da743e_alpha_2d6733e686.png",
+      "output_sha256": "2d6733e6864160dcd8d5188bc706cb03a4dfb45875dc6520311409dfa397c2b7",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Broadleaf_B_LOD3_View90",
+      "source_diffuse": "Textures/MF_V5_Broadleaf_B_view90_albedo_f6220bd602.png",
+      "source_sha256": "f6220bd602e99d00d2474546b7499bf5975617a4818afc4558aa7f43a4396ed1",
+      "output_alpha": "Textures/MF_V5_Broadleaf_B_view90_albedo_f6220bd602_alpha_859c6fb438.png",
+      "output_sha256": "859c6fb4383b319d6219c2bd8de53224d442f11b77b1e55fc75285b7938217d3",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_A_LOD3_View0",
+      "source_diffuse": "Textures/MF_V5_Pine_A_view0_albedo_cc140a97a7.png",
+      "source_sha256": "cc140a97a7356fa4c30236426257d67263e96fd06ad0a44a5a3604c85d430f4e",
+      "output_alpha": "Textures/MF_V5_Pine_A_view0_albedo_cc140a97a7_alpha_347d2fc512.png",
+      "output_sha256": "347d2fc5123e942500a482efd1d9be11cd08ee9a711a0dcdc1285a43c6815766",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_A_LOD3_View90",
+      "source_diffuse": "Textures/MF_V5_Pine_A_view90_albedo_fb46a4d889.png",
+      "source_sha256": "fb46a4d8896495e3bf9a4df9690b9c2c7d77e68ec7ec5d28dca913f41f0d1586",
+      "output_alpha": "Textures/MF_V5_Pine_A_view90_albedo_fb46a4d889_alpha_19cc6cab3a.png",
+      "output_sha256": "19cc6cab3a726c60552d45bd97ac909ccf589a93744a4d702123b068280ec6d4",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_B_LOD3_View0",
+      "source_diffuse": "Textures/MF_V5_Pine_B_view0_albedo_702c87d2db.png",
+      "source_sha256": "702c87d2dbf5f4d256da1faa8b058767613d5ff44312e47cc612342f40d180c0",
+      "output_alpha": "Textures/MF_V5_Pine_B_view0_albedo_702c87d2db_alpha_a95d67db78.png",
+      "output_sha256": "a95d67db78fd1dfe71a1bbddddf2441d62866e8f33a64a17afebfc4c7778d381",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_B_LOD3_View90",
+      "source_diffuse": "Textures/MF_V5_Pine_B_view90_albedo_d9bfec9f45.png",
+      "source_sha256": "d9bfec9f45f63799ab1892950682031a0689ee9ef2e35b2a9314cb12cd0340ca",
+      "output_alpha": "Textures/MF_V5_Pine_B_view90_albedo_d9bfec9f45_alpha_c76da03d13.png",
+      "output_sha256": "c76da03d135ed1f85e769c245b493bf303ad8aa21782c6a35e45e5d67221f815",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_C_LOD3_View0",
+      "source_diffuse": "Textures/MF_V5_Pine_C_view0_albedo_f52ce73c59.png",
+      "source_sha256": "f52ce73c591013d0c47164922327b2c6a37619511e82ec097f34135406f74d6e",
+      "output_alpha": "Textures/MF_V5_Pine_C_view0_albedo_f52ce73c59_alpha_a2e9151d8b.png",
+      "output_sha256": "a2e9151d8b3c3773475c80083d05106ea856314b0f8f0b38815eae0829184580",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    },
+    {
+      "slot": "MF_V5_Pine_C_LOD3_View90",
+      "source_diffuse": "Textures/MF_V5_Pine_C_view90_albedo_e141ed125a.png",
+      "source_sha256": "e141ed125a82bec7800bf2b60dfedfcd7ea867bd6975696eed2a3ecfca816b3a",
+      "output_alpha": "Textures/MF_V5_Pine_C_view90_albedo_e141ed125a_alpha_5468fd6a19.png",
+      "output_sha256": "5468fd6a19d44851c2ab61718a50ebbf1f10a9bc78a89dc50e71108432a63a29",
+      "size_px": [
+        512,
+        512
+      ],
+      "exact_source_alpha_preserved": true
+    }
+  ],
+  "runtime_locked_textures": 71,
+  "supplemental_source_locked_textures": 3,
+  "supplemental_files": {
+    "Textures/asphalt_02_diff_2k_28f5ba8690.jpg": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+    "Textures/rock_face_disp_2k_2b057d9339.jpg": "2b057d933924f800f0aa008b9d5a0011dbf2a91d7819fc412db12e02c6553814",
+    "Textures/leafy_grass_disp_1k_3c78000885.jpg": "3c78000885796046cc90cec2a61abea0f65cd8fb6585ac2a7b5987f73c5aa98e"
+  },
+  "road_wear_lock": "Textures/MF_V8_RoadWear_RGB_0b2ce85e0f.png",
+  "status": "actual exact source alpha extraction and file hash verification; no UE execution"
+}
