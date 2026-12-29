@@ -1,0 +1,91 @@
+[
+  {
+    "asset": "SY_V7_BeachAndLeisureDetail",
+    "triangles": 15600,
+    "objects": 9,
+    "bounds_error_m": 1.52587890625e-05,
+    "sha256": "143c5edb93632b90999535829d1caf4e88ecaf649e1bbc4bd6d60df22b3ca921",
+    "materials": [
+      "SY_BlueFabric",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_Frond_Dry",
+      "SY_PaleConcrete",
+      "SY_RedFabric",
+      "SY_V4_Shell",
+      "SY_WeatheredWood"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V7_CurbAndDrainage",
+    "triangles": 16776,
+    "objects": 2,
+    "bounds_error_m": 1.52587890625e-05,
+    "sha256": "d147c3bcb2b60226a7a0a6ed01384704507ffb3d5f353913c677cbdb6f7a09cc",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V7_DistantSeaUnderlay",
+    "triangles": 210520,
+    "objects": 1,
+    "bounds_error_m": 0.0009765625,
+    "sha256": "a96a91d39ffe38e1dbd496726ade0e9f68b0fa17d52e013edf6941600d6264b0",
+    "materials": [
+      "SY_Sea"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V7_LampAndRailFootings",
+    "triangles": 91040,
+    "objects": 4,
+    "bounds_error_m": 0.00048828125,
+    "sha256": "4abd2e37d309cac4f691877218f07b54669a272214a077429e13c5083ca73919",
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_V4_StoneEdge"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V7_OceanStaticEvaluatedSnapshot",
+    "triangles": 100360,
+    "objects": 1,
+    "bounds_error_m": 0.00030517578125,
+    "sha256": "d1ec2ed02245959848493c7fdb95a9721054bbfe8a031bfd5e8438c5a605357e",
+    "materials": [
+      "SY_Sea"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  },
+  {
+    "asset": "SY_V7_ResortFacadeDetail",
+    "triangles": 10152,
+    "objects": 6,
+    "bounds_error_m": 1.9073486328125e-06,
+    "sha256": "819d40388e746bd865bf41a2b5bf2dd6cf3155743f38e8a021198fa611d30974",
+    "materials": [
+      "SY_BlueFabric",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_V4_ChampagneAluminium"
+    ],
+    "zero_degenerate_faces": 0,
+    "pass_roundtrip": true
+  }
+]

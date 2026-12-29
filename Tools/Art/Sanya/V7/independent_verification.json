@@ -1,0 +1,693 @@
+{
+  "material_graphs": [
+    {
+      "material": "outdoor_table_chair_set_01_chair",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "outdoor_table_chair_set_01_table",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_calathea_orbifolia_01_whole",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_grass_bermuda_01_whole",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_01_branches",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_01_leaves",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_01_trunk",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_02_branches",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_02_leaves",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_island_tree_02_trunk",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_pachira_aquatica_01_bark",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_pachira_aquatica_01_leaves",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_periwinkle_plant_whole",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "RUSH_V7_shrub_03_whole",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Asphalt_CC0",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_BlueFabric",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_BlueGreenGlaze",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Bougainvillea",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_BronzeGlass",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_BrushedMetal",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_CabinWhite",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Coconut",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_CrownStem",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_DarkMetal",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_DrySand_CC0",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Foam",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Frond_Dry",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Frond_Green",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Frond_Olive",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Frond_Sunlit",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_GraniteCurb",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_HotelLimestone",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_LushGround_CC0",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_PaleConcrete",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_PalmBark_CC0",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_PromenadePavers",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_RedFabric",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_ReflectiveGlass",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_Sea",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_ChampagneAluminium",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_CoralFlowers",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": 0.3,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_GlassShadow",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_LobbyAmber",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_PorcelainCladding",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_Shell",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_StoneEdge",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_TealGlazing",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": false,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_TurfDark",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V4_TurfLight",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V5b_RidgeRockGrass",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_V6_Mulch",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_WarmStucco",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_WeatheredWood",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_WetSand_CC0",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_WhitePaint",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_WindowVoid",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    },
+    {
+      "material": "SY_YellowPaint",
+      "noise_drives_roughness": true,
+      "connected_bump": true,
+      "AO_drives_color": true,
+      "principled_drives_surface": true,
+      "leaf_mix": null,
+      "fixed_camera_style_independent": true
+    }
+  ],
+  "changed_geometry": [
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_V4_Shell",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 1404,
+      "faces": 1248,
+      "min_route_center_m": 31.00990396145081,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_Frond_Dry",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 1152,
+      "faces": 432,
+      "min_route_center_m": 31.17002955893488,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_BrushedMetal",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 1524,
+      "faces": 1026,
+      "min_route_center_m": 19.55132251905217,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_WeatheredWood",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 960,
+      "faces": 576,
+      "min_route_center_m": 28.518380053322023,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_BlueFabric",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 3104,
+      "faces": 2610,
+      "min_route_center_m": 20.746890811505853,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_PaleConcrete",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 204,
+      "faces": 120,
+      "min_route_center_m": 20.59000623056819,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_RedFabric",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 2200,
+      "faces": 1296,
+      "min_route_center_m": 20.74471855088669,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_CabinWhite",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 984,
+      "faces": 498,
+      "min_route_center_m": 20.744960368928023,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_BeachAndLeisureDetail_SY_DarkMetal",
+      "group": "SY_V7_BeachAndLeisureDetail",
+      "vertices": 72,
+      "faces": 42,
+      "min_route_center_m": 19.58069677923266,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_CurbAndDrainage_SY_DarkMetal",
+      "group": "SY_V7_CurbAndDrainage",
+      "vertices": 5040,
+      "faces": 3780,
+      "min_route_center_m": 9.11983965751821,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_CurbAndDrainage_SY_BrushedMetal",
+      "group": "SY_V7_CurbAndDrainage",
+      "vertices": 6144,
+      "faces": 4608,
+      "min_route_center_m": 9.53480077818966,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_LampAndRailFootings_SY_PaleConcrete",
+      "group": "SY_V7_LampAndRailFootings",
+      "vertices": 12528,
+      "faces": 7308,
+      "min_route_center_m": 10.349951604638413,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_LampAndRailFootings_SY_BrushedMetal",
+      "group": "SY_V7_LampAndRailFootings",
+      "vertices": 12528,
+      "faces": 7308,
+      "min_route_center_m": 10.399878444596728,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_LampAndRailFootings_SY_DarkMetal",
+      "group": "SY_V7_LampAndRailFootings",
+      "vertices": 25056,
+      "faces": 16704,
+      "min_route_center_m": 10.427258256922523,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_LampAndRailFootings_SY_V4_StoneEdge",
+      "group": "SY_V7_LampAndRailFootings",
+      "vertices": 1824,
+      "faces": 1064,
+      "min_route_center_m": 17.015032631949254,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_V4_ChampagneAluminium",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 4104,
+      "faces": 3078,
+      "min_route_center_m": 52.0190626798058,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_CabinWhite",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 160,
+      "faces": 120,
+      "min_route_center_m": 51.981556207163706,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_DarkMetal",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 400,
+      "faces": 300,
+      "min_route_center_m": 51.96197721313427,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_BrushedMetal",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 1984,
+      "faces": 1458,
+      "min_route_center_m": 51.93797907117297,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_PaleConcrete",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 40,
+      "faces": 30,
+      "min_route_center_m": 67.77202221949356,
+      "degenerates": 0
+    },
+    {
+      "object": "SY_V7_ResortFacadeDetail_SY_BlueFabric",
+      "group": "SY_V7_ResortFacadeDetail",
+      "vertices": 40,
+      "faces": 30,
+      "min_route_center_m": 52.52432776092879,
+      "degenerates": 0
+    }
+  ],
+  "road_and_coast_original_hashes_unchanged": true,
+  "sea_evaluated_shore_max_offset_m": 3.5762786865234375e-07,
+  "sea_evaluated_max_wave_offset_m": 0.5559991598129272,
+  "actual_underlay_minus_near_surface_conservative_m": -0.015049099922180176,
+  "volume_and_post_and_camera_checked": true,
+  "scene_reopened": true
+}

@@ -1,0 +1,185 @@
+{
+  "status": "actual Blender Cycles CPU offline, no UE gameplay; technical candidate, final realism not accepted",
+  "combined_comparison": [
+    {
+      "camera": "SY_V7_DriveReview",
+      "matched_camera_and_samples": true,
+      "before": {
+        "phase": "before",
+        "camera": "SY_V7_DriveReview",
+        "location": [
+          2114.069091796875,
+          282.80267333984375,
+          1.2000000476837158
+        ],
+        "rotation_euler": [
+          1.5872293710708618,
+          1.4565267214550204e-08,
+          -1.9772922992706299
+        ],
+        "lens_mm": 35,
+        "camera_height_m": 1.2,
+        "samples": 12,
+        "denoising": "OIDN",
+        "pixels": [
+          960,
+          540
+        ],
+        "actual_seconds": 97.71813454400012,
+        "status": "actual Cycles offline rendering; no UE",
+        "image": "SY_V7_DriveReview_before.png",
+        "sha256": "3aeebe521d0748a821ae35406b02e05731a93d3afc3648a750343394a807bc22"
+      },
+      "after": {
+        "phase": "after",
+        "camera": "SY_V7_DriveReview",
+        "location": [
+          2114.069091796875,
+          282.80267333984375,
+          1.2000000476837158
+        ],
+        "rotation_euler": [
+          1.5872293710708618,
+          1.4565267214550204e-08,
+          -1.9772922992706299
+        ],
+        "lens_mm": 35,
+        "camera_height_m": 1.2,
+        "samples": 12,
+        "denoising": "OIDN",
+        "pixels": [
+          960,
+          540
+        ],
+        "actual_seconds": 105.15943414899994,
+        "status": "actual Cycles offline rendering; no UE",
+        "image": "SY_V7_DriveReview_after.png",
+        "sha256": "4400cc9571c6a30dee7dd4200b869db9b05b5bcac0ade3b0a49be066e8e426a0"
+      },
+      "lighting": "before original V6b lighting, after corrected V7 art and lighting; combined comparison",
+      "visual_review": "Foreground clear, subtle road cracks and bases visible, resort framing some detail; still flat/clean road, generic buildings."
+    },
+    {
+      "camera": "SY_V7_ShoreReview",
+      "matched_camera_and_samples": true,
+      "before": {
+        "phase": "before",
+        "camera": "SY_V7_ShoreReview",
+        "location": [
+          2139.263427734375,
+          264.8972473144531,
+          1.2899999618530273
+        ],
+        "rotation_euler": [
+          1.5619521141052246,
+          1.2722370001938543e-07,
+          -2.961089849472046
+        ],
+        "lens_mm": 35,
+        "camera_height_m": 1.2,
+        "samples": 12,
+        "denoising": "OIDN",
+        "pixels": [
+          960,
+          540
+        ],
+        "actual_seconds": 101.01432389999991,
+        "status": "actual Cycles offline rendering; no UE",
+        "image": "SY_V7_ShoreReview_before.png",
+        "sha256": "8566d409e5d1d7688aa0aeb71beea29a600cd86c9fda51c503d7865527b718d6"
+      },
+      "after": {
+        "phase": "after",
+        "camera": "SY_V7_ShoreReview",
+        "location": [
+          2139.263427734375,
+          264.8972473144531,
+          1.2899999618530273
+        ],
+        "rotation_euler": [
+          1.5619521141052246,
+          1.2722370001938543e-07,
+          -2.961089849472046
+        ],
+        "lens_mm": 35,
+        "camera_height_m": 1.2,
+        "samples": 12,
+        "denoising": "OIDN",
+        "pixels": [
+          960,
+          540
+        ],
+        "actual_seconds": 94.69026858200004,
+        "status": "actual Cycles offline rendering; no UE",
+        "image": "SY_V7_ShoreReview_after.png",
+        "sha256": "54418aaf96819b6505395d4548f32c9491c13fdc49a1b069b5ffa252b1b5ef9e"
+      },
+      "lighting": "before original V6b lighting, after corrected V7 art and lighting; combined comparison",
+      "visual_review": "Readable timber and sand material; real new parasol, less exaggerated bark annular scars; calm sea texture and coherent horizon, but sparse planters and generic pergola still artificial."
+    }
+  ],
+  "rejected_initial_fog": [
+    {
+      "phase": "after",
+      "camera": "SY_V7_DriveReview",
+      "location": [
+        2114.069091796875,
+        282.80267333984375,
+        1.2000000476837158
+      ],
+      "rotation_euler": [
+        1.5872293710708618,
+        1.4565267214550204e-08,
+        -1.9772922992706299
+      ],
+      "lens_mm": 35,
+      "camera_height_m": 1.2,
+      "samples": 12,
+      "denoising": "OIDN",
+      "pixels": [
+        960,
+        540
+      ],
+      "actual_seconds": 131.7984496209997,
+      "status": "actual Cycles offline rendering; no UE",
+      "image": "SY_V7_DriveReview_after.png",
+      "sha256": "678927bddb673b8c2fd35d481cac339af7a6e416a1d9892a3bf14979dd494e88"
+    },
+    {
+      "phase": "after",
+      "camera": "SY_V7_ShoreReview",
+      "location": [
+        2139.263427734375,
+        264.8972473144531,
+        1.2899999618530273
+      ],
+      "rotation_euler": [
+        1.5619521141052246,
+        1.2722370001938543e-07,
+        -2.961089849472046
+      ],
+      "lens_mm": 35,
+      "camera_height_m": 1.2,
+      "samples": 12,
+      "denoising": "OIDN",
+      "pixels": [
+        960,
+        540
+      ],
+      "actual_seconds": 123.38125309999987,
+      "status": "actual Cycles offline rendering; no UE",
+      "image": "SY_V7_ShoreReview_after.png",
+      "sha256": "f06cc5ba6ce64510c4deff7200c747e0d2922abc5e2557e4fb40e7ec93b9019e"
+    }
+  ],
+  "rejected_reason": "homogeneous volume surrounded foreground, excessive blue-white attenuation; bark rings exaggerated. Corrected offshore volume .003 and bark ring depth. Diagnostic pixel proofs retained.",
+  "review_sheet": {
+    "image": "RUSH_Sanya_V7_Cycles_\u5b9e\u9645\u524d\u540e\u5bf9\u6bd4.jpg",
+    "sha256": "b52ebe9c730e52e488e67fa2320416746cfb5bb5ff580216bff9616bf97ebe09",
+    "size": [
+      1978,
+      1296
+    ]
+  },
+  "weather_retest": "New V7 arbitrary-hour/rain/snow controller source and existing connected Wetness/SnowAmount inputs preserved; V7 rain/snow images not rerendered in this pass."
+}

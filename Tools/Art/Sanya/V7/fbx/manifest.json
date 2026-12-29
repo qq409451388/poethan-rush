@@ -1,0 +1,199 @@
+[
+  {
+    "asset": "SY_V7_BeachAndLeisureDetail",
+    "group": "SY_V7_BeachAndLeisureDetail",
+    "file": "SY_V7_BeachAndLeisureDetail.fbx",
+    "sha256": "143c5edb93632b90999535829d1caf4e88ecaf649e1bbc4bd6d60df22b3ca921",
+    "triangles": 15600,
+    "objects": 9,
+    "bounds_m": [
+      [
+        -131.6787109375,
+        -97.71305847167969,
+        -1.5705310106277466
+      ],
+      [
+        131.6787109375,
+        97.71305847167969,
+        2.0222673416137695
+      ]
+    ],
+    "pivot_game_m": [
+      2214.450927734375,
+      163.68409729003906,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueFabric",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_Frond_Dry",
+      "SY_PaleConcrete",
+      "SY_RedFabric",
+      "SY_V4_Shell",
+      "SY_WeatheredWood"
+    ],
+    "bytes": 617372,
+    "mode": "sanya7"
+  },
+  {
+    "asset": "SY_V7_CurbAndDrainage",
+    "group": "SY_V7_CurbAndDrainage",
+    "file": "SY_V7_CurbAndDrainage.fbx",
+    "sha256": "d147c3bcb2b60226a7a0a6ed01384704507ffb3d5f353913c677cbdb6f7a09cc",
+    "triangles": 16776,
+    "objects": 2,
+    "bounds_m": [
+      [
+        -154.0810546875,
+        -110.34489440917969,
+        0.10249359160661697
+      ],
+      [
+        154.081298828125,
+        110.34487915039062,
+        0.14252136647701263
+      ]
+    ],
+    "pivot_game_m": [
+      2226.10009765625,
+      192.09515380859375,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal"
+    ],
+    "bytes": 397068,
+    "mode": "sanya7"
+  },
+  {
+    "asset": "SY_V7_DistantSeaUnderlay",
+    "group": "SY_V7_DistantSeaUnderlay",
+    "file": "SY_V7_DistantSeaUnderlay.fbx",
+    "sha256": "a96a91d39ffe38e1dbd496726ade0e9f68b0fa17d52e013edf6941600d6264b0",
+    "triangles": 210520,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -11586.8564453125,
+        -6457.3759765625,
+        -2.1599364280700684
+      ],
+      [
+        11586.8564453125,
+        6457.3759765625,
+        -1.659999966621399
+      ]
+    ],
+    "pivot_game_m": [
+      3194.9638671875,
+      261.4208984375,
+      0.0
+    ],
+    "materials": [
+      "SY_Sea"
+    ],
+    "bytes": 2337724,
+    "mode": "sanya7"
+  },
+  {
+    "asset": "SY_V7_LampAndRailFootings",
+    "group": "SY_V7_LampAndRailFootings",
+    "file": "SY_V7_LampAndRailFootings.fbx",
+    "sha256": "4abd2e37d309cac4f691877218f07b54669a272214a077429e13c5083ca73919",
+    "triangles": 91040,
+    "objects": 4,
+    "bounds_m": [
+      [
+        -5568.1064453125,
+        -469.00799560546875,
+        0.07698596268892288
+      ],
+      [
+        5568.1064453125,
+        469.0080261230469,
+        6.744479656219482
+      ]
+    ],
+    "pivot_game_m": [
+      3185.9638671875,
+      260.6390075683594,
+      0.0
+    ],
+    "materials": [
+      "SY_BrushedMetal",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_V4_StoneEdge"
+    ],
+    "bytes": 1710652,
+    "mode": "sanya7"
+  },
+  {
+    "asset": "SY_V7_OceanStaticEvaluatedSnapshot",
+    "group": "SY_V7_OceanStaticEvaluatedSnapshot",
+    "file": "SY_V7_OceanStaticEvaluatedSnapshot.fbx",
+    "sha256": "d1ec2ed02245959848493c7fdb95a9721054bbfe8a031bfd5e8438c5a605357e",
+    "triangles": 100360,
+    "objects": 1,
+    "bounds_m": [
+      [
+        -3543.4111328125,
+        -448.33685302734375,
+        -2.129936456680298
+      ],
+      [
+        3543.4111328125,
+        448.3368835449219,
+        -1.0036760568618774
+      ]
+    ],
+    "pivot_game_m": [
+      5238.4091796875,
+      238.63290405273438,
+      0.0
+    ],
+    "materials": [
+      "SY_Sea"
+    ],
+    "bytes": 2449436,
+    "mode": "sanya7"
+  },
+  {
+    "asset": "SY_V7_ResortFacadeDetail",
+    "group": "SY_V7_ResortFacadeDetail",
+    "file": "SY_V7_ResortFacadeDetail.fbx",
+    "sha256": "819d40388e746bd865bf41a2b5bf2dd6cf3155743f38e8a021198fa611d30974",
+    "triangles": 10152,
+    "objects": 6,
+    "bounds_m": [
+      [
+        -24.692626953125,
+        -21.19342041015625,
+        4.394999980926514
+      ],
+      [
+        24.6923828125,
+        21.193389892578125,
+        23.2345027923584
+      ]
+    ],
+    "pivot_game_m": [
+      2255.3486328125,
+      282.3935546875,
+      0.0
+    ],
+    "materials": [
+      "SY_BlueFabric",
+      "SY_BrushedMetal",
+      "SY_CabinWhite",
+      "SY_DarkMetal",
+      "SY_PaleConcrete",
+      "SY_V4_ChampagneAluminium"
+    ],
+    "bytes": 253884,
+    "mode": "sanya7"
+  }
+]

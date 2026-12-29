@@ -1,0 +1,739 @@
+[
+  {
+    "material": "outdoor_table_chair_set_01_chair",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "outdoor_table_chair_set_01_table",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_calathea_orbifolia_01_whole",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_grass_bermuda_01_whole",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_island_tree_01_branches",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_island_tree_01_leaves",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_island_tree_01_trunk",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_island_tree_02_branches",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_island_tree_02_leaves",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_island_tree_02_trunk",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_pachira_aquatica_01_bark",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "RUSH_V7_pachira_aquatica_01_leaves",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_periwinkle_plant_whole",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "RUSH_V7_shrub_03_whole",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_Asphalt_CC0",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "road"
+  },
+  {
+    "material": "SY_BlueFabric",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_BlueGreenGlaze",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "glass"
+  },
+  {
+    "material": "SY_Bougainvillea",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_BronzeGlass",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "glass"
+  },
+  {
+    "material": "SY_BrushedMetal",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "metal"
+  },
+  {
+    "material": "SY_CabinWhite",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_Coconut",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_CrownStem",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_DarkMetal",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "metal"
+  },
+  {
+    "material": "SY_DrySand_CC0",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "dry sand"
+  },
+  {
+    "material": "SY_Foam",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [],
+    "classification": "foam"
+  },
+  {
+    "material": "SY_Frond_Dry",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_Frond_Green",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_Frond_Olive",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_Frond_Sunlit",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_GraniteCurb",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_HotelLimestone",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wall"
+  },
+  {
+    "material": "SY_LushGround_CC0",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_PaleConcrete",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wall"
+  },
+  {
+    "material": "SY_PalmBark_CC0",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_PromenadePavers",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_RedFabric",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_ReflectiveGlass",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "glass"
+  },
+  {
+    "material": "SY_Sea",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness"
+    ],
+    "classification": "sea"
+  },
+  {
+    "material": "SY_V4_ChampagneAluminium",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "metal"
+  },
+  {
+    "material": "SY_V4_CoralFlowers",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": 0.3,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "leaf"
+  },
+  {
+    "material": "SY_V4_GlassShadow",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V4_LobbyAmber",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V4_PorcelainCladding",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wall"
+  },
+  {
+    "material": "SY_V4_Shell",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V4_StoneEdge",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V4_TealGlazing",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": false,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "glass"
+  },
+  {
+    "material": "SY_V4_TurfDark",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V4_TurfLight",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V5b_RidgeRockGrass",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_V6_Mulch",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_WarmStucco",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wall"
+  },
+  {
+    "material": "SY_WeatheredWood",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wood"
+  },
+  {
+    "material": "SY_WetSand_CC0",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "wet sand"
+  },
+  {
+    "material": "SY_WhitePaint",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "paint"
+  },
+  {
+    "material": "SY_WindowVoid",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "surface"
+  },
+  {
+    "material": "SY_YellowPaint",
+    "principled": "Principled BSDF",
+    "noise_roughness": true,
+    "noise_or_voronoi_bump": true,
+    "contact_ao": true,
+    "leaf_factor": null,
+    "weather_inputs_preserved": [
+      "Wetness",
+      "SnowAmount"
+    ],
+    "classification": "paint"
+  }
+]

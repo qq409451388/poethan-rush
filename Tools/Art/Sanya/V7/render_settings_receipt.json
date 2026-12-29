@@ -1,0 +1,91 @@
+{
+  "render": {
+    "renderer": "CYCLES",
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "sky": "NISHITA",
+    "solar_height_deg": 45,
+    "sky_sun_intensity": 1.2000000476837158,
+    "sun_energy": 1.2000000476837158,
+    "sun_disc": false,
+    "volume_density": 0.003000000026077032,
+    "volume_bounds_m": [
+      1100.0,
+      360.0,
+      36.000003814697266
+    ],
+    "mist_pass": true,
+    "mist_weight": 0.16,
+    "glare_mix": -0.8799999952316284,
+    "vignette_darkening_max": 0.1,
+    "volume_center_m": [
+      2250.0,
+      -120.0,
+      14.0
+    ],
+    "world_fill_strength": 0.28,
+    "visual_correction": "initial homogeneous cube covered road and obscured sunny foreground; bounded fog moved offshore, same .003 density, direct sun/sky 1.2 and 45 deg unchanged"
+  },
+  "cameras": [
+    {
+      "name": "SY_V7_DriveReview",
+      "lens_mm": 35.0,
+      "location": [
+        2114.069091796875,
+        282.80267333984375,
+        1.2000000476837158
+      ],
+      "rotation_euler": [
+        1.5872293710708618,
+        1.4565267214550204e-08,
+        -1.9772922992706299
+      ],
+      "height_m": 1.2
+    },
+    {
+      "name": "SY_V7_ShoreReview",
+      "lens_mm": 35.0,
+      "location": [
+        2139.263427734375,
+        264.8972473144531,
+        1.2899999618530273
+      ],
+      "rotation_euler": [
+        1.5619521141052246,
+        1.2722370001938543e-07,
+        -2.961089849472046
+      ],
+      "height_m": 1.2
+    },
+    {
+      "name": "SY_V7_ResortReview",
+      "lens_mm": 35.0,
+      "location": [
+        2203.7744140625,
+        239.15658569335938,
+        1.2000000476837158
+      ],
+      "rotation_euler": [
+        1.6797879934310913,
+        3.7853581602576014e-08,
+        -0.8534886240959167
+      ],
+      "height_m": 1.2
+    },
+    {
+      "name": "SY_V7_BeachReview",
+      "lens_mm": 35.0,
+      "location": [
+        2141.937255859375,
+        263.8551940917969,
+        1.2899999618530273
+      ],
+      "rotation_euler": [
+        1.5590447187423706,
+        -4.3532327964612705e-08,
+        -2.979055643081665
+      ],
+      "height_m": 1.2
+    }
+  ]
+}
